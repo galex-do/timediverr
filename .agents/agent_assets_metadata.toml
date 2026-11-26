@@ -98,3 +98,17 @@ mtime_ms = 1793445983596
 storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:1ee5e2ed-81c0-4ef2-81d2-d89d9d85947c/22623a00-0493-4cdf-81cc-f11dc91b2158/b537e415-44c2-4d11-b9d8-435543b1eaf3"
 storage_version_token = "1793446025548942"
 content_type = "application/octet-stream"
+
+[[outputs]]
+id = "LYU4d7TbqIqHLRdIWgtY5"
+uri = "file://datasets/craft/medicine.json"
+type = "unspecified"
+title = "Medicine — 84 historical turning points"
+description = "English and Russian events from ancient treatment to modern gene editing, with regional context, Wikipedia sources, and validated dataset structure."
+logical_id = "88c4321a-4694-413d-9115-777742902664"
+content_hash = "sha256:d5d3f9deb0d8388a4cb59983969326e85f9fb470e16ec587ee6e6015a9b2b20c"
+size = 203958
+mtime_ms = 1795679717692
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:1ee5e2ed-81c0-4ef2-81d2-d89d9d85947c/88c4321a-4694-413d-9115-777742902664/7c9336e6-b885-4aef-91e8-92cd499b4829"
+storage_version_token = "1795679814859739"
+content_type = "application/octet-stream"

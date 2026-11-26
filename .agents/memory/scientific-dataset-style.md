@@ -36,3 +36,11 @@ Include events that changed a regional scientific or practical context, not only
 **Why:** The user pointed to Japanese mathematics developing independently and asked for physics events “if they changed worldwide or even regional context.”
 
 **How to apply:** Look for independent approaches, locally consequential experiments and instruments, and adaptations that enabled a scientific tradition to work in its own conditions. Explain what changed for that community. Distinguish a local introduction from a worldwide invention without repeatedly apologizing that it was not a world first.
+
+## Medical history: consequences and precise occasions
+
+Explain how a medical advance became possible, what changed for patients or medical practice, and relevant cultural consequences. Bind it to the probable region of the actual work, and prioritize verified dates, especially in modern history.
+
+**Why:** The user asked medicine to follow the same local-and-worldwide approach as physics and philosophy, specifically requesting precision in modern dates and explanations of how events changed their context.
+
+**How to apply:** Keep the experiment, publication, successful clinical use, approval, and public-health recommendation distinct. When a discovery day is uncertain, a documented publication or clinical milestone can anchor the entry instead; do not present a placeholder day as known. Local adaptations, care systems, and access can be turning points alongside discoveries. Preserve the existing collection and avoid reintroducing milestones already covered elsewhere.

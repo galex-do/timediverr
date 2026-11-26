@@ -1,0 +1,846 @@
+{
+  "description": "Turning points in medicine across regions, from early treatment and medical writing to prevention, surgery, laboratory research, public health, and genetic therapies. This collection supplements existing medical events rather than repeating them. Descriptions explain the problem faced, the evidence or practical change, and consequences for patients and society; historical treatments are not recommendations. Early dates and locations are approximate where evidence is incomplete. Unknown days and months use 01; modern dates distinguish an experiment, publication, approval, or public-health decision.",
+  "filename": "medicine.json",
+  "events": [
+    {
+      "date": "01.01.6500", "era": "BC", "type": "scientific",
+      "name": "Neolithic dentists drill teeth at Mehrgarh",
+      "name_ru": "Неолитические лекари сверлят зубы в Мехргархе",
+      "description": "A painful tooth troubled people long before metal instruments or written prescriptions existed. At Mehrgarh, in present-day Pakistan, healers drilled holes into living people's molars with stone tools. Wear around some holes shows that patients continued using their teeth afterward; the drilling was not simply decoration added to a skeleton.\n\nThe community also made beads, and the skill of boring small holes could be transferred to treating a body. Some drilled teeth had decay, although the purpose of every operation remains uncertain. These remains reveal an early practical response to illness: a craft could become a treatment thousands of years before dentistry became a profession.",
+      "description_ru": "Зубная боль мучила людей задолго до металлических инструментов и письменных рецептов. В Мехргархе, на территории Пакистана, лекари сверлили коренные зубы живых людей каменными орудиями. Износ вокруг некоторых отверстий показывает, что пациенты продолжали пользоваться зубами: это не украшения, сделанные на скелете.\n\nОбщина также изготовляла бусины, и навык сверления маленьких отверстий можно было перенести на лечение тела. Некоторые просверленные зубы поражены кариесом, хотя назначение каждой операции неизвестно. Останки показывают ранний практический ответ болезни: ремесло превращалось в лечение за тысячелетия до появления профессии стоматолога.",
+      "latitude": 29.39, "longitude": 67.62,
+      "source": "https://en.wikipedia.org/wiki/Mehrgarh",
+      "tags": ["Medicine", "Science", "Technology", "Indian", "Healthcare"]
+    },
+    {
+      "date": "01.01.1600", "era": "BC", "type": "scientific",
+      "name": "The Edwin Smith Papyrus organizes the examination of injuries",
+      "name_ru": "Папирус Эдвина Смита упорядочивает обследование травм",
+      "description": "An Egyptian practitioner facing a head wound needed to decide whether treatment could help. The manuscript now called the Edwin Smith Papyrus arranged forty-eight injury cases around examination, diagnosis, prognosis, and treatment. It told a healer what to look and feel for, and sometimes acknowledged a condition that could not be treated.\n\nThe surviving copy preserves older knowledge alongside the religious practices of its world. Its observations linked injuries to bodily consequences, including the loss of movement after damage to the spine. Instead of a list of miracle cures, it offers a recognizable clinical problem: examine the patient carefully and distinguish a hopeful case from an injury beyond available skill.",
+      "description_ru": "Египетскому лекарю перед больным с раной головы требовалось решить, поможет ли лечение. Рукопись, называемая папирусом Эдвина Смита, распределяет сорок восемь случаев травм по обследованию, диагнозу, прогнозу и лечению. Она объясняет, что осматривать и ощупывать, иногда признавая неизлечимое состояние.\n\nСохранившаяся копия передаёт более старые знания рядом с религиозными практиками своего мира. Наблюдения связывают повреждения с последствиями, включая потерю движений после травмы позвоночника. Вместо перечня чудесных средств перед нами узнаваемая клиническая задача: внимательно обследовать человека и отличать обнадёживающий случай от травмы за пределами доступного мастерства.",
+      "latitude": 25.7, "longitude": 32.64,
+      "source": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus",
+      "tags": ["Medicine", "Science", "Egypt", "Text", "Surgery"]
+    },
+    {
+      "date": "01.01.0100", "era": "AD", "type": "scientific",
+      "name": "The Charaka Samhita develops a medicine of the whole patient's life",
+      "name_ru": "«Чарака-самхита» развивает медицину, учитывающую всю жизнь пациента",
+      "description": "Two people with similar complaints might eat differently, work differently, and fall ill in different seasons. The Charaka Samhita gathered an Indian medical tradition that asked practitioners to consider such circumstances alongside bodily symptoms. Attributed to Charaka and revised by later scholars, it brought examination, diet, remedies, and the physician's responsibilities into an extensive teaching text.\n\nGood treatment depended on four partners: the physician, the remedy, the attendant, and the patient, each with a job to do. The book gave generations of South Asian practitioners a shared way to discuss cases and train successors. Prevention and everyday conduct belonged inside medicine, rather than appearing only after illness had become severe.",
+      "description_ru": "Люди с похожими жалобами могли по-разному питаться, работать и заболевать в разные сезоны. «Чарака-самхита» собрала индийскую медицинскую традицию, требовавшую учитывать эти обстоятельства вместе с симптомами. Приписываемый Чараке и переработанный позднее текст соединял обследование, питание, лекарства и обязанности врача.\n\nУспех лечения зависел от четырёх участников: врача, лекарства, ухаживающего помощника и самого пациента; у каждого была своя задача. Книга давала поколениям южноазиатских лекарей общий язык для обсуждения случаев и обучения учеников. Предупреждение болезней и повседневные привычки входили в медицину, не дожидаясь тяжёлого заболевания.",
+      "latitude": 34.08, "longitude": 74.8,
+      "source": "https://en.wikipedia.org/wiki/Charaka_Samhita",
+      "tags": ["Medicine", "Science", "Indian", "Text", "Education"]
+    },
+    {
+      "date": "01.01.0170", "era": "AD", "type": "scientific",
+      "name": "Galen explains the functions of body parts",
+      "name_ru": "Гален объясняет назначение частей тела",
+      "description": "Galen wanted to understand what organs did, not merely where they sat. In On the Usefulness of the Parts, the Greek physician working in Rome explained the body as an organized arrangement whose structures served purposes. His experience treating gladiators and examining animals supplied observations unavailable from copying books alone.\n\nThe resulting synthesis became enormously authoritative in Greek, Arabic, and Latin medicine. That authority preserved detailed anatomical and physiological questions, but also carried animal-based mistakes into descriptions of human bodies. For later investigators, a difficult task was separating Galen's valuable observations from conclusions that repeated teaching had made seem beyond challenge.",
+      "description_ru": "Гален стремился понять работу органов, а не только их расположение. В трактате «О назначении частей человеческого тела» греческий врач, работавший в Риме, представлял организм как упорядоченное устройство с определёнными задачами частей. Лечение гладиаторов и исследования животных давали наблюдения, недоступные при одном переписывании книг.\n\nСинтез приобрёл огромный авторитет в греческой, арабской и латинской медицине. Он сохранял подробные анатомические и физиологические вопросы, но переносил ошибки изучения животных на человека. Позднейшим исследователям предстояло отделить ценные наблюдения Галена от выводов, которые многократное преподавание сделало почти неоспоримыми.",
+      "latitude": 41.9, "longitude": 12.5,
+      "source": "https://en.wikipedia.org/wiki/Galen",
+      "tags": ["Medicine", "Science", "Greek", "Roman", "Text", "Biology"]
+    },
+    {
+      "date": "01.01.0200", "era": "AD", "type": "scientific",
+      "name": "Zhang Zhongjing organizes the treatment of changing febrile illnesses",
+      "name_ru": "Чжан Чжунцзин упорядочивает лечение меняющихся лихорадочных болезней",
+      "description": "An illness could begin with chills and then change, making a fixed response to every fever inadequate. The medical tradition associated with Zhang Zhongjing organized patterns of symptoms and linked them to different treatment decisions. His work emerged from the epidemics and upheavals of late Han China, when households could lose many relatives in a short time.\n\nThe original compilation was transmitted and rearranged, with the Shanghan Lun becoming one of its most influential descendants. Physicians in China, Korea, and Japan used its case-based distinctions to reason about patients rather than select a remedy from a disease name alone. In Japan, its formulas became a major foundation of Kampo, giving the same work a new life in another medical culture.",
+      "description_ru": "Болезнь могла начинаться ознобом и затем меняться, поэтому одинаковый ответ на любую лихорадку не годился. Традиция Чжан Чжунцзина упорядочивала сочетания симптомов и связывала их с разными решениями о лечении. Она возникала среди эпидемий и потрясений поздней Хань, когда семьи быстро теряли многих родственников.\n\nИсходный сборник передавался и перерабатывался; одним из влиятельнейших продолжений стал «Шан хань лунь». Врачи Китая, Кореи и Японии учились различать состояния пациента, не выбирая средство по одному названию болезни. В Японии рецептуры стали важнейшей основой медицины кампо: одна и та же книга получила новую жизнь в другой врачебной культуре.",
+      "latitude": 28.2, "longitude": 112.97,
+      "source": "https://en.wikipedia.org/wiki/Shanghan_Lun",
+      "tags": ["Medicine", "Science", "Chinese", "Text", "Disease", "Education"]
+    },
+    {
+      "date": "01.01.0910", "era": "AD", "type": "scientific",
+      "name": "Al-Razi distinguishes smallpox from measles",
+      "name_ru": "Ар-Рази различает оспу и корь",
+      "description": "A fever followed by spots did not necessarily mean the same disease in every patient. The Persian physician al-Razi carefully compared the course and outward signs of smallpox and measles in a dedicated treatise. Differences in the rash and symptoms helped turn a frightening resemblance into a diagnostic distinction.\n\nHe could not see the viruses responsible, but a useful bedside observation did not have to wait for a microscope. His account circulated through translations and remained influential in later European medicine. It demonstrated a lasting clinical discipline: watch how an illness develops, compare patients, and avoid treating a shared symptom as proof that their underlying diseases are identical.",
+      "description_ru": "Лихорадка с пятнами не обязательно означала одинаковую болезнь у всех пациентов. Персидский врач ар-Рази подробно сравнил течение и внешние признаки оспы и кори в отдельном трактате. Различия сыпи и симптомов превращали пугающее сходство в диагностическое разграничение.\n\nОн не видел вызывавших болезни вирусов, но полезное наблюдение у постели не требовало ожидать микроскопа. Переводившийся труд сохранял влияние и в позднейшей европейской медицине. Он показывал устойчивую клиническую дисциплину: следить за развитием болезни, сравнивать пациентов и не принимать общий симптом за доказательство одинакового заболевания.",
+      "latitude": 35.59, "longitude": 51.44,
+      "source": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Razi",
+      "tags": ["Medicine", "Science", "Persian", "Islamic", "Text", "Disease"]
+    },
+    {
+      "date": "01.01.1242", "era": "AD", "type": "scientific",
+      "name": "Ibn al-Nafis describes blood passing through the lungs",
+      "name_ru": "Ибн ан-Нафис описывает прохождение крови через лёгкие",
+      "description": "Inherited medical teaching allowed blood to pass between the heart's sides through invisible openings in its dividing wall. Ibn al-Nafis rejected those openings in his commentary on the anatomy of Avicenna's Canon. Blood, he argued, had to travel from the right side through the lungs before reaching the left.\n\nThis described the pulmonary route centuries before Harvey's account of the full circulation. It was a reasoned anatomical correction, not an experimental demonstration of every part of modern cardiovascular physiology. The work shows Arabic medicine questioning a revered authority, while its uneven transmission also reminds us that an important insight need not immediately reorganize practice everywhere.",
+      "description_ru": "Унаследованное учение допускало проход крови между сторонами сердца через невидимые отверстия в перегородке. Ибн ан-Нафис отверг их в комментарии к анатомии «Канона» Ибн Сины. Кровь, утверждал он, должна идти из правой стороны через лёгкие и лишь затем попадать в левую.\n\nТак лёгочный путь был описан за столетия до полного кровообращения Гарвея. Это была обоснованная анатомическая поправка, а не экспериментальное доказательство всей современной физиологии сердца. Работа показывает пересмотр авторитета арабской медициной, а неравномерное распространение напоминает: важное открытие не обязательно сразу меняет практику повсюду.",
+      "latitude": 30.04, "longitude": 31.26,
+      "source": "https://en.wikipedia.org/wiki/Ibn_al-Nafis",
+      "tags": ["Medicine", "Science", "Islamic", "Egypt", "Text", "Biology"]
+    },
+    {
+      "date": "01.01.1285", "era": "AD", "type": "historic",
+      "name": "Qalawun's Cairo complex provides an endowed hospital",
+      "name_ru": "Комплекс Калауна в Каире получает больницу на средства вакфа",
+      "description": "A sick person without money needed food, shelter, and someone to care for them as well as a prescription. Sultan Qalawun's Cairo foundation brought these needs together in a large hospital supported by a charitable endowment. Its rooms accommodated different kinds of illness, while physicians and attendants worked within an organized institution.\n\nThe endowment supplied continuing resources for treatment, medicines, and maintenance rather than relying only on a patient's payment. Teaching and medical work were connected to the hospital's daily life. The foundation became a prominent example of Islamic urban healthcare: care for the sick could be financed as an enduring public responsibility built into the city.",
+      "description_ru": "Больному без денег требовались еда, кров и уход, а не только рецепт. Каирский комплекс султана Калауна объединял эти нужды в большой больнице, содержавшейся благотворительным вакфом. Помещения предназначались для разных болезней, а врачи и служители работали внутри организованного учреждения.\n\nВакф обеспечивал постоянные средства лечения, лекарств и содержания, не завися только от оплаты пациента. Преподавание и врачебная работа соединялись с повседневной жизнью больницы. Учреждение стало заметным образцом исламского городского здравоохранения: заботу о больных можно финансировать как длительную общественную обязанность, встроенную в город.",
+      "latitude": 30.05, "longitude": 31.26,
+      "source": "https://en.wikipedia.org/wiki/Qalawun_complex",
+      "tags": ["Medicine", "Healthcare", "Egypt", "Islamic", "Education"]
+    },
+    {
+      "date": "27.07.1377", "era": "AD", "type": "historic",
+      "name": "Ragusa orders arriving travelers to wait before entering",
+      "name_ru": "Рагуза вводит ожидание перед въездом прибывающих путешественников",
+      "description": "A port could not simply stop trading whenever plague threatened, but welcoming every ship could bring disaster. Ragusa, now Dubrovnik, required arrivals from affected places to spend thirty days apart before entering the city. The waiting period gave an apparently healthy traveler time to develop recognizable illness.\n\nThe original rule was a trentina, preceding the forty-day period behind the word quarantine. It turned uncertainty about infection into an administrative precaution, even without knowing the plague bacterium. Ports across the Mediterranean developed related systems, joining medicine with shipping records, designated spaces, and the power to restrict movement for public protection.",
+      "description_ru": "Порт не мог прекращать торговлю при каждой угрозе чумы, но приём любого корабля грозил бедствием. Рагуза, нынешний Дубровник, обязала прибывавших из опасных мест провести тридцать дней отдельно перед въездом. Ожидание позволяло проявиться болезни у внешне здорового путешественника.\n\nПервоначальная трентина предшествовала сорокадневному сроку, давшему слово «карантин». Неопределённость заражения превращалась в административную предосторожность без знания чумной бактерии. Средиземноморские порты развивали похожие системы, соединяя медицину с судовыми записями, выделенными помещениями и ограничением передвижения ради защиты населения.",
+      "latitude": 42.64, "longitude": 18.11,
+      "source": "https://en.wikipedia.org/wiki/Quarantine",
+      "tags": ["Medicine", "Healthcare", "Disease", "Trade", "Political"]
+    },
+    {
+      "date": "01.06.1543", "era": "AD", "type": "scientific",
+      "name": "Vesalius publishes De humani corporis fabrica",
+      "name_ru": "Везалий публикует «О строении человеческого тела»",
+      "description": "An anatomy lesson could become a reading of Galen while somebody else handled the body. Andreas Vesalius put dissection at the center of his own teaching and found that inherited descriptions sometimes fitted animals better than people. His large illustrated Fabrica, printed in Basel, let readers examine a human body in unprecedented visual detail.\n\nThe pictures made anatomy something a student could compare with observation rather than only memorize from authority. Errors remained, but disagreement could now point to a particular structure on a particular body. Surgeons and physicians gained a more dependable physical basis for learning where disease and an operation actually took place.",
+      "description_ru": "Урок анатомии мог сводиться к чтению Галена, пока телом занимался другой человек. Андреас Везалий поставил вскрытие в центр собственного преподавания и обнаружил, что старые описания иногда лучше подходят животным. Напечатанная в Базеле иллюстрированная «Фабрика» позволяла изучать тело с необычайной наглядностью.\n\nИзображения давали студенту материал для сравнения с наблюдением, а не одного запоминания авторитета. Ошибки сохранялись, но спор теперь касался определённой структуры конкретного тела. Врачи и хирурги получали более надёжную физическую основу понимания того, где развивается болезнь и происходит операция.",
+      "latitude": 47.56, "longitude": 7.59,
+      "source": "https://en.wikipedia.org/wiki/De_humani_corporis_fabrica",
+      "tags": ["Medicine", "Science", "Text", "Education", "Surgery", "Renaissance"]
+    },
+    {
+      "date": "01.01.1545", "era": "AD", "type": "scientific",
+      "name": "Paré publishes his treatment of gunshot wounds",
+      "name_ru": "Паре публикует свой способ лечения огнестрельных ран",
+      "description": "Battlefield surgeons poured boiling oil into gunshot wounds because they feared poisonous gunpowder. When his supply ran out during a campaign, Ambroise Paré used a gentler dressing and found those patients doing better the next morning. He described the experience in a French-language work on treating firearm injuries.\n\nThe observation challenged a treatment whose violence had been mistaken for necessity. Writing in the language of working surgeons helped practical experience travel beyond Latin-reading physicians. Paré's example made a powerful clinical point: compare what happens to patients, because an accepted remedy may be adding injury rather than helping a wound heal.",
+      "description_ru": "Военные хирурги лили кипящее масло в огнестрельные раны, опасаясь ядовитого пороха. Когда запас кончился, Амбруаз Паре применил более щадящую повязку и утром увидел лучшее состояние этих пациентов. Опыт он описал во французской книге о лечении огнестрельных повреждений.\n\nНаблюдение оспаривало лечение, жестокость которого принимали за необходимость. Язык работающих хирургов распространял опыт за пределами круга врачей, читавших по-латыни. Пример Паре подчёркивал клинический принцип: сравнивать последствия для больных, поскольку принятое средство может добавлять повреждения вместо помощи заживлению.",
+      "latitude": 48.86, "longitude": 2.35,
+      "source": "https://en.wikipedia.org/wiki/Ambroise_Par%C3%A9",
+      "tags": ["Medicine", "Science", "French", "Surgery", "Text", "Military"]
+    },
+    {
+      "date": "01.01.1596", "era": "AD", "type": "scientific",
+      "name": "Li Shizhen's Bencao Gangmu reaches print",
+      "name_ru": "«Бэньцао ганму» Ли Шичжэня выходит из печати",
+      "description": "A medicine's familiar name was not enough if different suppliers attached it to different plants. Li Shizhen compared earlier books with observation and practical investigation, spending decades assembling the Bencao Gangmu. Published after his death, it organized nearly nineteen hundred medicinal substances with descriptions, uses, and discussion of earlier claims.\n\nThe encyclopedia became a major reference in China and circulated into neighboring medical traditions. Readers could check an ingredient against several descriptions rather than simply trust a local name or one supplier. Collecting and criticizing past information was itself medical work: a mistaken identification could turn an intended remedy into a poison.",
+      "description_ru": "Привычного названия лекарства недостаточно, если поставщики называют им разные растения. Ли Шичжэнь сопоставлял старые книги с наблюдениями и практическими исследованиями, десятилетиями составляя «Бэньцао ганму». Посмертно изданный труд упорядочил почти тысячу девятьсот веществ с описаниями, способами применения и разбором прежних утверждений.\n\nЭнциклопедия стала важнейшим справочником Китая и соседних медицинских традиций. Читатель мог сверить ингредиент с несколькими описаниями, а не просто доверять местному названию или одному продавцу. Сбор и критика сведений сами становились медицинской работой: ошибка в определении растения превращала задуманное лекарство в яд.",
+      "latitude": 32.06, "longitude": 118.8,
+      "source": "https://en.wikipedia.org/wiki/Bencao_Gangmu",
+      "tags": ["Medicine", "Science", "Chinese", "Text", "Education"]
+    },
+    {
+      "date": "01.01.1613", "era": "AD", "type": "scientific",
+      "name": "Heo Jun's Dongui Bogam reorganizes medical knowledge for Korea",
+      "name_ru": "«Тонъи погам» Хо Джуна перерабатывает медицинские знания для Кореи",
+      "description": "A physician needed usable guidance, while an ordinary household might have access only to local ingredients. Heo Jun's Dongui Bogam assembled earlier East Asian medicine into an organized reference for Joseon Korea. Alongside scholarly Chinese terminology, it supplied Korean names for many ingredients, helping connect book learning with what people could identify nearby.\n\nThe work emphasized care of health as well as responses to illness and became a central Korean medical text. Its influence also crossed into China and Japan, showing knowledge moving in more than one direction. Heo Jun was a royal physician, but his book helped bring medical learning beyond the court and adapt it to the resources of Korean life.",
+      "description_ru": "Врачу требовалось удобное руководство, тогда как обычной семье были доступны прежде всего местные средства. «Тонъи погам» Хо Джуна собрал прежнюю восточноазиатскую медицину в упорядоченный справочник для Кореи Чосон. Наряду с учёной китайской терминологией он давал корейские названия ингредиентов, связывая книжные сведения с узнаваемыми поблизости растениями.\n\nТруд учил сохранять здоровье, а не только отвечать на болезнь, и стал центральной книгой корейских врачей. Он распространялся также в Китае и Японии: знания двигались в разных направлениях. Хо Джун был придворным лекарем, но книга выводила медицинскую учёность за пределы двора и приспосабливала её к средствам корейской повседневности.",
+      "latitude": 37.57, "longitude": 126.98,
+      "source": "https://en.wikipedia.org/wiki/Dongui_Bogam",
+      "tags": ["Medicine", "Science", "Korean", "Text", "Education", "Healthcare"]
+    },
+    {
+      "date": "01.01.1628", "era": "AD", "type": "scientific",
+      "name": "Harvey publishes his account of the circulation of blood",
+      "name_ru": "Гарвей публикует объяснение кровообращения",
+      "description": "If the liver continually made blood that the body consumed, the quantities passing through the heart presented a problem. William Harvey estimated those quantities and examined the direction permitted by veins and their valves. In De Motu Cordis, printed in Frankfurt, he argued that the heart drove blood around a returning circuit.\n\nThe tiny connections between arteries and veins remained unseen until later microscopic work. Nevertheless, circulation made the body understandable as a working system whose movements could be investigated and measured. It changed how physicians approached bleeding, the pulse, and the heart, replacing a dominant explanation with one constrained by what the body could physically do.",
+      "description_ru": "Если печень непрерывно создаёт расходуемую телом кровь, её количество, проходящее через сердце, вызывает затруднение. Уильям Гарвей оценивал объёмы и исследовал направление, допускаемое венами и клапанами. В напечатанном во Франкфурте труде о движении сердца он доказывал возвращение крови по кругу под действием сердечного насоса.\n\nМельчайшие соединения артерий и вен стали видны позднее под микроскопом. Однако кровообращение уже позволяло понимать организм как работающую систему, доступную исследованию и измерению. Менялось объяснение кровотечения, пульса и сердца: господствующую теорию заменяло представление, ограниченное физическими возможностями тела.",
+      "latitude": 50.11, "longitude": 8.68,
+      "source": "https://en.wikipedia.org/wiki/De_Motu_Cordis",
+      "tags": ["Medicine", "Science", "British", "Biology", "Text"]
+    },
+    {
+      "date": "26.06.1721", "era": "AD", "type": "scientific",
+      "name": "Boylston begins smallpox inoculation in Boston",
+      "name_ru": "Бойлстон начинает оспенную инокуляцию в Бостоне",
+      "description": "During Boston's smallpox epidemic, deliberately giving someone material from a smallpox sore sounded reckless. Cotton Mather had learned about the practice from Onesimus, an enslaved African man, and also encountered accounts from the Ottoman world. Zabdiel Boylston began inoculating patients, starting with his son and two enslaved people.\n\nVariolation could produce a milder infection and lower the risk of dying, but it could also kill and spread smallpox. The Boston controversy joined imported medical knowledge with religion, racial hierarchy, and public arguments over evidence. It exposed both the promise of prevention and the unequal power behind early experiments, decades before Jenner's safer cowpox approach.",
+      "description_ru": "Во время бостонской эпидемии намеренное внесение материала оспенной язвы казалось безрассудством. Коттон Мэзер узнал о практике от порабощённого африканца Онезима и из сообщений об Османском мире. Забдиел Бойлстон начал инокуляции с собственного сына и двух порабощённых людей.\n\nВариоляция могла вызвать более лёгкую инфекцию и уменьшить смертность, но сама убивала и распространяла оспу. Бостонский спор соединял привезённое знание с религией, расовой иерархией и обсуждением доказательств. Он обнаруживал возможности профилактики и неравенство власти ранних опытов за десятилетия до более безопасного подхода Дженнера с коровьей оспой.",
+      "latitude": 42.36, "longitude": -71.06,
+      "source": "https://en.wikipedia.org/wiki/Zabdiel_Boylston",
+      "tags": ["Medicine", "Science", "African", "American", "Disease", "Vaccination"]
+    },
+    {
+      "date": "20.05.1747", "era": "AD", "type": "scientific",
+      "name": "James Lind compares treatments for scurvy at sea",
+      "name_ru": "Джеймс Линд сравнивает средства от цинги в море",
+      "description": "Long voyages left sailors with bleeding gums, weakness, and wounds that would not heal. Aboard HMS Salisbury, James Lind divided twelve men with scurvy between several proposed remedies while keeping their basic circumstances similar. The pair receiving oranges and lemons improved strikingly before the small supply ran out.\n\nLind later recommended concentrating juice with heat, which could destroy much of the vitamin C he did not yet know existed. His comparison nevertheless showed how a treatment could be tested against alternatives instead of defended by reputation alone. Naval adoption of effective citrus supplies came much later, illustrating the distance between a promising observation and a reliable system that actually protected sailors.",
+      "description_ru": "В долгих плаваниях у моряков кровоточили дёсны, появлялись слабость и незаживающие раны. На HMS Salisbury Джеймс Линд разделил двенадцать больных цингой между несколькими средствами, сохранив сходные условия. Двое получавших апельсины и лимоны заметно поправились, прежде чем небольшой запас фруктов закончился.\n\nПозднее сам Линд рекомендовал сгущать сок нагреванием, разрушавшим значительную часть ещё неизвестного ему витамина C. Но сравнение уже показывало, что лечение можно проверять против альтернатив, а не защищать одной репутацией. Надёжное снабжение флота цитрусовыми пришло гораздо позже: между удачным наблюдением и реальной защитой моряков оставалась большая организационная работа.",
+      "latitude": 45.5, "longitude": -7,
+      "source": "https://en.wikipedia.org/wiki/James_Lind",
+      "tags": ["Medicine", "Science", "British", "Disease", "Healthcare"]
+    },
+    {
+      "date": "01.01.1761", "era": "AD", "type": "scientific",
+      "name": "Morgagni connects symptoms with damage inside organs",
+      "name_ru": "Морганьи связывает симптомы с повреждениями органов",
+      "description": "A patient's breathlessness or paralysis told only part of the story. Giovanni Battista Morgagni compared accounts of illness with what examinations after death revealed inside the body. His book On the Seats and Causes of Diseases, published in Venice, brought hundreds of such observations together.\n\nDisease could now be investigated as damage in a particular organ rather than explained only through a general imbalance of bodily fluids. The comparison made careful bedside records more valuable: they supplied the living half of an anatomical investigation. Pathology developed around this link, helping later doctors ask which physical changes accounted for symptoms and whether different-looking complaints shared a cause.",
+      "description_ru": "Одышка или паралич рассказывали лишь часть истории пациента. Джованни Баттиста Морганьи сопоставлял течение болезни с внутренними изменениями, обнаруженными после смерти. Изданная в Венеции книга «О местонахождении и причинах болезней» объединила сотни таких наблюдений.\n\nБолезнь исследовали как повреждение конкретного органа, не объясняя только общим нарушением равновесия телесных жидкостей. Записи у постели становились ценнее: они давали живую половину анатомического исследования. На этой связи развивалась патология, помогая выяснять физические причины симптомов и общность причин разных жалоб.",
+      "latitude": 45.44, "longitude": 12.34,
+      "source": "https://en.wikipedia.org/wiki/Giovanni_Battista_Morgagni",
+      "tags": ["Medicine", "Science", "Italian", "Biology", "Text"]
+    },
+    {
+      "date": "01.01.1796", "era": "AD", "type": "historic",
+      "name": "The York Retreat opens a different kind of psychiatric institution",
+      "name_ru": "Йоркский Ретрит открывает иной тип психиатрического учреждения",
+      "description": "People with severe mental distress could be confined in frightening institutions where restraint replaced understanding. William Tuke and fellow Quakers established the York Retreat around a different ideal: a small, orderly household with personal relationships, useful activity, and respectful care. The institution opened after concern over the treatment of a Quaker patient in another asylum.\n\nThe approach, later associated with moral treatment, influenced reformers beyond Britain. It did not provide modern treatments or eliminate every form of control, but it challenged the assumption that patients were unreachable through humane relationships. The organization of everyday life inside an institution became part of the medical argument, not merely accommodation around it.",
+      "description_ru": "Людей с тяжёлыми душевными расстройствами могли запирать в пугающих учреждениях, заменяя понимание ограничениями. Уильям Тьюк с квакерами создал Йоркский Ретрит по иному образцу: небольшое упорядоченное хозяйство с личными отношениями, полезными занятиями и уважительным уходом. Основание последовало за тревогой о судьбе пациентки-квакерши в другой лечебнице.\n\nПодход нравственного лечения влиял на реформаторов за пределами Британии. Он не давал современных средств и не устранял всякий контроль, но оспаривал недоступность пациентов гуманным отношениям. Повседневное устройство лечебницы становилось частью медицинского довода, а не простым размещением больных.",
+      "latitude": 53.951, "longitude": -1.063,
+      "source": "https://en.wikipedia.org/wiki/The_Retreat",
+      "tags": ["Medicine", "Healthcare", "British", "Ethics", "Mental Health"]
+    },
+    {
+      "date": "14.05.1796", "era": "AD", "type": "scientific",
+      "name": "Jenner inoculates James Phipps with cowpox material",
+      "name_ru": "Дженнер прививает Джеймсу Фиппсу материал коровьей оспы",
+      "description": "Country experience suggested that people who had caught cowpox often escaped smallpox. Edward Jenner tested that observation by inoculating eight-year-old James Phipps with material from milkmaid Sarah Nelmes's cowpox lesion. He later exposed the boy to smallpox material, a dangerous experiment that would be unacceptable without modern safeguards.\n\nThe protective relationship offered an alternative to variolation, which deliberately used smallpox itself. Vaccination could build protection without the same risk of starting a smallpox infection in the recipient. The method spread internationally, making prevention a repeatable medical intervention and beginning the long, uneven history that eventually ended natural smallpox transmission.",
+      "description_ru": "Сельские наблюдения подсказывали, что переболевшие коровьей оспой часто избегают натуральной. Эдвард Дженнер проверил это, внеся восьмилетнему Джеймсу Фиппсу материал поражения доярки Сары Нелмс. Позже он подверг мальчика воздействию натуральной оспы — опасному опыту, недопустимому без современных гарантий защиты.\n\nЗащитная связь предлагала альтернативу вариоляции, намеренно использовавшей саму натуральную оспу. Вакцинация создавала защиту без того же риска вызвать у получателя натуральную оспу. Международное распространение превращало профилактику в воспроизводимое вмешательство и начинало долгую историю, завершившуюся прекращением естественной передачи болезни.",
+      "latitude": 51.692, "longitude": -2.458,
+      "source": "https://en.wikipedia.org/wiki/Edward_Jenner",
+      "tags": ["Medicine", "Science", "British", "Vaccination", "Disease", "Ethics"]
+    },
+    {
+      "date": "13.10.1804", "era": "AD", "type": "scientific",
+      "name": "Hanaoka Seishu removes a breast tumor under general anesthesia",
+      "name_ru": "Ханаока Сэйсю удаляет опухоль груди под общим обезболиванием",
+      "description": "For a patient facing surgery, pain could be as terrifying as the illness. Hanaoka Seishu combined Japanese and Chinese medicinal knowledge with surgical learning acquired through Dutch contacts, developing an oral anesthetic after years of experiments. In Kii Province he operated on a woman with breast cancer while she was unconscious.\n\nThe technique preceded the famous public ether demonstration in Boston by decades and spread through Hanaoka's pupils in Japan. Its plant preparations were dangerous and difficult to control, not a safe recipe to reproduce. This regional achievement shows that the effort to separate an operation from unbearable pain developed along more than one medical path.",
+      "description_ru": "Перед операцией боль могла пугать не меньше заболевания. Ханаока Сэйсю соединил японско-китайские лекарственные знания с хирургией, изученной через голландские контакты, и после многолетних опытов разработал принимаемое внутрь обезболивающее. В провинции Кии он оперировал женщину с раком груди в бессознательном состоянии.\n\nМетод на десятилетия опередил бостонскую демонстрацию эфира и распространялся через японских учеников Ханаоки. Растительные препараты были опасны и трудноуправляемы, а не являлись безопасным рецептом. Региональное достижение показывает несколько медицинских путей к отделению операции от невыносимой боли.",
+      "latitude": 34.25, "longitude": 135.4,
+      "source": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB",
+      "tags": ["Medicine", "Science", "Japanese", "Surgery", "Technology"]
+    },
+    {
+      "date": "01.01.1819", "era": "AD", "type": "scientific",
+      "name": "Laennec publishes his method of listening through a stethoscope",
+      "name_ru": "Лаэннек публикует метод выслушивания через стетоскоп",
+      "description": "A chest could conceal damaged lungs or a failing heart while giving little away on the outside. René Laennec discovered that a rolled paper tube carried internal sounds clearly, then developed a wooden instrument. His book on mediate auscultation taught physicians to recognize and compare what they heard.\n\nThe stethoscope extended examination beyond a patient's account without opening the body. Laennec compared sounds with changes found after death, giving noises clinical meaning rather than treating them as curiosities. An inexpensive instrument could travel between beds and into ordinary practice, making trained listening one of medicine's most recognizable skills.",
+      "description_ru": "Больные лёгкие или повреждённое сердце могли почти не выдавать себя снаружи. Рене Лаэннек обнаружил, что свёрнутая бумажная трубка хорошо передаёт внутренние звуки, а затем создал деревянный инструмент. Его книга учила врачей слушать через стетоскоп, узнавая и сравнивая услышанное.\n\nТеперь обследование не ограничивалось рассказом пациента и не требовало открывать тело. Лаэннек сопоставлял звуки с изменениями, найденными после смерти: шум становился понятным признаком болезни. Недорогой инструмент можно было носить между койками и брать на обычный приём, превращая внимательное слушание в узнаваемый врачебный навык.",
+      "latitude": 48.847, "longitude": 2.314,
+      "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Laennec",
+      "tags": ["Medicine", "Science", "French", "Technology", "Text", "Healthcare"]
+    },
+    {
+      "date": "10.01.1836", "era": "AD", "type": "scientific",
+      "name": "Madhusudan Gupta performs a dissection at Calcutta Medical College",
+      "name_ru": "Мадхусудан Гупта проводит вскрытие в Калькуттском медицинском колледже",
+      "description": "Teaching European anatomy in colonial India encountered religious and social objections to handling a dead body. Madhusudan Gupta, trained in Ayurveda as well as Western medicine, performed a human dissection at the newly established Calcutta Medical College. His participation made him a bridge between scholarly traditions rather than merely a recipient of imported instruction.\n\nThe event helped establish dissection within the college's training of Indian practitioners. It did not begin India's anatomical history, which had much older surgical traditions. Its importance belonged to a specific institutional change: Indian students increasingly entered a colonial medical profession through direct anatomical study, while negotiating the social costs of doing so.",
+      "description_ru": "Преподавание европейской анатомии в колониальной Индии сталкивалось с религиозными и общественными возражениями против прикосновения к мёртвому телу. Обученный аюрведе и западной медицине Мадхусудан Гупта провёл вскрытие в новом Калькуттском медицинском колледже. Он связывал учёные традиции, а не просто получал привезённые наставления.\n\nСобытие помогло закрепить вскрытия в подготовке индийских врачей колледжа. Оно не начинало анатомическую историю Индии с её древними хирургическими традициями. Значение заключалось в определённой перемене: студенты входили в колониальную профессию через непосредственное изучение тела, преодолевая общественные последствия такого выбора.",
+      "latitude": 22.574, "longitude": 88.363,
+      "source": "https://en.wikipedia.org/wiki/Madhusudan_Gupta",
+      "tags": ["Medicine", "Science", "Indian", "Education", "Biology"]
+    },
+    {
+      "date": "16.10.1846", "era": "AD", "type": "scientific",
+      "name": "Morton publicly demonstrates ether anesthesia in Boston",
+      "name_ru": "Мортон публично демонстрирует эфирный наркоз в Бостоне",
+      "description": "Surgical speed had mattered partly because an awake patient could endure only so much pain. At Massachusetts General Hospital, dentist William Morton administered ether while surgeon John Collins Warren removed a neck tumor. The public demonstration made an operation without the usual suffering convincing to an influential medical audience.\n\nOther practitioners, including Crawford Long, had already used ether, so the event was not the beginning of every form of anesthesia. Its publicity helped surgical anesthesia spread rapidly through international medicine. Surgeons could attempt slower, more careful work, although control of infection and reliable dosing still had to catch up with the new possibilities.",
+      "description_ru": "Скорость хирурга была важна отчасти из-за предела боли бодрствующего пациента. В Массачусетской больнице дантист Уильям Мортон применил эфир, пока Джон Коллинз Уоррен удалял опухоль шеи. Демонстрация убедила влиятельную медицинскую аудиторию в возможности операции без обычного страдания.\n\nДругие врачи, включая Кроуфорда Лонга, уже использовали эфир: это не начало всех видов наркоза. Но огласка ускорила международное распространение хирургического обезболивания. Хирурги могли работать медленнее и тщательнее, хотя борьба с инфекцией и надёжное дозирование ещё отставали от новых возможностей.",
+      "latitude": 42.363, "longitude": -71.068,
+      "source": "https://en.wikipedia.org/wiki/William_T._G._Morton",
+      "tags": ["Medicine", "Science", "American", "Surgery", "Technology"]
+    },
+    {
+      "date": "01.05.1847", "era": "AD", "type": "scientific",
+      "name": "Semmelweis introduces chlorine handwashing in the Vienna maternity clinic",
+      "name_ru": "Земмельвейс вводит обработку рук хлором в венской родильной клинике",
+      "description": "Women died of childbed fever far more often in a maternity division staffed by doctors and students than in the midwives' division. Ignaz Semmelweis connected the difference with staff moving from autopsies to examinations. Requiring them to clean their hands with chlorinated lime sharply reduced deaths.\n\nHe did not yet have the later bacteriological explanation, but the intervention made the caregivers themselves part of the chain of transmission. Acceptance was slow and contested, revealing how evidence could challenge professional pride and existing explanations. Hand hygiene eventually became a basic defense against infections acquired through medical care, turning an ordinary repeated action into a life-saving clinical responsibility.",
+      "description_ru": "В родильном отделении врачей и студентов женщины умирали от родильной горячки значительно чаще, чем у акушерок. Игнац Земмельвейс связал различие с переходом сотрудников от вскрытий к обследованиям. Обязательная обработка рук хлорной известью резко сократила смертность.\n\nПозднейшего бактериологического объяснения ещё не было, но вмешательство включало самих помощников в цепь передачи болезни. Медленное и спорное признание показывало столкновение свидетельств с профессиональной гордостью и теориями. Гигиена рук стала основной защитой от инфекций медицинского ухода, превратив повторяющееся действие в жизненно важную обязанность.",
+      "latitude": 48.218, "longitude": 16.353,
+      "source": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
+      "tags": ["Medicine", "Science", "Healthcare", "Disease", "Education"]
+    },
+    {
+      "date": "23.01.1849", "era": "AD", "type": "historic",
+      "name": "Elizabeth Blackwell receives a medical degree in the United States",
+      "name_ru": "Элизабет Блэкуэлл получает медицинскую степень в США",
+      "description": "A woman seeking medical training faced rejection before anyone examined her ability to treat a patient. Elizabeth Blackwell entered Geneva Medical College in New York after repeated refusals and became the first woman to earn a medical degree in the United States. The college's male students had approved her admission while treating the question as a joke.\n\nGraduation did not immediately bring equal access to hospitals or professional work. Blackwell later helped establish care and training opportunities for women in New York and Britain. Her career changed who could become a physician and who could comfortably seek treatment, making professional admission part of the history of healthcare rather than a matter separate from it.",
+      "description_ru": "Женщину, искавшую медицинское образование, отвергали раньше проверки врачебных способностей. После многочисленных отказов Элизабет Блэкуэлл поступила в Женевский колледж штата Нью-Йорк и первой из женщин получила медицинскую степень в США. Студенты-мужчины согласились принять её, считая голосование шуткой.\n\nДиплом не принёс немедленного равного доступа к больницам и работе. Позднее Блэкуэлл создавала возможности лечения и обучения женщин в Нью-Йорке и Британии. Её карьера меняла состав профессии и доступность обращения к врачу, делая профессиональный допуск частью истории здравоохранения.",
+      "latitude": 42.868, "longitude": -76.982,
+      "source": "https://en.wikipedia.org/wiki/Elizabeth_Blackwell",
+      "tags": ["Medicine", "Healthcare", "American", "Education", "Human Rights"]
+    },
+    {
+      "date": "08.09.1854", "era": "AD", "type": "scientific",
+      "name": "The Broad Street pump handle is removed after Snow's investigation",
+      "name_ru": "После расследования Сноу снимают ручку колонки на Брод-стрит",
+      "description": "Cholera killed people around one London water pump while many authorities blamed foul air. John Snow investigated where victims obtained their water and compared nearby households and institutions. His case persuaded local officials to remove the Broad Street pump handle, restricting use of the suspected supply.\n\nThe outbreak was already declining, so removing the handle cannot honestly be described as its single-handed end. The larger achievement was linking illness with a shared exposure that could be investigated and changed. Epidemiology could protect a neighborhood before anyone had isolated the responsible organism, strengthening the argument that safe water was a medical necessity as well as an engineering project.",
+      "description_ru": "Холера убивала людей вокруг лондонской колонки, пока многие власти обвиняли дурной воздух. Джон Сноу выяснял источники воды жертв и сравнивал соседние дома и учреждения. Доводы убедили местных чиновников снять ручку колонки Брод-стрит, ограничив подозрительное снабжение.\n\nВспышка уже ослабевала, поэтому нельзя приписать её окончание одной ручке. Достижением была связь болезни с общим воздействием, поддающимся исследованию и изменению. Эпидемиология защищала квартал до выделения возбудителя, укрепляя понимание чистой воды как медицинской необходимости, а не только инженерного проекта.",
+      "latitude": 51.5133, "longitude": -0.1367,
+      "source": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+      "tags": ["Medicine", "Science", "British", "Disease", "Healthcare", "Technology"]
+    },
+    {
+      "date": "09.07.1860", "era": "AD", "type": "historic",
+      "name": "The Nightingale Training School opens at St Thomas' Hospital",
+      "name_ru": "При больнице Святого Фомы открывается школа Найтингейл",
+      "description": "A hospital depended on the people who noticed a patient's deterioration between physicians' visits. Florence Nightingale's training school at St Thomas' turned nursing into work requiring organized instruction, supervised practice, and professional standards. Support raised after the Crimean War helped make the school possible.\n\nTrained nurses carried its approach into other hospitals and countries, extending reform through people rather than a single building. Clean surroundings, observation, and dependable care became teachable responsibilities. The school also opened a respected path of paid work for women, while its strict discipline showed that professional status came with demanding institutional expectations.",
+      "description_ru": "Больница зависела от людей, замечавших ухудшение между визитами врача. Школа Флоренс Найтингейл при больнице Святого Фомы связывала сестринский труд с систематическим обучением, практикой под наблюдением и профессиональными нормами. Её создание поддержали средства, собранные после Крымской войны.\n\nПодготовленные сёстры переносили подход в другие больницы и страны, распространяя реформу через людей. Чистота, наблюдение и надёжный уход становились преподаваемыми обязанностями. Школа также открывала женщинам уважаемую оплачиваемую работу, хотя строгая дисциплина соединяла статус с высокими требованиями учреждения.",
+      "latitude": 51.504, "longitude": -0.089,
+      "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+      "tags": ["Medicine", "Healthcare", "British", "Education", "Human Rights"]
+    },
+    {
+      "date": "12.08.1865", "era": "AD", "type": "scientific",
+      "name": "Lister treats an open fracture with carbolic antisepsis",
+      "name_ru": "Листер лечит открытый перелом карболовой антисептикой",
+      "description": "A broken bone piercing the skin could lead to infection, amputation, and death even after technically skilled surgery. Joseph Lister treated the injured leg of eleven-year-old James Greenlees in Glasgow using carbolic acid to protect the wound from contamination. Pasteur's work on microorganisms helped him see surgical infection as something introduced, not an unavoidable product of damaged flesh.\n\nThe boy recovered without the expected destructive infection. Lister developed and published the approach, encouraging surgeons to control what entered a wound. Later sterile techniques changed the details, but reducing infection made anesthesia's promise usable: longer and more ambitious operations became much less likely to end in a fatal aftermath.",
+      "description_ru": "Кость, прорвавшая кожу, могла привести к инфекции, ампутации и смерти после технически искусной операции. В Глазго Джозеф Листер обработал повреждённую ногу одиннадцатилетнего Джеймса Гринлиса карболовой кислотой, защищая рану от загрязнения. Работы Пастера помогали считать инфекцию внесённой, а не неизбежным следствием повреждения плоти.\n\nМальчик выздоровел без ожидаемой разрушительной инфекции. Листер развивал и публиковал подход, побуждая контролировать попадание загрязнений в рану. Позднейшая стерильная техника меняла детали, но снижение инфекций позволяло использовать наркоз: длительные и сложные операции реже заканчивались смертельными осложнениями.",
+      "latitude": 55.864, "longitude": -4.234,
+      "source": "https://en.wikipedia.org/wiki/Joseph_Lister",
+      "tags": ["Medicine", "Science", "British", "Surgery", "Disease", "Healthcare"]
+    },
+    {
+      "date": "01.01.1879", "era": "AD", "type": "scientific",
+      "name": "Felkin witnesses a successful cesarean operation in Bunyoro",
+      "name_ru": "Фелкин наблюдает успешное кесарево сечение в Буньоро",
+      "description": "Cesarean delivery remained extremely dangerous in nineteenth-century Europe. In Bunyoro, in present-day Uganda, Robert Felkin witnessed an African surgeon perform the operation with assistants, careful control of bleeding, and organized aftercare. His account recorded the survival of both mother and baby.\n\nThis was one observer's case, not evidence that every operation in the region had the same outcome. Nevertheless, the detailed report contradicted the idea that technically accomplished surgery belonged exclusively to European institutions. It preserves knowledge practiced by local specialists whose names and teaching traditions were recorded far less often than those of visiting outsiders.",
+      "description_ru": "В Европе XIX века кесарево сечение оставалось крайне опасным. В Буньоро, на территории Уганды, Роберт Фелкин наблюдал африканского хирурга с помощниками, контролем кровотечения и организованным послеоперационным уходом. Его описание зафиксировало выживание матери и ребёнка.\n\nОдин случай не доказывает одинакового исхода всех региональных операций. Однако подробный отчёт опровергал исключительную принадлежность технически сложной хирургии европейским учреждениям. Он сохраняет знания местных специалистов, чьи имена и обучение записывались значительно реже, чем биографии приезжих наблюдателей.",
+      "latitude": 1.43, "longitude": 31.35,
+      "source": "https://en.wikipedia.org/wiki/Robert_William_Felkin",
+      "tags": ["Medicine", "Science", "African", "Surgery", "Healthcare"]
+    },
+    {
+      "date": "14.08.1881", "era": "AD", "type": "scientific",
+      "name": "Finlay presents a mosquito explanation for yellow fever",
+      "name_ru": "Финлей объясняет передачу жёлтой лихорадки комарами",
+      "description": "Yellow fever seemed to follow ships and cities, but washing belongings did not explain why some people became infected and others did not. Cuban physician Carlos Finlay proposed that a particular mosquito carried the disease between people. He presented the idea to Havana's scientific academy and investigated the insect's role.\n\nConvincing experimental confirmation came later, notably through the work of Walter Reed's commission in Cuba. Finlay's hypothesis helped redirect prevention from contaminated possessions toward mosquitoes and breeding places. Havana's subsequent control campaigns showed how understanding transmission could change a city's health without yet possessing a drug that cured the infection.",
+      "description_ru": "Жёлтая лихорадка следовала за кораблями и городами, но обработка вещей не объясняла избирательного заражения. Кубинский врач Карлос Финлей предположил перенос болезни определённым комаром. Он представил идею гаванской научной академии и исследовал роль насекомого.\n\nУбедительное экспериментальное подтверждение пришло позднее, в частности в работе комиссии Уолтера Рида на Кубе. Гипотеза перенаправляла профилактику с заражённых вещей на комаров и места размножения. Последующие гаванские кампании показывали возможность менять здоровье города через понимание передачи без лекарства, излечивающего саму инфекцию.",
+      "latitude": 23.136, "longitude": -82.358,
+      "source": "https://en.wikipedia.org/wiki/Carlos_Finlay",
+      "tags": ["Medicine", "Science", "Disease", "Healthcare", "Biology"]
+    },
+    {
+      "date": "24.03.1882", "era": "AD", "type": "scientific",
+      "name": "Koch announces the tuberculosis bacterium",
+      "name_ru": "Кох сообщает об открытии туберкулёзной бактерии",
+      "description": "Tuberculosis consumed families slowly and was often explained through inherited weakness or a person's constitution. Robert Koch showed Berlin colleagues the bacterium he had stained, cultivated, and linked experimentally with the disease. A devastating illness had acquired a specific, investigable cause.\n\nThe discovery did not supply an immediate cure, but it changed diagnosis and the logic of prevention. Sputum, close contact, and the handling of infectious material could be studied as routes requiring practical precautions. Tuberculosis became a central example of laboratory medicine connecting a microscopic organism with the experience of a sick person, eventually guiding tests, vaccination, and targeted drug research.",
+      "description_ru": "Туберкулёз медленно уничтожал семьи и часто объяснялся наследственной слабостью или конституцией человека. Роберт Кох показал берлинским коллегам окрашенную, выращенную и экспериментально связанную с болезнью бактерию. У разрушительного заболевания появилась конкретная исследуемая причина.\n\nОткрытие не давало немедленного излечения, но меняло диагностику и профилактику. Мокрота, тесные контакты и обращение с заразным материалом становились предметом практических предосторожностей. Туберкулёз показывал связь лабораторного микроорганизма с жизнью больного, направляя последующее развитие тестов, вакцинации и целевых лекарств.",
+      "latitude": 52.52, "longitude": 13.38,
+      "source": "https://en.wikipedia.org/wiki/Robert_Koch",
+      "tags": ["Medicine", "Science", "German", "Disease", "Biology", "Healthcare"]
+    },
+    {
+      "date": "01.01.1884", "era": "AD", "type": "scientific",
+      "name": "Takaki's naval dietary trial sharply reduces beriberi",
+      "name_ru": "Флотский опыт Такаки резко сокращает бери-бери",
+      "description": "Japanese sailors could receive ample polished rice and still develop weakness, paralysis, and fatal heart problems. Naval physician Takaki Kanehiro arranged a training voyage with a more varied diet, comparing its results with an earlier disastrous voyage. Beriberi cases fell sharply, and subsequent naval ration changes greatly reduced the disease.\n\nTakaki's explanation emphasized protein, not the vitamin B1 deficiency identified later. Yet the intervention worked because the broader diet supplied what polished rice lacked. The Japanese Navy's experience showed that a prestigious staple could conceal malnutrition and that an effective preventive policy could precede a correct explanation of the missing nutrient.",
+      "description_ru": "Японские моряки получали достаточно шлифованного риса и всё же заболевали слабостью, параличом и смертельными сердечными нарушениями. Флотский врач Такаки Канэхиро организовал учебное плавание с разнообразным питанием, сравнив результаты с прежним бедственным рейсом. Число случаев бери-бери резко упало, а изменение пайка сократило болезнь на флоте.\n\nТакаки объяснял результат белком, не открытым позднее дефицитом витамина B1. Однако разнообразная пища действительно давала недостающее рисовому рациону. Опыт показывал скрытое недоедание за престижным продуктом и возможность действенной профилактики до верного объяснения дефицита.",
+      "latitude": 35.45, "longitude": 139.65,
+      "source": "https://en.wikipedia.org/wiki/Takaki_Kanehiro",
+      "tags": ["Medicine", "Science", "Japanese", "Disease", "Healthcare", "Nutrition"]
+    },
+    {
+      "date": "06.07.1885", "era": "AD", "type": "scientific",
+      "name": "Pasteur's team begins post-exposure rabies treatment for Joseph Meister",
+      "name_ru": "Команда Пастера начинает профилактику бешенства у Жозефа Мейстера после укусов",
+      "description": "Once rabies symptoms appeared, medicine could do almost nothing. After a dog attacked young Joseph Meister, Louis Pasteur's team used a vaccination course intended to build protection before the infection reached its fatal stage. Physician Jacques-Joseph Grancher administered treatment, important because Pasteur himself was not a physician.\n\nMeister survived, and desperate bite victims began traveling to Paris. One survival alone could not prove that every bitten person would otherwise develop rabies, but expanding experience established the value of post-exposure prevention. Vaccination now offered a striking new possibility: under some conditions, protection could begin after a dangerous encounter rather than only before it.",
+      "description_ru": "После появления симптомов бешенства медицина почти ничего не могла сделать. Когда собака искусала Жозефа Мейстера, команда Луи Пастера применила курс вакцинации для создания защиты до смертельной стадии инфекции. Лечение проводил врач Жак-Жозеф Гранше: сам Пастер врачом не был.\n\nМейстер выжил, а отчаявшиеся укушенные начали приезжать в Париж. Одно выживание не доказывало неизбежность бешенства после каждого укуса, но последующий опыт подтвердил пользу постконтактной профилактики. Открывалась возможность создавать защиту после опасной встречи, а не только до неё.",
+      "latitude": 48.843, "longitude": 2.345,
+      "source": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+      "tags": ["Medicine", "Science", "French", "Disease", "Vaccination", "Healthcare"]
+    },
+    {
+      "date": "04.12.1890", "era": "AD", "type": "scientific",
+      "name": "Behring and Kitasato report antitoxic immunity",
+      "name_ru": "Беринг и Китасато сообщают об антитоксическом иммунитете",
+      "description": "Diphtheria and tetanus could kill through poisons released by bacteria, so attacking the organism was not the only possible defense. Emil von Behring and Shibasaburo Kitasato reported that serum from immunized animals could protect other animals. Something transferable in the blood neutralized the toxin.\n\nThis opened the way to antitoxin treatment, including serum that could rescue children with diphtheria. Protection could be borrowed from another immune system rather than waiting for the patient's own response to develop. Serum treatment also brought problems of purity and adverse reactions, helping make controlled production and testing essential parts of manufacturing a medicine.",
+      "description_ru": "Дифтерия и столбняк убивали бактериальными ядами, поэтому борьба с самим микробом была не единственной защитой. Эмиль фон Беринг и Сибасабуро Китасато сообщили о защите животных сывороткой иммунизированных животных. Передаваемое вещество крови нейтрализовало токсин.\n\nОткрывался путь к антитоксинам, включая сыворотку, спасавшую детей от дифтерии. Защиту заимствовали у другой иммунной системы, не ожидая собственной реакции пациента. Но очистка и побочные реакции делали контролируемое производство и проверку обязательной частью изготовления лекарства.",
+      "latitude": 52.52, "longitude": 13.38,
+      "source": "https://en.wikipedia.org/wiki/Shibasabur%C5%8D_Kitasato",
+      "tags": ["Medicine", "Science", "German", "Japanese", "Disease", "Biology"]
+    },
+    {
+      "date": "01.01.1896", "era": "AD", "type": "scientific",
+      "name": "Riva-Rocci publishes a practical inflatable-cuff blood-pressure instrument",
+      "name_ru": "Рива-Роччи описывает удобный прибор для измерения давления с надувной манжетой",
+      "description": "Dangerous blood pressure could develop before symptoms gave a warning. Working in Turin, Scipione Riva-Rocci described a compact instrument with an inflatable arm cuff and a mercury column. Compressing an artery until the wrist pulse disappeared let a doctor estimate the peak pressure without putting an instrument inside the vessel.\n\nThe design used ordinary materials, including rubber tubing of the kind found in bicycle tires. Harvey Cushing helped popularize it after visiting Riva-Rocci, who refused to patent the invention. With later refinements, cuff measurement became a routine way to monitor patients and identify a silent risk behind strokes, heart disease, and kidney damage.",
+      "description_ru": "Опасное давление могло развиваться задолго до предупреждающих симптомов. Работавший в Турине Шипионе Рива-Роччи описал небольшой прибор с надувной манжетой на плечо и ртутным столбиком. Сдавливание артерии до исчезновения пульса на запястье позволяло оценить верхнее давление, не вводя ничего внутрь сосуда.\n\nВ конструкции использовались обычные материалы, включая резиновую трубку вроде велосипедной камеры. Харви Кушинг помог распространить прибор после встречи с Рива-Роччи, отказавшимся патентовать изобретение. С последующими улучшениями манжета стала привычным способом наблюдать пациентов и выявлять скрытый риск инсультов, болезней сердца и повреждения почек.",
+      "latitude": 45.07, "longitude": 7.69,
+      "source": "https://en.wikipedia.org/wiki/Scipione_Riva-Rocci",
+      "tags": ["Medicine", "Science", "Italian", "Technology", "Healthcare"]
+    },
+    {
+      "date": "20.08.1897", "era": "AD", "type": "scientific",
+      "name": "Ross finds malaria parasites developing inside a mosquito",
+      "name_ru": "Росс обнаруживает развитие малярийных паразитов внутри комара",
+      "description": "A mosquito bite was an everyday annoyance, but proving its connection with malaria required following the parasite. In Secunderabad, Ronald Ross found pigmented bodies developing in a mosquito that had fed on an infected person. The observation supplied a missing biological link between a human illness and an insect.\n\nRoss's later bird experiments and other researchers' work completed important parts of the transmission story. Preventing malaria could therefore include blocking bites and reducing mosquito breeding, not just treating fever afterward. Medicine gained a practical route from microscopic life cycles to screens, drainage, bed nets, and public-health campaigns adapted to local environments.",
+      "description_ru": "Укус комара был повседневной неприятностью, но доказательство связи с малярией требовало проследить паразита. В Секундерабаде Рональд Росс обнаружил пигментированные образования в комаре, питавшемся кровью заражённого человека. Наблюдение связывало человеческую болезнь с биологией насекомого.\n\nПозднейшие опыты Росса на птицах и работы других учёных дополняли картину передачи. Профилактика включала защиту от укусов и сокращение размножения комаров вместо одного лечения лихорадки. От микроскопических циклов медицина переходила к сеткам, осушению и кампаниям, учитывающим местную среду.",
+      "latitude": 17.44, "longitude": 78.5,
+      "source": "https://en.wikipedia.org/wiki/Ronald_Ross",
+      "tags": ["Medicine", "Science", "Indian", "British", "Disease", "Biology", "Healthcare"]
+    },
+    {
+      "date": "14.11.1901", "era": "AD", "type": "scientific",
+      "name": "Landsteiner publishes his classification of human blood groups",
+      "name_ru": "Ландштейнер публикует классификацию групп крови",
+      "description": "Blood transfusion sometimes helped and sometimes caused a catastrophic reaction, even when apparently healthy people donated. Karl Landsteiner mixed blood components from colleagues and observed that certain combinations clumped together. His published classification distinguished the groups later called A, B, and O.\n\nDonor and recipient were no longer interchangeable simply because both were human. Compatibility testing made transfusion much more predictable, although other blood-group systems and safeguards were still needed. Surgery, childbirth emergencies, trauma care, and later cancer treatment gained a crucial support: replacing blood could become a planned medical procedure rather than an especially dangerous gamble.",
+      "description_ru": "Переливание иногда помогало, а иногда вызывало катастрофу при совершенно здоровом доноре. Карл Ландштейнер смешивал компоненты крови коллег и наблюдал склеивание в определённых сочетаниях. Опубликованная классификация различала группы, позднее названные A, B и O.\n\nЧеловеческое происхождение больше не делало кровь взаимозаменяемой. Проверка совместимости повышала предсказуемость переливания, хотя требовались другие системы групп и меры безопасности. Хирургия, родовспоможение, лечение травм и позднее рака получали опору: замещение крови становилось планируемым вмешательством вместо особо опасной случайности.",
+      "latitude": 48.22, "longitude": 16.35,
+      "source": "https://en.wikipedia.org/wiki/Karl_Landsteiner",
+      "tags": ["Medicine", "Science", "Austrian", "Biology", "Surgery", "Healthcare"]
+    },
+    {
+      "date": "14.04.1909", "era": "AD", "type": "scientific",
+      "name": "Chagas identifies a human infection at Lassance",
+      "name_ru": "Шагас выявляет новую человеческую инфекцию в Лассанси",
+      "description": "Carlos Chagas encountered an illness while working around a Brazilian railway project, far from a metropolitan laboratory. After investigating blood-feeding insects living in houses, he identified a related parasite in a young girl named Berenice. The organism became known as Trypanosoma cruzi, and the illness as Chagas disease.\n\nInfected insect droppings could enter through broken skin or mucous membranes; the danger was not simply poison injected by a bite. The discovery connected housing conditions, insect ecology, and an illness that could damage the heart years later. It made a largely rural Latin American health problem visible to research and prevention, even though an explanation did not immediately bring treatment to neglected communities.",
+      "description_ru": "Карлус Шагас встретился с болезнью при работе у бразильской железнодорожной стройки вдали от столичной лаборатории. Исследовав живших в домах кровососущих насекомых, он обнаружил родственного паразита у девочки Беренис. Организм получил название Trypanosoma cruzi, заболевание — болезнь Шагаса.\n\nЗаразные испражнения насекомого попадали через повреждённую кожу или слизистые, а не просто вводились укусом. Открытие связывало жильё, экологию переносчика и поражение сердца спустя годы. Сельская латиноамериканская проблема становилась видимой исследованиям и профилактике, хотя объяснение ещё не обеспечивало заброшенным общинам доступного лечения.",
+      "latitude": -17.89, "longitude": -44.58,
+      "source": "https://en.wikipedia.org/wiki/Carlos_Chagas",
+      "tags": ["Medicine", "Science", "South American", "Disease", "Biology", "Healthcare"]
+    },
+    {
+      "date": "01.01.1910", "era": "AD", "type": "scientific",
+      "name": "Salvarsan introduces a targeted chemical treatment for syphilis",
+      "name_ru": "Сальварсан вводит целевое химическое лечение сифилиса",
+      "description": "Syphilis could progress for years, while treatments involving mercury were dangerous and unreliable. Paul Ehrlich's research program tested chemical compounds systematically, and Sahachiro Hata recognized the effectiveness of an arsenic-containing compound against the infection in experimental animals. Introduced as Salvarsan, it offered physicians a more purposeful attack on a specific pathogen.\n\nThe drug was difficult to administer and could be toxic; it was not the harmless magic bullet suggested by the ideal. Nevertheless, laboratory screening had produced a treatment with a defined microbial target. The collaboration helped establish a route to new medicines through experimental chemistry, while exposing the gap between killing a parasite and doing so safely inside a patient.",
+      "description_ru": "Сифилис развивался годами, а ртутные средства были опасны и ненадёжны. Программа Пауля Эрлиха систематически проверяла вещества, и Сахатиро Хата распознал действенность мышьякового соединения против инфекции у животных. Введённый как сальварсан препарат давал целенаправленное средство против определённого возбудителя.\n\nЕго сложно применяли, он мог быть токсичен и не являлся безвредной «волшебной пулей». Однако лабораторный поиск дал лекарство с конкретной микробной целью. Сотрудничество прокладывало путь экспериментальной химии к лечению, выявляя разницу между уничтожением паразита и безопасностью для пациента.",
+      "latitude": 50.1, "longitude": 8.67,
+      "source": "https://en.wikipedia.org/wiki/Arsphenamine",
+      "tags": ["Medicine", "Science", "German", "Japanese", "Disease", "Technology"]
+    },
+    {
+      "date": "09.11.1914", "era": "AD", "type": "scientific",
+      "name": "Agote demonstrates a citrate blood transfusion in Buenos Aires",
+      "name_ru": "Аготе проводит цитратное переливание крови в Буэнос-Айресе",
+      "description": "Blood removed from the body quickly clotted, forcing difficult arrangements that connected donor and patient directly. At Rawson Hospital, Luis Agote demonstrated transfusion using sodium citrate to keep collected blood liquid. Belgian physician Albert Hustin had independently performed a citrate-based transfusion earlier that year.\n\nPreventing clotting created time and physical separation between donation and treatment. Combined with compatibility testing and later refrigeration, this approach made stored blood supplies possible. The Argentine demonstration belonged to a wider international solution that would support blood banks, emergency care, and surgery without requiring a suitable donor to be attached to the patient at the same moment.",
+      "description_ru": "Извлечённая кровь быстро свёртывалась, вынуждая непосредственно соединять донора с больным. В больнице Раусон Луис Аготе показал переливание с цитратом натрия, сохранявшим кровь жидкой. Бельгийский врач Альбер Юстен независимо провёл цитратное переливание ранее в том же году.\n\nТеперь между сдачей крови и лечением могло пройти время, а донору не обязательно было находиться рядом. Проверка совместимости и появившееся позднее охлаждение позволили создавать запасы. Аргентинская демонстрация стала частью международного решения для банков крови, неотложной помощи и хирургии: подходящего донора уже не требовалось подключать к пациенту в тот же час.",
+      "latitude": -34.63, "longitude": -58.39,
+      "source": "https://en.wikipedia.org/wiki/Luis_Agote",
+      "tags": ["Medicine", "Science", "South American", "Technology", "Surgery", "Healthcare"]
+    },
+    {
+      "date": "18.07.1921", "era": "AD", "type": "scientific",
+      "name": "An infant receives the first human BCG vaccination",
+      "name_ru": "Младенцу впервые вводят вакцину БЦЖ",
+      "description": "A newborn whose mother had died of tuberculosis faced infection before having much chance to grow. In Paris, an infant received an oral preparation developed through years of work by Albert Calmette and Camille Guérin. Repeated cultivation had weakened a related bovine tuberculosis bacterium while preserving its ability to stimulate immunity.\n\nBCG became especially important for protecting children against severe forms of tuberculosis, including meningitis. Its protection against adult pulmonary disease proved less consistent, so vaccination could not replace other measures. The advance changed the prospects of vulnerable infants and made a living, weakened microorganism part of routine childhood prevention in many countries.",
+      "description_ru": "Новорождённому, чья мать умерла от туберкулёза, угрожало заражение с первых дней. В Париже младенец получил внутрь препарат, разработанный Альбером Кальметом и Камилем Гереном. Многократное выращивание ослабило родственную бычью туберкулёзную бактерию, сохранив способность вызывать иммунитет.\n\nБЦЖ особенно защищала детей от тяжёлых форм туберкулёза, включая менингит. Защита взрослых от лёгочного заболевания оказалась менее постоянной, поэтому другие меры оставались необходимы. Ослабленный живой микроорганизм вошёл в обычную детскую профилактику многих стран, меняя перспективы уязвимых младенцев.",
+      "latitude": 48.85, "longitude": 2.35,
+      "source": "https://en.wikipedia.org/wiki/BCG_vaccine",
+      "tags": ["Medicine", "Science", "French", "Vaccination", "Disease", "Healthcare"]
+    },
+    {
+      "date": "23.01.1922", "era": "AD", "type": "scientific",
+      "name": "Purified insulin successfully treats Leonard Thompson",
+      "name_ru": "Очищенный инсулин успешно помогает Леонарду Томпсону",
+      "description": "Fourteen-year-old Leonard Thompson was wasting away with diabetes despite a severely restricted diet. An initial pancreatic extract had produced disappointing results, but a better-purified preparation given in Toronto sharply improved his condition. Frederick Banting, Charles Best, James Collip, and John Macleod's team had turned a physiological clue into a treatment.\n\nInsulin replaced a missing hormonal signal that lets the body manage fuel, rather than simply telling patients to eat less. Type 1 diabetes could become a condition managed over many years instead of a rapidly fatal illness. Treatment still required repeated doses and careful monitoring, linking survival to reliable production, education, and continued access to medicine.",
+      "description_ru": "Четырнадцатилетний Леонард Томпсон угасал от диабета несмотря на жёсткую диету. Первый экстракт поджелудочной дал слабый результат, но лучше очищенный препарат в Торонто резко улучшил состояние. Команда Фредерика Бантинга, Чарльза Беста, Джеймса Коллипа и Джона Маклеода превратила физиологическую подсказку в лечение.\n\nИнсулин замещал недостающий гормональный сигнал управления топливом организма вместо одного сокращения пищи. Диабет первого типа становился состоянием для многолетнего контроля, а не быстрой смертельной болезнью. Повторные введения и наблюдение связывали выживание с производством, обучением и постоянным доступом к лекарству.",
+      "latitude": 43.66, "longitude": -79.39,
+      "source": "https://en.wikipedia.org/wiki/Frederick_Banting",
+      "tags": ["Medicine", "Science", "Biology", "Disease", "Healthcare", "Technology"]
+    },
+    {
+      "date": "01.06.1929", "era": "AD", "type": "scientific",
+      "name": "Fleming publishes his observations on penicillin",
+      "name_ru": "Флеминг публикует наблюдения о пенициллине",
+      "description": "A contaminated culture plate could have gone straight into the rubbish. Alexander Fleming instead investigated why bacteria disappeared around a patch of mold at St Mary's Hospital in London. His paper described penicillin's antibacterial action and its potential usefulness, while also recording practical difficulties with the substance.\n\nThe observation was not yet a bottle of medicine: obtaining a stable, sufficiently pure supply remained a major problem. Oxford researchers and industrial teams later solved crucial parts of that problem. Fleming's publication preserved a biological lead that would help change infected wounds, pneumonia, and other bacterial illnesses from frequent death sentences into conditions doctors could often treat.",
+      "description_ru": "Загрязнённую чашку могли просто выбросить. Александр Флеминг исследовал исчезновение бактерий вокруг плесени в лондонской больнице Святой Марии. Статья описывала антибактериальное действие пенициллина и возможное применение вместе с трудностями обращения с веществом.\n\nНаблюдение ещё не означало готового лекарства: оставалось получить достаточно чистый и устойчивый препарат. Важнейшие задачи позднее решили оксфордские исследователи и промышленные команды. Публикация сохраняла биологическую подсказку, помогшую превратить заражённые раны, пневмонию и другие нередко смертельные инфекции в излечимые заболевания.",
+      "latitude": 51.517, "longitude": -0.174,
+      "source": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+      "tags": ["Medicine", "Science", "British", "Disease", "Biology", "Text"]
+    },
+    {
+      "date": "15.02.1935", "era": "AD", "type": "scientific",
+      "name": "Domagk publishes the antibacterial results behind Prontosil",
+      "name_ru": "Домагк публикует антибактериальные результаты пронтозила",
+      "description": "An apparently minor bacterial infection could spread through the blood and kill. Working within the Bayer research program, Gerhard Domagk found that the red dye Prontosil protected infected experimental animals. Its striking activity inside the body was puzzling because ordinary laboratory cultures did not show the same result.\n\nFrench researchers subsequently identified the active breakdown product, sulfanilamide, explaining why the body mattered to the drug's effect. Sulfonamides became widely available treatments before penicillin entered mass use. The discovery showed that a medicine could be chemically transformed after administration, and helped turn industrial chemistry into a source of practical treatment for common bacterial infections.",
+      "description_ru": "Незначительная бактериальная инфекция могла распространиться по крови и убить. В исследовательской программе Bayer Герхард Домагк обнаружил защиту заражённых животных красным красителем пронтозилом. Действие в организме удивляло, поскольку обычные лабораторные культуры такого результата не давали.\n\nФранцузские исследователи затем определили активный продукт распада — сульфаниламид, объяснив роль организма. Сульфаниламиды широко применялись до массового пенициллина. Лекарство могло химически преобразовываться после введения, а промышленная химия становилась источником практического лечения распространённых бактериальных инфекций.",
+      "latitude": 51.26, "longitude": 7.14,
+      "source": "https://en.wikipedia.org/wiki/Prontosil",
+      "tags": ["Medicine", "Science", "German", "Disease", "Technology", "Text"]
+    },
+    {
+      "date": "12.02.1941", "era": "AD", "type": "scientific",
+      "name": "The Oxford team treats Albert Alexander with injected penicillin",
+      "name_ru": "Оксфордская команда лечит Альберта Александера инъекциями пенициллина",
+      "description": "Albert Alexander had a severe infection that available treatments could not control. At Oxford, a team associated with Howard Florey, Ernst Chain, and Norman Heatley supplied penicillin for systemic treatment. His initial improvement showed how powerful the substance could be inside a desperately ill person.\n\nThen the tiny supply ran out, the infection returned, and Alexander died. The case made manufacture as urgent as discovery: an effective substance was useless if a treatment course could not be completed. Wartime collaboration later expanded production, allowing penicillin to become a dependable medicine rather than a scarce laboratory achievement.",
+      "description_ru": "У Альберта Александера была тяжёлая инфекция, неподвластная доступному лечению. В Оксфорде команда Говарда Флори, Эрнста Чейна и Нормана Хитли подготовила пенициллин для системного введения. Начальное улучшение показало силу вещества в организме тяжёлого больного.\n\nЗатем запас закончился, инфекция вернулась, и Александер умер. Случай делал производство столь же срочным, как открытие: действенное вещество не спасало без завершённого курса. Военное сотрудничество расширило выпуск, превращая редкое лабораторное достижение в доступное полноценное лекарство.",
+      "latitude": 51.752, "longitude": -1.257,
+      "source": "https://en.wikipedia.org/wiki/Albert_Alexander_(police_officer)",
+      "tags": ["Medicine", "Science", "British", "Disease", "Healthcare", "Technology"]
+    },
+    {
+      "date": "19.10.1943", "era": "AD", "type": "scientific",
+      "name": "Schatz isolates streptomycin at Rutgers",
+      "name_ru": "Шац выделяет стрептомицин в Ратгерском университете",
+      "description": "Penicillin could not solve every bacterial infection, and tuberculosis remained beyond its useful reach. Graduate student Albert Schatz isolated streptomycin in Selman Waksman's Rutgers laboratory as part of a search among soil microorganisms. Elizabeth Bugie joined Schatz and Waksman as an author of the first report.\n\nThe new antibiotic supplied an effective attack on the tuberculosis bacterium and several organisms resistant to earlier options. Rapid emergence of resistance later made combination treatment essential. The discovery widened antibiotic research beyond one famous mold and also produced a lasting dispute over credit, with Schatz's contribution long overshadowed by the senior scientist's reputation.",
+      "description_ru": "Пенициллин помогал не от всех инфекций и не решал проблему туберкулёза. Аспирант Альберт Шац выделил стрептомицин в лаборатории Зельмана Ваксмана при поиске веществ почвенных микроорганизмов. Элизабет Бьюджи стала соавтором первого сообщения вместе с Шацем и Ваксманом.\n\nАнтибиотик действовал на туберкулёзную бактерию и возбудителей, неподвластных прежним средствам. Быстро возникавшая устойчивость потребовала комбинированного лечения. Исследования расширялись за пределы знаменитой плесени, но открытие вызвало долгий спор о признании: вклад Шаца заслоняла репутация руководителя.",
+      "latitude": 40.49, "longitude": -74.45,
+      "source": "https://en.wikipedia.org/wiki/Streptomycin",
+      "tags": ["Medicine", "Science", "American", "Disease", "Biology", "Healthcare"]
+    },
+    {
+      "date": "11.09.1945", "era": "AD", "type": "scientific",
+      "name": "Kolff's artificial kidney helps a patient survive kidney failure",
+      "name_ru": "Искусственная почка Колффа помогает пережить почечную недостаточность",
+      "description": "When kidneys stopped removing waste, a patient's blood became a source of poisoning. In wartime Kampen, Willem Kolff built an artificial kidney with a rotating drum and cellophane tubing of the kind used for sausage casings. Small waste molecules could cross the tubing while blood cells stayed inside. After earlier failures, a woman with acute kidney failure recovered following treatment.\n\nThe machine could keep someone alive while their own kidneys regained function. It established that an organ's filtering task could be supported outside the body, even though long-term dialysis still faced major obstacles. Medicine had gained more than a new drug: a mechanical process could temporarily take over a vital bodily job.",
+      "description_ru": "После отказа почек кровь переставала очищаться от отходов и отравляла организм. В военном Кампене Виллем Колфф собрал искусственную почку с вращающимся барабаном и целлофановыми трубками вроде оболочки для колбас. Небольшие молекулы отходов проходили через стенку, а клетки крови оставались внутри. После прежних неудач женщина с острой почечной недостаточностью выздоровела после лечения.\n\nАппарат позволял дождаться восстановления собственных почек. Фильтрацию можно было поддерживать вне тела, хотя до многолетнего диализа оставалось решить серьёзные задачи. Медицина получала не просто лекарство: механический процесс временно брал на себя жизненно важную работу органа.",
+      "latitude": 52.56, "longitude": 5.91,
+      "source": "https://en.wikipedia.org/wiki/Willem_Johan_Kolff",
+      "tags": ["Medicine", "Science", "Technology", "Healthcare", "Disease"]
+    },
+    {
+      "date": "19.08.1947", "era": "AD", "type": "historic",
+      "name": "The Doctors' Trial judgment establishes the Nuremberg Code",
+      "name_ru": "Приговор на процессе врачей устанавливает Нюрнбергский кодекс",
+      "description": "An experiment could produce information while treating the person inside it as disposable. After examining Nazi medical crimes, the tribunal at the Doctors' Trial set out ten principles for permissible human experimentation. Voluntary consent stood first, alongside requirements concerning risk, scientific justification, and the participant's ability to stop.\n\nThe principles later became known as the Nuremberg Code. They did not instantly end abuse or automatically become every country's law, but they challenged the idea that a useful result excused how it was obtained. Medical research had to answer a second question beside whether an experiment worked: what gave researchers the right to perform it on another human being?",
+      "description_ru": "Опыт мог давать сведения, обращаясь с участником как с расходным материалом. Рассмотрев нацистские медицинские преступления, трибунал процесса врачей сформулировал десять принципов допустимого исследования. Первым стояло добровольное согласие наряду с ограничением риска, научным обоснованием и правом участника остановиться.\n\nПринципы получили название Нюрнбергского кодекса. Они не прекратили злоупотребления мгновенно и не стали автоматически законом повсюду, но отвергали оправдание средств полезным результатом. Помимо эффективности возникал обязательный вопрос: что даёт исследователю право проводить опыт на другом человеке?",
+      "latitude": 49.454, "longitude": 11.049,
+      "source": "https://en.wikipedia.org/wiki/Nuremberg_Code",
+      "tags": ["Medicine", "Healthcare", "German", "Ethics", "Human Rights", "Science"]
+    },
+    {
+      "date": "03.06.1948", "era": "AD", "type": "scientific",
+      "name": "Farber reports temporary remissions in childhood leukemia",
+      "name_ru": "Фарбер сообщает о временных ремиссиях детского лейкоза",
+      "description": "Acute leukemia in a child usually left doctors little to offer beyond supportive care. Sidney Farber and colleagues in Boston tested aminopterin, a substance that interfered with cells' use of folate. Some children experienced temporary remissions, reported in a paper that emphasized both the response and its limits.\n\nThe children were not permanently cured, and treatment could also damage healthy tissues. Nevertheless, an internal cancer that surgery could not remove had responded to a drug. The result encouraged the development of cancer chemotherapy, eventually including combinations that made many childhood leukemias curable rather than merely giving families a little more time.",
+      "description_ru": "Острый детский лейкоз обычно оставлял врачам только поддерживающий уход. Сидни Фарбер с бостонскими коллегами испытал аминоптерин, мешающий клеткам использовать фолаты. У некоторых детей возникли временные ремиссии; статья описывала результаты и ограничения.\n\nПостоянного излечения не было, а препарат повреждал также здоровые ткани. Однако недоступный удалению внутренний рак отвечал на лекарство. Результат поддержал развитие химиотерапии и последующих сочетаний препаратов, сделавших многие детские лейкозы излечимыми, а не только ненадолго отступающими.",
+      "latitude": 42.337, "longitude": -71.106,
+      "source": "https://en.wikipedia.org/wiki/Sidney_Farber",
+      "tags": ["Medicine", "Science", "American", "Disease", "Healthcare", "Biology"]
+    },
+    {
+      "date": "05.07.1948", "era": "AD", "type": "historic",
+      "name": "The NHS begins, with Bevan visiting Park Hospital",
+      "name_ru": "Начинает работу NHS, Бивен посещает больницу Парк",
+      "description": "A treatment's existence meant little to a family that could not afford to ask for it. Britain's new National Health Service reorganized access around need rather than an immediate hospital bill, with most care free at the point of use. Health minister Aneurin Bevan marked the launch at Park Hospital near Manchester.\n\nTax-funded services brought hospitals, general practice, and other forms of care into a new public framework, though the system remained organizationally complex. The change widened access and altered expectations of what the state owed sick citizens. Medicine's reach could now be debated through funding, staffing, and equality, not only through whether a laboratory had discovered a treatment.",
+      "description_ru": "Существование лечения мало значило для семьи, не способной оплатить обращение. Новая британская NHS строила доступ по потребности вместо немедленного больничного счёта, предоставляя большую часть помощи бесплатно при получении. Министр Эньюрин Бивен отметил запуск в больнице Парк под Манчестером.\n\nНалоговое финансирование объединяло больницы, общую практику и другие службы в сложную общественную систему. Расширялся доступ и менялось ожидание обязанностей государства перед больными. Достижимость лечения зависела от финансирования, кадров и равенства, а не одного лабораторного открытия.",
+      "latitude": 53.455, "longitude": -2.373,
+      "source": "https://en.wikipedia.org/wiki/History_of_the_National_Health_Service_(England)",
+      "tags": ["Medicine", "Healthcare", "British", "Political", "Human Rights"]
+    },
+    {
+      "date": "21.09.1948", "era": "AD", "type": "scientific",
+      "name": "Hench's team begins cortisone treatment for rheumatoid arthritis",
+      "name_ru": "Команда Хенча начинает лечение ревматоидного артрита кортизоном",
+      "description": "Rheumatoid arthritis could leave swollen joints too painful to move. Philip Hench had noticed that the illness sometimes eased during pregnancy or jaundice, suggesting that a substance in the body might suppress it. At Mayo Clinic, a woman received the adrenal hormone later called cortisone, made available through Edward Kendall's work and Merck's chemistry. Her rapid improvement made ordinary movement possible again.\n\nThe drug could turn down the inflammation that was attacking the patient's tissues. Related corticosteroids transformed treatment of asthma, autoimmune disorders, and many other conditions. Infection, bone damage, and other serious effects of prolonged use also taught doctors that a powerful response did not mean an unlimited cure.",
+      "description_ru": "При ревматоидном артрите распухшие суставы могли болеть настолько, что двигаться становилось невозможно. Филип Хенч замечал ослабление болезни во время беременности или желтухи и искал подавляющее её вещество организма. В клинике Мэйо женщина получила гормон надпочечников, позднее названный кортизоном, благодаря работе Эдварда Кендалла и химиков Merck. Быстрое улучшение снова позволило ей нормально двигаться.\n\nПрепарат приглушал воспаление, атаковавшее собственные ткани пациентки. Родственные кортикостероиды изменили лечение астмы, аутоиммунных и многих других болезней. Но инфекции, повреждение костей и другие последствия долгого применения учили врачей: сильное действие ещё не означает безграничного излечения.",
+      "latitude": 44.02, "longitude": -92.47,
+      "source": "https://en.wikipedia.org/wiki/Cortisone",
+      "tags": ["Medicine", "Science", "American", "Disease", "Biology", "Healthcare"]
+    },
+    {
+      "date": "30.10.1948", "era": "AD", "type": "scientific",
+      "name": "The MRC publishes its randomized streptomycin trial",
+      "name_ru": "MRC публикует рандомизированное испытание стрептомицина",
+      "description": "A promising treatment could appear successful simply because doctors selected patients most likely to recover. Britain's Medical Research Council used random allocation to compare streptomycin plus bed rest with bed rest alone in pulmonary tuberculosis. Austin Bradford Hill helped design a method that prevented clinicians from choosing the next patient's group.\n\nThe published results showed benefits but also the problem of antibiotic resistance. The trial became a major model for testing treatment fairly, rather than relying on a doctor's most memorable successes. Randomized comparisons increasingly shaped which medicines entered practice and gave patients a stronger basis for trusting that an improvement came from treatment rather than selection or chance.",
+      "description_ru": "Лечение могло казаться успешным из-за отбора наиболее перспективных пациентов. Британский MRC случайно распределял больных лёгочным туберкулёзом между стрептомицином с постельным режимом и одним режимом. Остин Брэдфорд Хилл помог разработать распределение, не позволявшее врачу выбирать следующую группу.\n\nРезультаты показывали пользу и проблему антибиотикоустойчивости. Испытание стало образцом честного сравнения вместо опоры на запомнившиеся успехи врача. Рандомизация всё сильнее определяла применение препаратов, помогая отличать действие лечения от отбора и случайности.",
+      "latitude": 51.51, "longitude": -0.13,
+      "source": "https://en.wikipedia.org/wiki/Austin_Bradford_Hill",
+      "tags": ["Medicine", "Science", "British", "Disease", "Healthcare", "Ethics"]
+    },
+    {
+      "date": "03.09.1949", "era": "AD", "type": "scientific",
+      "name": "Cade publishes lithium treatment for mania",
+      "name_ru": "Кейд публикует применение лития при мании",
+      "description": "Severe mania could leave a person sleepless, overactive, and unable to sustain ordinary relationships or judgment. Australian psychiatrist John Cade investigated lithium salts and observed marked improvement in patients with manic illness. His report described a chemical treatment that could act on a condition often managed through prolonged confinement.\n\nThe discovery did not make lithium simple or harmless: the useful amount lay uncomfortably close to toxic amounts. Later research and blood monitoring made its use more dependable. Lithium became an important treatment for bipolar disorder, helping shift psychiatric care toward sustained control of recurring illness and making the patient's life outside an institution a more attainable goal.",
+      "description_ru": "Тяжёлая мания лишала сна, нарушала отношения и суждение. Австралийский психиатр Джон Кейд исследовал соли лития и наблюдал выраженное улучшение у пациентов с маниакальным состоянием. Отчёт описывал химическое лечение болезни, часто приводившей к долгому заключению в лечебнице.\n\nЛитий не был простым и безвредным: полезные количества близки к токсичным. Позднейшие исследования и контроль крови повышали надёжность применения. Он стал важным средством биполярного расстройства, поддерживая длительный контроль повторных эпизодов и возможность жизни вне учреждения.",
+      "latitude": -37.7, "longitude": 145.05,
+      "source": "https://en.wikipedia.org/wiki/John_Cade",
+      "tags": ["Medicine", "Science", "Mental Health", "Disease", "Healthcare"]
+    },
+    {
+      "date": "08.02.1951", "era": "AD", "type": "scientific",
+      "name": "Henrietta Lacks's tumor sample gives rise to HeLa cells",
+      "name_ru": "Образец опухоли Генриетты Лакс даёт начало клеткам HeLa",
+      "description": "Human cells usually stopped growing after a limited time in laboratory culture. Cells taken from Henrietta Lacks's cervical tumor at Johns Hopkins behaved differently, multiplying vigorously and producing a durable line researchers could share. George Gey's laboratory and technician Mary Kubicek helped turn the sample into a reusable experimental resource.\n\nHeLa cells supported work on vaccines, cancer, viruses, and many other questions without requiring a new patient sample for every experiment. But Lacks had not consented to this research use, and her family remained uninformed for years. The same event therefore exposed a lasting tension between scientific benefit, racial inequality, patient rights, and control over material taken from a person's body.",
+      "description_ru": "Человеческие клетки обычно переставали расти после ограниченного времени в культуре. Клетки опухоли шейки матки Генриетты Лакс в больнице Джонса Хопкинса активно размножались, создавая устойчивую передаваемую линию. Лаборатория Джорджа Гея и техник Мэри Кубичек превратили образец в многократно используемый исследовательский материал.\n\nHeLa помогали изучать вакцины, рак и вирусы без нового пациента для каждого опыта. Но Лакс не соглашалась на исследовательское применение, а семья годами оставалась неосведомлённой. Научная польза сталкивалась с расовым неравенством, правами пациента и контролем материала человеческого тела.",
+      "latitude": 39.297, "longitude": -76.592,
+      "source": "https://en.wikipedia.org/wiki/HeLa",
+      "tags": ["Medicine", "Science", "American", "Biology", "Ethics", "Human Rights"]
+    },
+    {
+      "date": "27.08.1952", "era": "AD", "type": "scientific",
+      "name": "Ibsen introduces positive-pressure ventilation during Copenhagen's polio epidemic",
+      "name_ru": "Ибсен вводит вентиляцию положительным давлением при эпидемии полиомиелита в Копенгагене",
+      "description": "Polio patients were dying because paralyzed breathing muscles could no longer move enough air. Anesthetist Bjørn Ibsen proposed pushing air into the lungs through an airway rather than relying only on the scarce negative-pressure machines available. Medical students took turns squeezing ventilation bags for patients around the clock.\n\nThe improvement required organization as much as an apparatus: breathing support, blood measurements, and continuous observation had to work together. Mortality among severely affected patients fell sharply. The response helped create the model of intensive care, where a coordinated team supports failing bodily functions while treating the illness behind them.",
+      "description_ru": "Больные полиомиелитом умирали, поскольку парализованные дыхательные мышцы не обеспечивали воздух. Анестезиолог Бьёрн Ибсен предложил нагнетать его через дыхательный путь, не полагаясь только на редкие аппараты отрицательного давления. Студенты круглосуточно сменяли друг друга, сжимая вентиляционные мешки.\n\nНужна была организация совместной работы дыхательной поддержки, измерений крови и постоянного наблюдения. Смертность тяжёлых пациентов резко снизилась. Ответ на эпидемию помог создать интенсивную терапию, где команда поддерживает отказывающие функции, одновременно леча вызвавшую отказ болезнь.",
+      "latitude": 55.7, "longitude": 12.56,
+      "source": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_Aage_Ibsen",
+      "tags": ["Medicine", "Science", "Disease", "Technology", "Healthcare"]
+    },
+    {
+      "date": "25.04.1953", "era": "AD", "type": "scientific",
+      "name": "Watson and Crick publish the double-helix model of DNA",
+      "name_ru": "Уотсон и Крик публикуют модель двойной спирали ДНК",
+      "description": "A hereditary material needed to carry information and make copies without losing its message. James Watson and Francis Crick proposed two paired strands whose arrangement suggested how each could guide the construction of another. The model drew on crucial evidence from Rosalind Franklin, Raymond Gosling, Maurice Wilkins, and other researchers.\n\nTheir brief Nature paper connected molecular structure with a possible copying mechanism. It did not instantly explain every gene or disease, but gave biological inheritance a physical framework that laboratories could test. Genetic diagnosis, biotechnology, and modern investigations of cancer eventually depended on learning how that information was stored, copied, damaged, and altered.",
+      "description_ru": "Наследственный материал должен хранить сведения и копироваться без потери сообщения. Джеймс Уотсон и Фрэнсис Крик предложили две спаренные нити, каждая из которых подсказывает устройство новой. Модель использовала важнейшие данные Розалинд Франклин, Реймонда Гослинга, Мориса Уилкинса и других исследователей.\n\nКороткая статья Nature связывала структуру молекулы с возможным копированием. Она не объясняла сразу все гены и болезни, но давала наследственности проверяемую физическую основу. Генетическая диагностика, биотехнологии и исследования рака опирались на понимание хранения, копирования, повреждения и изменения этой информации.",
+      "latitude": 52.205, "longitude": 0.119,
+      "source": "https://en.wikipedia.org/wiki/Molecular_Structure_of_Nucleic_Acids:_A_Structure_for_Deoxyribose_Nucleic_Acid",
+      "tags": ["Medicine", "Science", "British", "Biology", "Genetics", "Text"]
+    },
+    {
+      "date": "06.05.1953", "era": "AD", "type": "scientific",
+      "name": "Gibbon's heart-lung machine supports a successful heart repair",
+      "name_ru": "Аппарат Гиббона поддерживает успешную операцию внутри сердца",
+      "description": "Repairing a defect inside the heart posed an immediate problem: the body still needed circulating, oxygenated blood. John Gibbon's team in Philadelphia used a machine to perform those jobs while surgeons closed a defect in Cecelia Bavolek's heart. For crucial minutes, her circulation depended on the device.\n\nThe success followed years of experiments and did not make early operations uniformly safe. Other teams improved the machinery and procedures, making open-heart surgery increasingly dependable. Surgeons gained working time inside an organ that normally could not stop, changing what congenital defects and later valve and coronary disease could be treated.",
+      "description_ru": "Исправление порока внутри сердца требовало сохранять движение насыщенной кислородом крови. Филадельфийская команда Джона Гиббона поручила эти задачи аппарату, пока хирурги закрывали дефект сердца Сесилии Баволек. Критические минуты её кровообращение зависело от устройства.\n\nУспеху предшествовали годы опытов, и ранние операции ещё не стали безопасными повсеместно. Другие команды совершенствовали аппаратуру и процедуры, повышая надёжность открытой хирургии. Появлялось рабочее время внутри органа, обычно неспособного остановиться, что меняло лечение врождённых пороков, а затем клапанов и коронарных сосудов.",
+      "latitude": 39.949, "longitude": -75.158,
+      "source": "https://en.wikipedia.org/wiki/John_Heysham_Gibbon",
+      "tags": ["Medicine", "Science", "American", "Surgery", "Technology", "Healthcare"]
+    },
+    {
+      "date": "23.12.1954", "era": "AD", "type": "scientific",
+      "name": "A kidney transplant between the Herrick twins achieves lasting success",
+      "name_ru": "Пересадка почки между близнецами Херрик даёт длительный успех",
+      "description": "Richard Herrick's kidneys were failing, while his identical twin Ronald could donate a healthy kidney. Joseph Murray and colleagues in Boston performed the transplant, using the twins' genetic similarity to avoid the rejection that defeated other attempts. Richard survived for years with the transplanted organ.\n\nThe operation demonstrated that replacing a failing organ could restore useful life. It did not solve transplantation between ordinary donors and recipients, whose immune systems recognized a foreign organ. Later tissue matching and immune-suppressing drugs widened access, while living donation introduced difficult responsibilities toward a healthy person undergoing surgery for somebody else's benefit.",
+      "description_ru": "Почки Ричарда Херрика отказывали, а однояйцевый близнец Рональд мог отдать здоровую. Джозеф Мюррей с бостонскими коллегами выполнил пересадку, использовав генетическое сходство против отторжения, губившего другие попытки. Ричард прожил с органом несколько лет.\n\nЗамена отказывающего органа действительно возвращала жизнь. Но оставалась пересадка между обычными людьми, чей иммунитет распознавал чужую ткань. Совместимость и подавление иммунитета расширили применение, одновременно ставя вопрос защиты здорового донора, оперируемого ради другого.",
+      "latitude": 42.336, "longitude": -71.107,
+      "source": "https://en.wikipedia.org/wiki/Joseph_Murray",
+      "tags": ["Medicine", "Science", "American", "Surgery", "Biology", "Ethics"]
+    },
+    {
+      "date": "12.04.1955", "era": "AD", "type": "scientific",
+      "name": "The Salk polio vaccine trial results are announced",
+      "name_ru": "Объявлены результаты испытания вакцины Солка от полиомиелита",
+      "description": "Summer polio outbreaks made parents fear that an ordinary childhood infection might end in paralysis or an iron lung. At Ann Arbor, Thomas Francis Jr. announced the results of the enormous field trial of Jonas Salk's inactivated-virus vaccine. The findings showed that vaccination could substantially reduce paralytic disease.\n\nThe trial depended on families, schools, volunteers, and public funding as well as laboratory work. Polio prevention became a mass program rather than a desperate response after paralysis appeared. Subsequent manufacturing failures also showed that proving a vaccine's effectiveness and consistently producing safe batches were separate scientific and regulatory responsibilities.",
+      "description_ru": "Летний полиомиелит пугал родителей превращением обычного заражения в паралич или «железное лёгкое». В Анн-Арборе Томас Фрэнсис объявил результаты огромного испытания инактивированной вакцины Джонаса Солка. Она значительно сокращала паралитическую форму болезни.\n\nИспытание зависело от семей, школ, добровольцев и общественного финансирования вместе с лабораториями. Профилактика становилась массовой программой вместо отчаянной помощи после паралича. Последующие производственные неудачи показали разницу между доказательством эффективности и постоянным выпуском безопасных серий.",
+      "latitude": 42.278, "longitude": -83.738,
+      "source": "https://en.wikipedia.org/wiki/Polio_vaccine",
+      "tags": ["Medicine", "Science", "American", "Vaccination", "Disease", "Healthcare"]
+    },
+    {
+      "date": "08.10.1958", "era": "AD", "type": "scientific",
+      "name": "Arne Larsson receives an implanted pacemaker",
+      "name_ru": "Арне Ларссону имплантируют кардиостимулятор",
+      "description": "Arne Larsson's unreliable heart rhythm repeatedly threatened his life. In Stockholm, surgeon Åke Senning implanted an electronic pacemaker developed by physician-engineer Rune Elmqvist. Electrical pulses could take over the timing signal when the heart's own conduction system failed.\n\nThe first device failed quickly and had to be replaced, so the operation began a process of improvement rather than delivering a finished technology. Better batteries, leads, and electronics made implanted pacing dependable over time. Larsson lived for decades with successive devices, illustrating how a small machine inside the body could support ordinary life rather than tie a patient permanently to a hospital.",
+      "description_ru": "Ненадёжный ритм сердца неоднократно угрожал жизни Арне Ларссона. В Стокгольме хирург Оке Сеннинг имплантировал стимулятор врача-инженера Руне Эльмквиста. Электрические импульсы заменяли сигнал времени при отказе собственной проводящей системы.\n\nПервый прибор быстро отказал и потребовал замены: операция начинала усовершенствование, а не давала готовую технологию. Батареи, электроды и электроника постепенно обеспечили надёжность. Ларссон десятилетиями жил с последовательными устройствами, показывая возможность обычной жизни с маленькой внутренней машиной вместо постоянного пребывания в больнице.",
+      "latitude": 59.35, "longitude": 18.03,
+      "source": "https://en.wikipedia.org/wiki/Rune_Elmqvist",
+      "tags": ["Medicine", "Science", "Technology", "Surgery", "Healthcare"]
+    },
+    {
+      "date": "01.01.1959", "era": "AD", "type": "scientific",
+      "name": "Soviet trials put Sabin's oral polio vaccine to a mass test",
+      "name_ru": "Советские испытания массово проверяют оральную вакцину Сэбина",
+      "description": "A vaccine given by mouth could reach children without a separate sterile injection for each dose. Albert Sabin developed weakened poliovirus strains, while Soviet researchers including Mikhail Chumakov, Marina Voroshilova, and Anatoly Smorodintsev helped test and manufacture the approach at enormous scale. Campaigns in Estonia and other Soviet republics supplied evidence far beyond a small laboratory study.\n\nThe collaboration crossed Cold War divisions because epidemics did not respect them. Oral vaccination became a major instrument of global polio control, especially where rapid mass delivery mattered. Its rare vaccine-associated risks later required changes in vaccination policy, but the trials showed how international exchange and large public-health systems could accelerate prevention.",
+      "description_ru": "Вакцина через рот позволяла прививать детей без отдельной стерильной инъекции каждой дозы. Альберт Сэбин разработал ослабленные штаммы, а Михаил Чумаков, Марина Ворошилова, Анатолий Смородинцев и коллеги обеспечили крупные испытания и производство. Кампании в Эстонии и других республиках давали данные далеко за пределами маленькой лаборатории.\n\nСотрудничество пересекало разделение холодной войны, поскольку эпидемии не признавали границ. Оральная вакцина стала важнейшим средством массовой профилактики полиомиелита. Редкие связанные с вакциной осложнения позднее потребовали изменения политики, но международный обмен и крупные системы здравоохранения ускорили защиту населения.",
+      "latitude": 59.437, "longitude": 24.753,
+      "source": "https://en.wikipedia.org/wiki/Mikhail_Chumakov",
+      "tags": ["Medicine", "Science", "Soviet", "Vaccination", "Disease", "Healthcare"]
+    },
+    {
+      "date": "09.03.1960", "era": "AD", "type": "scientific",
+      "name": "The Scribner shunt makes repeated dialysis practical",
+      "name_ru": "Шунт Скрибнера делает возможным длительный повторный диализ",
+      "description": "Dialysis could clean a patient's blood, but repeatedly reaching blood vessels damaged them and limited treatment. In Seattle, Belding Scribner's team, including Wayne Quinton and David Dillard, developed a reusable vascular connection. Clyde Shields became the first patient treated through the new shunt.\n\nThe change made long-term treatment of permanent kidney failure possible, not only temporary rescue while kidneys recovered. Patients could return for another session instead of running out of usable access. Scarce machines and funding soon forced difficult choices over who received treatment, showing that a technical solution could create new ethical questions about allocating a life-saving resource.",
+      "description_ru": "Диализ очищал кровь, но повторный доступ повреждал сосуды и ограничивал лечение. В Сиэтле команда Белдинга Скрибнера, включая Уэйна Куинтона и Дэвида Дилларда, создала многократно используемое сосудистое соединение. Первым пациентом со шунтом стал Клайд Шилдс.\n\nПоявилось длительное лечение необратимого отказа почек вместо одного временного спасения. Пациент возвращался на сеанс, не исчерпывая сосудистый доступ. Дефицит аппаратов и средств потребовал выбирать получателей помощи: техническое решение создавало этическую задачу распределения жизни.",
+      "latitude": 47.65, "longitude": -122.31,
+      "source": "https://en.wikipedia.org/wiki/Belding_Hibbard_Scribner",
+      "tags": ["Medicine", "Science", "American", "Technology", "Healthcare", "Ethics"]
+    },
+    {
+      "date": "09.05.1960", "era": "AD", "type": "historic",
+      "name": "The FDA announces approval of Enovid for contraception",
+      "name_ru": "FDA объявляет об одобрении эновида для контрацепции",
+      "description": "Avoiding pregnancy had usually depended on methods used around intercourse, with limited control and reliability. Hormonal research made it possible to suppress ovulation through a pill, and the FDA announced approval of Enovid for contraceptive use. The medicine had already been available for certain menstrual disorders.\n\nThe new indication helped change decisions about education, work, marriage, and family size, although law and income still restricted access. Trials in Puerto Rico and elsewhere also raised serious questions about informed consent and the handling of side effects. A medicine intended for healthy users made reproductive autonomy and acceptable risk central public questions, not merely matters inside a consulting room.",
+      "description_ru": "Предотвращение беременности обычно зависело от методов вокруг полового акта с ограниченным контролем и надёжностью. Гормональные исследования позволили подавлять овуляцию таблеткой, и FDA объявило одобрение эновида для контрацепции. Препарат уже применялся при некоторых менструальных нарушениях.\n\nНовое назначение меняло решения об учёбе, работе, браке и размере семьи, хотя закон и доход ограничивали доступ. Испытания в Пуэрто-Рико и других местах ставили вопросы согласия и побочных эффектов. Средство для здоровых пользователей делало репродуктивную самостоятельность и допустимый риск общественными вопросами.",
+      "latitude": 38.9, "longitude": -77.04,
+      "source": "https://en.wikipedia.org/wiki/Combined_oral_contraceptive_pill",
+      "tags": ["Medicine", "Healthcare", "American", "Biology", "Human Rights", "Ethics"]
+    },
+    {
+      "date": "16.12.1961", "era": "AD", "type": "scientific",
+      "name": "McBride's thalidomide warning appears in The Lancet",
+      "name_ru": "The Lancet публикует предупреждение Макбрайда о талидомиде",
+      "description": "A sedative promoted as reassuringly safe was being taken during pregnancy, while doctors began seeing unusual severe birth defects. Australian obstetrician William McBride warned readers of The Lancet about a possible connection with thalidomide. German physician Widukind Lenz had independently raised the alarm, and withdrawals were already beginning.\n\nThe disaster showed that a drug could harm a developing fetus even when it did not obviously poison the mother. It strengthened demands for evidence of safety and effectiveness, including attention to pregnancy, before widespread marketing. Reports from ordinary clinical practice also became essential: rare or delayed harms could escape the tests that preceded approval.",
+      "description_ru": "Считавшееся безопасным успокоительное принимали при беременности, а врачи замечали необычные тяжёлые врождённые пороки. Австралийский акушер Уильям Макбрайд предупредил читателей The Lancet о возможной связи с талидомидом. Независимо тревогу поднял немец Видукинд Ленц; изъятие препарата уже начиналось.\n\nКатастрофа показывала вред развивающемуся плоду без очевидного отравления матери. Усилились требования доказывать безопасность и эффективность, учитывая беременность, до массовых продаж. Клинические сообщения оставались необходимы: редкий или отсроченный вред мог ускользнуть от предварительных испытаний.",
+      "latitude": -33.89, "longitude": 151.21,
+      "source": "https://en.wikipedia.org/wiki/Thalidomide",
+      "tags": ["Medicine", "Science", "Healthcare", "Ethics", "Human Rights"]
+    },
+    {
+      "date": "16.02.1967", "era": "AD", "type": "scientific",
+      "name": "Cotzias reports sustained oral DOPA treatment for Parkinson's disease",
+      "name_ru": "Коциас сообщает об устойчивом эффекте приёма ДОФА при болезни Паркинсона",
+      "description": "Parkinson's disease could make walking, dressing, or rising from a chair painfully difficult. Earlier work in Vienna had shown that DOPA could briefly improve movement, but nausea and other problems limited treatment. At Brookhaven, George Cotzias and colleagues started with small amounts given by mouth, increased them gradually, and reported sustained benefits.\n\nDOPA supplied raw material that the brain could turn into dopamine, a chemical needed by movement-control circuits. The medicine did not replace lost nerve cells or stop the underlying disease, but could restore abilities that patients had feared were gone. The work helped establish levodopa treatment and showed that correcting a chemical shortage could change daily life even before its cause could be cured.",
+      "description_ru": "Болезнь Паркинсона делала мучительно трудными ходьбу, одевание и подъём со стула. Прежние исследования в Вене показали краткое улучшение движений после ДОФА, но тошнота и другие проблемы мешали лечению. В Брукхейвене Джордж Коциас с коллегами начинал с малых количеств через рот, постепенно увеличивал их и получил устойчивый результат.\n\nДОФА давала мозгу сырьё для дофамина — вещества, необходимого системе управления движениями. Лекарство не заменяло погибшие нервные клетки и не останавливало болезнь, но возвращало способности, которые пациенты считали утраченными. Работа помогла утвердить лечение леводопой: восполнение химического недостатка меняло повседневную жизнь ещё до возможности устранить его причину.",
+      "latitude": 40.87, "longitude": -72.88,
+      "source": "https://en.wikipedia.org/wiki/George_Cotzias",
+      "tags": ["Medicine", "Science", "American", "Disease", "Biology", "Healthcare"]
+    },
+    {
+      "date": "03.12.1967", "era": "AD", "type": "scientific",
+      "name": "Barnard's team performs the first human-to-human heart transplant",
+      "name_ru": "Команда Барнарда впервые пересаживает сердце от человека человеку",
+      "description": "Louis Washkansky's failing heart could not be repaired with existing treatment. At Groote Schuur Hospital in Cape Town, Christiaan Barnard's team replaced it with the heart of Denise Darvall, who had suffered a fatal injury. The transplanted heart worked, demonstrating that a human heart could sustain a new recipient.\n\nWashkansky died eighteen days later from pneumonia while receiving treatment to suppress rejection. The operation therefore exposed the central difficulty as well as the possibility: preventing an immune attack could leave the patient vulnerable to infection. Heart transplantation also intensified debates about determining death, consenting to donation, and deciding who should receive a scarce organ.",
+      "description_ru": "Отказывающее сердце Луиса Вашканского не поддавалось прежнему лечению. В кейптаунской больнице Гроот-Скюр команда Кристиана Барнарда заменила его сердцем получившей смертельную травму Дениз Дарвалл. Орган заработал, показав возможность поддерживать другого человека.\n\nВашканский умер через восемнадцать дней от пневмонии на фоне подавления отторжения. Операция выявила трудность: защита от иммунной атаки делала пациента уязвимым для инфекции. Пересадка также обостряла споры об определении смерти, согласии на донорство и распределении редких органов.",
+      "latitude": -33.942, "longitude": 18.463,
+      "source": "https://en.wikipedia.org/wiki/Christiaan_Barnard",
+      "tags": ["Medicine", "Science", "African", "South Africa", "Surgery", "Ethics"]
+    },
+    {
+      "date": "17.08.1968", "era": "AD", "type": "scientific",
+      "name": "The Dhaka cholera trial demonstrates practical oral rehydration",
+      "name_ru": "Испытание в Дакке подтверждает практическую оральную регидратацию при холере",
+      "description": "Cholera could drain water and salts faster than an overwhelmed clinic could replace them intravenously. In Dhaka, then in East Pakistan, researchers showed that a balanced drink maintained hydration by exploiting the intestine's ability to absorb glucose and sodium together. Authors included David Nalin, Richard Cash, Rafiqul Islam, and Majid Molla.\n\nDilip Mahalanabis later helped demonstrate the approach in the 1971 refugee emergency, where resources were desperately scarce. Oral rehydration greatly reduced dependence on needles and intravenous fluid, especially in childhood diarrhea and epidemics. It did not kill the infecting organism, but prevented dehydration from turning an otherwise survivable illness into a death.",
+      "description_ru": "Холера уносила воду и соли быстрее, чем перегруженная клиника успевала восполнять их внутривенно. В Дакке, тогда в Восточном Пакистане, исследователи подтвердили пользу питьевого раствора благодаря совместному всасыванию глюкозы и натрия кишечником. Среди авторов были Дэвид Налин, Ричард Кэш, Рафикуль Ислам и Маджид Молла.\n\nПозднее Дилип Махаланабис помог показать действие подхода среди беженцев 1971 года, когда средств катастрофически не хватало. Оральная регидратация уменьшала зависимость от игл и внутривенных жидкостей при детской диарее и эпидемиях. Она не убивала возбудителя, но не давала обезвоживанию превратить переживаемую инфекцию в смерть.",
+      "latitude": 23.78, "longitude": 90.4,
+      "source": "https://en.wikipedia.org/wiki/Oral_rehydration_therapy",
+      "tags": ["Medicine", "Science", "Disease", "Healthcare", "Biology", "Nutrition"]
+    },
+    {
+      "date": "01.10.1971", "era": "AD", "type": "scientific",
+      "name": "The first clinical CT head scan is performed at Atkinson Morley Hospital",
+      "name_ru": "В больнице Аткинсон-Морли проводят первое клиническое КТ головы",
+      "description": "An ordinary X-ray stacked the body's structures into a flat shadow, making a hidden brain lesion difficult to locate. Godfrey Hounsfield's scanner gathered measurements from many directions, and a computer reconstructed a cross-sectional image. Radiologist James Ambrose and colleagues used the prototype to examine a patient at London's Atkinson Morley Hospital.\n\nThe scan revealed a brain lesion without exploratory surgery. CT made it possible to see internal slices and later whole organs with increasing speed and detail. The achievement combined mathematical reconstruction, electronics, and clinical judgment, changing emergency diagnosis and surgical planning while also introducing new responsibilities concerning radiation exposure.",
+      "description_ru": "Обычный рентген складывал структуры в плоскую тень, затрудняя поиск поражения мозга. Сканер Годфри Хаунсфилда измерял излучение с разных направлений, а компьютер восстанавливал поперечный срез. Джеймс Амброуз с коллегами обследовал пациента прототипом в лондонской больнице Аткинсон-Морли.\n\nПоражение стало видно без поисковой операции. КТ всё быстрее и подробнее показывала внутренние срезы, затем целые органы. Математическая реконструкция, электроника и клиническое суждение меняли экстренную диагностику и планирование операций, требуя учитывать лучевую нагрузку.",
+      "latitude": 51.421, "longitude": -0.229,
+      "source": "https://en.wikipedia.org/wiki/History_of_computed_tomography",
+      "tags": ["Medicine", "Science", "British", "Technology", "Physics", "Healthcare"]
+    },
+    {
+      "date": "04.10.1971", "era": "AD", "type": "scientific",
+      "name": "Tu Youyou's team obtains an effective sweet-wormwood extract",
+      "name_ru": "Команда Ту Юю получает действенный экстракт полыни однолетней",
+      "description": "Malaria parasites were becoming resistant to important drugs, while many herbal extracts gave inconsistent results. Tu Youyou revisited an old preparation described by Ge Hong and suspected that harsh extraction conditions were destroying useful activity. Her team's low-temperature approach produced an extract that cleared parasites in experimental animals.\n\nIsolation and further research led to artemisinin and related medicines. The achievement depended on testing and chemical investigation, not assuming that every ancient prescription worked. Artemisinin-based combinations became central to malaria treatment, particularly in Asia and Africa, while resistance made preserving their effectiveness an ongoing challenge rather than a completed victory.",
+      "description_ru": "Малярийные паразиты становились устойчивыми к лекарствам, а растительные экстракты давали непостоянный результат. Ту Юю перечитала способ Гэ Хуна и предположила разрушение активности жёсткими условиями извлечения. Низкотемпературный подход команды дал экстракт, устранявший паразитов у экспериментальных животных.\n\nВыделение вещества и исследования привели к артемизинину и родственным средствам. Успех зависел от проверки и химии, а не веры во все древние рецепты. Артемизининовые сочетания стали основой лечения в Азии и Африке, но устойчивость оставила сохранение эффективности постоянной задачей.",
+      "latitude": 39.94, "longitude": 116.42,
+      "source": "https://en.wikipedia.org/wiki/Tu_Youyou",
+      "tags": ["Medicine", "Science", "Chinese", "Disease", "Biology", "Healthcare"]
+    },
+    {
+      "date": "16.03.1973", "era": "AD", "type": "scientific",
+      "name": "Lauterbur publishes magnetic-resonance image formation",
+      "name_ru": "Лотербур публикует получение изображений магнитным резонансом",
+      "description": "Magnetic resonance could reveal information about a sample, but a doctor also needed to know where its different parts were. Paul Lauterbur varied the magnetic field across a sample so that signals carried information about position. His Nature paper demonstrated images, including a simple arrangement of water-filled tubes.\n\nThe experiment was far from a fast hospital scanner, but it supplied a route from measuring a substance to mapping it. Lauterbur, Peter Mansfield, and many engineering teams helped develop MRI into a practical clinical technology. Soft tissues could be examined in great detail without the ionizing radiation used by X-rays, changing investigations of the brain, joints, and other organs.",
+      "description_ru": "Магнитный резонанс сообщал о веществе, но врачу требовалось расположение разных частей. Пол Лотербур менял магнитное поле по образцу, добавляя в сигналы сведения о положении. Статья Nature показывала изображения, включая расположение трубок с водой.\n\nДо быстрого больничного аппарата было далеко, но измерение вещества превращалось в построение карты. Лотербур, Питер Мэнсфилд и инженерные команды развили МРТ до клинического применения. Подробное исследование мягких тканей без рентгеновского ионизирующего излучения меняло диагностику мозга, суставов и других органов.",
+      "latitude": 40.913, "longitude": -73.123,
+      "source": "https://en.wikipedia.org/wiki/Paul_Lauterbur",
+      "tags": ["Medicine", "Science", "American", "Physics", "Technology", "Healthcare"]
+    },
+    {
+      "date": "07.08.1975", "era": "AD", "type": "scientific",
+      "name": "Köhler and Milstein publish the hybridoma method",
+      "name_ru": "Кёлер и Мильштейн публикуют гибридомный метод",
+      "description": "An immune cell could make a useful antibody, but it would not keep growing indefinitely in a laboratory. Georges Köhler and César Milstein fused antibody-producing cells with tumor cells that could keep dividing. The resulting hybridomas combined continued growth with the ability to produce one chosen kind of antibody.\n\nTheir Cambridge work made a renewable, consistent supply possible instead of a changing mixture collected from animals. Monoclonal antibodies became tools for identifying molecules, building diagnostic tests, and eventually treating diseases such as cancer and inflammatory disorders. The immune system's ability to recognize a target could now be put to work in a reliable test or medicine.",
+      "description_ru": "Иммунная клетка могла делать полезное антитело, но не росла в лаборатории бесконечно. Георг Кёлер и Сесар Мильштейн объединили такие клетки с опухолевыми, способными продолжать делиться. Получившиеся гибридомы соединяли постоянный рост со способностью производить один выбранный вид антител.\n\nКембриджская работа дала возобновляемый однородный источник вместо меняющейся смеси, получаемой от животных. Моноклональные антитела помогали находить молекулы, создавать анализы и затем лечить рак и воспалительные болезни. Способность иммунитета узнавать цель теперь можно было использовать в надёжном диагностическом тесте или лекарстве.",
+      "latitude": 52.175, "longitude": 0.14,
+      "source": "https://en.wikipedia.org/wiki/Hybridoma_technology",
+      "tags": ["Medicine", "Science", "British", "Biology", "Technology", "Healthcare"]
+    },
+    {
+      "date": "01.01.1978", "era": "AD", "type": "scientific",
+      "name": "Bogota clinicians develop kangaroo mother care",
+      "name_ru": "Врачи Боготы разрабатывают метод кенгуру для недоношенных",
+      "description": "A crowded neonatal unit could have more small babies than incubators, while separating infants from parents created further difficulties. Edgar Rey and colleagues in Bogota developed care built around prolonged skin-to-skin contact, breastfeeding support, and follow-up. A parent's body helped maintain warmth while the clinical team watched growth and health.\n\nThe approach gave families an active role instead of making expensive equipment the only imaginable source of protection. Later studies established benefits and helped spread kangaroo mother care internationally. An answer developed under Colombian resource constraints changed neonatal practice far beyond Colombia, showing how an organizational and human intervention could be as consequential as a new machine.",
+      "description_ru": "Переполненному отделению не хватало инкубаторов, а разлучение младенцев с родителями создавало трудности. Эдгар Рей с коллегами в Боготе разработал уход с длительным контактом кожа к коже, поддержкой кормления и наблюдением. Родительское тело сохраняло тепло, пока клиницисты следили за ростом и здоровьем.\n\nСемья получала активную роль вместо представления дорогой аппаратуры единственным спасением. Последующие исследования подтвердили пользу и распространили метод кенгуру. Решение колумбийского дефицита меняло неонатологию за пределами страны: человеческое и организационное вмешательство могло значить не меньше машины.",
+      "latitude": 4.59, "longitude": -74.08,
+      "source": "https://en.wikipedia.org/wiki/Kangaroo_care",
+      "tags": ["Medicine", "Science", "South American", "Healthcare", "Education"]
+    },
+    {
+      "date": "25.07.1978", "era": "AD", "type": "scientific",
+      "name": "Louise Brown is born after in vitro fertilization",
+      "name_ru": "Луиза Браун рождается после экстракорпорального оплодотворения",
+      "description": "Blocked fallopian tubes could prevent an egg and sperm meeting even when both were capable of producing an embryo. Robert Edwards, Patrick Steptoe, and embryologist Jean Purdy developed a way to bring fertilization into the laboratory and return an embryo to the uterus. Louise Brown's birth in Oldham demonstrated that this approach could result in a healthy child.\n\nThe baby had grown during pregnancy inside her mother, not inside a laboratory vessel. IVF created a new route to parenthood and later enabled related reproductive technologies. It also moved questions about embryos, access, consent, and the meaning of family into public life, making infertility a condition medicine could address in fundamentally new ways.",
+      "description_ru": "Непроходимые трубы мешали встрече яйцеклетки со сперматозоидом при их способности образовать эмбрион. Роберт Эдвардс, Патрик Стептоу и эмбриолог Джин Перди перенесли оплодотворение в лабораторию и возвращали эмбрион в матку. Рождение Луизы Браун в Олдеме показало возможность здорового ребёнка.\n\nВо время беременности младенец развивался внутри матери, а не лабораторного сосуда. ЭКО открывало новый путь к родительству и последующим репродуктивным технологиям. Эмбрионы, доступ, согласие и значение семьи становились общественными вопросами, а бесплодие — задачей принципиально нового лечения.",
+      "latitude": 53.56, "longitude": -2.12,
+      "source": "https://en.wikipedia.org/wiki/Louise_Brown",
+      "tags": ["Medicine", "Science", "British", "Biology", "Technology", "Ethics"]
+    },
+    {
+      "date": "12.09.1978", "era": "AD", "type": "historic",
+      "name": "The Alma-Ata Declaration places primary healthcare at the center of health policy",
+      "name_ru": "Алма-Атинская декларация ставит первичную помощь в центр здравоохранения",
+      "description": "A distant specialist hospital could offer remarkable treatment while a village lacked vaccination, safe water, or a nearby health worker. The WHO-UNICEF conference at Alma-Ata argued that essential care should be accessible through communities and ordinary local services. Its declaration connected health with food, education, sanitation, and the conditions in which people lived.\n\nThe meeting challenged a model that equated medical progress only with advanced urban facilities. Governments and aid organizations gained an influential framework for primary healthcare and community participation. Delivering its promises remained difficult, but the declaration made an important question harder to avoid: who actually benefits when a country's medical system improves?",
+      "description_ru": "Далёкая специализированная больница давала сложное лечение, пока деревне недоставало прививок, воды или медработника. Конференция ВОЗ и ЮНИСЕФ в Алма-Ате требовала доступной основной помощи через общины и местные службы. Декларация связывала здоровье с пищей, образованием, санитарией и условиями жизни.\n\nВстреча оспаривала равенство медицинского прогресса одним передовым городским учреждениям. Государства и организации помощи получали влиятельную основу первичного здравоохранения и участия общин. Выполнить обещания было трудно, но неизбежнее становился вопрос: кому действительно помогает улучшение медицинской системы?",
+      "latitude": 43.25, "longitude": 76.95,
+      "source": "https://en.wikipedia.org/wiki/Alma_Ata_Declaration",
+      "tags": ["Medicine", "Healthcare", "Soviet", "Political", "Human Rights", "Education"]
+    },
+    {
+      "date": "08.05.1980", "era": "AD", "type": "historic",
+      "name": "The World Health Assembly declares smallpox eradicated",
+      "name_ru": "Всемирная ассамблея здравоохранения объявляет о ликвидации оспы",
+      "description": "Smallpox had killed and scarred people across continents for centuries. The World Health Assembly in Geneva endorsed its eradication after an international campaign combined vaccination with case finding, isolation, and protection around outbreaks. The last known naturally acquired case had occurred in Somalia in 1977.\n\nThe achievement depended on local health workers reaching communities, not simply on possessing a vaccine. For the first time, deliberate action had ended the natural circulation of a human infectious disease worldwide. Children could grow up without facing that old threat, and public health gained a concrete example of what coordinated prevention could accomplish across political borders.",
+      "description_ru": "Оспа столетиями убивала и оставляла рубцы на разных континентах. Женевская ассамблея подтвердила ликвидацию после международной кампании прививок, поиска случаев, изоляции и защиты вокруг вспышек. Последний известный естественный случай произошёл в Сомали в 1977 году.\n\nУспех зависел от местных работников, доходивших до общин, а не одного существования вакцины. Впервые целенаправленное действие прекратило естественную циркуляцию человеческой инфекции во всём мире. Дети росли без старой угрозы, а здравоохранение получило пример международной силы согласованной профилактики.",
+      "latitude": 46.227, "longitude": 6.134,
+      "source": "https://en.wikipedia.org/wiki/Eradication_of_smallpox",
+      "tags": ["Medicine", "Healthcare", "Vaccination", "Disease", "Science"]
+    },
+    {
+      "date": "28.10.1982", "era": "AD", "type": "scientific",
+      "name": "The FDA approves biosynthetic human insulin",
+      "name_ru": "FDA одобряет биосинтетический человеческий инсулин",
+      "description": "Insulin production had required enormous supplies of animal pancreases, tying a life-saving medicine to slaughterhouse material. Researchers at Genentech and City of Hope developed a way to make human insulin components using genetically engineered bacteria. Eli Lilly brought the resulting product, Humulin, through regulatory approval.\n\nThe factories of biotechnology could now produce a human therapeutic protein without collecting it from human donors or animal glands. Purity and consistency improved, although manufacturing success did not guarantee an affordable price for every patient. The approval established a commercial path for recombinant medicines, later including hormones, clotting factors, and many other proteins.",
+      "description_ru": "Выпуск инсулина требовал огромного количества животных поджелудочных желёз, связывая жизненно важное средство с бойнями. Genentech и City of Hope разработали производство компонентов человеческого инсулина изменёнными бактериями. Eli Lilly получила разрешение на полученный хумулин.\n\nБиотехнология выпускала лечебный человеческий белок без сбора у доноров или животных. Улучшались чистота и постоянство, хотя производство не гарантировало всем доступной цены. Одобрение открыло коммерческий путь рекомбинантным гормонам, факторам свёртывания и другим белковым лекарствам.",
+      "latitude": 38.9, "longitude": -77.04,
+      "source": "https://en.wikipedia.org/wiki/Humulin",
+      "tags": ["Medicine", "Science", "American", "Genetics", "Biology", "Technology"]
+    },
+    {
+      "date": "20.05.1983", "era": "AD", "type": "scientific",
+      "name": "The Pasteur team reports the virus later named HIV",
+      "name_ru": "Команда Института Пастера сообщает о вирусе, позднее названном ВИЧ",
+      "description": "A frightening new syndrome left patients vulnerable to infections their immune systems should have controlled. At the Pasteur Institute, Françoise Barré-Sinoussi, Luc Montagnier, and colleagues isolated a retrovirus from a patient's lymph-node sample. Their Science report supplied a crucial lead in identifying the cause of AIDS.\n\nFurther work established the relationship and enabled tests for infection, including screening donated blood. A mysterious pattern of illness could be investigated through a specific virus and the immune cells it attacked. The discovery also sharpened the contrast between biological knowledge and social response: testing could protect people, but stigma and exclusion could drive those needing help away from care.",
+      "description_ru": "Новый пугающий синдром делал пациентов беззащитными перед обычно контролируемыми инфекциями. В Институте Пастера Франсуаза Барре-Синусси, Люк Монтанье и коллеги выделили ретровирус из образца лимфатического узла. Статья Science дала важнейшую подсказку к причине СПИДа.\n\nДальнейшая работа подтвердила связь и создала тестирование, включая проверку донорской крови. Необъяснимое заболевание исследовали через конкретный вирус и поражаемые иммунные клетки. Но знания расходились с общественным ответом: тесты защищали, а стигма и исключение отталкивали нуждающихся от помощи.",
+      "latitude": 48.84, "longitude": 2.31,
+      "source": "https://en.wikipedia.org/wiki/Fran%C3%A7oise_Barr%C3%A9-Sinoussi",
+      "tags": ["Medicine", "Science", "French", "Disease", "Biology", "Human Rights"]
+    },
+    {
+      "date": "16.06.1984", "era": "AD", "type": "scientific",
+      "name": "Marshall and Warren publish the link between stomach bacteria and ulcers",
+      "name_ru": "Маршалл и Уоррен публикуют связь желудочных бактерий с язвами",
+      "description": "Patients with peptic ulcers were often told to manage stress and acid, while the stomach seemed too hostile for a persistent bacterial infection. Robin Warren and Barry Marshall in Perth investigated curved bacteria in stomach biopsies and their association with inflammation and ulcers. Their Lancet paper challenged an explanation that left many patients repeatedly returning with symptoms.\n\nLater experiments and treatment trials established Helicobacter pylori as a cause of many ulcers. Antibiotic treatment could remove an underlying infection instead of only suppressing discomfort or acid. The change also opened a route to preventing some stomach cancers, while showing why even a familiar disease deserved another look at its cause.",
+      "description_ru": "Больным язвой советовали справляться со стрессом и кислотой, считая желудок слишком враждебным постоянной бактериальной инфекции. Робин Уоррен и Барри Маршалл в Перте изучали изогнутые бактерии биопсий и связь с воспалением и язвами. Статья Lancet оспаривала объяснение повторяющихся жалоб.\n\nОпыты и лечебные испытания подтвердили Helicobacter pylori как причину многих язв. Антибиотики устраняли инфекцию вместо одного подавления боли или кислоты. Открывался также путь предупреждения части раков желудка: знакомая болезнь требовала нового взгляда на причину.",
+      "latitude": -31.96, "longitude": 115.87,
+      "source": "https://en.wikipedia.org/wiki/Barry_Marshall",
+      "tags": ["Medicine", "Science", "Disease", "Biology", "Healthcare"]
+    },
+    {
+      "date": "07.07.1996", "era": "AD", "type": "scientific",
+      "name": "The Vancouver AIDS conference highlights combination therapy",
+      "name_ru": "Ванкуверская конференция по СПИДу показывает возможности комбинированной терапии",
+      "description": "A single HIV drug could suppress the virus briefly, then lose ground as resistant variants multiplied. The International AIDS Conference opening in Vancouver brought striking results from combinations that attacked different stages of the virus's life cycle. Regimens including newer protease inhibitors could suppress viral replication far more effectively than earlier approaches.\n\nFor many patients, HIV began changing from an expectation of early death into a long-term manageable infection. The medicines controlled the virus rather than eliminating it, requiring continued treatment and adherence. Their price also exposed a global divide: a breakthrough celebrated at a conference did not become a survival opportunity until people could actually obtain the drugs.",
+      "description_ru": "Один препарат против ВИЧ временно подавлял вирус, затем уступал устойчивым вариантам. Открывшаяся в Ванкувере международная конференция представила результаты сочетаний против разных стадий жизненного цикла. Схемы с новыми ингибиторами протеазы подавляли размножение эффективнее прежних подходов.\n\nДля многих ВИЧ превращался из ожидания ранней смерти в управляемую длительную инфекцию. Препараты контролировали, а не устраняли вирус, требуя постоянного соблюдения лечения. Цена обнаруживала мировой разрыв: провозглашённый прорыв становился шансом выжить только при действительном доступе к лекарствам.",
+      "latitude": 49.288, "longitude": -123.112,
+      "source": "https://en.wikipedia.org/wiki/Highly_active_antiretroviral_therapy",
+      "tags": ["Medicine", "Science", "Disease", "Healthcare", "Human Rights"]
+    },
+    {
+      "date": "14.04.2003", "era": "AD", "type": "scientific",
+      "name": "The Human Genome Project announces completion",
+      "name_ru": "Объявлено завершение проекта «Геном человека»",
+      "description": "Finding a disease-related gene had once meant searching a vast instruction book without a dependable map. International teams combined automated DNA reading, computing, and shared data to produce a highly accurate reference covering most gene-rich regions. The Human Genome Project's completion announcement marked the end of its planned program, with gaps still remaining in difficult regions.\n\nResearchers could compare patients' variants against a common resource rather than reconstructing the whole map for each disease. The reference accelerated studies of rare disorders, inherited risk, and changes driving cancers. It also made privacy and interpretation more urgent: reading a sequence did not automatically reveal a person's future, and access to genetic information could be used to help or discriminate.",
+      "description_ru": "Поиск связанного с болезнью гена напоминал изучение огромной инструкции без карты. Международные команды объединили автоматическое чтение ДНК, вычисления и обмен данными в точный эталон большинства богатых генами областей. Объявление завершало программу проекта, сохраняя пробелы сложных участков.\n\nВарианты пациентов сравнивали с общим ресурсом, не создавая карту заново для каждой болезни. Ускорялись исследования редких расстройств, наследственного риска и раковых изменений. Возрастала важность тайны и толкования: последовательность не определяла автоматически будущее, а генетические сведения могли помогать или дискриминировать.",
+      "latitude": 39.0, "longitude": -77.1,
+      "source": "https://en.wikipedia.org/wiki/Human_Genome_Project",
+      "tags": ["Medicine", "Science", "Genetics", "Biology", "Technology", "Ethics"]
+    },
+    {
+      "date": "25.08.2006", "era": "AD", "type": "scientific",
+      "name": "Takahashi and Yamanaka report reprogrammed mouse cells",
+      "name_ru": "Такахаси и Яманака сообщают о перепрограммированных мышиных клетках",
+      "description": "A skin cell seemed committed to being a skin cell, even though it carried much of the same genetic information as other cells. In Kyoto, Kazutoshi Takahashi and Shinya Yamanaka showed that introducing a small set of regulatory factors could return mouse cells to a stem-cell-like state. Their Cell paper demonstrated induced pluripotent stem cells, or iPS cells.\n\nHuman-cell results followed later, opening new ways to study disease using cells linked to a particular patient. Researchers could investigate development and test potential medicines without obtaining embryonic cells for every new line. The technique also created hopes for replacement tissues, though making a cell in a dish was only the beginning of proving a safe and effective therapy.",
+      "description_ru": "Клетка кожи казалась навсегда специализированной, хотя несла почти ту же генетическую информацию, что другие. В Киото Кадзутоси Такахаси и Синъя Яманака небольшим набором регуляторных факторов вернули мышиные клетки в состояние, подобное стволовому. Статья Cell представила индуцированные плюрипотентные клетки — iPS.\n\nПозднейшие человеческие результаты позволили изучать болезнь на клетках определённого пациента. Развитие и лекарства исследовали без эмбрионального материала для каждой новой линии. Возникли надежды на замещение тканей, но клетка в чашке лишь начинала доказательство безопасности и лечебной пользы.",
+      "latitude": 35.03, "longitude": 135.78,
+      "source": "https://en.wikipedia.org/wiki/Induced_pluripotent_stem_cell",
+      "tags": ["Medicine", "Science", "Japanese", "Genetics", "Biology", "Ethics"]
+    },
+    {
+      "date": "08.12.2020", "era": "AD", "type": "scientific",
+      "name": "The UK begins its Pfizer-BioNTech vaccination programme",
+      "name_ru": "Великобритания начинает программу вакцинации Pfizer-BioNTech",
+      "description": "COVID-19 had filled hospitals while vaccine developers raced to build protection without abandoning clinical testing. At University Hospital Coventry, Margaret Keenan received a Pfizer-BioNTech dose as the UK's routine program began. The vaccine used a short-lived RNA message to let cells display a viral protein that the immune system could learn to recognize.\n\nYears of work on RNA chemistry and protective lipid carriers made the platform possible. Large trials and manufacturing investment brought it into public use, followed by evidence of protection against severe disease. The rollout also showed that a scientific platform, cold-chain delivery, public confidence, and fair access were all necessary parts of turning a vaccine into population protection.",
+      "description_ru": "COVID-19 заполнял больницы, пока разработчики создавали защиту с клинической проверкой. В университетской больнице Ковентри Маргарет Кинан получила Pfizer-BioNTech при начале обычной британской программы. Кратковременное сообщение РНК позволяло клеткам показать вирусный белок для обучения иммунитета.\n\nПлатформу обеспечили годы исследований химии РНК и липидных оболочек. Большие испытания и производственные вложения привели её к применению и подтверждению защиты от тяжёлой болезни. Но защита населения также требовала холодовой доставки, доверия и справедливого доступа вместе с самой технологией.",
+      "latitude": 52.42, "longitude": -1.44,
+      "source": "https://en.wikipedia.org/wiki/COVID-19_vaccination_in_the_United_Kingdom",
+      "tags": ["Medicine", "Science", "British", "Vaccination", "Disease", "Technology", "Healthcare"]
+    },
+    {
+      "date": "06.10.2021", "era": "AD", "type": "historic",
+      "name": "WHO recommends the RTS,S malaria vaccine for children at risk",
+      "name_ru": "ВОЗ рекомендует малярийную вакцину RTS,S детям группы риска",
+      "description": "Malaria remained a major killer of young children despite nets and treatment, and a complex parasite had frustrated vaccine research for decades. Evidence from pilot programs in Ghana, Kenya, and Malawi supported the WHO recommendation for RTS,S in areas with significant transmission. The vaccine trained immunity against a protein associated with the parasite's early stage.\n\nIts protection was incomplete, so it joined existing prevention rather than replacing it. The recommendation nevertheless gave countries a new tool against severe childhood illness and death. African implementation studies were central to the decision, demonstrating that schedules, delivery through routine services, and the realities of local health systems mattered alongside laboratory design.",
+      "description_ru": "Малярия продолжала убивать детей несмотря на сетки и лечение, а сложный паразит десятилетиями мешал вакцинным исследованиям. Пилотные программы Ганы, Кении и Малави обосновали рекомендацию ВОЗ применять RTS,S при значительной передаче. Вакцина обучала иммунитет распознавать белок ранней стадии паразита.\n\nНеполная защита дополняла, а не заменяла другие меры. Страны получали новый инструмент против тяжёлой детской болезни и смерти. Африканские исследования внедрения были основой решения: графики, обычные службы и местные системы значили не меньше лабораторной разработки.",
+      "latitude": 46.227, "longitude": 6.134,
+      "source": "https://en.wikipedia.org/wiki/Malaria_vaccine",
+      "tags": ["Medicine", "Healthcare", "African", "Vaccination", "Disease", "Science"]
+    },
+    {
+      "date": "16.11.2023", "era": "AD", "type": "scientific",
+      "name": "The UK authorizes the first CRISPR-based medicine",
+      "name_ru": "Великобритания разрешает первое лекарство на основе CRISPR",
+      "description": "Inherited faults in hemoglobin, the protein that helps blood carry oxygen, could mean repeated transfusions or severe pain. Britain's regulator authorized Casgevy, made by editing a patient's own blood-forming stem cells. The edit changed a regulatory switch to increase fetal hemoglobin, the form normally used before birth, compensating for faulty adult hemoglobin.\n\nThe treatment did not simply rewrite every cell or pass an edit to future children. It brought laboratory gene editing into licensed clinical care for eligible patients with sickle-cell disease or transfusion-dependent beta-thalassemia. Stem-cell collection, chemotherapy, specialist facilities, and cost still imposed substantial burdens, making access to treatment as important as molecular success.",
+      "description_ru": "Наследственные нарушения гемоглобина — белка, помогающего крови переносить кислород, — означали постоянные переливания или сильную боль. Британский регулятор разрешил Casgevy, получаемый редактированием собственных кроветворных стволовых клеток пациента. Изменение переключателя усиливало производство фетального гемоглобина, используемого до рождения, компенсируя неисправность взрослой формы.\n\nЛечение не переписывало все клетки и не передавало изменение будущим детям. Редактирование генов входило в разрешённую помощь подходящим пациентам с серповидноклеточной болезнью или зависимой от переливаний бета-талассемией. Но сбор клеток, химиотерапия, специальные центры и цена сохраняли серьёзные трудности: доступ к лечению значил не меньше молекулярного успеха.",
+      "latitude": 51.51, "longitude": -0.13,
+      "source": "https://en.wikipedia.org/wiki/Exagamglogene_autotemcel",
+      "tags": ["Medicine", "Science", "British", "Genetics", "Biology", "Healthcare", "Technology"]
+    }
+  ]
+}
