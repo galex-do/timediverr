@@ -261,10 +261,10 @@
       "source": "https://en.wikipedia.org/wiki/Zhu_Zaiyu",
       "tags": [
         "Chinese",
+        "Ming",
         "Music",
         "Innovation",
         "Measurement",
-        "Ming",
         "Physics",
         "Science",
         "Technology"
@@ -452,8 +452,8 @@
       "era": "AD",
       "latitude": 49.02,
       "longitude": 12.1,
-      "name": "Guericke’s experiments with a vacuum",
-      "name_ru": "Эксперименты Герике с вакуумом",
+      "name": "Otto von Guericke’s experiments with a vacuum",
+      "name_ru": "Эксперименты Отто фон Герике с вакуумом",
       "source": "https://en.wikipedia.org/wiki/Magdeburg_hemispheres",
       "tags": [
         "German",
@@ -753,8 +753,7 @@
         "Measurement",
         "Mechanics",
         "Physics",
-        "Science",
-        "Technology"
+        "Science"
       ],
       "type": "scientific"
     },
@@ -774,8 +773,7 @@
         "Acoustics",
         "Measurement",
         "Physics",
-        "Science",
-        "Technology"
+        "Science"
       ],
       "type": "scientific"
     },
@@ -902,8 +900,7 @@
         "Measurement",
         "Optics",
         "Physics",
-        "Science",
-        "Technology"
+        "Science"
       ],
       "type": "scientific"
     },
@@ -924,8 +921,7 @@
         "Electromagnetism",
         "Measurement",
         "Physics",
-        "Science",
-        "Technology"
+        "Science"
       ],
       "type": "scientific"
     },
@@ -948,8 +944,7 @@
         "Innovation",
         "Mechanics",
         "Physics",
-        "Science",
-        "Technology"
+        "Science"
       ],
       "type": "scientific"
     },
@@ -1165,6 +1160,7 @@
       "tags": [
         "Scottish",
         "Great Britain",
+        "Communication",
         "Electromagnetism",
         "Optics",
         "Physics",
@@ -1208,6 +1204,7 @@
       "tags": [
         "German",
         "Imperial Germany",
+        "Communication",
         "Electromagnetism",
         "Measurement",
         "Optics",
@@ -1258,8 +1255,7 @@
         "Measurement",
         "Nuclear",
         "Physics",
-        "Science",
-        "Technology"
+        "Science"
       ],
       "type": "scientific"
     },
@@ -1397,7 +1393,6 @@
         "Physics",
         "Quantum",
         "Science",
-        "Technology",
         "Text"
       ],
       "type": "scientific"
@@ -1449,7 +1444,7 @@
       "type": "scientific"
     },
     {
-      "date": "01.01.1911",
+      "date": "07.03.1911",
       "description": "By 1911, the prevailing model of the atom was J. J. Thomson’s \"plum pudding\" model, which envisioned negatively charged electrons embedded within a positively charged sphere. New Zealand physicist Ernest Rutherford decided to test this hypothesis by bombarding an extremely thin sheet of gold foil with alpha particles; he discovered that some of them bounced back — a result that the \"plum pudding\" model could not account for. Interpreting the physics behind this experiment, Rutherford formulated a planetary model of the atom. He demonstrated that nearly all of an atom’s mass and its entire positive charge are concentrated in a tiny central nucleus, with electrons orbiting it much like planets orbiting the Sun.\n\nRutherford’s discovery marked the birth of nuclear physics and fundamentally transformed scientific understanding of the structure of matter, revealing that solid objects are 99.99% empty space. His planetary model served as the foundation for Niels Bohr’s quantum model (1913) and paved the way for an understanding of radioactive decay.",
       "description_ru": "К 1911 году общепринятой считалась модель атома Томсона («пудинг с изюмом»), где отрицательные электроны были вкраплены в положительно заряженную сферу. Новозеландский физик Эрнест Резерфорд решил проверить эту гипотезу, обстреливая тончайшую золотую фольгу альфа-частицами, и обнаружил, что некоторые из них отскакивают назад, чего «пудинг» допустить не мог. Физически осмыслив этот эксперимент, Резерфорд сформулировал планетарную модель атома. Он доказал, что почти вся масса и весь положительный заряд атома сосредоточены в крошечном центральном ядре, а электроны вращаются вокруг него, как планеты вокруг Солнца.\n\nОткрытие Резерфорда ознаменовало собой рождение ядерной физики и полностью перевернуло научные представления о строении материи, показав, что твердые предметы на 99,99% состоят из пустоты. Его планетарная модель послужила фундаментом для квантовой модели Нильса Бора (1913 год) и открыла путь к пониманию радиоактивного распада.",
       "era": "AD",
@@ -1584,8 +1579,7 @@
         "Optics",
         "Physics",
         "Quantum",
-        "Science",
-        "Technology"
+        "Science"
       ],
       "type": "scientific"
     },
@@ -1613,7 +1607,7 @@
       "type": "scientific"
     },
     {
-      "date": "01.01.1925",
+      "date": "21.03.1925",
       "description": "Wolfgang Pauli formulated a rule: no two electrons within the same atom can occupy the exact same quantum state — meaning they cannot share the same set of four quantum numbers. Prior to this, physicists did not understand why electrons did not simply fall into the lowest, most energetically favorable state near the atomic nucleus; Pauli demonstrated that they are compelled to fill specific \"levels\" and orbitals in sequence, much like tenants in an apartment building.\n\nThanks to the Pauli principle, atoms possess varying volumes and unique chemical properties, enabling them to engage in reactions and form complex molecules, including DNA. Without this constraint, the universe would have collapsed into a uniform, super-dense mass; indeed, it is the \"degeneracy pressure\" of fermions — arising from the Pauli principle — that prevents white dwarfs and neutron stars from collapsing under gravity into black holes.",
       "description_ru": "Вольфганг Паули сформулировал правило: в одном и том же атоме не может быть двух электронов, находящихся в абсолютно одинаковом квантовом состоянии (то есть имеющих одинаковый набор из четырех квантовых чисел). До этого физики не понимали, почему электроны не падают на самое нижнее, энергетически выгодное ядро атома; Паули доказал, что они вынуждены последовательно заполнять строго определенные «этажи» и орбиты, словно жильцы в многоквартирном доме.\n\nБлагодаря принципу Паули атомы имеют разный объем и уникальные химические свойства, что позволяет им вступать в реакции и формировать сложные молекулы, включая ДНК. Без этого ограничения Вселенная сколлапсировала бы в однородную сверхплотную массу: именно «давление вырождения» фермионов, порожденное принципом Паули, сегодня удерживает белые карлики и нейтронные звезды от гравитационного схлопывания в черные дыры.",
       "era": "AD",
@@ -1636,7 +1630,7 @@
       "type": "scientific"
     },
     {
-      "date": "01.01.1925",
+      "date": "01.09.1925",
       "description": "Werner Heisenberg proposed abandoning unobservable concepts — such as the orbits of electrons within an atom — entirely, and building physics exclusively upon measurable quantities: the frequencies and intensities of emitted light. After analyzing Heisenberg’s unusual tables of numbers, his mentor Max Born realized that they followed the laws of matrix calculus; subsequently, he and the young physicist Pascual Jordan formalized this hypothesis into a rigorous mathematical framework in what became known as the \"three-man paper\" (Dreimännerarbeit).\n\nMatrix mechanics demonstrated that, at the microscopic level, it is impossible to simultaneously measure a particle’s position and momentum with precision, because quantum quantities are non-commutative (the result of multiplying matrices depends on the order in which they are multiplied).",
       "description_ru": "Вернер Гейзенберг предложил полностью отказаться от ненаблюдаемых понятий (таких как орбиты электронов в атоме) и строить физику исключительно на измеряемых величинах — частотах и интенсивностях излучаемого света. Проанализировав необычные таблицы чисел Гейзенберга, его учитель Макс Борн понял, что они подчиняются законам матричного исчисления, после чего вместе с молодым физиком Паскуалем Йорданом они облекли гипотезу в строгую математическую форму «трехмужней статьи» (Dreimännerarbeit).\n\nМатричная механика доказала, что на микроуровне невозможно одновременно точно измерить координату и импульс частицы, поскольку квантовые величины не коммутируют (результат умножения матриц зависит от их порядка).",
       "era": "AD",
@@ -1658,7 +1652,7 @@
       "type": "scientific"
     },
     {
-      "date": "01.01.1926",
+      "date": "01.06.1926",
       "description": "Inspired by Louis de Broglie’s hypothesis regarding the wave nature of matter, Austrian theoretical physicist Erwin Schrödinger posited that if particles behave like waves, there must exist a fundamental equation describing their motion and evolution over time. Schrödinger introduced the concept of a wave function—which encapsulates all possible information about a quantum system — thereby transforming the chaotic microscopic world into an elegant and solvable mathematical problem.\n\nThis equation became the cornerstone of modern chemistry, quantum mechanics, and materials science. Replacing the precise orbits of classical physics, the Schrödinger equation introduced the concept of an \"electron cloud\" and enabled the calculation — with absolute precision — of atomic energy levels, molecular structures, and chemical bonds.",
       "description_ru": "Вдохновившись гипотезой Луи де Бройля о волновой природе материи, австрийский физик-теоретик Эрвин Шрёдингер предположил, что если частицы ведут себя как волны, то должно существовать фундаментальное уравнение, описывающее их движение и эволюцию во времени. Шрёдингер ввел понятие волновой функции, которая содержит в себе всю возможную информацию о квантовой системе, превратив хаотичный микромир в изящную и решаемую математическую задачу.\n\nЭто уравнение стало фундаментом современной химии, квантовой механики и материаловедения. Вместо точных орбит классической физики уравнение Шрёдингера ввело понятие «электронного облака» и позволило с абсолютной точностью рассчитывать энергетические уровни атомов, структуру молекул и химические связи.",
       "era": "AD",
@@ -1680,7 +1674,7 @@
       "type": "scientific"
     },
     {
-      "date": "01.01.1927",
+      "date": "01.04.1927",
       "description": "Georges Lemaître — a Belgian Catholic priest, physicist, and mathematician — combined the general theory of relativity with measurements of distances to galaxies and their redshifts. He proposed that space itself is expanding and derived a relationship between distance and the speed at which a galaxy recedes: on average, more distant galaxies should be moving away faster.\n\nThe universe, it turned out, is an evolving physical system. Lemaître’s paper, written in French, initially attracted little attention and predated the better-known observational study by Hubble. This finding paved the way from telescopic measurements toward an understanding of the history and large-scale dynamics of the cosmos",
       "description_ru": "Бельгийский католический священник, физик и математик Жорж Леметр объединил общую теорию относительности с измерениями расстояний до галактик и красных смещений. Он предположил расширение самого пространства и вывел связь расстояния со скоростью удаления. Более далёкая галактика в среднем должна была удаляться быстрее.\n\nВселенная оказалась развивающейся физической системой. Франкоязычная статья Леметра сначала привлекла мало внимания и предшествовала более известной наблюдательной публикации Хаббла. Результат прокладывал путь от телескопических измерений к истории и крупномасштабной динамике космоса.",
       "era": "AD",
@@ -1703,7 +1697,7 @@
       "type": "scientific"
     },
     {
-      "date": "01.01.1928",
+      "date": "02.01.1928",
       "description": "While working at Cambridge, Paul Dirac derived an equation that reconciled the quantum behavior of an electron with the special theory of relativity. Mathematical analysis of this equation revealed that for every quantum state with positive energy, there exists a corresponding \"mirror\" state with negative energy. In doing so, Dirac theoretically demonstrated that antiparticles must exist in nature — a discovery that fundamentally transformed scientific understanding of the basic structure of matter.\n\nMany other leading physicists of the time, including Einstein, were initially highly skeptical of Dirac’s hypothesis. The very notion of \"negative energy\" and a mirror world struck them as an absurd mathematical fantasy, devoid of any physical meaning. However, this skepticism vanished completely in 1932, when the American physicist Carl Anderson discovered an actual particle — the positron — within cosmic rays. It possessed the same mass as an electron but carried a positive charge, perfectly confirming Dirac’s \"crazy\" equation.",
       "description_ru": "Поль Дирак, работая в Кембридже, вывел уравнение, согласовавшее квантовое поведение электрона со специальной теорией относительности. Математический анализ этого уравнения показал, что для каждого квантового состояния с положительной энергией существует зеркальное состояние с отрицательной энергией. Тем самым ученый теоретически доказал, что в природе обязаны существовать античастицы, что полностью изменило научные представления о фундаментальной структуре материи.\n\nМногие другие ведущие физики того времени, включая Эйнштейна, поначалу восприняли гипотезу Дирака крайне скептически. Сама мысль о существовании «отрицательной энергии» и зеркального мира казалась ученым нелепой математической фантазией, лишенной физического смысла. Однако скепсис полностью испарился уже в 1932 году, когда американский физик Карл Андерсон случайно обнаружил в космических лучах реальную частицу — позитрон. Она обладала массой электрона, но положительным зарядом, в точности подтвердив «безумное» уравнение Дирака. ",
       "era": "AD",
@@ -1738,11 +1732,11 @@
         "Indian",
         "Great Britain",
         "Measurement",
+        "Nobel Prize",
         "Optics",
         "Physics",
         "Quantum",
-        "Science",
-        "Technology"
+        "Science"
       ],
       "type": "scientific"
     },
@@ -1771,29 +1765,6 @@
       "type": "scientific"
     },
     {
-      "date": "01.01.1932",
-      "description": "While studying cosmic rays using a cloud chamber placed in a strong magnetic field, Carl David Anderson recorded an unusual track left by a passing particle. Its trajectory curved in the same way as that of an ordinary electron, but in the opposite direction — indicating the presence of a positive electric charge, while the mass remained the same. His discovery confirmed Paul Dirac’s theories regarding the existence of antiparticles.\n\nPhysicists came to realize that particles can be created in pairs from pure energy (photons) and can likewise vanish without a trace, transforming back into light through annihilation. In the long term, the discovery of the positron shaped the development of nuclear physics and led to the creation of positron emission tomography (PET) — a technology that today enables doctors to detect oncological diseases.",
-      "description_ru": "Изучая космические лучи с помощью камеры Вильсона, помещенной в сильное магнитное поле, Карл Дэвид Андерсон зафиксировал необычный след от пролета частицы. Ее траектория изгибалась точно так же, как у обычного электрона, но в противоположную сторону, что указывало на наличие положительного электрического заряда при аналогичной массе. Его открытие подтвердило теории Поля Дирака о существовании античастиц.\n\nФизики осознали, что частицы могут рождаться парами из чистой энергии (фотонов) и так же бесследно исчезать, превращаясь в свет при аннигиляции. В долгосрочной перспективе обнаружение позитрона определило развитие ядерной физики и привело к созданию позитронно-эмиссионной томографии (ПЭТ) — технологии, которая сегодня позволяет врачам выявлять онкологические заболевания.",
-      "era": "AD",
-      "latitude": 34.1377386,
-      "longitude": -118.12567592,
-      "name": "Discovery of the positron",
-      "name_ru": "Обнаружение позитрона",
-      "source": "https://en.wikipedia.org/wiki/Carl_David_Anderson",
-      "tags": [
-        "American 🇺🇸",
-        "USA",
-        "Innovation",
-        "Measurement",
-        "Medicine",
-        "Nobel Prize",
-        "Particles",
-        "Physics",
-        "Science"
-      ],
-      "type": "scientific"
-    },
-    {
       "date": "27.02.1932",
       "description": "James Chadwick reported evidence from Cambridge that penetrating radiation produced by bombarded beryllium consisted of neutral particles with masses close to a proton's. Their collisions could knock protons from hydrogen-rich material. Treating the radiation simply as gamma rays could not explain the observed energies consistently.\n\nThe neutron clarified how nuclei could contain additional mass without additional positive charge. Its lack of electric charge also let it approach nuclei without the repulsion faced by charged projectiles. That property made neutrons central to nuclear reactions and later chain reactions.",
       "description_ru": "Чедвик экспериментально доказал, что излучение, возникающее при бомбардировке бериллия альфа-частицами, состоит из нейтральных частиц с массой, почти равной массе протона. Их столкновения могли выбивать протоны из богатого водородом вещества. До этого момента наука не могла объяснить, почему атомные ядра тяжелее, чем суммарный вес их протонов, и открытие нейтронов завершило формирование планетарной модели атома.\n\nПоскольку нейтрон не имеет электрического заряда, он может беспрепятственно проникать внутрь любых атомных ядер, не отталкиваясь от них, что сделало его идеальным инструментом для искусственного расщепления атомов. В долгосрочной перспективе это привело к открытию цепной ядерной реакции, созданию атомной бомбы, строительству АЭС, а также к появлению метода нейтронной терапии в медицине и развитию ядерной энергетики.",
@@ -1813,6 +1784,29 @@
         "Physics",
         "Science",
         "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "02.08.1932",
+      "description": "While studying cosmic rays using a cloud chamber placed in a strong magnetic field, Carl David Anderson recorded an unusual track left by a passing particle. Its trajectory curved in the same way as that of an ordinary electron, but in the opposite direction — indicating the presence of a positive electric charge, while the mass remained the same. His discovery confirmed Paul Dirac’s theories regarding the existence of antiparticles.\n\nPhysicists came to realize that particles can be created in pairs from pure energy (photons) and can likewise vanish without a trace, transforming back into light through annihilation. In the long term, the discovery of the positron shaped the development of nuclear physics and led to the creation of positron emission tomography (PET) — a technology that today enables doctors to detect oncological diseases.",
+      "description_ru": "Изучая космические лучи с помощью камеры Вильсона, помещенной в сильное магнитное поле, Карл Дэвид Андерсон зафиксировал необычный след от пролета частицы. Ее траектория изгибалась точно так же, как у обычного электрона, но в противоположную сторону, что указывало на наличие положительного электрического заряда при аналогичной массе. Его открытие подтвердило теории Поля Дирака о существовании античастиц.\n\nФизики осознали, что частицы могут рождаться парами из чистой энергии (фотонов) и так же бесследно исчезать, превращаясь в свет при аннигиляции. В долгосрочной перспективе обнаружение позитрона определило развитие ядерной физики и привело к созданию позитронно-эмиссионной томографии (ПЭТ) — технологии, которая сегодня позволяет врачам выявлять онкологические заболевания.",
+      "era": "AD",
+      "latitude": 34.1377386,
+      "longitude": -118.12567592,
+      "name": "Discovery of the positron",
+      "name_ru": "Обнаружение позитрона",
+      "source": "https://en.wikipedia.org/wiki/Carl_David_Anderson",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Innovation",
+        "Measurement",
+        "Medicine",
+        "Nobel Prize",
+        "Particles",
+        "Physics",
+        "Science"
       ],
       "type": "scientific"
     },
@@ -2030,8 +2024,9 @@
       "name_ru": "Аргентинский ядерный реактор RA-1",
       "source": "https://en.wikipedia.org/wiki/RA-1_Enrico_Fermi",
       "tags": [
-        "Engineering ⚙️",
+        "Argentinean",
         "Argentine",
+        "Engineering ⚙️",
         "Education",
         "Medicine",
         "Nuclear",
@@ -2215,8 +2210,7 @@
         "Optics",
         "Physics",
         "Quantum",
-        "Science",
-        "Technology"
+        "Science"
       ],
       "type": "scientific"
     },

@@ -175,7 +175,7 @@
       "latitude": 33.34239591,
       "longitude": 44.38377321,
       "name": "Al-Kindi’s treatise on the deciphering of cryptographic messages",
-      "name_ru": "Трактате о дешифровке криптографических сообщений Аль-Кинди",
+      "name_ru": "Трактат о дешифровке криптографических сообщений Аль-Кинди",
       "source": "https://en.wikipedia.org/wiki/Al-Kindi",
       "tags": [
         "Arabian",
@@ -834,6 +834,7 @@
       "source": "https://openlibrary.org/verify_human?next=/books/OL19572834M/Theoria_motus_corporum_coelestium",
       "tags": [
         "German",
+        "Holy Roman Empire",
         "Astronomy",
         "Innovation",
         "Mathematics",
@@ -890,8 +891,8 @@
     },
     {
       "date": "29.05.1832",
-      "description": "Évariste Galois was a hot-headed student, passionately committed to revolution and the overthrow of the king. He failed the entrance exam for the prestigious École Polytechnique twice. He was expelled from the École Normale Supérieure for writing political articles, and he even spent several months in prison for making threats against the king. Galois submitted his work to the Paris Academy of Sciences on several occasions; however, Cauchy lost his manuscript, Poisson failed to understand it, and Fourier — who had taken it for review — died just days later, before he could read it.\n\nIn May 1832, at the age of 20, Galois prepared for a duel over a young woman. That evening, he wrote a letter to a friend in which he outlined his mathematical ideas. He described \"groups\" — sets of elements governed by specific rules (such as the symmetries of a cube or the rules for permuting numbers). Galois provided a rigorous, formal definition of symmetry. In his view, a group is, in essence, a mathematical measure of an object’s symmetry — defining which transformations (such as rotations or reflections) leave the object unchanged. The principles Galois discovered regarding the roots of equations proved applicable to a wide range of areas, including cryptography, molecular chemistry, the Rubik’s Cube, and much more.\n\nGalois was killed in the duel by an expert marksman, and his ideas were not fully understood until 15 years later.",
-      "description_ru": "Эварист Галуа был вспыльчивым студентом, страстно увлеченным революцией и свержением короля. Он дважды провалил экзамен в престижную Политехническую школу. Его исключили из Высшей нормальной школы за политические статьи, и он даже отсидел несколько месяцев в тюрьме за угрозы королю. Галуа несколько раз отправлял свои работы в Парижскую академию наук; однако Коши потерял его работу; Пуассон не понял; Фурье взял на рецензию и умер через несколько дней, не успев прочитать.\n\n20-летний Галуа в мае 1832 готовился к дуэли из-за девушки и вечером написал письмо другу, изложив свои математические идеи. Он описал там «группы» — множества элементов, объединенных определенным правилом (например, симметрии куба или правила перестановки чисел). Галуа дал симметрии строгое цифровое определение. Группа в понимании Галуа — это, по сути, математическая мера того, насколько объект симметричен и какие трансформации (повороты, отражения) оставляют его неизменным. Правила, которые Галуа открыл для корней уравнений, подошли ко множеству вещей: шифрам, молекулярной химии, кубику Рубика и другим вещам.\n\nНа дуэли Галуа был убит опытным стрелком, а его идеи были осмыслены только спустя 15 лет.",
+      "description": "Évariste Galois was a hot-headed student, passionately committed to revolution and the overthrow of the king. He failed the entrance exam for the prestigious École Polytechnique twice. He was expelled from the École Normale Supérieure for writing political articles, and he even spent several months in prison for making threats against the king. Galois submitted his work to the Paris Academy of Sciences on several occasions; however, Cauchy lost his manuscript, Poisson failed to understand it, and Fourier — who had taken it for review — died just days later, before he could read it.\n\nIn May 1832, at the age of 20, Galois prepared for a duel over a young woman. That evening, he wrote a letter to a friend in which he outlined his mathematical ideas. He described \"groups\" — sets of elements governed by specific rules (such as the symmetries of a cube or the rules for permuting numbers). Galois provided a rigorous, formal definition of symmetry. In his view, a group is, in essence, a mathematical measure of an object’s symmetry — defining which transformations (such as rotations or reflections) leave the object unchanged. The principles Galois discovered regarding the roots of equations proved applicable to a wide range of areas, including cryptography, molecular chemistry, the Rubik’s Cube, and much more.\n\nGalois was killed in a duel by an expert marksman, and his ideas were only fully understood years later. These ideas went on to have a significant influence on the birth and development of quantum physics, as well as on cryptography, encryption, and computer vision.",
+      "description_ru": "Эварист Галуа был вспыльчивым студентом, страстно увлеченным революцией и свержением короля. Он дважды провалил экзамен в престижную Политехническую школу. Его исключили из Высшей нормальной школы за политические статьи, и он даже отсидел несколько месяцев в тюрьме за угрозы королю. Галуа несколько раз отправлял свои работы в Парижскую академию наук; однако Коши потерял его работу; Пуассон не понял; Фурье взял на рецензию и умер через несколько дней, не успев прочитать.\n\n20-летний Галуа в мае 1832 готовился к дуэли из-за девушки и вечером написал письмо другу, изложив свои математические идеи. Он описал там «группы» — множества элементов, объединенных определенным правилом (например, симметрии куба или правила перестановки чисел). Галуа дал симметрии строгое цифровое определение. Группа в понимании Галуа — это, по сути, математическая мера того, насколько объект симметричен и какие трансформации (повороты, отражения) оставляют его неизменным. Правила, которые Галуа открыл для корней уравнений, подошли ко множеству вещей: шифрам, молекулярной химии, кубику Рубика и другим вещам.\n\nНа дуэли Галуа был убит опытным стрелком, а его идеи были осмыслены только спустя годы. Идеи Галуа значимо повлияли на рождение и развитие квантовой физики, криптографию, шифрование и компьютерное зрение в дальнейшем.",
       "era": "AD",
       "latitude": 48.82229677,
       "longitude": 2.34678805,
@@ -899,9 +900,11 @@
       "name_ru": "Симметрии и теория групп Эвариста Галуа",
       "source": "https://en.wikipedia.org/wiki/%C3%89variste_Galois",
       "tags": [
+        "France",
         "French",
         "Writing",
         "Philosophy",
+        "Cryptography",
         "Innovation",
         "Mathematics",
         "Science",
@@ -965,6 +968,7 @@
       "source": "https://en.wikipedia.org/wiki/Bernhard_Riemann",
       "tags": [
         "German",
+        "Königreich Hannover",
         "Philosophy",
         "Geometry",
         "Mathematics",
@@ -987,6 +991,7 @@
       "source": "https://en.wikipedia.org/wiki/Cantor%27s_first_set_theory_article",
       "tags": [
         "German",
+        "Imperial Germany",
         "Philosophy",
         "Logic",
         "Mathematics",
@@ -1018,27 +1023,6 @@
     },
     {
       "date": "01.01.1915",
-      "description": "When Albert Einstein developed his theory of gravity (General Relativity), he and his colleagues — including the great mathematician David Hilbert — encountered a daunting problem: under certain conditions, the law of conservation of energy appeared to be violated within this new framework. It seemed as though energy could simply vanish or emerge from nowhere due to the curvature of spacetime.\n\nEmmy Noether’s theorem provided a consistent link between matter (that which is conserved) and the geometry of the universe (the structure of space and time). She proved that conservation laws are not independent rules, but rather an inevitable consequence of symmetry. The conservation of energy relies on the uniformity of time; the conservation of momentum relies on the uniformity of space; and the conservation of angular momentum relies on the fact that the laws of physics remain unchanged regardless of an object’s orientation.",
-      "description_ru": "Когда Альберт Эйнштейн создал свою теорию гравитации (ОТО), он и его коллеги (включая великого математика Давида Гильберта) столкнулись с пугающей проблемой: в новой теории в некоторых условиях закон сохранения энергии казался нарушенным. Энергия будто бы могла исчезать или появляться из ниоткуда из-за искривления пространства-времени.\n\nТеорема Эмми Нетёр непротиворечиво связала материю (то, что сохраняется) с геометрией Вселенной (тем, как устроены пространство и время). Она доказала, что законы сохранения — не самостоятельные правила, а неизбежное следствие симметрии. Для сохранения энергии важна однородность времени. Для сохранения импульса важна однородность пространства. Для сохранения момента импульса важно, чтобы законы физики не менялись в зависимости от того, куда объект повернулся. ",
-      "era": "AD",
-      "latitude": 51.52701565,
-      "longitude": 9.92938757,
-      "name": "Emmy Noether’s theorem",
-      "name_ru": "Теорема Нетёр",
-      "source": "https://en.wikipedia.org/wiki/Emmy_Noether",
-      "tags": [
-        "German",
-        "Jewish",
-        "Imperial Germany",
-        "Innovation",
-        "Mathematics",
-        "Physics",
-        "Science"
-      ],
-      "type": "scientific"
-    },
-    {
-      "date": "01.01.1915",
       "description": "Srinivasa Ramanujan, from the town of Erode in British India — hailing from a poor Brahmin family — demonstrated a talent for and an obsession with mathematics from a young age. While leading an ordinary life as a clerk in India, Ramanujan continued his mathematical pursuits. In 1913, he sent several letters containing his formulas to British professors; one of these reached Godfrey Hardy, who subsequently invited the genius to Britain. After receiving a blessing in a dream from the goddess Namagiri, Ramanujan set off across the ocean.\n\nRamanujan derived infinite series for calculating the number pi with incredible speed and precision. One of his series formed the basis for modern algorithms used by supercomputers to calculate millions of digits of pi. He discovered classes of functions — such as \"mock theta functions\" — whose mathematical nature was not fully deciphered and proven by scholars until the 21st century. He arrived at most of his discoveries intuitively, eschewing classical proofs and claiming that the solutions were whispered to him in his dreams by the goddess Namagiri.",
       "description_ru": "Сриниваса Рамануджан из города Ироду Британской Индии, выходец из бедной семьи брахманов, с детства демонстрирует талант к математике и одержимость ею. Рамануджан ведет обычную жизнь клерка в Индии, но продолжает заниматься вычислениями. В 1913 он отправляет несколько писем со своими формулами британским профессорам, одно из них попадает к Годфри Харди, и тот приглашает гения в Британию. Получив во сне благословение от богини Намагири, Рамануджан отправляется за океан.\n\nРамануджан выводит бесконечные ряды для расчета числа пи с невероятной скоростью и точностью. Один из его рядов лег в основу современных алгоритмов, с помощью которых суперкомпьютеры вычисляют миллионы знаков π после запятой. Он открыл классы функций (например, ложные тета-функции), математическую природу которых ученые смогли окончательно расшифровать и доказать только в XXI веке. Большую часть открытий он совершает интуитивно, не пользуется классическими доказательствами и утверждает, что решения ему во сне нашептывает богиня Намагири.",
       "era": "AD",
@@ -1059,7 +1043,28 @@
       "type": "scientific"
     },
     {
-      "date": "01.01.1931",
+      "date": "01.07.1915",
+      "description": "When Albert Einstein developed his theory of gravity (General Relativity), he and his colleagues — including the great mathematician David Hilbert — encountered a daunting problem: under certain conditions, the law of conservation of energy appeared to be violated within this new framework. It seemed as though energy could simply vanish or emerge from nowhere due to the curvature of spacetime.\n\nEmmy Noether’s theorem provided a consistent link between matter (that which is conserved) and the geometry of the universe (the structure of space and time). She proved that conservation laws are not independent rules, but rather an inevitable consequence of symmetry. The conservation of energy relies on the uniformity of time; the conservation of momentum relies on the uniformity of space; and the conservation of angular momentum relies on the fact that the laws of physics remain unchanged regardless of an object’s orientation.",
+      "description_ru": "Когда Альберт Эйнштейн создал свою теорию гравитации (ОТО), он и его коллеги (включая великого математика Давида Гильберта) столкнулись с пугающей проблемой: в новой теории в некоторых условиях закон сохранения энергии казался нарушенным. Энергия будто бы могла исчезать или появляться из ниоткуда из-за искривления пространства-времени.\n\nТеорема Эмми Нетёр непротиворечиво связала материю (то, что сохраняется) с геометрией Вселенной (тем, как устроены пространство и время). Она доказала, что законы сохранения — не самостоятельные правила, а неизбежное следствие симметрии. Для сохранения энергии важна однородность времени. Для сохранения импульса важна однородность пространства. Для сохранения момента импульса важно, чтобы законы физики не менялись в зависимости от того, куда объект повернулся. ",
+      "era": "AD",
+      "latitude": 51.52701565,
+      "longitude": 9.92938757,
+      "name": "Noether's theorem has been proven",
+      "name_ru": "Доказана теорема Нетёр",
+      "source": "https://en.wikipedia.org/wiki/Emmy_Noether",
+      "tags": [
+        "German",
+        "Jewish",
+        "Imperial Germany",
+        "Innovation",
+        "Mathematics",
+        "Physics",
+        "Science"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "25.03.1931",
       "description": "Before Kurt Gödel, some of the greatest minds — including David Hilbert — believed that mathematics could be made flawless: that one could identify a set of fundamental rules (axioms) from which any true statement could be derived or proven through pure logic. Gödel proved that this is impossible. In any sufficiently complex and consistent mathematical system (such as standard arithmetic), there will always be statements that are true but cannot be proven or disproven using the rules of that very system.\n\nHis second theorem stated that no complex mathematical system can prove its own consistency using only its own internal mechanisms. To demonstrate that a system contains no hidden flaws, one must step outside of it. This discovery revealed that the human mind — or any thinking system — can never encapsulate the entirety of truth about the world within a fixed set of rules.",
       "description_ru": "До Курта Гёделя величайшие умы (включая Давида Гильберта) верили, что математику можно сделать безупречной: найти набор базовых правил (аксиом), из которых чисто логически можно вывести или доказать вообще любое истинное утверждение. Гёдель доказал, что это невозможно. В любой достаточно сложной и непротиворечивой математической системе (например, в обычной арифметике) всегда найдутся утверждения, которые истинны, но их невозможно доказать или опровергнуть с помощью правил этой самой системы.\n\nВторая теорема говорила, что ни одна сложная математическая система не может доказать свою собственную непротиворечивость своими же внутренними средствами. Чтобы доказать, что система не содержит скрытых ошибок, нужно выйти за её рамки. Открытие показало, что человеческий разум или любая мыслящая система никогда не смогут упаковать всю истину о мире в фиксированный набор правил.",
       "era": "AD",
@@ -1523,6 +1528,7 @@
       "source": "https://en.wikipedia.org/wiki/AlphaGeometry",
       "tags": [
         "Great Britain",
+        "AI",
         "Computation",
         "Education",
         "Geometry",
