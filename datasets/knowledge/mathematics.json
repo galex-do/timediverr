@@ -15,11 +15,11 @@
         "Mesopotamian",
         "Trade",
         "Economic",
-        "Administration",
-        "Agriculture",
-        "Mathematics",
         "Science",
-        "Technology"
+        "Technology",
+        "Mathematics",
+        "Administration",
+        "Agriculture"
       ],
       "type": "scientific"
     },
@@ -36,11 +36,11 @@
       "tags": [
         "Egypt",
         "Architecture",
+        "Science",
+        "Mathematics",
         "Agriculture",
         "Education",
         "Geometry",
-        "Mathematics",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -59,9 +59,9 @@
         "Greek",
         "Roman",
         "Egypt",
-        "Education",
+        "Science",
         "Mathematics",
-        "Science"
+        "Education"
       ],
       "type": "scientific"
     },
@@ -78,12 +78,12 @@
       "tags": [
         "Chinese",
         "Engineering ⚙️",
-        "Computation",
+        "Science",
         "Geography",
-        "Geometry",
         "Mathematics",
-        "Measurement",
-        "Science"
+        "Computation",
+        "Geometry",
+        "Measurement"
       ],
       "type": "scientific"
     },
@@ -99,9 +99,9 @@
       "source": "https://en.wikipedia.org/wiki/Sunzi_Suanjing",
       "tags": [
         "Chinese",
-        "Computation",
-        "Mathematics",
         "Science",
+        "Mathematics",
+        "Computation",
         "Text"
       ],
       "type": "scientific"
@@ -118,11 +118,11 @@
       "source": "https://en.wikipedia.org/wiki/Aryabhata",
       "tags": [
         "Indian",
+        "Science",
         "Astronomy",
+        "Mathematics",
         "Computation",
         "Geometry",
-        "Mathematics",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -139,11 +139,11 @@
       "source": "https://en.wikipedia.org/wiki/Brahmagupta",
       "tags": [
         "Indian",
-        "Administration",
-        "Astronomy",
         "Innovation",
+        "Science",
+        "Astronomy",
         "Mathematics",
-        "Science"
+        "Administration"
       ],
       "type": "scientific"
     },
@@ -161,8 +161,8 @@
         "Persian",
         "Islamic",
         "Innovation",
-        "Mathematics",
         "Science",
+        "Mathematics",
         "Text"
       ],
       "type": "scientific"
@@ -180,11 +180,11 @@
       "tags": [
         "Arabian",
         "Islamic",
-        "Communication",
-        "Cryptography",
         "Innovation",
+        "Science",
         "Mathematics",
-        "Science"
+        "Communication",
+        "Cryptography"
       ],
       "type": "scientific"
     },
@@ -201,10 +201,10 @@
       "tags": [
         "Egypt",
         "Islamic",
-        "Geometry",
         "Innovation",
+        "Science",
         "Mathematics",
-        "Science"
+        "Geometry"
       ],
       "type": "scientific"
     },
@@ -222,12 +222,12 @@
         "Arabian",
         "Abbasid",
         "Islamic",
+        "Innovation",
+        "Science",
+        "Mathematics",
         "Reform",
         "Computation",
-        "Education",
-        "Innovation",
-        "Mathematics",
-        "Science"
+        "Education"
       ],
       "type": "scientific"
     },
@@ -247,9 +247,9 @@
         "Art",
         "Craft",
         "Architecture",
-        "Geometry",
+        "Science",
         "Mathematics",
-        "Science"
+        "Geometry"
       ],
       "type": "scientific"
     },
@@ -267,11 +267,11 @@
         "Persian",
         "Islamic",
         "Kara-Khanid",
-        "Geometry",
         "Innovation",
+        "Science",
         "Mathematics",
-        "Omar Khayyam 👤",
-        "Science"
+        "Geometry",
+        "Omar Khayyam 👤"
       ],
       "type": "scientific"
     },
@@ -287,11 +287,11 @@
       "source": "https://en.wikipedia.org/wiki/Bh%C4%81skara_II",
       "tags": [
         "Indian",
+        "Science",
         "Astronomy",
+        "Mathematics",
         "Education",
         "Geometry",
-        "Mathematics",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -310,9 +310,9 @@
         "Chinese",
         "Song",
         "Engineering ⚙️",
+        "Science",
         "Mathematics",
         "Measurement",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -330,10 +330,10 @@
       "tags": [
         "Chinese",
         "Yuan",
-        "Education",
         "Innovation",
-        "Mathematics",
         "Science",
+        "Mathematics",
+        "Education",
         "Text"
       ],
       "type": "scientific"
@@ -350,10 +350,10 @@
       "source": "https://en.wikipedia.org/wiki/Madhava_of_Sangamagrama",
       "tags": [
         "Indian",
-        "Astronomy",
         "Innovation",
-        "Mathematics",
-        "Science"
+        "Science",
+        "Astronomy",
+        "Mathematics"
       ],
       "type": "scientific"
     },
@@ -372,10 +372,10 @@
         "Islamic",
         "Architecture",
         "Engineering ⚙️",
+        "Science",
+        "Mathematics",
         "Education",
         "Geometry",
-        "Mathematics",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -394,10 +394,10 @@
         "Italian",
         "Art",
         "Architecture",
+        "Science",
+        "Mathematics",
         "Education",
         "Geometry",
-        "Mathematics",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -414,13 +414,14 @@
       "source": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Tartaglia",
       "tags": [
         "Italian",
+        "Republic of Venice",
         "Engineering ⚙️",
+        "Science",
+        "Mathematics",
+        "Physics",
         "Artillery",
         "Geometry",
-        "Mathematics",
         "Measurement",
-        "Physics",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -437,10 +438,10 @@
       "source": "https://en.wikipedia.org/wiki/Ars_Magna_(Cardano_book)",
       "tags": [
         "Italian",
-        "Education",
-        "Mathematics",
-        "Printing",
         "Science",
+        "Mathematics",
+        "Education",
+        "Printing",
         "Text"
       ],
       "type": "scientific"
@@ -452,18 +453,18 @@
       "era": "AD",
       "latitude": 51.43,
       "longitude": 6.76,
-      "name": "Mercator publishes a world map for convenient navigation",
-      "name_ru": "Меркатор выпускает карту мира, удобную для навигации",
+      "name": "Mercator publishes a world map suitable for sea navigation",
+      "name_ru": "Меркатор выпускает карту мира, удобную для навигации в море",
       "source": "https://en.wikipedia.org/wiki/Mercator_1569_world_map",
       "tags": [
         "Dutch",
-        "Geography",
-        "Geometry",
         "Innovation",
+        "Science",
+        "Geography",
         "Mathematics",
+        "Geometry",
         "Measurement",
-        "Navigation",
-        "Science"
+        "Navigation"
       ],
       "type": "scientific"
     },
@@ -481,10 +482,10 @@
         "France",
         "French",
         "Writing",
-        "Education",
         "Innovation",
-        "Mathematics",
         "Science",
+        "Mathematics",
+        "Education",
         "Text"
       ],
       "type": "scientific"
@@ -502,12 +503,12 @@
       "tags": [
         "German",
         "Holy Roman Empire",
-        "Astronomy",
-        "Geometry",
-        "Mathematics",
-        "Measurement",
-        "Physics",
         "Science",
+        "Astronomy",
+        "Mathematics",
+        "Physics",
+        "Geometry",
+        "Measurement",
         "Text"
       ],
       "type": "scientific"
@@ -525,14 +526,14 @@
       "tags": [
         "Scottish",
         "Scotland",
-        "Astronomy",
-        "Computation",
         "Innovation",
-        "Mathematics",
-        "Navigation",
-        "Printing",
         "Science",
         "Technology",
+        "Astronomy",
+        "Mathematics",
+        "Computation",
+        "Navigation",
+        "Printing",
         "Text"
       ],
       "type": "scientific"
@@ -551,8 +552,8 @@
         "Japanese",
         "Edo",
         "Innovation",
-        "Mathematics",
         "Science",
+        "Mathematics",
         "Text"
       ],
       "type": "scientific"
@@ -570,11 +571,11 @@
       "tags": [
         "French",
         "United Provinces",
+        "Innovation",
+        "Science",
+        "Mathematics",
         "Education",
         "Geometry",
-        "Innovation",
-        "Mathematics",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -591,12 +592,12 @@
       "source": "https://en.wikipedia.org/wiki/Isaac_Newton",
       "tags": [
         "English",
-        "Geometry",
         "Innovation",
-        "Isaac Newton 👤",
+        "Science",
         "Mathematics",
         "Physics",
-        "Science"
+        "Geometry",
+        "Isaac Newton 👤"
       ],
       "type": "scientific"
     },
@@ -614,10 +615,10 @@
         "Japanese",
         "Edo",
         "Writing",
-        "Education",
         "Innovation",
-        "Mathematics",
         "Science",
+        "Mathematics",
+        "Education",
         "Text"
       ],
       "type": "scientific"
@@ -634,11 +635,11 @@
       "source": "https://en.wikipedia.org/wiki/Nova_Methodus_pro_Maximis_et_Minimis",
       "tags": [
         "German",
+        "Science",
+        "Mathematics",
         "Education",
         "Geometry",
-        "Mathematics",
         "Printing",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -656,9 +657,9 @@
       "tags": [
         "German",
         "Innovation",
+        "Science",
         "Mathematics",
         "Printing",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -679,12 +680,12 @@
         "English",
         "Cosmology",
         "Engineering ⚙️",
+        "Science",
         "Astronomy",
-        "Geometry",
-        "Isaac Newton 👤",
         "Mathematics",
         "Physics",
-        "Science",
+        "Geometry",
+        "Isaac Newton 👤",
         "Text"
       ],
       "type": "scientific"
@@ -694,8 +695,8 @@
       "description": "The Korean scholar and statesman Choe Seok-jeong published this discovery in his mathematics book, \"Gusuryak\", predating by at least 67 years the work of the great European mathematician Leonhard Euler, who solved a similar problem.\n\nHe was the first to construct a 9 × 9 combinatorial matrix, using Chinese numerals from 1 to 9 to create a unique magic square. The principles he established now form the foundation for coding theory, cryptography, Sudoku, and the design of experiments. Beyond his scientific pursuits, he was a prominent politician during the Joseon dynasty, serving multiple times as the Chief State Councilor.",
       "description_ru": "Корейский учёный и государственный деятель Чхве Сок Чон опубликовал это открытие в своей математической книге \"Гусуряк\" (Gusuryak), опередив великого европейского математика Леонарда Эйлера, решившего аналогичную задачу, как минимум на 67 лет.\n\nОн первым построил комбинаторную матрицу 9 × 9, используя китайские цифры от 1 до 9 для создания уникального магического квадрата. Принципы, которые он заложил, сегодня лежат в основе теории кодирования, криптографии, судоку и планирования экспериментов. Помимо науки, он был выдающимся политиком эпохи Чосон и несколько раз занимал пост главного государственного советника",
       "era": "AD",
-      "latitude": 37.57,
-      "longitude": 126.98,
+      "latitude": 37.57283113,
+      "longitude": 126.97681546,
       "name": "Choi Seok-jeong arranged orthogonal Latin squares",
       "name_ru": "Чхве Сок Чон описывает ортогональные латинские квадраты",
       "source": "https://en.wikipedia.org/wiki/Choi_Seok-jeong",
@@ -703,10 +704,10 @@
         "Korean",
         "Joseon",
         "Writing",
-        "Education",
         "Innovation",
-        "Mathematics",
         "Science",
+        "Mathematics",
+        "Education",
         "Text"
       ],
       "type": "scientific"
@@ -723,10 +724,10 @@
       "source": "https://en.wikipedia.org/wiki/Ars_Conjectandi",
       "tags": [
         "Swiss",
-        "Education",
-        "Mathematics",
-        "Printing",
         "Science",
+        "Mathematics",
+        "Education",
+        "Printing",
         "Statistics",
         "Text"
       ],
@@ -744,8 +745,8 @@
       "source": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
       "tags": [
         "Swiss",
-        "Mathematics",
         "Science",
+        "Mathematics",
         "Text",
         "Topology"
       ],
@@ -764,11 +765,11 @@
       "tags": [
         "English",
         "Great Britain",
-        "Education",
         "Innovation",
-        "Mathematics",
-        "Prediction",
         "Science",
+        "Mathematics",
+        "Education",
+        "Prediction",
         "Statistics",
         "Text"
       ],
@@ -788,12 +789,12 @@
         "France",
         "French",
         "Engineering ⚙️",
-        "Education",
         "Innovation",
-        "Mathematics",
-        "Mechanics",
-        "Physics",
         "Science",
+        "Mathematics",
+        "Physics",
+        "Education",
+        "Mechanics",
         "Text"
       ],
       "type": "scientific"
@@ -811,12 +812,12 @@
       "tags": [
         "France",
         "French",
-        "Astronomy",
         "Innovation",
+        "Science",
+        "Astronomy",
         "Mathematics",
         "Measurement",
         "Prediction",
-        "Science",
         "Statistics",
         "Text"
       ],
@@ -835,11 +836,11 @@
       "tags": [
         "German",
         "Holy Roman Empire",
-        "Astronomy",
         "Innovation",
+        "Science",
+        "Astronomy",
         "Mathematics",
         "Prediction",
-        "Science",
         "Statistics",
         "Text"
       ],
@@ -859,9 +860,9 @@
         "France",
         "French",
         "Engineering ⚙️",
+        "Science",
         "Mathematics",
         "Physics",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -879,12 +880,12 @@
       "tags": [
         "Russian",
         "Russian Empire",
-        "Education",
-        "Geometry",
         "Innovation",
+        "Science",
         "Mathematics",
         "Physics",
-        "Science",
+        "Education",
+        "Geometry",
         "Text"
       ],
       "type": "scientific"
@@ -904,10 +905,10 @@
         "French",
         "Writing",
         "Philosophy",
-        "Cryptography",
         "Innovation",
-        "Mathematics",
         "Science",
+        "Mathematics",
+        "Cryptography",
         "Text"
       ],
       "type": "scientific"
@@ -924,13 +925,13 @@
       "source": "https://en.wikipedia.org/wiki/Quaternion",
       "tags": [
         "Irish",
-        "Astronomy",
-        "Geometry",
         "Innovation",
-        "Mathematics",
-        "Navigation",
         "Science",
-        "Technology"
+        "Technology",
+        "Astronomy",
+        "Mathematics",
+        "Geometry",
+        "Navigation"
       ],
       "type": "scientific"
     },
@@ -948,10 +949,10 @@
         "English",
         "Great Britain",
         "Writing",
-        "Logic",
-        "Mathematics",
         "Science",
         "Technology",
+        "Mathematics",
+        "Logic",
         "Text"
       ],
       "type": "scientific"
@@ -970,11 +971,11 @@
         "German",
         "Königreich Hannover",
         "Philosophy",
-        "Geometry",
-        "Mathematics",
-        "Measurement",
-        "Physics",
         "Science",
+        "Mathematics",
+        "Physics",
+        "Geometry",
+        "Measurement",
         "Text"
       ],
       "type": "scientific"
@@ -993,9 +994,9 @@
         "German",
         "Imperial Germany",
         "Philosophy",
-        "Logic",
-        "Mathematics",
         "Science",
+        "Mathematics",
+        "Logic",
         "Text"
       ],
       "type": "scientific"
@@ -1012,10 +1013,10 @@
       "source": "https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9",
       "tags": [
         "French",
+        "Science",
         "Astronomy",
         "Mathematics",
         "Physics",
-        "Science",
         "Text",
         "Topology"
       ],
@@ -1035,10 +1036,10 @@
         "Indian",
         "Great Britain",
         "Legend",
-        "Computation",
         "Innovation",
+        "Science",
         "Mathematics",
-        "Science"
+        "Computation"
       ],
       "type": "scientific"
     },
@@ -1057,9 +1058,9 @@
         "Jewish",
         "Imperial Germany",
         "Innovation",
+        "Science",
         "Mathematics",
-        "Physics",
-        "Science"
+        "Physics"
       ],
       "type": "scientific"
     },
@@ -1076,12 +1077,12 @@
       "tags": [
         "German",
         "Philosophy",
+        "Science",
+        "Mathematics",
         "Computation",
         "Education",
         "Logic",
-        "Mathematics",
-        "Recursion",
-        "Science"
+        "Recursion"
       ],
       "type": "scientific"
     },
@@ -1099,10 +1100,10 @@
         "Russian",
         "Soviet",
         "USSR",
+        "Science",
+        "Mathematics",
         "Education",
         "Logic",
-        "Mathematics",
-        "Science",
         "Statistics",
         "Text"
       ],
@@ -1121,12 +1122,12 @@
       "tags": [
         "English",
         "Great Britain",
+        "Science",
+        "Technology",
+        "Mathematics",
         "Computation",
         "Education",
         "Logic",
-        "Mathematics",
-        "Science",
-        "Technology",
         "Text"
       ],
       "type": "scientific"
@@ -1149,10 +1150,10 @@
         "Industry",
         "Economic",
         "Engineering ⚙️",
-        "Computation",
-        "Mathematics",
-        "Optimization",
         "Science",
+        "Mathematics",
+        "Computation",
+        "Optimization",
         "Text"
       ],
       "type": "scientific"
@@ -1171,11 +1172,11 @@
         "American 🇺🇸",
         "USA",
         "Economic",
-        "Education",
         "Innovation",
-        "Mathematics",
-        "Optimization",
         "Science",
+        "Mathematics",
+        "Education",
+        "Optimization",
         "Text"
       ],
       "type": "scientific"
@@ -1195,11 +1196,11 @@
         "Jewish",
         "USA",
         "Economic",
-        "Computation",
-        "Mathematics",
-        "Optimization",
         "Science",
-        "Technology"
+        "Technology",
+        "Mathematics",
+        "Computation",
+        "Optimization"
       ],
       "type": "scientific"
     },
@@ -1217,11 +1218,11 @@
         "American 🇺🇸",
         "USA",
         "Engineering ⚙️",
-        "Communication",
-        "Computation",
-        "Mathematics",
         "Science",
         "Technology",
+        "Mathematics",
+        "Communication",
+        "Computation",
         "Text"
       ],
       "type": "scientific"
@@ -1242,11 +1243,11 @@
         "Architecture",
         "Engineering ⚙️",
         "Aviation",
-        "Computation",
-        "Mathematics",
-        "Physics",
         "Science",
         "Technology",
+        "Mathematics",
+        "Physics",
+        "Computation",
         "Text"
       ],
       "type": "scientific"
@@ -1266,12 +1267,12 @@
         "USA",
         "Engineering ⚙️",
         "Innovation",
+        "Science",
+        "Technology",
         "Mathematics",
         "Navigation",
         "Prediction",
-        "Science",
-        "Statistics",
-        "Technology"
+        "Statistics"
       ],
       "type": "scientific"
     },
@@ -1288,12 +1289,12 @@
       "tags": [
         "American 🇺🇸",
         "USA",
+        "Science",
+        "Technology",
+        "Mathematics",
         "Communication",
         "Computation",
-        "Digital",
-        "Mathematics",
-        "Science",
-        "Technology"
+        "Digital"
       ],
       "type": "scientific"
     },
@@ -1311,13 +1312,13 @@
         "American 🇺🇸",
         "USA",
         "Engineering ⚙️",
-        "Communication",
-        "Computation",
         "Innovation",
+        "Science",
+        "Technology",
         "Mathematics",
         "Physics",
-        "Science",
-        "Technology"
+        "Communication",
+        "Computation"
       ],
       "type": "scientific"
     },
@@ -1336,8 +1337,8 @@
         "USA",
         "Economic",
         "Stock market",
-        "Mathematics",
         "Science",
+        "Mathematics",
         "Statistics",
         "Text"
       ],
@@ -1358,11 +1359,11 @@
         "Polish",
         "French",
         "Art",
+        "Science",
+        "Mathematics",
         "Computation",
         "Geometry",
-        "Mathematics",
-        "Recursion",
-        "Science"
+        "Recursion"
       ],
       "type": "scientific"
     },
@@ -1379,12 +1380,12 @@
       "tags": [
         "American 🇺🇸",
         "USA",
+        "Innovation",
+        "Science",
+        "Mathematics",
         "Computation",
         "Digital",
-        "Innovation",
-        "Logic",
-        "Mathematics",
-        "Science"
+        "Logic"
       ],
       "type": "scientific"
     },
@@ -1401,12 +1402,12 @@
       "tags": [
         "American 🇺🇸",
         "USA",
+        "Science",
+        "Technology",
+        "Mathematics",
         "Communication",
         "Computation",
-        "Cryptography",
-        "Mathematics",
-        "Science",
-        "Technology"
+        "Cryptography"
       ],
       "type": "scientific"
     },
@@ -1423,12 +1424,12 @@
       "tags": [
         "American 🇺🇸",
         "USA",
+        "Science",
+        "Technology",
+        "Mathematics",
         "Communication",
         "Computation",
-        "Cryptography",
-        "Mathematics",
-        "Science",
-        "Technology"
+        "Cryptography"
       ],
       "type": "scientific"
     },
@@ -1446,9 +1447,9 @@
         "American 🇺🇸",
         "English",
         "USA",
-        "Geometry",
+        "Science",
         "Mathematics",
-        "Science"
+        "Geometry"
       ],
       "type": "scientific"
     },
@@ -1466,10 +1467,10 @@
         "Russian",
         "Jewish",
         "Russian Federation",
-        "Geometry",
         "Innovation",
-        "Mathematics",
         "Science",
+        "Mathematics",
+        "Geometry",
         "Topology"
       ],
       "type": "scientific"
@@ -1487,11 +1488,11 @@
       "tags": [
         "Germany",
         "Ukrainian",
+        "Science",
+        "Mathematics",
         "Communication",
         "Geometry",
-        "Mathematics",
-        "Optimization",
-        "Science"
+        "Optimization"
       ],
       "type": "scientific"
     },
@@ -1510,9 +1511,9 @@
         "Canadian",
         "English",
         "Art",
-        "Geometry",
+        "Science",
         "Mathematics",
-        "Science"
+        "Geometry"
       ],
       "type": "scientific"
     },
@@ -1528,14 +1529,14 @@
       "source": "https://en.wikipedia.org/wiki/AlphaGeometry",
       "tags": [
         "Great Britain",
+        "Science",
+        "Technology",
+        "Mathematics",
         "AI",
         "Computation",
         "Education",
         "Geometry",
-        "Logic",
-        "Mathematics",
-        "Science",
-        "Technology"
+        "Logic"
       ],
       "type": "scientific"
     },
@@ -1553,10 +1554,10 @@
         "American 🇺🇸",
         "Chinese",
         "USA",
-        "Geometry",
         "Innovation",
+        "Science",
         "Mathematics",
-        "Science"
+        "Geometry"
       ],
       "type": "scientific"
     }
