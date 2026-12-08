@@ -27,3 +27,10 @@ A cross-cutting subject (e.g. "the Crusades") gets its own dedicated events in m
 Two different milestones of the same ongoing project/story (e.g. a "draft" announcement and the later "completed" announcement of the same genome-sequencing project) are not automatically two legitimate events just because their dates differ. Caught concretely: biology.json had a 2000 "draft map of the human genome" event that the user deleted because medicine.json already carried the 2003 "Human Genome Project completion" — one home per project/story is enough.
 
 **How to apply:** when a candidate event is really another checkpoint of a story already told elsewhere (same project, same people, same overall arc), don't add it just because the specific date or milestone differs — pick the more significant/foundational milestone as the single home for that story.
+
+## A different achievement by the same person is not automatically a duplicate
+The "same project, different milestone" rule above only blocks re-telling the *same* story twice. A genuinely separate achievement by a person already covered in a sibling file is fine to add as its own event, even years apart and even if both won the person a Nobel Prize.
+
+**Why:** confirmed concretely for chemistry.json vs. physics.json: physics.json already has "The Curies and Bémont announce radium" (1898, the discovery/announcement, shared 1903 Physics Nobel), and chemistry.json separately added "Marie Curie isolates pure radium metal" (1910, isolating the element in pure metallic form, 1911 Chemistry Nobel) — different specific happening, different date, different field of achievement, not a re-telling of the 1898 announcement.
+
+**How to apply:** when grepping sibling files turns up the same name, read what the existing entry actually claims before assuming overlap — compare the specific claim (what was done, dated when), not just the person's name or general topic.

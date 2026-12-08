@@ -1,0 +1,670 @@
+{
+  "description": "Dataset imported with 32 events",
+  "events": [
+    {
+      "date": "01.01.3000",
+      "description": "By the early third millennium BC, metalworkers across Mesopotamia, Anatolia, and the Aegean had worked out a deliberate recipe: melting copper together with a smaller measure of tin, roughly one part tin to nine parts copper, produced an alloy harder than either metal alone, easier to cast into a sharp edge, and more resistant to wear. Pure copper tools blunted and bent quickly; bronze tools and weapons held their edge and their shape.\n\nNo single inventor is recorded — the technique spread through trading networks that had to move tin over very long distances, since usable tin ore deposits were rare and far from most early cities. The resulting demand for tin is credited with building some of the first long-distance trade routes in history, connecting Mesopotamia to sources in Anatolia, Central Asia, and eventually Britain, and the age named after this alloy, the Bronze Age, reshaped warfare, agriculture, and trade across three continents.",
+      "description_ru": "К началу III тысячелетия до н. э. металлурги Месопотамии, Анатолии и региона Эгейского моря выработали осознанный рецепт: при плавке меди с меньшей долей олова, примерно одна часть олова на девять частей меди, получался сплав тверже любого из исходных металлов, легче поддающийся отливке острой кромки и более стойкий к износу. Чистая медь быстро тупилась и гнулась, а бронзовые орудия и оружие дольше сохраняли форму и заточку.\n\nИмя изобретателя не сохранилось — технология распространялась по торговым сетям, которым приходилось перевозить олово на очень большие расстояния, поскольку пригодные месторождения встречались редко и находились далеко от первых городов. Возникший спрос на олово считается причиной появления одних из первых в истории маршрутов дальней торговли, связавших Месопотамию с источниками в Анатолии, Центральной Азии и в итоге Британии, а названная в честь этого сплава эпоха — бронзовый век — изменила войну, земледелие и торговлю на трёх континентах.",
+      "era": "BC",
+      "latitude": 31.3225,
+      "longitude": 45.6471,
+      "name": "Metalworkers alloy copper with tin to make bronze",
+      "name_ru": "Металлурги сплавляют медь с оловом и получают бронзу",
+      "source": "https://en.wikipedia.org/wiki/Bronze_Age",
+      "tags": [
+        "Mesopotamia",
+        "Trade",
+        "Innovation",
+        "Science",
+        "Technology",
+        "Chemistry",
+        "Metallurgy"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.0300",
+      "description": "Zosimos, writing in the Egyptian city of Panopolis around 300 AD, drew together the practical metalworking knowledge of Egyptian craftsmen with Greek natural philosophy and local mystical traditions into an encyclopedia of some twenty-eight books on khemeia, the art from which the word chemistry descends. He described laboratory apparatus in detail, including a water bath for gentle, even heating credited to an earlier alchemist, Mary the Jewess, and the kerotakis, a sealed vessel used to expose metals to the vapor of mercury or sulfur.\n\nMuch of Zosimos's work pursued transmutation, the belief that base metals like lead or copper could be turned into gold or silver through purification, and mixed real chemical procedures with symbolic and religious language that later readers found difficult to separate. Still, his descriptions of distillation and sublimation equipment are the oldest surviving record of apparatus that chemists would keep refining and using for the next fifteen centuries.",
+      "description_ru": "Зосима, писавший в египетском городе Панополь около 300 года н. э., объединил практические знания египетских мастеров-металлургов с греческой натурфилософией и местными мистическими традициями в энциклопедию примерно из двадцати восьми книг по «химии» (khemeia) — искусству, от которого произошло само слово «химия». Он подробно описал лабораторные приборы, включая водяную баню для мягкого равномерного нагрева, которую приписывают более ранней алхимичке Марии Иудейке, и керотакис — закрытый сосуд для воздействия на металлы парами ртути или серы.\n\nЗначительная часть трудов Зосимы была посвящена трансмутации — вере в то, что неблагородные металлы вроде свинца или меди можно превратить в золото или серебро путём очищения, и смешивала реальные химические процедуры с символическим и религиозным языком, который позднейшим читателям было трудно отделить друг от друга. Тем не менее его описания перегонных и возгоночных приборов — древнейшее сохранившееся свидетельство оборудования, которое химики продолжали совершенствовать и использовать ещё пятнадцать веков.",
+      "era": "AD",
+      "latitude": 26.561,
+      "longitude": 31.7461,
+      "name": "Zosimos of Panopolis compiles the earliest surviving works on alchemy",
+      "name_ru": "Зосима Панополитанский составляет древнейшие дошедшие труды по алхимии",
+      "source": "https://en.wikipedia.org/wiki/Zosimos_of_Panopolis",
+      "tags": [
+        "Egypt",
+        "Roman",
+        "Greek",
+        "Science",
+        "Chemistry",
+        "Alchemy",
+        "Text"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.0800",
+      "description": "A large body of Arabic alchemical writing from the eighth and ninth centuries circulated under the name of Jabir ibn Hayyan, a scholar associated with the city of Kufa; historians now distinguish the historical Jabir (c. 721-815) from a later, separate Latin corpus written under the pen name Pseudo-Geber in thirteenth-century Europe, whose specific claims — such as a recipe for nitric acid — belong to that later author rather than the original Jabir. What survives from the earlier Arabic corpus still marks a real shift: it treats chemical experimentation as a disciplined, repeatable practice rather than a secret craft, describing equipment for distillation, crystallization, and sublimation and a scheme that sorted substances into spirits (which vaporize, like sulfur and mercury), metals, and non-malleable minerals.\n\nThis systematic, equipment-based approach to testing matter, translated into Latin centuries later, fed directly into the Latin West's alchemical and early chemical tradition, including the word \"alchemy\" itself, derived from the Arabic al-kimiya.",
+      "description_ru": "Значительный свод арабских алхимических сочинений VIII-IX веков распространялся под именем Джабира ибн Хайяна, учёного, связанного с городом Куфа; историки сегодня отделяют исторического Джабира (ок. 721-815) от позднейшего, отдельного латинского свода, написанного под псевдонимом Псевдо-Гебер в Европе XIII века, — конкретные рецепты которого, например получение азотной кислоты, принадлежат именно этому позднему автору, а не оригинальному Джабиру. То, что сохранилось от более раннего арабского свода, всё же отмечает реальный сдвиг: химический эксперимент трактуется как дисциплинированная, воспроизводимая практика, а не тайное ремесло, с описанием приборов для перегонки, кристаллизации и возгонки и схемой, делившей вещества на «духи» (испаряющиеся, как сера и ртуть), металлы и неподатливые минералы.\n\nЭтот систематический, основанный на приборах подход к исследованию вещества, переведённый на латынь столетия спустя, напрямую питал алхимическую и раннюю химическую традицию латинского Запада, включая само слово «алхимия», происходящее от арабского al-kimiya.",
+      "era": "AD",
+      "latitude": 32.0286,
+      "longitude": 44.4009,
+      "name": "The Jabirian corpus systematizes experimental chemistry",
+      "name_ru": "Джабировский свод систематизирует экспериментальную химию",
+      "source": "https://en.wikipedia.org/wiki/Jabir_ibn_Hayyan",
+      "tags": [
+        "Arabian",
+        "Abbasid",
+        "Islamic",
+        "Science",
+        "Chemistry",
+        "Alchemy",
+        "Innovation",
+        "Text"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.0850",
+      "description": "Searching for an elixir of immortality, Chinese alchemists mixed saltpeter, sulfur, and charcoal in various proportions, following a long tradition of testing mineral combinations for their effects on the body. Around 850 AD, the Taoist text Zhenyuan miaodao yaolüe recorded one such mixture with an explicit warning: people who had heated saltpeter, sulfur, and honeycomb-shaped charcoal together had seen the mixture catch fire, burning their hands and faces and even burning down the house where they stood.\n\nThe alchemists were not looking for an explosive, and the earliest formulas were too low in saltpeter to do more than burn. Over the following two centuries, Song dynasty military engineers raised the saltpeter proportion, enclosed the mixture in bamboo and later metal tubes, and developed fire arrows, grenades, and eventually cannons. The formula spread along trade routes to the Islamic world and Europe by the thirteenth century, permanently changing how armies fought.",
+      "description_ru": "В поисках эликсира бессмертия китайские алхимики смешивали в разных пропорциях селитру, серу и уголь, следуя давней традиции испытывать минеральные смеси на организме. Около 850 года даосский текст «Чжэньюань мяо дао яо люэ» зафиксировал один такой состав с прямым предостережением: люди, нагревавшие вместе селитру, серу и уголь в виде сот, видели, как смесь вспыхивала, обжигая руки и лица и порой сжигая дом, в котором это происходило.\n\nАлхимики вовсе не искали взрывчатое вещество, и в самых ранних составах селитры было слишком мало, чтобы получилось что-то, кроме горения. За следующие два столетия военные инженеры империи Сун повысили долю селитры, стали заключать смесь в бамбуковые, а затем металлические трубки и создали огненные стрелы, гранаты и в итоге пушки. К XIII веку формула распространилась по торговым путям в исламский мир и Европу, навсегда изменив способ ведения войн.",
+      "era": "AD",
+      "latitude": 34.3416,
+      "longitude": 108.9398,
+      "name": "Taoist alchemists record the first gunpowder formula",
+      "name_ru": "Даосские алхимики записывают первый состав пороха",
+      "source": "https://en.wikipedia.org/wiki/History_of_gunpowder",
+      "tags": [
+        "Chinese",
+        "Tang",
+        "Innovation",
+        "Science",
+        "Technology",
+        "Chemistry",
+        "Military"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1661",
+      "description": "Robert Boyle, working at Oxford, published The Sceptical Chymist as a dialogue attacking two rival dogmas of his day: the ancient Greek claim that all matter reduced to four elements (earth, air, fire, water), and the alchemists' claim that everything reduced to three principles (salt, sulfur, and mercury). Boyle argued that neither view had been established by actual experiment, and that chemists had instead been assuming their conclusions before testing them.\n\nIn its place, Boyle proposed that an element should be defined operationally: a substance that cannot be broken down into any simpler substance by chemical means, and that any claim about what matter is made of has to be demonstrated in the laboratory, not simply asserted from ancient authority. The book did not itself identify a single true element, since the tools to isolate them did not yet exist, but it reset the question chemistry needed to ask, separating the field from alchemy's secretive, symbol-laden practice.",
+      "description_ru": "Роберт Бойль, работавший в Оксфорде, опубликовал «Химика-скептика» в форме диалога, нападающего на две соперничавшие догмы своего времени: древнегреческое учение о четырёх стихиях (земля, воздух, огонь, вода) и алхимическое учение о трёх началах (соль, сера и ртуть). Бойль утверждал, что ни один из этих взглядов не был подтверждён реальным экспериментом и что химики попросту принимали свои выводы раньше, чем их проверяли.\n\nВместо этого Бойль предложил определять элемент операционально: это вещество, которое химическими средствами невозможно разложить на более простые, а любое утверждение о составе материи нужно доказывать в лаборатории, а не просто ссылаться на древний авторитет. Сама книга не называла ни одного подлинного элемента, поскольку средств для их выделения ещё не существовало, но она переформулировала саму задачу химии, отделив её от скрытной, насыщенной символами практики алхимии.",
+      "era": "AD",
+      "latitude": 51.752,
+      "longitude": -1.2577,
+      "name": "Robert Boyle's \"The Sceptical Chymist\"",
+      "name_ru": "\"Химик-скептик\" Роберта Бойля",
+      "source": "https://en.wikipedia.org/wiki/The_Sceptical_Chymist",
+      "tags": [
+        "England",
+        "English",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Philosophy",
+        "Text"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.08.1774",
+      "description": "At Bowood House in Wiltshire, Joseph Priestley focused sunlight through a large magnifying lens onto a lump of reddish mercury calx (mercuric oxide) sealed in a glass vessel, and collected the gas that bubbled off. A candle burned in it with an unusually vigorous flame, and a mouse confined in it survived far longer than in ordinary air; Priestley, working within the phlogiston theory of the day, called the gas \"dephlogisticated air,\" reasoning that it had an unusual capacity to absorb phlogiston released by burning or breathing.\n\nThe Swedish chemist Carl Wilhelm Scheele had generated the same gas by heating several different compounds as early as 1771-72, but his findings were not published until 1777, after Priestley's. When Priestley described his results to Antoine Lavoisier in Paris later in 1774, Lavoisier repeated and extended the experiments, rejected the phlogiston explanation, and recognized the gas as a distinct element, which he named oxygène in 1777.",
+      "description_ru": "В поместье Боувуд-хаус в Уилтшире Джозеф Пристли сфокусировал солнечный свет большой линзой на куске красноватой окиси ртути, запаянной в стеклянном сосуде, и собрал выделявшийся газ. Свеча горела в нём необычно ярко, а запертая в нём мышь прожила заметно дольше, чем в обычном воздухе; Пристли, мысливший в рамках господствовавшей тогда теории флогистона, назвал газ «дефлогистированным воздухом», рассудив, что он обладает необычной способностью поглощать флогистон, выделяющийся при горении или дыхании.\n\nШведский химик Карл Вильгельм Шееле получал тот же газ нагреванием нескольких разных соединений ещё в 1771-1772 годах, но опубликовал результаты лишь в 1777 году, позже Пристли. Когда позднее в 1774 году Пристли рассказал о своих результатах Антуану Лавуазье в Париже, тот повторил и расширил опыты, отверг объяснение через флогистон и признал газ самостоятельным элементом, назвав его в 1777 году oxygène.",
+      "era": "AD",
+      "latitude": 51.4257,
+      "longitude": -2.0088,
+      "name": "Priestley isolates oxygen",
+      "name_ru": "Пристли выделяет кислород",
+      "source": "https://en.wikipedia.org/wiki/Joseph_Priestley",
+      "tags": [
+        "England",
+        "English",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1789",
+      "description": "Antoine Lavoisier spent the 1770s and 1780s weighing reactants and products before and after combustion with unusual precision, and found that mass was conserved: nothing was lost or created, only rearranged. That single finding undid the phlogiston theory, since burning metals gained weight by combining with a component of air (oxygen) rather than losing a weightless substance called phlogiston.\n\nIn 1789, Lavoisier gathered this work into the Traité élémentaire de chimie, listing 33 substances he considered true elements, since chemical means of the day could not decompose them further, and introducing a new naming system built on composition rather than inherited folk names, the direct ancestor of modern chemical nomenclature. The book effectively founded chemistry as a quantitative science built on measurement rather than qualitative description. Five years later, in 1794, Lavoisier was executed by guillotine during the French Revolution's Reign of Terror, convicted on charges related to his earlier work as a tax collector.",
+      "description_ru": "В 1770-1780-е годы Антуан Лавуазье с необычной точностью взвешивал реагенты и продукты до и после горения и обнаружил, что масса сохраняется: ничто не исчезает и не возникает, а лишь перераспределяется. Это единственное открытие разрушило теорию флогистона, поскольку горящие металлы набирали вес, соединяясь с компонентом воздуха (кислородом), а вовсе не теряли невесомое вещество под названием флогистон.\n\nВ 1789 году Лавуазье собрал эту работу в «Элементарном курсе химии», перечислив 33 вещества, которые он считал подлинными элементами, поскольку химические методы того времени не могли разложить их дальше, и предложив новую систему наименований, основанную на составе, а не на унаследованных народных названиях, — прямого предка современной химической номенклатуры. Книга фактически основала химию как количественную науку, построенную на измерении, а не на качественном описании. Пять лет спустя, в 1794 году, Лавуазье был казнён на гильотине во время якобинского террора Французской революции по обвинению, связанному с его прежней работой сборщиком налогов.",
+      "era": "AD",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "name": "Lavoisier's \"Traité élémentaire de chimie\"",
+      "name_ru": "\"Элементарный курс химии\" Лавуазье",
+      "source": "https://en.wikipedia.org/wiki/Trait%C3%A9_%C3%A9l%C3%A9mentaire_de_chimie",
+      "tags": [
+        "France",
+        "French",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Text",
+        "Revolution"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.10.1807",
+      "description": "At the Royal Institution in London, Humphry Davy built one of the largest voltaic piles (chemical batteries) yet assembled and passed its current through molten caustic potash, a substance no one had managed to decompose by ordinary chemical means. On 6 October 1807, small globules of a new, silvery metal appeared at the negative electrode, bursting into lilac flame on contact with air; Davy named it potassium. Days later, the same method applied to caustic soda yielded a second new metal, sodium.\n\nBoth metals were so reactive that they had never been seen in pure form, reacting violently with water and igniting on contact with air or moisture; Davy reportedly danced around his laboratory in excitement at the first sight of potassium. The discoveries demonstrated that electrolysis could pull apart compounds no furnace or acid could touch, and within two years Davy used the same technique to isolate calcium, strontium, barium, and magnesium.",
+      "description_ru": "В Королевском институте в Лондоне Хамфри Дэви собрал одну из крупнейших на тот момент вольтовых батарей и пропустил её ток через расплавленный едкий кали — вещество, которое никому не удавалось разложить обычными химическими средствами. 6 октября 1807 года на отрицательном электроде появились маленькие капли нового серебристого металла, вспыхивавшие сиреневым пламенем при контакте с воздухом; Дэви назвал его калием. Через несколько дней тот же метод, применённый к едкому натру, дал второй новый металл — натрий.\n\nОба металла оказались настолько реакционноспособными, что их никогда прежде не видели в чистом виде: они бурно реагировали с водой и воспламенялись при контакте с воздухом или влагой; по рассказам, Дэви от восторга при виде первого калия буквально заплясал по лаборатории. Открытия показали, что электролиз способен разложить соединения, не поддающиеся ни печи, ни кислоте, и уже в течение двух лет Дэви тем же методом выделил кальций, стронций, барий и магний.",
+      "era": "AD",
+      "latitude": 51.5072,
+      "longitude": -0.1427,
+      "name": "Davy isolates potassium and sodium",
+      "name_ru": "Дэви выделяет калий и натрий",
+      "source": "https://en.wikipedia.org/wiki/Humphry_Davy",
+      "tags": [
+        "England",
+        "English",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1808",
+      "description": "John Dalton, a schoolteacher and amateur meteorologist in Manchester, had spent years recording the weights of gases while studying the atmosphere when he turned the same careful weighing to chemical compounds. He proposed that every element consists of identical atoms with a characteristic weight, that different elements have atoms of different weight, and that compounds form when fixed small whole numbers of atoms from each element combine — explaining why, for instance, hydrogen and oxygen always combine into water in the same fixed proportion by weight, never a continuous range of mixtures.\n\nDalton published these ideas, along with a table of comparative atomic weights, in A New System of Chemical Philosophy beginning in 1808. The atomic weights he assigned were often inaccurate, since he lacked a reliable way to know how many atoms of each element combined in a given compound, but the core claim — that matter is built from countable, weighable units specific to each element — gave chemistry its first quantitative foundation and explained the law of definite proportions that other chemists had already observed in their reactions.",
+      "description_ru": "Джон Дальтон, школьный учитель и метеоролог-любитель из Манчестера, годами записывал вес газов, изучая атмосферу, и обратил тот же внимательный подход к взвешиванию химических соединений. Он предположил, что каждый элемент состоит из одинаковых атомов определённого веса, что атомы разных элементов различаются по весу и что соединения образуются, когда атомы каждого элемента соединяются в фиксированных небольших целых числах — это объясняло, например, почему водород и кислород всегда соединяются в воду в одной и той же весовой пропорции, а не в произвольном диапазоне смесей.\n\nДальтон опубликовал эти идеи вместе с таблицей сравнительных атомных весов в «Новой системе химической философии», начиная с 1808 года. Присвоенные им атомные веса часто были неточны, поскольку у него не было надёжного способа узнать, сколько атомов каждого элемента соединяется в данном веществе, но главное утверждение — что материя построена из исчислимых, взвешиваемых единиц, присущих каждому элементу, — дало химии первую количественную основу и объяснило закон постоянства состава, который другие химики уже наблюдали в своих реакциях.",
+      "era": "AD",
+      "latitude": 53.4808,
+      "longitude": -2.2426,
+      "name": "Dalton's \"A New System of Chemical Philosophy\"",
+      "name_ru": "\"Новая система химической философии\" Дальтона",
+      "source": "https://en.wikipedia.org/wiki/A_New_System_of_Chemical_Philosophy",
+      "tags": [
+        "England",
+        "English",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Mathematics",
+        "Text"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1811",
+      "description": "Amedeo Avogadro, a physicist in Turin, proposed in 1811 that equal volumes of any gas, at the same temperature and pressure, contain the same number of particles, regardless of what the gas is or how heavy its individual particles are. The idea let chemists work out the relative weights of gas molecules simply by comparing the weights of equal volumes, and it required Avogadro to introduce a further distinction his contemporaries had blurred: some elements, like oxygen and hydrogen, exist as molecules of two joined atoms, not as single free atoms.\n\nAvogadro's hypothesis was largely ignored for nearly fifty years, partly because the atom/molecule distinction it depended on was unclear to most chemists of the time, and competing atomic-weight systems caused persistent confusion. The Italian chemist Stanislao Cannizzaro revived it in 1858 and presented it forcefully at the 1860 Karlsruhe Congress, finally persuading the chemical community to adopt a single, consistent set of atomic weights built on Avogadro's principle.",
+      "description_ru": "Амедео Авогадро, физик из Турина, в 1811 году предположил, что равные объёмы любого газа при одинаковой температуре и давлении содержат одинаковое число частиц, независимо от того, что это за газ и насколько тяжелы его отдельные частицы. Эта идея позволяла химикам определять относительные веса молекул газа простым сравнением весов равных объёмов, но потребовала от Авогадро ввести различие, которое его современники смешивали: некоторые элементы, например кислород и водород, существуют в виде молекул из двух соединённых атомов, а не свободных одиночных атомов.\n\nГипотеза Авогадро почти пятьдесят лет оставалась практически незамеченной — отчасти потому, что лежащее в её основе различие атома и молекулы было неясно большинству химиков того времени, а конкурирующие системы атомных весов порождали постоянную путаницу. Итальянский химик Станислао Канниццаро возродил её в 1858 году и убедительно представил на Карлсруэском конгрессе 1860 года, наконец убедив химическое сообщество принять единую, непротиворечивую систему атомных весов, построенную на принципе Авогадро.",
+      "era": "AD",
+      "latitude": 45.0703,
+      "longitude": 7.6869,
+      "name": "Avogadro's hypothesis",
+      "name_ru": "Гипотеза Авогадро",
+      "source": "https://en.wikipedia.org/wiki/Avogadro%27s_law",
+      "tags": [
+        "Italian",
+        "Kingdom of Sardinia",
+        "Science",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1815",
+      "description": "Coal mines released pockets of methane, called firedamp by miners, that an open candle flame could ignite in a split second, killing dozens of workers at a time in underground explosions. In 1815, after northern English mine owners asked for help, Humphry Davy worked out that a flame surrounded by a fine wire gauze would heat the gas passing through the mesh without raising it to its ignition temperature, since the metal conducted the heat away fast enough to keep the far side cool.\n\nThe resulting Davy lamp let a miner's flame burn inside a cylinder of gauze, still giving light but no longer able to ignite the surrounding firedamp; the flame's shape and color also served as an early-warning gas detector, flaring when methane was present. Davy refused to patent the design so that it could be adopted everywhere without licensing cost, and variations of it remained standard safety equipment in coal mines for over a century.",
+      "description_ru": "Угольные шахты выделяли карманы метана, который шахтёры называли гремучим газом, — открытое пламя свечи могло воспламенить его за долю секунды, убивая десятки рабочих разом при подземных взрывах. В 1815 году, после обращения владельцев шахт на севере Англии, Хамфри Дэви установил, что пламя, окружённое мелкой проволочной сеткой, нагревает проходящий сквозь неё газ, не доводя его до температуры воспламенения, поскольку металл достаточно быстро отводит тепло, сохраняя прохладу с внешней стороны.\n\nВ получившейся лампе Дэви пламя шахтёрского фонаря горело внутри сетчатого цилиндра, по-прежнему давая свет, но уже не способное воспламенить окружающий гремучий газ; форма и цвет пламени также служили ранним индикатором газа, вспыхивая при его появлении. Дэви отказался патентовать конструкцию, чтобы её можно было повсеместно внедрить без лицензионных платежей, и варианты этой лампы оставались стандартным средством безопасности в угольных шахтах больше столетия.",
+      "era": "AD",
+      "latitude": 54.9783,
+      "longitude": -1.6178,
+      "name": "Davy invents the miners' safety lamp",
+      "name_ru": "Дэви изобретает безопасную шахтёрскую лампу",
+      "source": "https://en.wikipedia.org/wiki/Davy_lamp",
+      "tags": [
+        "England",
+        "English",
+        "Innovation",
+        "Science",
+        "Technology",
+        "Chemistry",
+        "Healthcare"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "22.02.1828",
+      "description": "Chemists of the time largely accepted vitalism, the belief that compounds made by living organisms, called organic compounds, required a mysterious vital force that only a living body could supply, and could never be built from ordinary mineral, inorganic starting materials. In a letter to his former teacher Jöns Jacob Berzelius dated 22 February 1828, Friedrich Wöhler reported that while trying to prepare ammonium cyanate, an inorganic salt, by heating silver cyanate with ammonium chloride, he had instead obtained urea, the organic compound found in mammalian urine, with no biological process involved at any step.\n\nWöhler reportedly described the result to Berzelius as being able to make urea without needing a kidney or an animal. The synthesis did not instantly overturn vitalism, since some scientists argued the cyanate used still carried some trace of organic origin, but it opened the first crack in the theory and marked the starting point of organic chemistry as a field devoted to building carbon-based compounds in the laboratory.",
+      "description_ru": "Химики того времени в основном придерживались витализма — убеждения, что соединения, производимые живыми организмами (органические соединения), требуют таинственной жизненной силы, которую способно дать лишь живое тело, и никогда не могут быть получены из обычных минеральных, неорганических веществ. В письме своему бывшему учителю Йёнсу Якобу Берцелиусу от 22 февраля 1828 года Фридрих Вёлер сообщил, что, пытаясь получить цианат аммония — неорганическую соль — нагреванием цианата серебра с хлоридом аммония, он вместо этого получил мочевину, органическое соединение, содержащееся в моче млекопитающих, без какого-либо участия биологического процесса.\n\nПо преданию, Вёлер писал Берцелиусу, что способен получить мочевину, не нуждаясь ни в почке, ни в животном. Синтез не опроверг витализм мгновенно, поскольку некоторые учёные утверждали, что использованный цианат всё же нёс некий след органического происхождения, но он пробил первую трещину в теории и обозначил отправную точку органической химии как дисциплины, посвящённой созданию углеродных соединений в лаборатории.",
+      "era": "AD",
+      "latitude": 52.52,
+      "longitude": 13.405,
+      "name": "Wöhler synthesizes urea from inorganic starting materials",
+      "name_ru": "Вёлер синтезирует мочевину из неорганических веществ",
+      "source": "https://en.wikipedia.org/wiki/W%C3%B6hler_synthesis",
+      "tags": [
+        "German states",
+        "Prussia",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1839",
+      "description": "Natural rubber turned sticky and soft in summer heat and cracked stiff in winter cold, making it useless for most durable products despite years of experiments by manufacturers trying to stabilize it. Charles Goodyear, an American inventor who had gone deeply into debt pursuing a fix, accidentally dropped a mixture of raw rubber and sulfur onto a hot stove in 1839; rather than melting further, the rubber charred slightly at the edges while the rest hardened into a material that stayed flexible in cold and firm in heat.\n\nGoodyear had stumbled onto what later chemists explained as sulfur atoms forming cross-links between the long rubber polymer chains, locking them into a stable network. He patented the process, which he named vulcanization after Vulcan, the Roman god of fire, in 1844, but spent the rest of his life in patent disputes and debt, dying in 1860 without having profited from an invention that made tires, hoses, and waterproof goods possible on an industrial scale.",
+      "description_ru": "Натуральный каучук летом размягчался и становился липким, а зимой трескался от жёсткости, что делало его непригодным для большинства долговечных изделий, несмотря на годы попыток производителей его стабилизировать. Чарльз Гудьир, американский изобретатель, влезший в большие долги в поисках решения, в 1839 году случайно уронил смесь сырого каучука с серой на горячую печь; вместо того чтобы расплавиться сильнее, каучук слегка обуглился по краям, а остальная масса затвердела в материал, остававшийся гибким на холоде и прочным в тепле.\n\nГудьир случайно наткнулся на то, что позднейшие химики объяснили как образование сшивок атомами серы между длинными полимерными цепями каучука, закрепляющих их в устойчивую сеть. В 1844 году он запатентовал процесс, назвав его вулканизацией в честь римского бога огня Вулкана, но остаток жизни провёл в патентных тяжбах и долгах, умерев в 1860 году, так и не получив выгоды от изобретения, сделавшего возможным промышленное производство шин, шлангов и водонепроницаемых изделий.",
+      "era": "AD",
+      "latitude": 42.4793,
+      "longitude": -71.1523,
+      "name": "Goodyear discovers vulcanization of rubber",
+      "name_ru": "Гудьир открывает вулканизацию каучука",
+      "source": "https://en.wikipedia.org/wiki/Charles_Goodyear",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1848",
+      "description": "Winemakers had long known of two forms of tartaric acid crystallizing from wine barrels: one that rotated polarized light passing through it, and a seemingly identical one, called racemic acid, that did not. In 1848, the 25-year-old Louis Pasteur examined racemic acid's sodium ammonium salt crystals under a magnifying glass and noticed they came in two shapes, mirror images of each other, like a left and a right hand, too subtle for most eyes to separate.\n\nWorking for hours with tweezers, Pasteur sorted the crystals by hand into two piles according to their mirror-image shape. Dissolved separately, one pile rotated light clockwise and the other counterclockwise, by exactly equal amounts; racemic acid turned out to be a 50-50 mixture of two mirror-image forms of the same molecule that cancelled each other's effect on light. The discovery revealed that molecules themselves can have a handedness, a property now called chirality, which later explained why one mirror-image form of a drug can be therapeutic while its mirror twin is inert or even harmful.",
+      "description_ru": "Виноделы давно знали о двух формах винной кислоты, кристаллизующейся в винных бочках: одна вращала проходящий сквозь неё поляризованный свет, а другая, внешне идентичная, называемая рацемической кислотой, этого не делала. В 1848 году 25-летний Луи Пастер рассмотрел кристаллы натрий-аммониевой соли рацемической кислоты под лупой и заметил, что они встречаются в двух формах, зеркально отражающих друг друга, как левая и правая рука, — различие слишком тонкое для большинства глаз.\n\nЧасами работая пинцетом, Пастер вручную разделил кристаллы на две кучки по их зеркальной форме. Растворённые по отдельности, одна кучка вращала свет по часовой стрелке, другая — против, причём ровно на одинаковую величину; рацемическая кислота оказалась смесью 50 на 50 двух зеркальных форм одной и той же молекулы, взаимно гасивших эффект на свет. Открытие показало, что сами молекулы могут обладать «направленностью», свойством, которое теперь называют хиральностью, — это впоследствии объяснило, почему одна зеркальная форма лекарства может быть целебной, а её зеркальный двойник — бездейственным или даже вредным.",
+      "era": "AD",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "name": "Pasteur discovers molecular chirality",
+      "name_ru": "Пастер открывает хиральность молекул",
+      "source": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+      "tags": [
+        "France",
+        "French",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.03.1856",
+      "description": "During the Easter school holiday in 1856, 18-year-old William Perkin was working in a makeshift laboratory at his family's London home, trying to synthesize quinine, the antimalarial drug then extracted at great expense from cinchona bark, by oxidizing allyltoluidine, a coal-tar derivative. The reaction produced only a reddish-black sludge, and a second attempt using aniline, a simpler coal-tar compound, left a dark residue in the flask that Perkin almost discarded.\n\nRinsing the flask with alcohol, Perkin noticed the residue dissolved into a brilliant purple solution, and that silk dipped in it took on a vivid, durable color that did not easily wash out or fade in sunlight — a shade until then obtainable only from a rare and expensive natural dye extracted from sea snails. Perkin patented the dye, which he called mauveine, on 26 August 1856, left his studies to build a factory for it, and triggered the rapid rise of a synthetic dye industry that, within a generation, grew into the modern pharmaceutical and chemical industry.",
+      "description_ru": "На пасхальных школьных каникулах 1856 года 18-летний Уильям Перкин работал в самодельной лаборатории в лондонском доме своей семьи, пытаясь синтезировать хинин — тогда очень дорогое противомалярийное средство, извлекаемое из коры хинного дерева, — путём окисления аллилтолуидина, производного каменноугольной смолы. Реакция дала лишь красновато-чёрную массу, а при повторной попытке с анилином, более простым соединением из каменноугольной смолы, на дне колбы остался тёмный осадок, который Перкин едва не выбросил.\n\nПромывая колбу спиртом, Перкин заметил, что осадок растворяется в ярко-фиолетовый раствор, а шёлк, погружённый в него, приобретает насыщенный, стойкий цвет, который не смывался и не выцветал на солнце, — оттенок, прежде доступный лишь из редкого и дорогого природного красителя, добываемого из морских улиток. 26 августа 1856 года Перкин запатентовал краситель, названный мовеином, бросил учёбу ради строительства фабрики по его производству и дал толчок стремительному подъёму индустрии синтетических красителей, которая за одно поколение выросла в современную фармацевтическую и химическую промышленность.",
+      "era": "AD",
+      "latitude": 51.5099,
+      "longitude": -0.0548,
+      "name": "Perkin discovers mauveine, the first synthetic dye",
+      "name_ru": "Перкин открывает мовеин, первый синтетический краситель",
+      "source": "https://en.wikipedia.org/wiki/William_Henry_Perkin",
+      "tags": [
+        "England",
+        "English",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Technology",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.05.1860",
+      "description": "At Heidelberg, chemist Robert Bunsen had designed a burner that produced an almost colorless flame, clean enough to reveal the faint, specific colors that different chemical elements give off when heated. Working with the physicist Gustav Kirchhoff, Bunsen passed the flame's light through a prism and found that each element produced its own fixed pattern of colored lines, as distinct and reliable as a fingerprint, whether or not the element was mixed with others.\n\nTesting mineral water from the German spa of Dürkheim in 1860, the two found a pair of unfamiliar blue lines that matched no known element; they isolated enough of the new metal to confirm it and named it caesium, Latin for sky-blue, after its spectral signature rather than any visible property of the metal itself. The following year the same method turned up a second new element, rubidium, named for its red spectral lines, and spectroscopy quickly became the standard tool for discovering new elements without needing enough of the pure substance to see or weigh directly.",
+      "description_ru": "В Гейдельберге химик Роберт Бунзен сконструировал горелку, дающую почти бесцветное пламя, достаточно чистое, чтобы были видны слабые, характерные цвета, которые разные химические элементы испускают при нагревании. Работая вместе с физиком Густавом Кирхгофом, Бунзен пропускал свет пламени через призму и обнаружил, что каждый элемент даёт собственный неизменный узор цветных линий, столь же чёткий и надёжный, как отпечаток пальца, независимо от того, смешан ли элемент с другими.\n\nИсследуя в 1860 году минеральную воду немецкого курорта Дюркхайм, они обнаружили пару незнакомых синих линий, не совпадавших ни с одним известным элементом; выделив достаточно нового металла для подтверждения, они назвали его цезием — от латинского «небесно-голубой» — по его спектральному признаку, а не по какому-либо видимому свойству самого металла. На следующий год тот же метод выявил второй новый элемент, рубидий, названный по его красным спектральным линиям, и спектроскопия быстро стала стандартным инструментом поиска новых элементов без необходимости иметь достаточно чистого вещества, чтобы увидеть или взвесить его напрямую.",
+      "era": "AD",
+      "latitude": 49.3988,
+      "longitude": 8.6724,
+      "name": "Bunsen and Kirchhoff discover caesium by spectroscopy",
+      "name_ru": "Бунзен и Кирхгоф открывают цезий с помощью спектроскопии",
+      "source": "https://en.wikipedia.org/wiki/Robert_Bunsen",
+      "tags": [
+        "German states",
+        "Baden",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Physics",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1865",
+      "description": "Benzene, a colorless liquid first isolated from the oily residue of coal-gas production in 1825, puzzled chemists for decades: its chemical formula, six carbon atoms and six hydrogen atoms, suggested a highly reactive chain of linked carbons, yet the substance resisted exactly the kinds of reactions a chain of that composition should readily undergo. No proposed open-chain arrangement of the six carbons fit its stable, strangely unreactive behavior.\n\nIn 1865, August Kekulé, then a chemistry professor in Ghent, proposed instead that the six carbon atoms form a closed ring, with alternating single and double bonds linking them, each carbon also bonded to one hydrogen atom. Kekulé's own later account of a daydream of a snake biting its own tail inspiring the ring shape was a reminiscence he gave decades afterward and cannot be verified as the actual source of the idea, but the ring structure itself matched benzene's properties and explained its stability. The proposal opened aromatic chemistry, the study of ring-based organic compounds that underlie most synthetic dyes, perfumes, explosives, and pharmaceuticals developed since.",
+      "description_ru": "Бензол — бесцветная жидкость, впервые выделенная из маслянистого остатка при производстве светильного газа в 1825 году, — десятилетиями озадачивал химиков: его химическая формула, шесть атомов углерода и шесть атомов водорода, указывала на высокореакционную цепь связанных атомов углерода, однако вещество упорно не вступало именно в те реакции, которые должна была легко давать цепь такого состава. Ни одно предложенное разомкнутое расположение шести атомов углерода не объясняло его устойчивого, на удивление малореакционного поведения.\n\nВ 1865 году Август Кекуле, тогда профессор химии в Генте, предложил вместо этого, что шесть атомов углерода образуют замкнутое кольцо с чередующимися одинарными и двойными связями между ними, причём каждый атом углерода также связан с одним атомом водорода. Собственный позднейший рассказ Кекуле о том, что идею кольца подсказало ему видение змеи, кусающей свой хвост, он привёл спустя десятилетия, и этот рассказ невозможно подтвердить как подлинный источник идеи, однако сама кольцевая структура соответствовала свойствам бензола и объясняла его устойчивость. Это предложение открыло ароматическую химию — изучение кольцевых органических соединений, лежащих в основе большинства синтетических красителей, духов, взрывчатых веществ и лекарств, созданных с тех пор.",
+      "era": "AD",
+      "latitude": 51.0543,
+      "longitude": 3.7174,
+      "name": "Kekulé proposes the ring structure of benzene",
+      "name_ru": "Кекуле предлагает кольцевую структуру бензола",
+      "source": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9",
+      "tags": [
+        "Belgium",
+        "German states",
+        "Science",
+        "Chemistry",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1867",
+      "description": "Nitroglycerin, discovered by Ascanio Sobrero in 1847, was far more powerful than gunpowder but so unstable that it could detonate from a light jolt or temperature change; a nitroglycerin explosion at Alfred Nobel's own factory in 1864 killed his younger brother Emil and several workers. Rather than abandon the compound, Nobel searched for a way to make it safe to transport and handle without losing its explosive force.\n\nHe found that kieselguhr, a soft, porous sedimentary rock made of fossilized diatoms, could absorb nitroglycerin into a stable paste that would not detonate without a deliberate blasting cap, while releasing its full force on command. Nobel patented the mixture as dynamite in 1867, and it transformed mining, tunneling, canal building, and railway construction by making large-scale rock removal safe and practical; wartime demand for dynamite and other explosives also made Nobel one of the richest men of his era, and his will used that fortune to establish the Nobel Prizes.",
+      "description_ru": "Нитроглицерин, открытый Асканио Собреро в 1847 году, был гораздо мощнее пороха, но настолько нестабилен, что мог взорваться от лёгкого толчка или перепада температуры; взрыв нитроглицерина на собственном заводе Альфреда Нобеля в 1864 году убил его младшего брата Эмиля и нескольких рабочих. Вместо того чтобы отказаться от этого вещества, Нобель искал способ сделать его безопасным для перевозки и обращения, не теряя взрывной силы.\n\nОн обнаружил, что кизельгур — мягкая пористая осадочная порода из окаменевших диатомовых водорослей — способен впитывать нитроглицерин, образуя устойчивую пасту, которая не детонировала без намеренного взрывателя, но высвобождала полную мощь по команде. В 1867 году Нобель запатентовал эту смесь под названием «динамит», и она преобразила горное дело, строительство туннелей, каналов и железных дорог, сделав масштабную выемку скальной породы безопасной и практичной; военный спрос на динамит и другие взрывчатые вещества также сделал Нобеля одним из богатейших людей своей эпохи, а его завещание использовало это состояние для учреждения Нобелевских премий.",
+      "era": "AD",
+      "latitude": 59.3293,
+      "longitude": 18.0686,
+      "name": "Nobel patents dynamite",
+      "name_ru": "Нобель патентует динамит",
+      "source": "https://en.wikipedia.org/wiki/Dynamite",
+      "tags": [
+        "Sweden",
+        "Swedish",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Technology",
+        "Trade"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "18.08.1868",
+      "description": "During a total solar eclipse visible from Guntur, India, on 18 August 1868, the French astronomer Pierre Janssen pointed a spectroscope at the Sun's chromosphere, the faint outer layer briefly visible when the Moon blocks the bright disk, and recorded a sharp yellow spectral line that did not match the known signature of sodium or any other identified element. Independently, two months later on 20 October 1868, the English astronomer Norman Lockyer observed the same unexplained yellow line without waiting for an eclipse, using a new technique that filtered out the Sun's glare.\n\nLockyer, working with the chemist Edward Frankland, concluded the line belonged to an element not yet found on Earth and proposed the name helium, from helios, Greek for sun. The element remained purely a solar curiosity for 27 years, until the Scottish chemist William Ramsay detected the same spectral line in gas released by heating a uranium-bearing mineral, cleveite, in 1895, proving helium existed on Earth as well.",
+      "description_ru": "Во время полного солнечного затмения, видимого из индийского города Гунтур 18 августа 1868 года, французский астроном Пьер Жансен направил спектроскоп на солнечную хромосферу — слабый внешний слой, на мгновение видимый, когда Луна закрывает яркий диск, — и зафиксировал резкую жёлтую спектральную линию, не совпадавшую с известным признаком натрия или какого-либо другого установленного элемента. Независимо от него, два месяца спустя, 20 октября 1868 года, английский астроном Норман Локьер наблюдал ту же необъяснённую жёлтую линию, не дожидаясь затмения, с помощью новой методики, отфильтровывавшей солнечный блеск.\n\nЛокьер вместе с химиком Эдвардом Франклендом заключил, что линия принадлежит элементу, ещё не найденному на Земле, и предложил название «гелий» от греческого helios — «солнце». 27 лет элемент оставался чисто солнечной диковинкой, пока шотландский химик Уильям Рамзай в 1895 году не обнаружил ту же спектральную линию в газе, выделяющемся при нагревании уранового минерала клевеита, доказав, что гелий существует и на Земле.",
+      "era": "AD",
+      "latitude": 16.3067,
+      "longitude": 80.4365,
+      "name": "Helium is discovered in the Sun's spectrum",
+      "name_ru": "Открытие гелия в спектре Солнца",
+      "source": "https://en.wikipedia.org/wiki/Helium",
+      "tags": [
+        "Indian",
+        "French",
+        "Great Britain",
+        "Innovation",
+        "Science",
+        "Astronomy",
+        "Chemistry",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.03.1869",
+      "description": "Dmitri Mendeleev, writing a chemistry textbook in Saint Petersburg, arranged the 63 elements then known into a table ordered by increasing atomic weight, and found that elements with similar chemical behavior lined up in regular, repeating columns. Where the pattern broke, rather than force an element into the wrong place, Mendeleev left blank gaps, confident that undiscovered elements belonged there, and he went further by predicting the approximate atomic weight and chemical properties of three of them in advance.\n\nWithin fifteen years, all three predicted elements were found and matched Mendeleev's forecasts closely: gallium in 1875, scandium in 1879, and germanium in 1886, the last confirming his estimates for density, melting point, and oxide behavior almost exactly. The predictive success converted the periodic table from a convenient filing scheme into strong evidence that the elements followed an underlying physical order, decades before atomic structure explained why the pattern existed at all.",
+      "description_ru": "Дмитрий Менделеев, работая над учебником химии в Санкт-Петербурге, расположил 63 известных на тот момент элемента в таблицу по возрастанию атомного веса и обнаружил, что элементы со сходным химическим поведением выстраиваются в регулярные повторяющиеся столбцы. Там, где закономерность нарушалась, Менделеев не стал силой втискивать элемент не на своё место, а оставил пустые клетки, будучи уверен, что там должны находиться ещё не открытые элементы, и пошёл дальше, заранее предсказав примерный атомный вес и химические свойства трёх из них.\n\nВ течение пятнадцати лет все три предсказанных элемента были найдены и почти точно совпали с прогнозами Менделеева: галлий в 1875 году, скандий в 1879-м и германий в 1886-м, причём последний почти точно подтвердил его оценки плотности, температуры плавления и поведения оксида. Этот предсказательный успех превратил периодическую таблицу из удобной системы учёта в весомое доказательство того, что элементы подчиняются лежащему в основе физическому порядку, — за десятилетия до того, как строение атома объяснило причину этой закономерности.",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "Mendeleev publishes the periodic table",
+      "name_ru": "Менделеев публикует периодическую таблицу",
+      "source": "https://en.wikipedia.org/wiki/Periodic_table",
+      "tags": [
+        "Russian Empire",
+        "Russian",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Mathematics",
+        "Text"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.05.1884",
+      "description": "Submitting his doctoral dissertation at Uppsala University in 1884, the 25-year-old Svante Arrhenius proposed that when salts, acids, and bases dissolve in water, they do not simply mix with it but split apart into electrically charged particles, which he called ions, and that these free ions are what allow the solution to conduct electricity. The idea ran against the standard chemical view that stable compounds like table salt could not spontaneously break into charged fragments while just sitting in water.\n\nThe examining committee at Uppsala found the thesis unconvincing and awarded it the lowest passing grade, fourth class, nearly ending Arrhenius's academic career before it began. He sent copies to leading chemists elsewhere in Europe, including Wilhelm Ostwald and Jacobus van 't Hoff, who recognized the theory's strength and helped establish it as a foundation of physical chemistry. Nineteen years after his thesis barely passed, Arrhenius won the 1903 Nobel Prize in Chemistry for the same work.",
+      "description_ru": "Подавая докторскую диссертацию в Уппсальском университете в 1884 году, 25-летний Сванте Аррениус предположил, что соли, кислоты и основания, растворяясь в воде, не просто смешиваются с ней, а распадаются на электрически заряженные частицы, названные им ионами, и именно эти свободные ионы позволяют раствору проводить электричество. Идея шла вразрез с общепринятым химическим взглядом, согласно которому устойчивые соединения вроде поваренной соли не могут самопроизвольно распадаться на заряженные фрагменты, просто находясь в воде.\n\nЭкзаменационная комиссия в Уппсале сочла диссертацию неубедительной и присвоила ей низшую проходную оценку четвёртого класса, едва не прервав научную карьеру Аррениуса в самом начале. Он разослал копии ведущим химикам других стран Европы, включая Вильгельма Оствальда и Якоба Вант-Гоффа, которые оценили силу теории и помогли утвердить её как основу физической химии. Через девятнадцать лет после диссертации, едва сданной на проходной балл, Аррениус получил за эту же работу Нобелевскую премию по химии 1903 года.",
+      "era": "AD",
+      "latitude": 59.8586,
+      "longitude": 17.6389,
+      "name": "Arrhenius proposes ionic dissociation theory",
+      "name_ru": "Аррениус предлагает теорию электролитической диссоциации",
+      "source": "https://en.wikipedia.org/wiki/Svante_Arrhenius",
+      "tags": [
+        "Sweden",
+        "Swedish",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Education",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "13.08.1894",
+      "description": "The physicist Lord Rayleigh noticed a small but consistent discrepancy: nitrogen gas extracted from the air was always slightly heavier, by about half a percent, than nitrogen prepared by chemical reactions from compounds such as ammonia. The gap was too small to be measurement error but too large to ignore, and Rayleigh could not explain it through impurities he knew how to test for.\n\nWorking with the chemist William Ramsay, Rayleigh identified the cause: atmospheric nitrogen contained a small admixture, roughly one percent by volume, of a previously unknown gas that would not react with anything they tried, including red-hot magnesium and electric sparks passed through it repeatedly. They announced the new element on 13 August 1894, naming it argon, from the Greek word for lazy or inactive. Its complete chemical unreactivity did not fit any known group on Mendeleev's periodic table, and the search it triggered turned up the rest of the noble gases, neon, krypton, and xenon, within the following four years.",
+      "description_ru": "Физик лорд Рэлей заметил небольшое, но стабильное расхождение: азот, выделенный из воздуха, всегда оказывался чуть тяжелее — примерно на полпроцента — азота, полученного химическими реакциями из таких соединений, как аммиак. Разница была слишком мала для ошибки измерения, но слишком велика, чтобы её игнорировать, а объяснить её известными ему примесями Рэлей не мог.\n\nРаботая вместе с химиком Уильямом Рамзаем, Рэлей установил причину: атмосферный азот содержал небольшую примесь, около одного процента по объёму, ранее неизвестного газа, который не вступал ни в какие реакции, включая контакт с раскалённым магнием и многократные электрические искры. 13 августа 1894 года они объявили об открытии нового элемента, назвав его аргоном — от греческого слова «ленивый» или «бездеятельный». Его полная химическая инертность не вписывалась ни в одну известную группу периодической таблицы Менделеева, а вызванные этим открытием поиски привели в течение следующих четырёх лет к открытию остальных благородных газов — неона, криптона и ксенона.",
+      "era": "AD",
+      "latitude": 51.5225,
+      "longitude": -0.1344,
+      "name": "Rayleigh and Ramsay discover argon",
+      "name_ru": "Рэлей и Рамзай открывают аргон",
+      "source": "https://en.wikipedia.org/wiki/Argon",
+      "tags": [
+        "Great Britain",
+        "English",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Physics",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1907",
+      "description": "Belgian-born chemist Leo Baekeland, working in a home laboratory in Yonkers, New York, was investigating a sticky, hard-to-control resin that formed when phenol and formaldehyde reacted, a combination earlier chemists had mostly treated as a laboratory nuisance that fouled glassware. Baekeland found that by carefully controlling the temperature, pressure, and proportions of the reaction inside a pressurized vessel he called a bakelizer, he could direct the reaction to a useful endpoint rather than an uncontrolled mess.\n\nThe resulting material, which he patented in 1907 and named Bakelite, could be molded into almost any shape while soft and then cured permanently hard; once set, heat could no longer soften or reshape it, unlike natural materials such as shellac or celluloid. Because it did not conduct electricity, resisted heat, and held fine molded detail, Bakelite quickly appeared in telephones, radio cabinets, electrical switches, and billiard balls, and is generally credited as the first plastic made from entirely synthetic components with no natural material at its core.",
+      "description_ru": "Бельгийский по происхождению химик Лео Бакеланд, работая в домашней лаборатории в Йонкерсе, штат Нью-Йорк, исследовал липкую, трудноуправляемую смолу, образующуюся при реакции фенола с формальдегидом, — комбинацию, которую прежние химики в основном считали лабораторной неприятностью, пачкающей посуду. Бакеланд обнаружил, что, тщательно контролируя температуру, давление и пропорции реакции внутри герметичного сосуда, названного им бакелизатором, можно направить реакцию к полезному результату вместо неуправляемого месива.\n\nПолученный материал, запатентованный в 1907 году под названием «бакелит», можно было отливать в любую форму, пока он мягкий, а затем окончательно затвердить; после затвердевания нагрев уже не мог размягчить или изменить его форму, в отличие от природных материалов вроде шеллака или целлулоида. Поскольку бакелит не проводил электричество, выдерживал нагрев и сохранял мелкие детали формовки, он быстро появился в телефонах, корпусах радиоприёмников, электрических выключателях и бильярдных шарах, и считается первым пластиком, полностью состоящим из синтетических компонентов без какой-либо природной основы.",
+      "era": "AD",
+      "latitude": 40.9312,
+      "longitude": -73.8988,
+      "name": "Baekeland invents Bakelite, the first fully synthetic plastic",
+      "name_ru": "Бакеланд изобретает бакелит, первый полностью синтетический пластик",
+      "source": "https://en.wikipedia.org/wiki/Bakelite",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Belgium",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "02.07.1909",
+      "description": "Agricultural scientists around 1900 warned that the world's supply of fixed nitrogen for fertilizer, drawn mainly from Chilean saltpeter deposits and seabird guano, would run out within a few decades, threatening the food supply for a growing global population, since nitrogen pulled from the air by ordinary means resisted reacting with anything. Nitrogen gas makes up roughly four-fifths of the atmosphere, but its two atoms are bound together so tightly that converting it into a usable compound required breaking one of the strongest bonds in chemistry.\n\nAt Karlsruhe on 2 July 1909, the chemist Fritz Haber demonstrated a small-scale process that forced nitrogen and hydrogen gas to combine into ammonia under roughly 200 atmospheres of pressure, 500 degrees Celsius, and an osmium catalyst. The engineer Carl Bosch, working for the chemical company BASF, then solved the industrial problem of building equipment that could withstand those extreme conditions continuously, and BASF opened the first large-scale ammonia plant at Oppau in 1913. The Haber-Bosch process is credited with making possible the synthetic fertilizer that today sustains roughly half of the world's food production; Haber later also directed Germany's chemical weapons program in the First World War.",
+      "description_ru": "Агрономы около 1900 года предупреждали, что мировые запасы связанного азота для удобрений, добываемого в основном из чилийской селитры и гуано морских птиц, иссякнут в течение нескольких десятилетий, угрожая продовольствию растущего населения планеты, поскольку азот, извлечённый из воздуха обычными способами, не вступал ни в какие реакции. Газообразный азот составляет примерно четыре пятых атмосферы, но его два атома связаны настолько прочно, что превращение его в пригодное соединение требовало разрыва одной из самых прочных химических связей.\n\n2 июля 1909 года в Карлсруэ химик Фриц Хабер продемонстрировал небольшой процесс, в котором азот и водород под давлением около 200 атмосфер, при температуре 500 градусов Цельсия и с осмиевым катализатором соединялись в аммиак. Инженер Карл Бош, работавший в химической компании BASF, затем решил промышленную задачу создания оборудования, способного выдерживать эти экстремальные условия непрерывно, и в 1913 году BASF открыла первый крупный завод по производству аммиака в Оппау. Считается, что процесс Хабера-Боша сделал возможным синтетическое удобрение, которое сегодня обеспечивает примерно половину мирового производства продовольствия; позднее Хабер также руководил немецкой программой химического оружия в годы Первой мировой войны.",
+      "era": "AD",
+      "latitude": 49.0069,
+      "longitude": 8.4037,
+      "name": "Haber synthesizes ammonia from nitrogen and hydrogen",
+      "name_ru": "Хабер синтезирует аммиак из азота и водорода",
+      "source": "https://en.wikipedia.org/wiki/Haber_process",
+      "tags": [
+        "German states",
+        "German Empire",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Technology",
+        "Agriculture"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1910",
+      "description": "Marie Curie and her husband Pierre had announced the existence of radium in 1898, inferring it from the intense radioactivity of a substance present only in trace amounts in uranium ore, but for over a decade the element was known only through its compounds, never as a pure metal. After Pierre's death in 1906, Marie continued the laboratory work alone, processing tons of pitchblende ore residue through repeated rounds of chemical separation and crystallization to concentrate the barely detectable quantities of radium hidden within it.\n\nWorking with the chemist André-Louis Debierne in 1910, Curie finally isolated radium in its pure metallic form through electrolysis, and determined its atomic weight with precision. The achievement earned her the 1911 Nobel Prize in Chemistry, a second Nobel after sharing the 1903 Physics Prize for the earlier discovery of radioactivity, making her the first person to win Nobel Prizes in two different scientific fields. The isolation also gave other researchers a verified, standardized sample of the element to work from for the first time.",
+      "description_ru": "Мария Кюри вместе с мужем Пьером объявили о существовании радия в 1898 году, выведя его из интенсивной радиоактивности вещества, присутствовавшего лишь в следовых количествах в урановой руде, но более десяти лет элемент был известен только по своим соединениям, а не в виде чистого металла. После смерти Пьера в 1906 году Мария продолжила лабораторную работу в одиночку, перерабатывая тонны остатков урановой смоляной руды через многократные циклы химического разделения и кристаллизации, чтобы сконцентрировать едва уловимые количества скрытого в ней радия.\n\nРаботая вместе с химиком Андре-Луи Дебьерном в 1910 году, Кюри наконец выделила радий в чистом металлическом виде путём электролиза и точно определила его атомный вес. Это достижение принесло ей Нобелевскую премию по химии 1911 года — вторую Нобелевскую премию после совместной премии по физике 1903 года за открытие радиоактивности, что сделало её первым человеком, получившим Нобелевские премии в двух разных научных областях. Выделение также впервые дало другим исследователям проверенный, стандартизированный образец элемента для дальнейшей работы.",
+      "era": "AD",
+      "latitude": 48.8462,
+      "longitude": 2.3431,
+      "name": "Marie Curie isolates pure radium metal",
+      "name_ru": "Мария Кюри выделяет чистый металлический радий",
+      "source": "https://en.wikipedia.org/wiki/Marie_Curie",
+      "tags": [
+        "France",
+        "French",
+        "Poland",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Physics",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.04.1916",
+      "description": "Chemists before 1916 could describe which atoms combined to form a molecule but had no clear physical picture of what held them together, especially for molecules made of similar atoms, such as two hydrogen atoms bonded to each other, where the usual explanation of attraction between opposite electrical charges did not apply. Gilbert N. Lewis, a chemistry professor at Berkeley, proposed in a paper published in the Journal of the American Chemical Society that atoms bond by sharing a pair of electrons between them, with each atom contributing one electron to the shared pair.\n\nLewis illustrated this with simple diagrams showing atoms as a symbol surrounded by dots representing their outer electrons, with shared pairs drawn between bonded atoms, a notation now called a Lewis structure. The paper also introduced the idea that atoms tend toward a stable configuration of eight outer electrons, later known as the octet rule. These tools became the standard way chemistry students and working chemists reason about and sketch how molecules are built, still taught in introductory chemistry a century later.",
+      "description_ru": "До 1916 года химики могли указать, какие атомы соединяются в молекулу, но не имели ясной физической картины того, что их удерживает вместе, особенно для молекул из одинаковых атомов — например, двух атомов водорода, связанных друг с другом, — где обычное объяснение через притяжение противоположных зарядов не работало. Гилберт Льюис, профессор химии в Беркли, в статье, опубликованной в Journal of the American Chemical Society, предположил, что атомы связываются, деля между собой пару электронов, причём каждый атом вносит в эту общую пару по одному электрону.\n\nЛьюис проиллюстрировал это простыми схемами, изображая атомы в виде символа, окружённого точками, обозначающими внешние электроны, а общие пары рисовал между связанными атомами — обозначение, теперь называемое структурой Льюиса. Статья также ввела идею о том, что атомы стремятся к устойчивой конфигурации из восьми внешних электронов, позднее названной правилом октета. Эти инструменты стали стандартным способом, которым студенты-химики и практикующие химики рассуждают о строении молекул и зарисовывают его, — их преподают в начальных курсах химии и столетие спустя.",
+      "era": "AD",
+      "latitude": 37.8719,
+      "longitude": -122.2585,
+      "name": "Lewis's \"The Atom and the Molecule\"",
+      "name_ru": "\"Атом и молекула\" Льюиса",
+      "source": "https://en.wikipedia.org/wiki/Gilbert_N._Lewis",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Text"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "28.02.1935",
+      "description": "Wallace Carothers led a research group at the DuPont chemical company tasked with understanding polymers, long chain-like molecules built from repeating units, at a time when many chemists still doubted such giant molecules existed at all. Carothers's team had already produced neoprene synthetic rubber when they turned to polyamides, reacting a diamine with a diacid to form long repeating chains, and on 28 February 1935 produced a polymer, labeled polymer 6-6 for the six carbon atoms in each of its two building blocks, that could be drawn out into a strong, silky fiber once cooled and stretched.\n\nUnlike natural silk, the new fiber resisted moisture, held its shape, and could be manufactured in bulk from coal, water, and air, through petroleum-derived chemicals. DuPont publicly announced the fiber, naming it nylon, in 1938 and launched nylon stockings commercially in 1940, selling out so quickly that women lined up outside stores; wartime demand soon redirected nylon production toward parachutes and rope. Carothers did not live to see this success, taking his own life in 1937 after a long struggle with depression.",
+      "description_ru": "Уоллес Карозерс возглавлял исследовательскую группу в химической компании DuPont, которой поручили разобраться в полимерах — длинных цепочечных молекулах из повторяющихся звеньев, — в то время как многие химики всё ещё сомневались в самом существовании таких гигантских молекул. Группа Карозерса уже создала синтетический каучук неопрен, когда обратилась к полиамидам, получая длинные повторяющиеся цепи реакцией диамина с диацидом, и 28 февраля 1935 года получила полимер, названный «полимером 6-6» по числу атомов углерода в каждом из двух его строительных блоков, который после охлаждения и вытягивания превращался в прочное шелковистое волокно.\n\nВ отличие от натурального шёлка, новое волокно не впитывало влагу, сохраняло форму и могло производиться в промышленных масштабах из угля, воды и воздуха через химикаты, получаемые из нефти. В 1938 году DuPont публично объявила о волокне под названием «нейлон», а в 1940 году начала коммерческую продажу нейлоновых чулок, которые раскупались так быстро, что женщины выстраивались в очереди у магазинов; с началом войны спрос быстро переориентировал производство нейлона на парашюты и верёвки. Карозерс не дожил до этого успеха, покончив с собой в 1937 году после долгой борьбы с депрессией.",
+      "era": "AD",
+      "latitude": 39.7584,
+      "longitude": -75.5466,
+      "name": "Carothers synthesizes nylon",
+      "name_ru": "Карозерс синтезирует нейлон",
+      "source": "https://en.wikipedia.org/wiki/Nylon",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1939",
+      "description": "Linus Pauling, a chemistry professor at Caltech, spent the 1930s applying the new quantum mechanics developed by physicists to the old chemical question of why atoms bond the way they do and why molecules take the shapes they take. In 1939 he gathered a decade of this work into The Nature of the Chemical Bond, introducing electronegativity as a numerical scale for how strongly an atom pulls shared electrons toward itself, resonance to describe molecules whose true structure is a blend of several possible bonding patterns, such as benzene, and orbital hybridization to explain why carbon forms four bonds arranged in specific three-dimensional shapes rather than at arbitrary angles.\n\nThe book translated quantum theory's abstract mathematics into concepts and diagrams that working chemists, not just physicists, could use directly to predict molecular geometry, reactivity, and bond strength, and it became the most cited chemistry text of the twentieth century. Pauling won the 1954 Nobel Prize in Chemistry largely for this work, and in 1962 won a second, unshared Nobel Peace Prize for his campaign against atmospheric nuclear weapons testing, becoming the only person to win two unshared Nobel Prizes.",
+      "description_ru": "Лайнус Полинг, профессор химии в Калтехе, в 1930-е годы применял новую квантовую механику, разработанную физиками, к старому химическому вопросу о том, почему атомы связываются именно так и почему молекулы принимают именно такую форму. В 1939 году он собрал десятилетие этой работы в книге «Природа химической связи», введя электроотрицательность как числовую шкалу того, насколько сильно атом притягивает к себе общие электроны, резонанс — для описания молекул, истинная структура которых представляет собой смесь нескольких возможных схем связей, как у бензола, и гибридизацию орбиталей — для объяснения того, почему углерод образует четыре связи, расположенные под определёнными пространственными углами, а не произвольно.\n\nКнига перевела абстрактную математику квантовой теории в понятия и схемы, которыми практикующие химики, а не только физики, могли напрямую пользоваться для предсказания геометрии молекул, реакционной способности и прочности связей, и стала самым цитируемым химическим текстом XX века. В значительной степени за эту работу Полинг получил Нобелевскую премию по химии 1954 года, а в 1962 году — вторую, единоличную Нобелевскую премию мира за кампанию против атмосферных ядерных испытаний, став единственным человеком, получившим две единоличные Нобелевские премии.",
+      "era": "AD",
+      "latitude": 34.1377,
+      "longitude": -118.1253,
+      "name": "Pauling's \"The Nature of the Chemical Bond\"",
+      "name_ru": "\"Природа химической связи\" Полинга",
+      "source": "https://en.wikipedia.org/wiki/The_Nature_of_the_Chemical_Bond",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Physics",
+        "Text"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "23.02.1941",
+      "description": "Glenn Seaborg's research group at Berkeley bombarded uranium-238 with deuterons accelerated in a cyclotron, producing neptunium-238, an unstable new element just beyond uranium on the periodic table, which then decayed further into an even heavier, previously unknown element. On the night of 23-24 February 1941, after chemically separating the sample from the uranium and neptunium around it, the team confirmed the new element's identity and its mass number, 238.\n\nThe team later produced the much more significant isotope plutonium-239 and, in a self-imposed decision, kept the discovery secret, withholding publication until after the Second World War because the isotope's capacity to sustain a nuclear chain reaction made it a candidate for weapons use. Plutonium-239 became the fissile core of the Trinity test device detonated in July 1945 and the bomb dropped on Nagasaki weeks later. Seaborg went on to lead the identification of several more transuranium elements and proposed the actinide series, a reorganization of the periodic table's bottom row that is still used today.",
+      "description_ru": "Исследовательская группа Гленна Сиборга в Беркли бомбардировала уран-238 дейтронами, ускоренными в циклотроне, получив нептуний-238 — нестабильный новый элемент сразу за ураном в периодической таблице, который затем распадался дальше в ещё более тяжёлый, ранее неизвестный элемент. В ночь с 23 на 24 февраля 1941 года, химически отделив образец от окружавших его урана и нептуния, команда подтвердила идентичность нового элемента и его массовое число — 238.\n\nПозднее команда получила гораздо более значимый изотоп плутоний-239 и по собственному решению сохранила открытие в тайне, отложив публикацию до окончания Второй мировой войны, поскольку способность изотопа поддерживать ядерную цепную реакцию делала его кандидатом для оружейного применения. Плутоний-239 стал делящимся ядром устройства испытания «Тринити», взорванного в июле 1945 года, и бомбы, сброшенной на Нагасаки несколько недель спустя. Сиборг впоследствии возглавил идентификацию ещё нескольких трансурановых элементов и предложил ряд актиноидов — реорганизацию нижней строки периодической таблицы, используемую по сей день.",
+      "era": "AD",
+      "latitude": 37.8719,
+      "longitude": -122.2585,
+      "name": "Seaborg's team identifies plutonium",
+      "name_ru": "Команда Сиборга идентифицирует плутоний",
+      "source": "https://en.wikipedia.org/wiki/Plutonium",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Physics",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1956",
+      "description": "Vitamin B12, isolated in 1948 and essential for preventing pernicious anemia, was the most structurally complex non-polymeric molecule anyone had attempted to decode when Dorothy Hodgkin at Oxford took on the problem using X-ray crystallography, a technique that infers a molecule's three-dimensional atomic arrangement from the pattern formed when X-rays scatter off a crystal of the substance. The molecule's roughly 180 atoms, arranged around a central cobalt atom in a complex ring structure, produced diffraction data far too intricate to analyze by hand within a practical timeframe.\n\nHodgkin's team used one of the earliest electronic computers, at first in Britain and later a more powerful one in California reached by transatlantic collaboration, to process the thousands of measurements the crystal's diffraction pattern generated. By 1956 the full structure was solved, revealing B12's distinctive corrin ring. Hodgkin received the 1964 Nobel Prize in Chemistry for this and her related work solving the structures of penicillin in 1945 and, later, insulin in 1969, becoming the first British woman to win an unshared Nobel Prize.",
+      "description_ru": "Витамин B12, выделенный в 1948 году и необходимый для предотвращения злокачественной анемии, был самой структурно сложной неполимерной молекулой, которую кто-либо пытался расшифровать, когда Дороти Ходжкин в Оксфорде взялась за эту задачу методом рентгеноструктурного анализа — техники, выводящей трёхмерное расположение атомов молекулы по рисунку рассеяния рентгеновских лучей на кристалле вещества. Около 180 атомов молекулы, расположенных вокруг центрального атома кобальта в сложной кольцевой структуре, давали дифракционные данные, слишком запутанные для ручного анализа за разумное время.\n\nКоманда Ходжкин использовала один из первых электронных компьютеров — сначала в Великобритании, а затем более мощный в Калифорнии, подключённый через трансатлантическое сотрудничество, — для обработки тысяч измерений, порождаемых дифракционной картиной кристалла. К 1956 году структура была полностью установлена, раскрыв характерное коррин-кольцо B12. Ходжкин получила Нобелевскую премию по химии 1964 года за эту и связанную с ней работу по установлению структуры пенициллина в 1945 году и, позднее, инсулина в 1969-м, став первой британкой, получившей единоличную Нобелевскую премию.",
+      "era": "AD",
+      "latitude": 51.7548,
+      "longitude": -1.2544,
+      "name": "Hodgkin solves the structure of vitamin B12",
+      "name_ru": "Ходжкин устанавливает структуру витамина B12",
+      "source": "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+      "tags": [
+        "Great Britain",
+        "English",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Medicine",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "28.06.1974",
+      "description": "Chlorofluorocarbons, or CFCs, were prized as refrigerants and aerosol propellants precisely because they were chemically inert at ground level, non-flammable, non-toxic, and seemingly indestructible. At the University of California, Irvine, the chemists Mario Molina and F. Sherwood Rowland calculated what happened to CFC molecules once they drifted, over years, up into the stratosphere: ultraviolet light there, far more intense than at ground level, broke the CFC molecules apart and released free chlorine atoms.\n\nMolina and Rowland showed that each freed chlorine atom could destroy tens of thousands of ozone molecules in a repeating catalytic chain reaction without being consumed itself, threatening the stratospheric ozone layer that blocks most of the Sun's harmful ultraviolet radiation from reaching the surface. Published in Nature in June 1974, the prediction was initially dismissed by the chemical industry, but was dramatically confirmed when British researchers measured a severe seasonal thinning of ozone over Antarctica in 1985. The finding led to the 1987 Montreal Protocol phasing out CFCs, the only United Nations treaty ever ratified by every country on Earth, and Molina, Rowland, and Paul Crutzen shared the 1995 Nobel Prize in Chemistry.",
+      "description_ru": "Хлорфторуглероды, или фреоны, ценились как хладагенты и аэрозольные пропелленты именно потому, что были химически инертны у поверхности земли, негорючи, нетоксичны и казались неразрушимыми. В Калифорнийском университете в Ирвайне химики Марио Молина и Шервуд Роуланд рассчитали, что происходит с молекулами фреонов, когда те за годы поднимаются в стратосферу: ультрафиолетовое излучение там, гораздо более интенсивное, чем у поверхности, разрушает молекулы фреонов и высвобождает свободные атомы хлора.\n\nМолина и Роуланд показали, что каждый освободившийся атом хлора способен разрушить десятки тысяч молекул озона в повторяющейся каталитической цепной реакции, сам при этом не расходуясь, угрожая стратосферному озоновому слою, который блокирует большую часть вредного ультрафиолетового излучения Солнца, не пропуская его к поверхности. Опубликованное в журнале Nature в июне 1974 года предсказание поначалу было отвергнуто химической промышленностью, но получило драматическое подтверждение, когда британские исследователи в 1985 году зафиксировали резкое сезонное истончение озонового слоя над Антарктидой. Открытие привело к Монреальскому протоколу 1987 года о поэтапном отказе от фреонов — единственному договору ООН, когда-либо ратифицированному всеми странами мира, а Молина, Роуланд и Пауль Крутцен разделили Нобелевскую премию по химии 1995 года.",
+      "era": "AD",
+      "latitude": 33.6405,
+      "longitude": -117.8443,
+      "name": "Rowland and Molina link CFCs to ozone depletion",
+      "name_ru": "Роуланд и Молина связывают фреоны с разрушением озонового слоя",
+      "source": "https://en.wikipedia.org/wiki/Ozone_depletion",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Mexico",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Discovery"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.09.1985",
+      "description": "At Rice University in Houston, Harold Kroto, Robert Curl, and Richard Smalley used a laser to vaporize graphite inside a chamber, recreating conditions similar to the carbon-rich atmosphere of a dying red giant star that Kroto wanted to study. Analyzing the resulting carbon clusters with a mass spectrometer, the team found one cluster size, built of exactly 60 carbon atoms, that appeared far more often and far more stable than its neighbors, regardless of how they adjusted the experiment.\n\nWorking out how 60 identical carbon atoms could form an unusually stable, symmetric structure, the team arrived at a hollow sphere made of twelve pentagons and twenty hexagons, the same geometric pattern as a standard soccer ball and the geodesic domes popularized by the architect Buckminster Fuller; they named the molecule buckminsterfullerene in his honor. The discovery, published in September 1985, revealed an entirely new, stable form of pure carbon beyond the two long known, diamond and graphite, and opened the field of nanomaterials, leading directly to carbon nanotubes and later graphene. Kroto, Curl, and Smalley shared the 1996 Nobel Prize in Chemistry.",
+      "description_ru": "В Университете Райса в Хьюстоне Гарольд Крото, Роберт Керл и Ричард Смолли с помощью лазера испаряли графит в камере, воссоздавая условия, сходные с богатой углеродом атмосферой умирающего красного гиганта, которую Крото хотел изучить. Анализируя образующиеся углеродные кластеры масс-спектрометром, команда обнаружила, что кластер из ровно 60 атомов углерода возникает заметно чаще и устойчивее своих соседей, независимо от того, как настраивался эксперимент.\n\nРазбираясь, как 60 одинаковых атомов углерода могут образовать необычно устойчивую симметричную структуру, команда пришла к выводу о полой сфере из двенадцати пятиугольников и двадцати шестиугольников — той же геометрии, что и у обычного футбольного мяча и геодезических куполов, популяризированных архитектором Бакминстером Фуллером; молекулу назвали бакминстерфуллереном в его честь. Открытие, опубликованное в сентябре 1985 года, выявило совершенно новую устойчивую форму чистого углерода помимо двух давно известных — алмаза и графита — и открыло область наноматериалов, напрямую приведя к созданию углеродных нанотрубок, а позднее графена. Крото, Керл и Смолли разделили Нобелевскую премию по химии 1996 года.",
+      "era": "AD",
+      "latitude": 29.7174,
+      "longitude": -95.4018,
+      "name": "Kroto, Curl, and Smalley discover buckminsterfullerene",
+      "name_ru": "Крото, Керл и Смолли открывают бакминстерфуллерен",
+      "source": "https://en.wikipedia.org/wiki/Buckminsterfullerene",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Great Britain",
+        "Innovation",
+        "Science",
+        "Chemistry",
+        "Discovery"
+      ],
+      "type": "scientific"
+    }
+  ],
+  "filename": "chemistry.json"
+}
