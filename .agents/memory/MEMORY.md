@@ -11,3 +11,4 @@
 - [Atomic dataset events & cross-file duplicates](atomic-dataset-events.md) — one date/place/happening per event, tag-chain a person's arc across entries instead of one multi-year summary; grep sibling files for duplicate events before finalizing.
 - [Mathematics collection scope](mathematics-collection-scope.md) — a worldwide supplement, not a consolidation; preserve mathematical events in their original regional datasets.
 - [Scientific dataset style](scientific-dataset-style.md) — the user's refined mathematics.json is the key reference: explain historical value, mechanisms, applications, and curious facts, not marker/date bookkeeping.
+- [Dataset fact-verification & titles](dataset-fact-verification-and-titles.md) — concrete fabrication/merge/arithmetic errors a user caught in biology.json; titles must be literal (work name or technical descriptor), never narrative headlines.
