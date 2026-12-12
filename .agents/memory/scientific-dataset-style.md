@@ -3,7 +3,7 @@ name: Scientific dataset style
 description: User-designated mathematics reference and writing conventions for all scientific datasets in timediverr.
 ---
 
-The user designated their refined `datasets/craft/mathematics.json` as the **key reference for any scientific dataset**. Use their version, not the earlier agent-authored text, when calibrating scientific descriptions.
+The user designated their refined `datasets/knowledge/mathematics.json` as the **key reference for any scientific dataset**. Use their version, not the earlier agent-authored text, when calibrating scientific descriptions.
 
 **Why:** The user explicitly explained that they added “historical value of each invention” and “more curious facts about each invention,” replacing boring explanations such as “point depicts not specific place, but...” and “date shows not exactly the date, but...”.
 
