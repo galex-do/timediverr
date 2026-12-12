@@ -1,5 +1,5 @@
 {
-  "description": "Dataset imported with 38 events",
+  "description": "Dataset imported with 49 events",
   "events": [
     {
       "date": "01.01.0875",
@@ -106,6 +106,26 @@
       "type": "scientific"
     },
     {
+      "date": "24.09.1852",
+      "description": "Free balloons went wherever the wind took them. French engineer Henri Giffard wanted a balloon a pilot could steer, so he built a cigar-shaped hydrogen envelope with a platform slung beneath it carrying a small steam engine, geared to a propeller.\n\nHe lifted off from the Hippodrome at Paris's Place de l'Étoile on 24 September 1852 and flew 27 kilometers to Élancourt in about three hours, steering with a sail-like rudder. The engine was too weak to fight the wind on the way back, but it had already done the job: Giffard had flown a powered aircraft under control, inventing the dirigible balloon half a century before anyone built a practical airplane.",
+      "description_ru": "Свободные воздушные шары летели туда, куда дул ветер. Французский инженер Анри Жиффар хотел шар, которым пилот мог бы управлять, и построил сигарообразную водородную оболочку с платформой, подвешенной снизу, где стоял небольшой паровой двигатель, соединённый с пропеллером.\n\n24 сентября 1852 года он поднялся с ипподрома на площади Этуаль в Париже и пролетел 27 километров до Элянкура примерно за три часа, управляя парусообразным рулём. Двигателя не хватило, чтобы на обратном пути бороться со встречным ветром, но дело было сделано: Жиффар совершил управляемый полёт на летательном аппарате с двигателем, изобретя дирижабль за полвека до появления работающего самолёта.",
+      "era": "AD",
+      "latitude": 48.8738,
+      "longitude": 2.295,
+      "name": "Henri Giffard flies the first powered, steerable airship",
+      "name_ru": "Анри Жиффар совершает первый управляемый полёт дирижабля",
+      "source": "https://en.wikipedia.org/wiki/Giffard_dirigible",
+      "tags": [
+        "French",
+        "France",
+        "Engineering ⚙️",
+        "Aviation",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
       "date": "01.01.1853",
       "description": "By the age of eighty, George Cayley had spent half a century building and launching unmanned scale-model gliders, refining his understanding of wing shape and stability with each iteration. In 1853, on his estate, he constructed a full-scale glider; according to legend, he placed his coachman inside, who then flew across a small valley.\n\nMost accounts suggest that the coachman emerged from the craft shaken and promptly resigned, telling Cayley that he had been hired to drive a carriage, not to fly. Whether this is fact or folklore, the point remains the same: half a century before the Wright brothers, Cayley had built the first glider capable of carrying a human being, having already completed the arduous conceptual work of determining what an aircraft should actually be. All that was missing was an engine — one light and powerful enough to keep the craft airborne on its own.",
       "description_ru": "К своим восьмидесяти годам Джордж Кейли уже полвека строил уменьшенные планеры и запускал их без пилота, каждый раз уточняя представления о форме крыла и устойчивости. В 1853 году в своём поместье он построил полноразмерный планер и, по преданию, посадил в него своего кучера, который перелетел на нём через небольшую долину.\n\nПо большинству версий, кучер вышел из планера потрясённым и тут же уволился, заявив Кейли, что нанимался возить коляску, а не летать. Правда это или легенда, суть не меняется: Кейли построил первый планер, способный нести человека, за полвека до братьев Райт, и к тому моменту уже проделал всю трудную концептуальную работу, разобравшись, каким должен быть самолёт. Не хватало лишь двигателя — достаточно лёгкого и мощного, чтобы удержать аппарат в воздухе самостоятельно.",
@@ -163,6 +183,46 @@
         "Aviation",
         "Innovation",
         "Science"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "02.07.1900",
+      "description": "Giffard-style airships kept their shape only because gas pressure held the envelope taut, which limited how large and sturdy they could be. Retired German cavalry officer Count Ferdinand von Zeppelin took a different approach: a rigid internal skeleton of aluminum rings and girders holding separate gasbags, with an outer fabric skin stretched over the frame.\n\nHis first airship, LZ 1, lifted off from a floating hangar on Lake Constance near Friedrichshafen on 2 July 1900, flew for about 18 minutes, and landed after a minor mechanical failure. It was slow and underpowered, and investors nearly abandoned the project soon after, but the rigid-frame design Zeppelin had just proven was the one that would carry his name through two world wars and into aviation history.",
+      "description_ru": "Дирижабли в духе Жиффара держали форму только за счёт давления газа внутри оболочки, а это ограничивало, насколько большими и прочными они могли быть. Отставной немецкий кавалерийский офицер граф Фердинанд фон Цеппелин пошёл другим путём: жёсткий внутренний каркас из алюминиевых колец и балок, несущий отдельные газовые баллоны, а сверху — натянутая на раму тканевая обшивка.\n\nЕго первый дирижабль, LZ 1, поднялся с плавучего ангара на Боденском озере близ Фридрихсхафена 2 июля 1900 года, пролетел около 18 минут и приземлился из-за небольшой поломки. Он был медленным и маломощным, и вскоре инвесторы чуть не закрыли проект, но жёсткая конструкция, которую Цеппелин только что доказал, станет той самой, что пронесёт его имя через две мировые войны в историю авиации.",
+      "era": "AD",
+      "latitude": 47.6557,
+      "longitude": 9.4776,
+      "name": "Count Zeppelin's LZ 1 makes the first rigid airship flight",
+      "name_ru": "LZ 1 графа Цеппелина совершает первый полёт жёсткого дирижабля",
+      "source": "https://en.wikipedia.org/wiki/Zeppelin_LZ_1",
+      "tags": [
+        "German",
+        "Imperial Germany",
+        "Engineering ⚙️",
+        "Aviation",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "19.10.1901",
+      "description": "A Paris prize of 100,000 francs waited for the first airship to fly from Saint-Cloud to the Eiffel Tower and back in under thirty minutes. Brazilian aviator Alberto Santos-Dumont had already wrecked one airship chasing it, left dangling from a hotel roof in Paris when his envelope lost gas mid-flight.\n\nOn 19 October 1901, flying his rebuilt No. 6, he reached the tower in nine minutes, then suffered an engine failure on the return leg and had to climb out onto the gondola rail without a harness to restart it. He crossed the finish line at 29 minutes 30 seconds, narrowly winning the prize after a dispute over the timing. The win made him a celebrity and non-rigid, engine-powered airships briefly the most glamorous way to fly over a city.",
+      "description_ru": "Парижский приз в 100 000 франков ждал первый дирижабль, способный долететь от Сен-Клу до Эйфелевой башни и обратно менее чем за тридцать минут. Бразильский авиатор Альберто Сантос-Дюмон уже разбил один дирижабль в погоне за этим призом, повиснув на крыше парижского отеля, когда оболочка потеряла газ прямо в полёте.\n\n19 октября 1901 года на перестроенном No. 6 он долетел до башни за девять минут, а на обратном пути у него отказал двигатель, и ему пришлось без страховки вылезти на поручень гондолы, чтобы его перезапустить. Он пересёк финишную черту за 29 минут 30 секунд, с трудом выиграв приз после спора вокруг хронометража. Победа сделала его знаменитостью, а мягкие дирижабли с двигателем — ненадолго самым эффектным способом летать над городом.",
+      "era": "AD",
+      "latitude": 48.8584,
+      "longitude": 2.2945,
+      "name": "Santos-Dumont circles the Eiffel Tower to win the Deutsch Prize",
+      "name_ru": "Сантос-Дюмон облетает Эйфелеву башню и выигрывает приз Дойча",
+      "source": "https://en.wikipedia.org/wiki/Santos-Dumont_number_6",
+      "tags": [
+        "Brazilian",
+        "Brazil",
+        "France",
+        "Aviation",
+        "Innovation",
+        "Technology"
       ],
       "type": "scientific"
     },
@@ -275,6 +335,26 @@
       "type": "scientific"
     },
     {
+      "date": "31.05.1915",
+      "description": "Airplanes in 1915 couldn't yet carry a useful bomb load very far, but Germany's rigid airships could fly high and far on long patrols, and the military saw them as a way to strike Britain directly for the first time in the war. On the night of 30–31 May 1915, Zeppelin LZ 38 crossed the coast near Margate and dropped roughly 120 incendiary bombs over north-east London.\n\nSeven people were killed and dozens of fires broke out, and British fighters couldn't climb fast enough to catch the airship before it turned for home. Over fifty more raids followed through 1918, killing over 1,400 people in total, and though bomber aircraft eventually took over the campaign as airships grew too vulnerable to attack, the Zeppelin raids were the first time a civilian population had been bombed from the air on a sustained basis.",
+      "description_ru": "Самолёты в 1915 году ещё не могли нести полезную бомбовую нагрузку на большое расстояние, а вот жёсткие немецкие дирижабли летали высоко и далеко в долгих патрулях, и военное командование увидело в них способ впервые за войну ударить напрямую по Британии. В ночь на 31 мая 1915 года цеппелин LZ 38 пересёк побережье у Маргейта и сбросил около 120 зажигательных бомб на северо-восток Лондона.\n\nПогибли семь человек, вспыхнули десятки пожаров, а британские истребители не успевали набрать высоту, чтобы перехватить дирижабль до его разворота домой. До 1918 года последовало ещё более пятидесяти налётов, унёсших в сумме свыше 1400 жизней, и хотя со временем кампанию перехватили бомбардировщики, когда дирижабли стали слишком уязвимы, именно цеппелиновые налёты впервые сделали бомбардировку мирного населения с воздуха регулярной практикой.",
+      "era": "AD",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "name": "Zeppelins bomb London for the first time",
+      "name_ru": "Цеппелины впервые бомбят Лондон",
+      "source": "https://en.wikipedia.org/wiki/German_bombing_of_Britain,_1914%E2%80%931918",
+      "tags": [
+        "German",
+        "Imperial Germany",
+        "Great Britain",
+        "Military",
+        "Aviation",
+        "WWI"
+      ],
+      "type": "scientific"
+    },
+    {
       "date": "09.12.1915",
       "description": "Every aircraft before 1915 was built the same basic way: a wooden skeleton, held rigid by a web of external wires, covered in fabric stretched tight like a drum skin. It was light, but fragile, flammable, and the bracing wires added drag. German engineer Hugo Junkers, who had spent years researching metal structures and thin sheet steel, bet that an all-metal design with no external bracing wires at all — a cantilever wing strong enough to hold itself up — could work instead.\n\nHis Junkers J 1, nicknamed \"Tin Donkey\" by skeptical pilots used to the lighter feel of wood and fabric, made its first flight in December 1915, built almost entirely from sheet steel. It was heavier and underpowered compared to its wood-framed rivals, and never saw real combat use, but it proved the concept worked. Junkers later switched to corrugated duralumin, lighter and stronger than steel, and that cantilever, metal-skinned formula became the direct ancestor of virtually every metal airliner and warplane built from the 1930s onward.",
       "description_ru": "Все самолёты до 1915 года строились примерно одинаково: деревянный каркас, скреплённый сеткой внешних расчалок, обтянутый тканью, натянутой как кожа барабана. Это была легкая, но хрупкая и легко воспламеняющаяся конструкция, а расчалки добавляли сопротивление воздуха. Немецкий инженер Хуго Юнкерс, годами изучавший металлические конструкции и тонкий листовой металл, поставил на то, что цельнометаллическая конструкция вовсе без внешних расчалок — консольное крыло, достаточно прочное, чтобы держать само себя, — тоже может работать.\n\nЕго Junkers J 1, прозванный скептически настроенными лётчиками, привыкшими к лёгкости дерева и ткани, «Жестяным ослом», совершил первый полёт в декабре 1915 года, будучи построен почти целиком из листовой стали. Он оказался тяжелее и слабее по мощности своих деревянных соперников и так и не применялся в настоящих боях, но доказал, что идея работает. Позже Юнкерс перешёл на гофрированный дюралюминий, более лёгкий и прочный, чем сталь, и эта консольная схема с металлической обшивкой стала прямым предком практически всех металлических лайнеров и боевых самолётов, строившихся с 1930-х годов.",
@@ -319,6 +399,27 @@
       "type": "scientific"
     },
     {
+      "date": "06.07.1919",
+      "description": "Alcock and Brown had flown an airplane across the Atlantic weeks earlier, but only one way and only as a two-man sprint with no room for passengers. The British rigid airship R34 was built to go further: fitted out with hammocks, a makeshift kitchen, and extra fuel tanks, it left East Fortune, Scotland, on 2 July 1919 with a crew of 30, plus a stowaway who talked his way into a job as cook.\n\nIt reached Mineola, New York, on 6 July after 108 hours in the air, the first aircraft of any kind to carry passengers across the Atlantic and the first to cross it east to west, against the prevailing winds. One crewman parachuted down ahead of the landing since the American ground crew had never handled a rigid airship before. R34 then flew home again a week later, proving an airship could cross an ocean and return.",
+      "description_ru": "Алкок и Браун пролетели через Атлантику на самолёте неделями раньше, но только в одну сторону и только вдвоём — места для пассажиров не было. Британский жёсткий дирижабль R34 строили с расчётом на большее: с гамаками, самодельной кухней и дополнительными топливными баками он вылетел из Ист-Фортьюна в Шотландии 2 июля 1919 года с экипажем из 30 человек, к которым добавился безбилетник, выторговавший себе место кока.\n\n6 июля, после 108 часов в воздухе, он достиг Минеолы в штате Нью-Йорк — первый в истории летательный аппарат любого типа, перевёзший пассажиров через Атлантику, и первый, пересёкший её с востока на запад, против преобладающих ветров. Один из членов экипажа спрыгнул с парашютом перед посадкой, поскольку американская наземная команда никогда прежде не имела дела с жёсткими дирижаблями. Через неделю R34 благополучно вернулся обратно, доказав, что дирижабль способен пересечь океан и возвратиться.",
+      "era": "AD",
+      "latitude": 40.7495,
+      "longitude": -73.6408,
+      "name": "The airship R34 completes the first east-to-west Atlantic air crossing",
+      "name_ru": "Дирижабль R34 совершает первый перелёт через Атлантику с востока на запад",
+      "source": "https://en.wikipedia.org/wiki/R33-class_airship",
+      "tags": [
+        "British",
+        "Great Britain",
+        "USA",
+        "Milestone ⭐️",
+        "Aviation",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
       "date": "21.05.1927",
       "description": "Several well-funded teams with multi-person crews had already died or disappeared trying to win the Orteig Prize, $25,000 offered for the first nonstop flight between New York and Paris. Charles Lindbergh, a relatively unknown airmail pilot, took the opposite approach: fly alone, strip out every unnecessary pound including a radio and parachute, and trade the saved weight for extra fuel. His custom-built Spirit of St. Louis had no forward-facing window — the fuel tank was in the way — so he navigated and checked for other aircraft using a periscope and side windows.\n\nHe took off from Roosevelt Field on Long Island and flew for 33.5 hours, fighting sleep deprivation severe enough that he later described hallucinating \"ghostly presences\" in the cockpit near the end, before landing at Le Bourget Field outside Paris to a crowd of 150,000 people. The flight made Lindbergh the most famous man in the world overnight and triggered a surge of public and government investment in commercial aviation across the United States.",
       "description_ru": "Несколько хорошо финансируемых команд с многочисленными экипажами уже погибли или пропали без вести, пытаясь выиграть приз Ортейга — 25 000 долларов за первый беспосадочный перелёт между Нью-Йорком и Парижем. Чарльз Линдберг, малоизвестный лётчик почтовой авиации, подошёл к вопросу радикально: лететь в одиночку, снять всё лишнее, включая радио и парашют, и обменять сэкономленный вес на дополнительное топливо. Его специально построенный «Дух Сент-Луиса» не имел переднего окна — его место занимал топливный бак, — поэтому Линдберг следил за курсом и другими самолётами через перископ и боковые окна.\n\nОн взлетел с аэродрома Рузвельт-Филд на Лонг-Айленде и провёл в воздухе 33,5 часа, борясь с таким сильным недосыпанием, что под конец, по его собственным словам, ему мерещились «призрачные фигуры» в кабине, прежде чем он приземлился на аэродроме Ле-Бурже под Парижем перед толпой в 150 000 человек. Перелёт сделал Линдберга самым знаменитым человеком в мире за одну ночь и вызвал всплеск общественных и государственных вложений в коммерческую авиацию по всей территории США.",
@@ -333,6 +434,27 @@
         "American 🇺🇸",
         "France",
         "USA",
+        "Aviation",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "08.08.1929",
+      "description": "By the late 1920s the German passenger airship Graf Zeppelin was already flying scheduled routes across the Atlantic, comfortable enough to include a dining room and private cabins. American publisher William Randolph Hearst funded an even bigger stunt: a circumnavigation of the globe, starting and ending at Lakehurst, New Jersey, with paying passengers and journalists aboard, including Lady Hay Drummond-Hay, who would become the first woman to fly around the world.\n\nThe airship left Lakehurst on 8 August 1929, refueled in Germany, then flew on over the Soviet Union to Tokyo and across the Pacific to Los Angeles, completing the first nonstop flight over that ocean along the way. It landed back at Lakehurst on 29 August, having circled the planet in 21 days, the fastest circumnavigation ever achieved at the time. For a brief moment, the airship looked like the future of long-distance travel.",
+      "description_ru": "К концу 1920-х немецкий пассажирский дирижабль «Граф Цеппелин» уже летал по расписанию через Атлантику, причём достаточно комфортно, чтобы включать столовую и отдельные каюты. Американский издатель Уильям Рэндольф Херст профинансировал ещё более смелый трюк: кругосветный перелёт, стартующий и финиширующий в Лейкхёрсте, штат Нью-Джерси, с платными пассажирами и журналистами на борту, включая леди Хэй Драммонд-Хей, которая станет первой женщиной, облетевшей земной шар.\n\nДирижабль вылетел из Лейкхёрста 8 августа 1929 года, дозаправился в Германии, затем пролетел над Советским Союзом до Токио и через Тихий океан до Лос-Анджелеса, по пути совершив первый беспосадочный перелёт через этот океан. Он вернулся в Лейкхёрст 29 августа, облетев планету за 21 день — самый быстрый кругосветный перелёт на тот момент. На короткое время дирижабль казался будущим дальних перевозок.",
+      "era": "AD",
+      "latitude": 40.0334,
+      "longitude": -74.3209,
+      "name": "\"Graf Zeppelin\" sets off to fly around the world",
+      "name_ru": "«Граф Цеппелин» отправляется в кругосветный перелёт",
+      "source": "https://en.wikipedia.org/wiki/LZ_127_Graf_Zeppelin",
+      "tags": [
+        "German",
+        "Weimar Republic",
+        "USA",
+        "Milestone ⭐️",
         "Aviation",
         "Innovation",
         "Technology"
@@ -355,6 +477,26 @@
         "Aviation",
         "Innovation",
         "Science",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "04.04.1933",
+      "description": "The US Navy had bet heavily on rigid airships as long-range scouts, building the USS Akron as a flying aircraft carrier that launched and recovered small fighter planes in mid-air. It was filled with safer helium instead of hydrogen, but helium couldn't protect it from bad weather or a badly misjudged altitude.\n\nFlying off the New Jersey coast in a thunderstorm on the night of 3–4 April 1933, Akron's crew lost track of their altitude in the dark and struck the ocean tail-first, breaking apart within minutes. Seventy-three of the 76 people aboard died, mostly from drowning and hypothermia in the cold Atlantic, since the airship carried no life jackets. It remains the deadliest airship disaster in history, and it badly shook the Navy's confidence in large rigid airships years before Germany's own disaster sealed their fate for good.",
+      "description_ru": "Военно-морской флот США сделал крупную ставку на жёсткие дирижабли как дальние разведчики, построив «Акрон» как летающий авианосец, запускавший и принимавший истребители прямо в воздухе. Его наполнили более безопасным гелием вместо водорода, но гелий не спасал от непогоды или грубой ошибки в определении высоты.\n\nЛетя у берегов Нью-Джерси в грозу в ночь на 4 апреля 1933 года, экипаж «Акрона» в темноте потерял контроль над высотой, и корабль хвостом вперёд врезался в океан, развалившись за считанные минуты. Семьдесят три из 76 находившихся на борту погибли, в основном утонув или замёрзнув в холодной Атлантике, поскольку на дирижабле не было спасательных жилетов. Это остаётся самой смертоносной катастрофой дирижабля в истории, и она серьёзно пошатнула доверие флота к крупным жёстким дирижаблям ещё за несколько лет до немецкой катастрофы, окончательно решившей их судьбу.",
+      "era": "AD",
+      "latitude": 39.7596,
+      "longitude": -74.1143,
+      "name": "A storm destroys the US Navy airship Akron, killing 73",
+      "name_ru": "Шторм уничтожает военно-морской дирижабль США «Акрон», погибают 73 человека",
+      "source": "https://en.wikipedia.org/wiki/USS_Akron",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Crisis",
+        "Aviation",
+        "Military",
         "Technology"
       ],
       "type": "scientific"
@@ -400,6 +542,26 @@
         "Innovation",
         "Science",
         "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "06.05.1937",
+      "description": "The Hindenburg was the largest flying machine ever built, a luxury hydrogen airship that had already crossed the Atlantic safely more than thirty times carrying passengers in private cabins with a dining room, lounge, and even a smoking room. The United States, the only producer of safer helium gas, refused to sell it to Nazi Germany, so Hindenburg still flew on flammable hydrogen.\n\nOn 6 May 1937, while attempting to dock at Lakehurst, New Jersey, after a transatlantic crossing, the airship suddenly caught fire and was consumed in under a minute, killing 36 of the 97 people aboard along with one ground crewman. A radio reporter's anguished live broadcast of the fire, \"Oh, the humanity!\", was heard and later widely replayed across America. The exact cause of the ignition is still debated, but the newsreel footage of the disaster destroyed public trust in hydrogen airships almost overnight, and no passenger rigid airship ever flew again.",
+      "description_ru": "«Гинденбург» был крупнейшим летательным аппаратом из когда-либо построенных — роскошным водородным дирижаблём, уже более тридцати раз благополучно пересёкшим Атлантику, перевозя пассажиров в отдельных каютах со столовой, гостиной и даже курительной комнатой. Соединённые Штаты, единственный производитель более безопасного гелия, отказались продавать его нацистской Германии, поэтому «Гинденбург» по-прежнему летал на горючем водороде.\n\n6 мая 1937 года при попытке пришвартоваться в Лейкхёрсте, штат Нью-Джерси, после трансатлантического перелёта дирижабль внезапно загорелся и сгорел меньше чем за минуту, унеся жизни 36 из 97 находившихся на борту и одного члена наземной команды. Полный отчаяния прямой радиорепортаж о пожаре со словами «О, это ужасно!» услышала, а затем ещё долго транслировала вся Америка. Точная причина возгорания до сих пор обсуждается, но кадры кинохроники катастрофы почти мгновенно подорвали доверие публики к водородным дирижаблям, и ни один пассажирский жёсткий дирижабль больше никогда не летал.",
+      "era": "AD",
+      "latitude": 40.0334,
+      "longitude": -74.3209,
+      "name": "The Hindenburg disaster ends the age of the passenger airship",
+      "name_ru": "Катастрофа «Гинденбурга» завершает эпоху пассажирских дирижаблей",
+      "source": "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+      "tags": [
+        "German",
+        "Third Reich",
+        "USA",
+        "Crisis",
+        "Aviation",
+        "Decline"
       ],
       "type": "scientific"
     },
