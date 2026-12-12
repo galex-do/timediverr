@@ -1,0 +1,840 @@
+{
+  "description": "Dataset imported with 41 events",
+  "events": [
+    {
+      "date": "01.01.0600",
+      "description": "Long before anyone burned coal to turn a wheel, the Corinthians solved a shipping problem with grooves cut straight into rock. The Isthmus of Corinth blocked the fastest route between the Aegean and Ionian Seas, forcing ships either to sail all the way around the Peloponnese or stop and unload. Corinth's answer was the Diolkos, a paved roadway with parallel grooves spaced to match a wheeled cradle, over which small ships and their cargo could be dragged across the narrow neck of land by teams of men and animals.\n\nIt wasn't a railway in any functional sense, since the vehicle had no flanged wheels locking it to the track and nothing like a locomotive pulled it, but the basic idea, a fixed guideway that reduces friction and keeps a heavy load running true, is the same idea every railway since has used. The Diolkos stayed in use for centuries, moving both warships and merchant cargo, until it fell out of use sometime around the early centuries AD.",
+      "description_ru": "Задолго до того, как уголь стали сжигать, чтобы крутить колесо, коринфяне решили транспортную задачу, вырезав борозды прямо в камне. Коринфский перешеек перекрывал самый быстрый путь между Эгейским и Ионическим морями, вынуждая корабли либо огибать весь Пелопоннес, либо останавливаться и разгружаться. Решением Коринфа стал Диолк — мощёная дорога с параллельными бороздами, рассчитанными под колёсную тележку, по которой небольшие корабли вместе с грузом перетаскивали через узкую полосу суши команды людей и животных.\n\nЭто не была железная дорога в функциональном смысле: у повозки не было реборд, удерживающих её на колее, и ничего похожего на локомотив её не тянуло, — но базовая идея, неподвижная направляющая, снижающая трение и удерживающая тяжёлый груз на прямом пути, та же самая, что используют все железные дороги с тех пор. Диолк оставался в использовании веками, перевозя и военные, и торговые суда, пока не вышел из употребления где-то в первые века нашей эры.",
+      "era": "BC",
+      "latitude": 37.9307,
+      "longitude": 22.9873,
+      "name": "Corinth builds the Diolkos, a stone trackway for hauling ships overland",
+      "name_ru": "Коринф строит Диолк — каменную колею для перетаскивания кораблей по суше",
+      "source": "https://en.wikipedia.org/wiki/Diolkos",
+      "tags": [
+        "Ancient Greek",
+        "Corinth",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1550",
+      "description": "Deep in the silver and copper mines of Saxony and the Ore Mountains, pushing a loaded cart through a cramped, uneven tunnel was slow and exhausting work. Miners found that laying parallel wooden planks along the tunnel floor let a small four-wheeled cart, called a Hund, or \"dog,\" roll with far less effort and stay pointed the right way in the dark. A wooden pin under the cart sometimes ran in a groove between the planks, an early and crude version of what a flanged wheel would later do on its own.\n\nThe practice is documented in Georgius Agricola's 1556 mining treatise De Re Metallica, but the carts and their wooden ways were already an established, unremarkable part of mine work by then, suggesting the idea had been in use for a generation or more. These underground wagonways had nothing to do with steam or long-distance transport, but the central trick, a guided track that a wheeled vehicle can't wander off, is the direct ancestor of every railway built after it.",
+      "description_ru": "В глубоких серебряных и медных шахтах Саксонии и Рудных гор толкать гружёную тележку по тесному неровному туннелю было медленной и изнурительной работой. Горняки обнаружили, что уложенные вдоль пола туннеля параллельные деревянные доски позволяют небольшой четырёхколёсной тележке — её называли Hund, то есть «собака», — катиться с гораздо меньшим усилием и не сбиваться с пути в темноте. Деревянный штырь под тележкой иногда шёл в пазу между досками — ранняя и грубая версия того, что позже будет делать реборда колеса сама по себе.\n\nЭта практика описана в трактате Георгия Агриколы 1556 года «О горном деле и металлургии», но к тому времени тележки и их деревянные пути уже были обыденной, устоявшейся частью шахтного труда, а значит идея, вероятно, использовалась поколением раньше или больше. Эти подземные вагонные пути не имели ничего общего с паром или дальними перевозками, но главный приём — направляющая колея, с которой колёсная повозка не может свернуть, — прямой предок всех железных дорог, построенных после.",
+      "era": "AD",
+      "latitude": 50.9113,
+      "longitude": 13.3414,
+      "name": "German miners run wagons on wooden rails to move ore underground",
+      "name_ru": "Немецкие шахтёры пускают вагонетки по деревянным рельсам под землёй",
+      "source": "https://en.wikipedia.org/wiki/Wagonway",
+      "tags": [
+        "German",
+        "Saxony",
+        "Mining",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1767",
+      "description": "Wooden rails worked, but they wore out fast under heavy iron-works traffic, splintering and sagging within months and needing constant replacement. At the Coalbrookdale ironworks in Shropshire, ironmaster Richard Reynolds had plenty of cast iron on hand and a practical problem to solve: how to move coal and iron ore between parts of the works without rebuilding the track every season. In 1767 he replaced the wooden rails on the works' internal tramway with cast iron rails instead.\n\nIt was a modest, local fix rather than a grand invention, but it mattered because iron rails lasted far longer and could bear far heavier loads than wood ever could, without the two being considered equivalent materials. The idea spread through the industrial Midlands over the following decades as other works adopted iron rails for their own horse-drawn tramways, laying the material groundwork, literally, for the railways that would carry steam locomotives a few decades later.",
+      "description_ru": "Деревянные рельсы работали, но быстро изнашивались под тяжёлым движением на металлургических заводах, трескались и проседали за считанные месяцы, требуя постоянной замены. На Коулбрукдейлском металлургическом заводе в Шропшире у металлозаводчика Ричарда Рейнольдса было достаточно чугуна под рукой и вполне практическая задача: как перевозить уголь и железную руду между участками завода, не перестраивая колею каждый сезон. В 1767 году он заменил деревянные рельсы на внутренней тележной дороге завода чугунными.\n\nЭто было скромное локальное решение, а не грандиозное изобретение, но оно имело значение, потому что чугунные рельсы служили гораздо дольше и выдерживали куда большую нагрузку, чем когда-либо могло дерево. Идея распространилась по промышленному Мидлендсу в последующие десятилетия, когда другие заводы стали применять чугунные рельсы для собственных конных тележных дорог, заложив — в буквальном смысле — материальную основу для железных дорог, которые спустя несколько десятилетий понесут паровые локомотивы.",
+      "era": "AD",
+      "latitude": 52.6267,
+      "longitude": -2.4833,
+      "name": "Richard Reynolds lays the first cast iron rails at Coalbrookdale",
+      "name_ru": "Ричард Рейнольдс укладывает первые чугунные рельсы в Коулбрукдейле",
+      "source": "https://en.wikipedia.org/wiki/Richard_Reynolds_(ironmaster)",
+      "tags": [
+        "British",
+        "Industrial Revolution",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "21.02.1804",
+      "description": "Stationary steam engines had pumped water and turned mill wheels for a century, but putting one on wheels and having it pull its own weight, plus a load, down a track was a different problem entirely: early boilers were too heavy and too fragile for a moving vehicle. Cornish engineer Richard Trevithick built a high-pressure steam engine light enough to mount on a wheeled frame and set it loose on the iron tramway of the Penydarren ironworks in south Wales, built originally for horse-drawn wagons.\n\nOn 21 February 1804, it hauled ten tons of iron and about seventy men nine miles to the Merthyr-Cardiff canal, at a top speed of under 5 mph, winning its owner a £500 bet along the way. The locomotive proved the basic concept but was too heavy for the cast iron rails underneath it, which cracked repeatedly, and it was eventually taken off the tramway and converted back into a stationary engine. Trevithick never commercialized the idea himself, but the demonstration convinced engineers that a self-propelled engine really could haul a load on rails, setting up everything that followed.",
+      "description_ru": "Стационарные паровые машины качали воду и крутили мельничные колёса уже целый век, но поставить машину на колёса и заставить её тащить собственный вес плюс груз по рельсам — совсем другая задача: ранние котлы были слишком тяжёлыми и хрупкими для подвижного транспортного средства. Корнуольский инженер Ричард Тревитик построил лёгкую паровую машину высокого давления, достаточно лёгкую, чтобы установить её на колёсную раму, и выпустил её на чугунную тележную дорогу металлургического завода Пенидаррен на юге Уэльса, изначально построенную для конных повозок.\n\n21 февраля 1804 года она протащила десять тонн железа и около семидесяти человек девять миль до канала Мертир-Кардифф на скорости менее 5 миль в час, выиграв своему владельцу пари на 500 фунтов. Локомотив доказал саму концепцию, но оказался слишком тяжёлым для чугунных рельсов под ним, которые раз за разом трескались, и в итоге его сняли с дороги и переделали обратно в стационарную машину. Сам Тревитик так и не превратил идею в коммерческий успех, но демонстрация убедила инженеров, что самодвижущаяся машина действительно способна тащить груз по рельсам, задав направление всему, что последовало дальше.",
+      "era": "AD",
+      "latitude": 51.7667,
+      "longitude": -3.3667,
+      "name": "Richard Trevithick runs the first steam locomotive on rails",
+      "name_ru": "Ричард Тревитик пускает первый паровой локомотив по рельсам",
+      "source": "https://en.wikipedia.org/wiki/Richard_Trevithick",
+      "tags": [
+        "British",
+        "Wales",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "27.09.1825",
+      "description": "Earlier steam locomotives had hauled coal on private industrial tramways, but nobody had yet opened a railway to the public, carrying both goods and fare-paying passengers on a fixed timetable. George Stephenson, who had spent years building and improving colliery locomotives in the northeast of England, was hired to engineer a new line meant mainly to move coal from inland pits to the River Tees for shipping.\n\nOn 27 September 1825, Stephenson's locomotive Locomotion No. 1 pulled the opening train along the line, hauling coal wagons and a carriage of passengers at around 8 mph, with crowds running alongside to keep up. Most of the line's early traffic still ran on horse power, and only later did steam haulage become the norm throughout, but the Stockton and Darlington Railway is remembered as the moment a railway first opened its doors to the public rather than staying locked inside one company's private works, turning railways from an industrial curiosity into a form of public transport.",
+      "description_ru": "Более ранние паровые локомотивы перевозили уголь по частным промышленным тележным дорогам, но ещё никто не открывал железную дорогу для публики — с перевозкой и грузов, и платных пассажиров по фиксированному расписанию. Джордж Стефенсон, годами строивший и совершенствовавший шахтные локомотивы на северо-востоке Англии, был нанят спроектировать новую линию, задуманную в первую очередь для перевозки угля из внутренних шахт к реке Тис для отгрузки.\n\n27 сентября 1825 года локомотив Стефенсона «Locomotion No. 1» провёл по линии открывающий поезд, таща угольные вагоны и вагон с пассажирами на скорости около 8 миль в час, а толпы бежали рядом, чтобы не отстать. Основная часть ранних перевозок по линии ещё шла на конной тяге, и лишь позже паровая тяга стала нормой повсеместно, но железную дорогу Стоктон — Дарлингтон помнят как момент, когда железная дорога впервые открыла двери для публики, а не осталась запертой внутри частного производства одной компании, превратив железные дороги из промышленной диковины в форму общественного транспорта.",
+      "era": "AD",
+      "latitude": 54.526,
+      "longitude": -1.559,
+      "name": "The Stockton and Darlington Railway opens as the first public steam railway",
+      "name_ru": "Открывается железная дорога Стоктон — Дарлингтон, первая публичная паровая магистраль",
+      "source": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway",
+      "tags": [
+        "British",
+        "England",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1827",
+      "description": "While Britain was still refining steam haulage on its own industrial tramways, France had its own coal-mining region around Saint-Étienne in need of a cheaper way to move coal to the Loire River for onward shipping by barge. Engineer Louis-Antoine Beaunier secured a concession in 1823 to build a line from the Saint-Étienne coalfield to the river port of Andrézieux, and construction finished enough of it to begin hauling coal in 1827.\n\nThe line's wagons were pulled by horses, not locomotives, for its first years, and steam power was only added later, in the 1840s, but it still counts as continental Europe's first operating railway, beating Belgium and Germany by nearly a decade. It stayed a working freight line moving coal for decades, a reminder that the earliest railways on the continent, as in Britain, grew out of the ordinary, unglamorous need to move heavy mineral cargo cheaply rather than any grand vision of passenger travel.",
+      "description_ru": "Пока Британия всё ещё совершенствовала паровую тягу на собственных промышленных тележных дорогах, у Франции был свой угольный район вокруг Сент-Этьена, нуждавшийся в более дешёвом способе доставки угля к реке Луаре для дальнейшей отправки баржами. Инженер Луи-Антуан Бонье получил в 1823 году концессию на строительство линии от угольного бассейна Сент-Этьена до речного порта Андрезьё, и строительство продвинулось достаточно, чтобы начать перевозку угля в 1827 году.\n\nПервые годы вагоны на линии тянули лошади, а не локомотивы, паровая тяга появилась только позже, в 1840-х, но эта дорога всё равно считается первой действующей железной дорогой континентальной Европы, опередив Бельгию и Германию почти на десятилетие. Она оставалась рабочей грузовой линией, возившей уголь десятилетиями, — напоминание о том, что самые ранние железные дороги на континенте, как и в Британии, выросли из обычной, негромкой нужды дёшево перевозить тяжёлый минеральный груз, а не из какого-то грандиозного замысла пассажирских перевозок.",
+      "era": "AD",
+      "latitude": 45.6167,
+      "longitude": 4.2667,
+      "name": "France opens the Saint-Étienne to Andrézieux line, continental Europe's first railway",
+      "name_ru": "Франция открывает линию Сент-Этьен — Андрезьё, первую железную дорогу континентальной Европы",
+      "source": "https://en.wikipedia.org/wiki/Saint-%C3%89tienne%E2%80%93Lyon_railway",
+      "tags": [
+        "French",
+        "France",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "06.10.1829",
+      "description": "The directors of the still-unopened Liverpool and Manchester Railway weren't convinced steam locomotives were even the right choice for their line; horses, or fixed cable-hauled engines pulling trains up an endless rope, were still on the table. To settle the question, they offered a £500 prize and set up an open competition at Rainhill, near Liverpool, where any locomotive builder could bring an engine to be tested on speed, reliability, fuel use, and weight.\n\nGeorge and Robert Stephenson entered Rocket, a locomotive built around a multi-tube boiler that let it raise steam faster and run hotter than its rivals. Of the entrants, Rocket was the only one to complete the trials without a serious breakdown, reaching speeds over 30 mph, and it won decisively. The result settled the argument in steam's favor and gave the new railway a locomotive design template that influenced nearly every steam engine built for the rest of the century.",
+      "description_ru": "Директора ещё не открытой железной дороги Ливерпуль — Манчестер вовсе не были уверены, что паровые локомотивы — правильный выбор для их линии; на столе всё ещё лежали варианты с лошадьми или стационарными машинами, тянущими составы бесконечным тросом. Чтобы решить вопрос, они объявили приз в 500 фунтов и устроили открытое соревнование в Рейнхилле под Ливерпулем, куда любой строитель локомотивов мог привезти машину на испытание по скорости, надёжности, расходу топлива и весу.\n\nДжордж и Роберт Стефенсоны выставили «Ракету» — локомотив, построенный вокруг многотрубного котла, который позволял быстрее поднимать пар и работать горячее, чем у конкурентов. Из всех участников только «Ракета» прошла испытания без серьёзных поломок, развив скорость свыше 30 миль в час, и уверенно победила. Результат окончательно решил спор в пользу пара и дал новой железной дороге образец конструкции локомотива, повлиявший почти на каждую паровую машину, построенную до конца века.",
+      "era": "AD",
+      "latitude": 53.4167,
+      "longitude": -2.7833,
+      "name": "The Rainhill Trials crown Stephenson's Rocket the best locomotive design",
+      "name_ru": "Испытания в Рейнхилле признают «Ракету» Стефенсона лучшим локомотивом",
+      "source": "https://en.wikipedia.org/wiki/Rainhill_Trials",
+      "tags": [
+        "British",
+        "England",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "22.05.1830",
+      "description": "Chartered in 1827 to give the port of Baltimore a direct inland trade route that could compete with New York's Erie Canal, the Baltimore and Ohio Railroad became the first common-carrier railroad in the United States, open to any shipper rather than built to serve a single company's own mines or factories. Construction began in 1828, with the elderly Charles Carroll, the last surviving signer of the Declaration of Independence, turning the first ceremonial shovel of earth.\n\nRegular service between Baltimore and Ellicott's Mills, Maryland, began on 22 May 1830, running on horse-drawn cars at first while American engineers worked out their own steam locomotive designs rather than simply importing British ones. Within months, the homemade steam locomotive Tom Thumb was demonstrating that American-built engines could compete too, in a famous informal race against a horse that it ultimately lost to a mechanical failure. The railroad kept growing west over the following decades, becoming one of the backbones of American inland trade.",
+      "description_ru": "Железная дорога Балтимор — Огайо, основанная по уставу 1827 года, чтобы дать порту Балтимора прямой сухопутный торговый маршрут, способный конкурировать с нью-йоркским каналом Эри, стала первой в США железной дорогой общего пользования, открытой для любого грузоотправителя, а не построенной для обслуживания шахт или заводов одной компании. Строительство началось в 1828 году, и первую символическую лопату земли бросил пожилой Чарльз Кэрролл, последний живший на тот момент из подписавших Декларацию независимости.\n\nРегулярное сообщение между Балтимором и Элликотс-Миллс в штате Мэриленд началось 22 мая 1830 года, сперва на вагонах с конной тягой, пока американские инженеры разрабатывали собственные конструкции паровых локомотивов, а не просто завозили британские. Через несколько месяцев самодельный паровоз «Tom Thumb» доказывал, что американские машины тоже способны конкурировать, — в знаменитой неофициальной гонке с лошадью, которую он в итоге проиграл из-за механической поломки. В последующие десятилетия дорога продолжала расти на запад, став одним из становых хребтов американской внутренней торговли.",
+      "era": "AD",
+      "latitude": 39.2904,
+      "longitude": -76.6122,
+      "name": "The Baltimore and Ohio Railroad carries America's first regular passengers",
+      "name_ru": "Железная дорога Балтимор — Огайо перевозит первых регулярных пассажиров в Америке",
+      "source": "https://en.wikipedia.org/wiki/Baltimore_and_Ohio_Railroad",
+      "tags": [
+        "American",
+        "USA",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "15.09.1830",
+      "description": "Earlier lines like the Stockton and Darlington still mixed horse power with steam and ran mostly as a freight operation with passengers added almost as an afterthought. The Liverpool and Manchester Railway was different by design: a double-tracked line built specifically to run scheduled passenger and freight trains entirely on locomotive power between two major cities, with a signaling system and fixed timetable rather than ad hoc horse-drawn traffic.\n\nIts opening day on 15 September 1830 turned tragic when a member of parliament, William Huskisson, stepped onto the tracks to greet the Duke of Wellington and was struck and killed by the approaching Rocket, becoming the first widely reported railway fatality. Despite the disaster overshadowing the celebrations, the line went on to prove that a railway could move both goods and people reliably, profitably, and fast enough to threaten canals and stagecoaches outright, making it the template every railway builder afterward tried to copy.",
+      "description_ru": "Более ранние линии вроде Стоктон — Дарлингтон ещё совмещали конную тягу с паровой и работали в основном как грузовые, где пассажиры были почти случайным дополнением. Железная дорога Ливерпуль — Манчестер была иной по замыслу: двухпутная линия, построенная специально для движения пассажирских и грузовых поездов по расписанию исключительно на паровой тяге между двумя крупными городами, с системой сигнализации и фиксированным графиком вместо случайного конного движения.\n\nДень открытия, 15 сентября 1830 года, обернулся трагедией: член парламента Уильям Хаскиссон вышел на пути, чтобы поприветствовать герцога Веллингтона, и был сбит и убит приближающейся «Ракетой», став первой широко освещённой железнодорожной смертью. Несмотря на то, что катастрофа омрачила торжества, линия доказала, что железная дорога способна надёжно, прибыльно и достаточно быстро перевозить и грузы, и людей, напрямую угрожая каналам и почтовым дилижансам, — и это сделало её образцом, который впоследствии пытался скопировать каждый строитель железных дорог.",
+      "era": "AD",
+      "latitude": 53.4084,
+      "longitude": -2.9916,
+      "name": "The Liverpool and Manchester Railway opens as the first true modern railway",
+      "name_ru": "Открывается железная дорога Ливерпуль — Манчестер, первая по-настоящему современная магистраль",
+      "source": "https://en.wikipedia.org/wiki/Liverpool_and_Manchester_Railway",
+      "tags": [
+        "British",
+        "England",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "05.05.1835",
+      "description": "Private companies had built every railway so far, but the newly independent Kingdom of Belgium, barely five years old and eager to assert its economic standing, took a different route: it planned and financed its first railway, between Brussels and Mechelen, directly as a state project rather than leaving it to private investors. The decision came from a government that saw railways as strategic infrastructure worth building centrally and connecting into a planned national network from the start, rather than a patchwork of competing private lines.\n\nThe line opened on 5 May 1835, with a locomotive imported from England's Robert Stephenson and Company, since Belgium had no domestic locomotive builders yet. It became the first segment of a line that would eventually stretch across the country, and Belgium's state-driven approach to planning its railways as a connected system, rather than a scattered set of local projects, influenced how several other European countries organized their own railway building in the decades after.",
+      "description_ru": "До этого все железные дороги строили частные компании, но только что получившее независимость Королевство Бельгия, которому было едва пять лет и которое стремилось утвердить своё экономическое положение, пошло другим путём: оно спланировало и профинансировало свою первую железную дорогу, между Брюсселем и Мехеленом, напрямую как государственный проект, а не оставило это частным инвесторам. Решение исходило от правительства, видевшего в железных дорогах стратегическую инфраструктуру, которую стоит строить централизованно и с самого начала объединять в спланированную национальную сеть, а не в лоскутное одеяло из конкурирующих частных линий.\n\nЛиния открылась 5 мая 1835 года с локомотивом, завезённым из английской компании Роберта Стефенсона, поскольку своих производителей локомотивов в Бельгии ещё не было. Она стала первым участком линии, которая со временем протянулась через всю страну, а бельгийский государственный подход к планированию железных дорог как единой связанной системы, а не набора разрозненных местных проектов, в последующие десятилетия повлиял на то, как организовывали строительство железных дорог несколько других европейских стран.",
+      "era": "AD",
+      "latitude": 50.8503,
+      "longitude": 4.3517,
+      "name": "Belgium opens the first railway built and run by a national government",
+      "name_ru": "Бельгия открывает первую железную дорогу, построенную и управляемую государством",
+      "source": "https://en.wikipedia.org/wiki/Belgian_railway_line_25",
+      "tags": [
+        "Belgian",
+        "Belgium",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "07.12.1835",
+      "description": "Germany in 1835 wasn't yet a single country but a patchwork of kingdoms and principalities, and the short six-kilometer line between the Bavarian cities of Nuremberg and Fürth became the proving ground for whether railways made sense there at all. The line's builders bought a locomotive named Adler, German for \"eagle,\" directly from Robert Stephenson's works in England, along with an English driver to run it, since no German engineer yet had the experience.\n\nAdler pulled its first train on 7 December 1835, covering the short run in about nine minutes at roughly 30 mph, fast enough to startle passengers used to horse-drawn coaches. The line was built mainly to connect two neighboring cities and carried both passengers and freight, modest goals compared to the sweeping dreams later German railways would pursue, but it proved steam railways could work on German soil and set off the string of German states building out their own lines over the following decades.",
+      "description_ru": "В 1835 году Германия ещё не была единой страной, а представляла собой лоскутное одеяло королевств и княжеств, и короткая шестикилометровая линия между баварскими городами Нюрнберг и Фюрт стала испытательным полигоном для вопроса, имеют ли вообще смысл железные дороги на этой земле. Строители линии купили локомотив по имени «Адлер», то есть «орёл», напрямую с завода Роберта Стефенсона в Англии, вместе с английским машинистом для управления им, поскольку у немецких инженеров ещё не было нужного опыта.\n\n«Адлер» провёл свой первый поезд 7 декабря 1835 года, преодолев короткий путь примерно за девять минут на скорости около 30 миль в час — достаточно быстро, чтобы напугать пассажиров, привыкших к конным экипажам. Линия строилась в первую очередь для связи двух соседних городов и возила и пассажиров, и грузы — скромные цели по сравнению с размашистыми замыслами, которые позже будут преследовать немецкие железные дороги, — но она доказала, что паровые железные дороги работают на немецкой земле, и запустила череду строительства собственных линий немецкими государствами в последующие десятилетия.",
+      "era": "AD",
+      "latitude": 49.4521,
+      "longitude": 11.0767,
+      "name": "The Adler locomotive opens Germany's first railway, Nuremberg to Fürth",
+      "name_ru": "Локомотив «Адлер» открывает первую железную дорогу Германии — Нюрнберг — Фюрт",
+      "source": "https://en.wikipedia.org/wiki/Bavarian_Ludwig_Railway",
+      "tags": [
+        "German",
+        "Germany",
+        "Bavaria",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "11.11.1837",
+      "description": "Tsar Nicholas I approved Russia's first railway mainly as a showpiece and a test rather than a serious trade route: a short line running from Saint Petersburg out to the imperial summer residence at Tsarskoye Selo and on to Pavlovsk, built by Austrian engineer Franz Anton von Gerstner with a locomotive imported from England. Many in the Russian government doubted railways made sense in a country with such vast distances and such a harsh climate, and the short demonstration line was partly meant to answer that doubt.\n\nIt opened on 30 October 1837 by the Russian calendar then in use, 11 November by the calendar used in the rest of Europe, carrying the tsar and his family on an inaugural run that impressed enough skeptics to greenlight further construction. It would be another fourteen years before Russia built a railway that actually mattered for trade, the line connecting Saint Petersburg to Moscow, but Tsarskoye Selo proved the basic technology could survive Russian winters and distances, opening the door to the much larger network that followed, eventually stretching clear across Siberia.",
+      "description_ru": "Император Николай I одобрил первую железную дорогу России скорее как показательный проект и испытание, чем как серьёзный торговый маршрут: короткую линию от Санкт-Петербурга до императорской летней резиденции в Царском Селе и далее до Павловска, построенную австрийским инженером Францем Антоном фон Герстнером с локомотивом, завезённым из Англии. Многие в российском правительстве сомневались, что железные дороги вообще имеют смысл в стране с такими огромными расстояниями и таким суровым климатом, и короткая демонстрационная линия была отчасти призвана развеять эти сомнения.\n\nОна открылась 30 октября по тогдашнему русскому календарю, 11 ноября по календарю, использовавшемуся в остальной Европе, пронеся императора с семьёй в первой поездке, впечатлившей достаточно скептиков, чтобы дать зелёный свет дальнейшему строительству. Пройдёт ещё четырнадцать лет, прежде чем Россия построит железную дорогу, действительно важную для торговли, — линию, связавшую Санкт-Петербург с Москвой, — но Царскосельская дорога доказала, что сама технология способна пережить русские зимы и расстояния, открыв путь к гораздо более обширной сети, которая в итоге протянется через всю Сибирь.",
+      "era": "AD",
+      "latitude": 59.7156,
+      "longitude": 30.3967,
+      "name": "Russia opens its first railway, linking Saint Petersburg to Tsarskoye Selo",
+      "name_ru": "Россия открывает свою первую железную дорогу, связавшую Санкт-Петербург и Царское Село",
+      "source": "https://en.wikipedia.org/wiki/Tsarskoye_Selo_Railway",
+      "tags": [
+        "Russian",
+        "Russia",
+        "Imperial Russia",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1846",
+      "description": "George Stephenson had built his early railways to a track width of 4 feet 8.5 inches, a figure he more or less inherited from older colliery wagonways, and it became the default as his engines and engineers spread across Britain. Engineer Isambard Kingdom Brunel disagreed, arguing a wider gauge of 7 feet 0.25 inches would let trains run faster and more smoothly, and built his Great Western Railway to that broad gauge instead, convinced it was simply the better engineering choice.\n\nFor years the two gauges coexisted uneasily, forcing passengers and freight to be unloaded and reloaded wherever a narrow-gauge line met a broad-gauge one, wasting time and money at every junction. Parliament settled the fight with the Gauge Act of 1846, designating Stephenson's narrower gauge as the legal standard for new railways in most of Britain, though Brunel's broad gauge lines kept running for decades until they were finally converted. The decision rippled outward: the gauge British engineers exported to colonies and client railways around the world mostly followed Stephenson's figure, which is why it's still called standard gauge and remains the most common track width on Earth.",
+      "description_ru": "Джордж Стефенсон строил свои ранние железные дороги с шириной колеи 4 фута 8,5 дюйма — величиной, более или менее унаследованной от старых шахтных тележных путей, — и она стала стандартом по умолчанию по мере того, как его машины и инженеры расходились по Британии. Инженер Изамбард Кингдом Брюнель был не согласен: он утверждал, что более широкая колея в 7 футов 0,25 дюйма позволит поездам ходить быстрее и плавнее, и построил свою Большую Западную железную дорогу именно на такой широкой колее, убеждённый, что это попросту лучшее инженерное решение.\n\nГодами обе колеи неуютно сосуществовали, вынуждая разгружать и перегружать пассажиров и грузы всюду, где узкоколейная линия встречалась с широкой, теряя время и деньги на каждом стыке. Парламент разрешил спор «Законом о колее» 1846 года, закрепив более узкую колею Стефенсона как законный стандарт для новых железных дорог на большей части Британии, хотя широкие линии Брюнеля продолжали работать ещё десятилетиями, пока их наконец не перешили. Решение отозвалось далеко за пределами острова: колея, которую британские инженеры экспортировали в колонии и подопечные железные дороги по всему миру, в основном следовала величине Стефенсона, поэтому её до сих пор называют стандартной, и она остаётся самой распространённой шириной колеи на Земле.",
+      "era": "AD",
+      "latitude": 51.5007,
+      "longitude": -0.1246,
+      "name": "Britain's Gauge Act ends the Gauge War, picking one track width for the nation",
+      "name_ru": "«Закон о колее» в Британии завершает войну колей, выбрав единую ширину для страны",
+      "source": "https://en.wikipedia.org/wiki/Railway_Regulation_(Gauge)_Act_1846",
+      "tags": [
+        "British",
+        "England",
+        "Standardization",
+        "Technology",
+        "Engineering ⚙️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "17.05.1851",
+      "description": "Peru's capital, Lima, sat a few miles inland from its main port at Callao, a short enough distance that building a railway between them seemed a modest, low-risk way to try the new technology on South American soil for the first time. The government backed the project, and the roughly eight-mile line opened on 17 May 1851, with British-built locomotives and equipment, since no South American country had its own railway industry yet.\n\nIt carried both passengers and the port's growing trade in guano, a seabird-droppings fertilizer that was, at the time, one of Peru's most valuable exports to a world hungry for a way to boost farm yields. The line's success encouraged a wave of railway building across Peru in the following decades, including increasingly ambitious lines pushed up into the Andes, and set an early example that the rest of South America, still working out whether the technology suited the continent's geography, would watch closely.",
+      "description_ru": "Столица Перу Лима находилась всего в нескольких милях от главного порта страны Кальяо — расстояние достаточно скромное, чтобы постройка железной дороги между ними казалась разумным, малорискованным способом впервые опробовать новую технологию на южноамериканской земле. Правительство поддержало проект, и линия протяжённостью около восьми миль открылась 17 мая 1851 года с британскими локомотивами и оборудованием, поскольку ни одна южноамериканская страна ещё не имела собственной железнодорожной промышленности.\n\nОна перевозила и пассажиров, и растущий портовый груз гуано — удобрения из птичьего помёта, которое тогда было одним из самых ценных экспортных товаров Перу для мира, жаждущего способа поднять урожайность полей. Успех линии подстегнул волну железнодорожного строительства в Перу в последующие десятилетия, включая всё более амбициозные линии, пробивавшиеся в Анды, и дал ранний пример, за которым пристально следила остальная Южная Америка, ещё только разбиравшаяся, подходит ли эта технология географии континента.",
+      "era": "AD",
+      "latitude": -12.0464,
+      "longitude": -77.0428,
+      "name": "Peru opens the Lima to Callao line, South America's first railway",
+      "name_ru": "Перу открывает линию Лима — Кальяо, первую железную дорогу Южной Америки",
+      "source": "https://en.wikipedia.org/wiki/Rail_transport_in_Peru",
+      "tags": [
+        "Peruvian",
+        "Peru",
+        "South America",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "16.04.1853",
+      "description": "British trading and colonial interests had been proposing an Indian railway since the 1840s, drawn by the promise of moving cotton to port for export and troops wherever the colonial administration needed them, but raising capital and surveying a route through unfamiliar terrain took years longer than planned. The Great Indian Peninsula Railway finally opened its first stretch, a 34-kilometer line from Bombay's Bori Bunder station to the town of Thane, on 16 April 1853.\n\nThree locomotives, each with a name instead of a number, Sahib, Sindh, and Sultan, pulled fourteen carriages carrying about four hundred passengers past cheering crowds and a 21-gun salute. Within a few decades the line that began that afternoon grew into one of the largest railway networks in the world, built mainly to serve British trade and administrative control but which Indians themselves would go on to operate, extend, and eventually nationalize after independence, turning it into the backbone of the country's own domestic transport.",
+      "description_ru": "Британские торговые и колониальные круги предлагали построить железную дорогу в Индии ещё с 1840-х годов, привлечённые перспективой доставки хлопка в порт на экспорт и переброски войск туда, куда нужно колониальной администрации, но сбор капитала и изыскания маршрута по незнакомой местности заняли на годы больше запланированного. «Великая индийская полуостровная железная дорога» наконец открыла свой первый участок — 34-километровую линию от станции Бори-Бандар в Бомбее до города Тхане — 16 апреля 1853 года.\n\nТри локомотива, у каждого было имя вместо номера — «Сахиб», «Синд» и «Султан», — провезли четырнадцать вагонов примерно с четырьмястами пассажирами мимо ликующих толп под залп из 21 орудия. За несколько последующих десятилетий линия, начавшаяся в тот день, выросла в одну из крупнейших железнодорожных сетей мира, построенную в первую очередь для обслуживания британской торговли и административного контроля, но которую сами индийцы впоследствии будут эксплуатировать, расширять и в итоге национализируют после независимости, превратив её в становой хребет собственного внутреннего транспорта страны.",
+      "era": "AD",
+      "latitude": 18.9402,
+      "longitude": 72.8356,
+      "name": "India's first train runs from Bombay to Thane",
+      "name_ru": "Первый поезд Индии проходит от Бомбея до Тхане",
+      "source": "https://en.wikipedia.org/wiki/Great_Indian_Peninsula_Railway",
+      "tags": [
+        "Indian",
+        "India",
+        "British Raj",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "30.04.1854",
+      "description": "Irineu Evangelista de Sousa, a self-made Brazilian businessman who would later be given the title Baron, then Viscount, of Mauá for his industrial ventures, saw a railway as the obvious next step for a country whose plantation economy badly needed cheaper ways to move goods to port. He financed and built a short line, just under 15 kilometers, connecting the Guanabara Bay port of Mauá, named after the area rather than after him at first, to the foot of the mountains near Petrópolis, where mule trains then carried goods the rest of the way inland.\n\nThe line opened on 30 April 1854 with Emperor Dom Pedro II in attendance, using a locomotive imported from England and tracks built mostly by enslaved and immigrant laborers, a stark reminder of the economic system the railway was built to serve. Short as it was, it proved the technology could work in Brazil's tropical terrain, and Mauá went on to build and invest in several more railways and industrial projects, becoming one of the most important, if ultimately financially ruined, figures in Brazil's nineteenth-century development.",
+      "description_ru": "Ирине Эванжелиста де Соуза, бразильский предприниматель, выбившийся из низов, получивший позже за свои промышленные начинания титул барона, а затем виконта де Мауа, видел в железной дороге очевидный следующий шаг для страны, чья плантационная экономика остро нуждалась в более дешёвых способах доставки товаров в порт. Он профинансировал и построил короткую линию, чуть менее 15 километров, соединившую порт Мауа в бухте Гуанабара (названный по местности, а не в его честь — тогда ещё) с подножием гор у Петрополиса, откуда мулы везли товары дальше вглубь страны.\n\nЛиния открылась 30 апреля 1854 года в присутствии императора дона Педру II, с локомотивом, завезённым из Англии, и путями, построенными в основном трудом рабов и иммигрантов, — суровое напоминание о той экономической системе, которой должна была служить дорога. Какой бы короткой она ни была, она доказала, что технология способна работать в тропическом рельефе Бразилии, и Мауа продолжил строить и вкладываться в ещё несколько железных дорог и промышленных проектов, став одной из важнейших, пусть в итоге и финансово разорившихся, фигур бразильского развития XIX века.",
+      "era": "AD",
+      "latitude": -22.65,
+      "longitude": -43.0333,
+      "name": "The Baron of Mauá opens Brazil's first railway",
+      "name_ru": "Барон де Мауа открывает первую железную дорогу Бразилии",
+      "source": "https://en.wikipedia.org/wiki/Mau%C3%A1_Railway",
+      "tags": [
+        "Brazilian",
+        "Brazil",
+        "South America",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "12.09.1854",
+      "description": "Melbourne in the 1850s was booming off the back of the Victorian gold rush, and the short trip between the city center and its port at Sandridge, now Port Melbourne, carried enough passengers and cargo that a private company saw an opportunity in a dedicated railway rather than relying on horse-drawn carts along the muddy road. The Melbourne and Hobson's Bay Railway Company built a roughly 4-kilometer line and, lacking a locally built locomotive in time, ran its opening trains with the needed engine still on order from England, using other means to pull the first cars.\n\nRegular steam-hauled service began on 12 September 1854, making it Australia's first operating steam railway and giving the colony its own small but genuine entry into the railway age, just as gold money was funding rapid growth across Victoria. The line's quick success, carrying both goods and a growing stream of passengers, helped convince colonial governments across Australia to start planning their own much larger networks, though differing gauges chosen by neighboring colonies would cause compatibility headaches for generations.",
+      "description_ru": "Мельбурн в 1850-х переживал бум на волне золотой лихорадки в Виктории, и короткая поездка между центром города и портом в Сандридже (ныне Порт-Мельбурн) привлекала достаточно пассажиров и груза, чтобы частная компания увидела возможность в выделенной железной дороге вместо конных повозок по грязной дороге. Компания «Melbourne and Hobson's Bay Railway» построила линию протяжённостью около 4 километров и, не успев получить собственный локомотив к сроку — нужная машина всё ещё была в пути из Англии, — провела первые поезда с помощью других средств тяги.\n\nРегулярное движение на паровой тяге началось 12 сентября 1854 года, сделав эту дорогу первой действующей паровой железной дорогой Австралии и дав колонии собственный, пусть скромный, но настоящий вход в железнодорожную эпоху, как раз когда золотые деньги финансировали стремительный рост по всей Виктории. Быстрый успех линии, возившей и грузы, и растущий поток пассажиров, помог убедить колониальные правительства по всей Австралии начать планировать собственные, куда более крупные сети, хотя разная колея, выбранная соседними колониями, на поколения вперёд создаст головную боль с совместимостью.",
+      "era": "AD",
+      "latitude": -37.8183,
+      "longitude": 144.9671,
+      "name": "Australia's first steam railway opens between Melbourne and the port at Sandridge",
+      "name_ru": "Открывается первая паровая железная дорога Австралии, Мельбурн — порт Сандридж",
+      "source": "https://en.wikipedia.org/wiki/Melbourne_and_Hobson%27s_Bay_Railway_Company",
+      "tags": [
+        "Australian",
+        "Australia",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1856",
+      "description": "Iron rails did the job, but under the weight of heavier, faster, more frequent trains they wore down, cracked, and needed replacing every few years, a constant, expensive drain on every growing railway. Steel was known to be far tougher and longer-lasting, but making it in bulk had always been slow and costly, requiring careful, small-batch processes unsuited to producing the sheer tonnage a railway network needed.\n\nEnglish engineer Henry Bessemer announced a new process in 1856 that blew air through molten pig iron to burn off its impurities, turning it into steel in minutes rather than days, at a fraction of the earlier cost. Early Bessemer steel had its own problems, including brittleness from leftover phosphorus in the ore, which took further refinement to solve, but within a couple of decades steel rails were replacing iron ones on major railways across the world. The switch meant a single rail could outlast its iron predecessor many times over, letting railways run heavier and faster trains without rebuilding their tracks every few seasons, and it is hard to imagine the railway's growth into mass long-distance transport without it.",
+      "description_ru": "Чугунные рельсы справлялись с работой, но под весом всё более тяжёлых, быстрых и частых поездов они изнашивались, трескались и требовали замены каждые несколько лет — постоянная дорогая статья расходов для любой растущей железной дороги. Было известно, что сталь гораздо прочнее и долговечнее, но производить её в больших объёмах всегда было медленно и дорого, требуя аккуратных мелкосерийных процессов, не подходящих для выпуска того тоннажа, который нужен железнодорожной сети.\n\nАнглийский инженер Генри Бессемер в 1856 году объявил о новом процессе, продувавшем воздух через расплавленный чугун, выжигая примеси и превращая его в сталь за минуты, а не за дни, и в разы дешевле прежнего. У ранней бессемеровской стали были свои проблемы, включая хрупкость из-за остаточного фосфора в руде, что потребовало дальнейшей доработки, но за пару десятилетий стальные рельсы заменили чугунные на крупных железных дорогах по всему миру. Переход означал, что один стальной рельс переживал своего чугунного предшественника во много раз, позволяя железным дорогам пускать более тяжёлые и быстрые поезда, не перестраивая пути каждые несколько сезонов, и сложно представить рост железных дорог в массовый дальний транспорт без этого шага.",
+      "era": "AD",
+      "latitude": 53.3811,
+      "longitude": -1.4701,
+      "name": "Henry Bessemer's steelmaking process gives railways a rail that doesn't wear out",
+      "name_ru": "Сталеплавильный процесс Генри Бессемера даёт железным дорогам рельс, который не изнашивается",
+      "source": "https://en.wikipedia.org/wiki/Bessemer_process",
+      "tags": [
+        "British",
+        "England",
+        "Innovation",
+        "Science",
+        "Technology",
+        "Engineering ⚙️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1856",
+      "description": "Egypt's ruler Abbas I hired the already-famous British engineer Robert Stephenson, son of George Stephenson, in 1851 to build a railway connecting the Mediterranean port of Alexandria to the capital, Cairo, by way of the Nile Delta town of Kafr El-Zayat. The project was partly about trade, since cotton and other goods needed to move efficiently to port, and partly a statement of the modernizing ambitions of Egypt's ruling dynasty.\n\nConstruction proceeded in stages, with the first segment to Kafr El-Zayat opening in 1854 and the full line reaching Cairo in 1856, making it the first operating railway on the African continent and in the Middle East, and only the second country in the world after Britain to build one of any real length. The line later became a strategic asset far beyond its builders' original trade ambitions, since it crossed the same ground the Suez Canal's planners would soon be eyeing, and Egypt's rail network expanded steadily over the following decades to become one of the most extensive in the region.",
+      "description_ru": "Правитель Египта Аббас I в 1851 году нанял уже прославленного британского инженера Роберта Стефенсона, сына Джорджа Стефенсона, для постройки железной дороги, соединяющей средиземноморский порт Александрию со столицей Каиром через город Кафр-эз-Зайят в дельте Нила. Проект был отчасти торговым, поскольку хлопок и другие товары нужно было эффективно доставлять в порт, а отчасти заявлением о модернизационных амбициях правящей династии Египта.\n\nСтроительство шло поэтапно: первый участок до Кафр-эз-Зайята открылся в 1854 году, а вся линия дошла до Каира в 1856-м, сделав её первой действующей железной дорогой на африканском континенте и на Ближнем Востоке и лишь второй в мире страной после Британии, построившей дорогу сколько-нибудь серьёзной протяжённости. Позже линия стала стратегическим активом, далеко выходящим за рамки изначальных торговых амбиций строителей, поскольку проходила по той же земле, на которую вскоре обратят внимание проектировщики Суэцкого канала, а железнодорожная сеть Египта в последующие десятилетия стабильно расширялась, став одной из крупнейших в регионе.",
+      "era": "AD",
+      "latitude": 30.0444,
+      "longitude": 31.2357,
+      "name": "Egypt completes the first railway in Africa and the Middle East",
+      "name_ru": "Египет завершает первую железную дорогу Африки и Ближнего Востока",
+      "source": "https://en.wikipedia.org/wiki/Egyptian_National_Railways",
+      "tags": [
+        "Egyptian",
+        "Egypt",
+        "Africa",
+        "Middle East",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "30.08.1857",
+      "description": "Buenos Aires merchants backed the Ferrocarril Oeste, or Western Railway, to connect the city with its agricultural hinterland on the pampas, the vast grassland whose grain and livestock were already becoming the backbone of Argentina's export economy. Unlike many of its South American neighbors, which leaned entirely on British capital and engineering, this first Argentine line was financed and run largely by local investors, with an imported locomotive called La Porteña pulling the opening train.\n\nThe line began service on 30 August 1857, now celebrated annually in Argentina as the Day of the Railway Worker, running just a short distance at first but expanding quickly as the pampas' booming grain and beef trade demanded more capacity to reach port. Argentina went on to build one of the largest railway networks in South America over the following decades, eventually crisscrossing the pampas with thousands of kilometers of track built mostly with British investment and oriented, as colonial-era lines so often were, toward getting agricultural exports to the coast as efficiently as possible.",
+      "description_ru": "Купцы Буэнос-Айреса поддержали Ferrocarril Oeste, или Западную железную дорогу, чтобы связать город с его аграрной глубинкой на пампасах — обширных степях, чьё зерно и скот уже становились становым хребтом экспортной экономики Аргентины. В отличие от многих южноамериканских соседей, полагавшихся целиком на британский капитал и инженерию, эта первая аргентинская линия финансировалась и управлялась в основном местными инвесторами, а открывающий поезд провёл завезённый локомотив по имени «La Porteña».\n\nДвижение на линии началось 30 августа 1857 года — дата, которую Аргентина теперь ежегодно отмечает как День железнодорожника, — поначалу на коротком расстоянии, но быстро расширяясь, поскольку бурно растущая торговля зерном и говядиной на пампасах требовала всё больше мощностей для доставки в порт. В последующие десятилетия Аргентина построила одну из крупнейших железнодорожных сетей Южной Америки, в итоге покрыв пампасы тысячами километров путей, построенных в основном на британские инвестиции и, как это часто бывало с линиями колониальной эпохи, нацеленных на максимально эффективную доставку сельскохозяйственного экспорта к побережью.",
+      "era": "AD",
+      "latitude": -34.6037,
+      "longitude": -58.3816,
+      "name": "Argentina's first railway, the Ferrocarril Oeste, leaves Buenos Aires",
+      "name_ru": "Первая железная дорога Аргентины, Ferrocarril Oeste, отправляется из Буэнос-Айреса",
+      "source": "https://en.wikipedia.org/wiki/Ferrocarril_Oeste",
+      "tags": [
+        "Argentine",
+        "Argentina",
+        "South America",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "10.01.1863",
+      "description": "London's streets by the 1850s were choked with horse-drawn traffic, and getting from the mainline railway terminals on the city's edge into the business district in the center could take longer than the train journey that preceded it. Engineer and lawyer Charles Pearson had pushed for years for a solution running beneath the streets instead of adding to the congestion on top of them, and the Metropolitan Railway was finally built using the cut-and-cover method: digging a trench along the street, building a brick tunnel inside it, and covering it back over.\n\nIt opened on 10 January 1863 between Paddington and Farringdon, running steam locomotives through smoke-filled tunnels that had to be specially ventilated, not an ideal arrangement but a workable one until electric trains later replaced steam underground entirely. Nearly forty thousand people rode it on the first day alone, and the idea spread to other major cities worldwide over the following decades, giving dense, growing cities a way to add transport capacity without tearing up every street at ground level.",
+      "description_ru": "К 1850-м улицы Лондона были забиты конным транспортом, и дорога от вокзалов магистральных железных дорог на окраине города до делового центра могла занимать дольше, чем сама предшествовавшая ей поездка на поезде. Инженер и юрист Чарльз Пирсон годами настаивал на решении, проходящем под улицами, а не добавляющем заторов сверху, и Metropolitan Railway наконец построили методом «траншея и перекрытие»: вдоль улицы рыли ров, внутри строили кирпичный тоннель и засыпали его обратно.\n\nОна открылась 10 января 1863 года между Паддингтоном и Фаррингдоном, пуская паровые локомотивы по задымлённым тоннелям, которые приходилось специально вентилировать, — не идеальное решение, но рабочее, пока позже электрические поезда полностью не заменили пар под землёй. Почти сорок тысяч человек прокатились на ней в один только первый день, и идея в последующие десятилетия распространилась по другим крупным городам мира, дав плотным растущим городам способ наращивать транспортные мощности, не разрывая каждую улицу на уровне земли.",
+      "era": "AD",
+      "latitude": 51.5154,
+      "longitude": -0.1755,
+      "name": "London opens the Metropolitan Railway, the world's first underground railway",
+      "name_ru": "В Лондоне открывается Metropolitan Railway, первая в мире подземная железная дорога",
+      "source": "https://en.wikipedia.org/wiki/Metropolitan_Railway",
+      "tags": [
+        "British",
+        "England",
+        "London",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1865",
+      "description": "Long-distance train travel in mid-nineteenth-century America meant sitting upright on a hard bench for a day or more, since existing attempts at sleeping cars were cramped, uncomfortable, and never caught on with passengers willing to pay extra for them. Chicago cabinetmaker George Pullman believed travelers would pay a premium for real comfort, and in 1865 he built the Pioneer, an unusually wide, elegantly finished sleeping car with real beds that folded away during the day, a design too large to fit most existing stations and bridges without modification.\n\nThe Pioneer got its first major public attention by an unlikely route: it was attached to the funeral train carrying Abraham Lincoln's body from Chicago, and the publicity helped launch Pullman's sleeping-car business into a fixture of American rail travel. Within a couple of decades, Pullman cars, staffed largely by Black porters whose working conditions later became central to early American labor organizing, were running on railways across the country and eventually overseas, turning a long train journey from an endurance test into something closer to a hotel on wheels.",
+      "description_ru": "Дальняя поездка на поезде в середине XIX века в Америке означала сидеть прямо на жёсткой скамье день, а то и дольше, поскольку прежние попытки спальных вагонов были тесными, неудобными и не прижились у пассажиров, готовых платить за них доплату. Чикагский мебельщик Джордж Пульман верил, что путешественники заплатят премию за настоящий комфорт, и в 1865 году построил «Pioneer» — необычно широкий, изящно отделанный спальный вагон с настоящими кроватями, убиравшимися днём, слишком крупный, чтобы вписаться в большинство существующих станций и мостов без переделки.\n\n«Pioneer» получил своё первое заметное общественное внимание неожиданным путём: его прицепили к похоронному поезду, везшему тело Авраама Линкольна из Чикаго, и огласка помогла превратить спальновагонный бизнес Пульмана в неотъемлемую часть американских железнодорожных поездок. Через пару десятилетий вагоны Пульмана, обслуживаемые в основном чернокожими проводниками, чьи условия труда позже станут центральной темой раннего американского рабочего движения, курсировали по железным дорогам по всей стране и затем за рубежом, превратив долгую поездку на поезде из испытания на выносливость почти в отель на колёсах.",
+      "era": "AD",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "name": "George Pullman's sleeping car turns long train rides into something passengers can actually rest through",
+      "name_ru": "Спальный вагон Джорджа Пульмана превращает долгие поездки в поезде в нечто, в чём можно по-настоящему отдохнуть",
+      "source": "https://en.wikipedia.org/wiki/Pullman_Company",
+      "tags": [
+        "American",
+        "USA",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "13.04.1869",
+      "description": "Before George Westinghouse's invention, stopping a train meant brakemen running along the roofs of moving cars, manually winding down a hand brake on each one as the engineer signaled with the whistle, a slow, dangerous process that put a hard limit on how fast and how long a train could safely be. Westinghouse, a young inventor, patented a system that used compressed air, piped from the locomotive through hoses connecting every car, to apply brakes on the whole train simultaneously from one control in the cab.\n\nHis first patent, granted 13 April 1869, covered a straight air brake that still had a flaw: if a hose burst or cars separated, the brakes simply failed rather than engaging. Westinghouse fixed that weakness by 1872 with an automatic version that applied the brakes by default whenever air pressure dropped, meaning a broken coupling made the brakes clamp down rather than let go. The invention let railways run longer, heavier, faster trains without a corresponding jump in accidents, and automatic air brakes, refined further over the following decades, remain the basic safety system underneath trains worldwide today.",
+      "description_ru": "До изобретения Джорджа Уэстингауза остановка поезда означала, что тормозные кондукторы бегали по крышам движущихся вагонов, вручную закручивая ручной тормоз на каждом по сигналу свистка машиниста, — медленный и опасный процесс, жёстко ограничивавший, насколько быстрым и длинным может безопасно быть поезд. Уэстингауз, молодой изобретатель, запатентовал систему, использующую сжатый воздух, подаваемый от локомотива по шлангам, соединяющим каждый вагон, чтобы одновременно применять тормоза по всему составу из одного пульта в кабине.\n\nЕго первый патент, выданный 13 апреля 1869 года, описывал прямодействующий воздушный тормоз, у которого всё ещё был изъян: если шланг лопался или вагоны расцеплялись, тормоза просто отказывали, вместо того чтобы сработать. Уэстингауз устранил этот недостаток к 1872 году автоматической версией, которая применяла тормоза по умолчанию при любом падении давления воздуха, то есть разрыв сцепки заставлял тормоза сжиматься, а не отпускать. Изобретение позволило железным дорогам пускать более длинные, тяжёлые и быстрые поезда без соответствующего роста аварийности, и автоматические воздушные тормоза, доработанные в последующие десятилетия, остаются базовой системой безопасности поездов по всему миру и сегодня.",
+      "era": "AD",
+      "latitude": 40.4406,
+      "longitude": -79.9959,
+      "name": "George Westinghouse patents the air brake, making fast trains safe to stop",
+      "name_ru": "Джордж Уэстингауз патентует воздушный тормоз, делая быстрые поезда безопасными для остановки",
+      "source": "https://en.wikipedia.org/wiki/George_Westinghouse",
+      "tags": [
+        "American",
+        "USA",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "10.05.1869",
+      "description": "Crossing the United States before 1869 meant months by wagon train or a long sea voyage around South America, and Congress had chartered two companies, the Central Pacific building east from California and the Union Pacific building west from Nebraska, to race toward each other and close the gap with continuous track. Central Pacific's workforce was overwhelmingly Chinese immigrant laborers, who blasted tunnels through the Sierra Nevada under brutal conditions for lower pay than white workers doing the same job, while Union Pacific relied heavily on Irish immigrants and Civil War veterans working across the plains.\n\nThe two lines met at Promontory Summit, Utah, on 10 May 1869, where a ceremonial golden spike was tapped into place, instantly connected by telegraph wire to newspapers across the country announcing the line's completion. The journey that had taken months now took about a week, transforming trade, migration, and settlement patterns across the American West and turning the transcontinental railroad into one of the defining infrastructure achievements of the nineteenth century, built on the labor of immigrants who received little of the credit at the time.",
+      "description_ru": "Пересечь Соединённые Штаты до 1869 года означало месяцы в фургонном караване или долгое морское путешествие вокруг Южной Америки, и Конгресс учредил две компании — Central Pacific, строившую на восток от Калифорнии, и Union Pacific, строившую на запад от Небраски, — чтобы они мчались навстречу друг другу и замкнули разрыв непрерывным путём. Рабочую силу Central Pacific составляли преимущественно китайские иммигранты, пробивавшие тоннели через Сьерра-Неваду в жестоких условиях за меньшую плату, чем белые рабочие на той же работе, тогда как Union Pacific в основном полагалась на ирландских иммигрантов и ветеранов Гражданской войны, работавших через равнины.\n\nДве линии встретились в Промонтори-Самміт, штат Юта, 10 мая 1869 года, где символический золотой костыль забили на место, мгновенно связанное телеграфом с газетами по всей стране, объявлявшими о завершении линии. Путь, прежде занимавший месяцы, теперь занимал около недели, преобразив торговлю, миграцию и расселение по всему американскому Западу и превратив трансконтинентальную железную дорогу в одно из определяющих инфраструктурных достижений XIX века, построенное трудом иммигрантов, которым тогда почти не досталось признания.",
+      "era": "AD",
+      "latitude": 41.619,
+      "longitude": -112.5514,
+      "name": "A golden spike completes America's first transcontinental railroad",
+      "name_ru": "Золотой костыль завершает первую трансконтинентальную железную дорогу Америки",
+      "source": "https://en.wikipedia.org/wiki/First_transcontinental_railroad",
+      "tags": [
+        "American",
+        "USA",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "14.10.1872",
+      "description": "Japan had been closed to most foreign contact for over two centuries before the Meiji government, newly in power after 1868, decided that rapid Western-style industrialization was essential to avoid the fate of other Asian nations being carved up by colonial powers. A railway linking the capital, Tokyo, to the busy foreign-trade port of Yokohama became an early, highly visible piece of that modernization push, built with British engineers, British-made locomotives, and loans from British banks.\n\nThe Emperor Meiji himself rode the inaugural train when the line opened on 14 October 1872, a date still marked as Railway Day in Japan. The 29-kilometer trip, which previously took most of a day on foot or by palanquin, now took under an hour, and the line's quick success convinced the government to invest heavily in extending rail across the country over the following decades. Japan went on to build its own locomotives and eventually its own high-speed trains, but it started, like so many nations in this story, by buying the technology and expertise it needed from Britain.",
+      "description_ru": "Япония была закрыта для большинства иностранных контактов более двух веков, прежде чем правительство Мэйдзи, пришедшее к власти в 1868 году, решило, что стремительная индустриализация по западному образцу необходима, чтобы избежать судьбы других азиатских стран, раздираемых колониальными державами. Железная дорога, связавшая столицу Токио с оживлённым портом внешней торговли Йокогама, стала ранним, заметным элементом этого модернизационного рывка, построенным британскими инженерами, с британскими локомотивами и на кредиты британских банков.\n\nСам император Мэйдзи проехал на открывающем поезде, когда линия открылась 14 октября 1872 года — дата до сих пор отмечается в Японии как День железной дороги. Поездка в 29 километров, прежде занимавшая почти весь день пешком или на паланкине, теперь занимала меньше часа, и быстрый успех линии убедил правительство активно вкладываться в расширение железных дорог по всей стране в последующие десятилетия. Япония впоследствии стала строить собственные локомотивы и в итоге собственные скоростные поезда, но начинала она, как и многие страны в этой истории, с покупки нужной технологии и экспертизы у Британии.",
+      "era": "AD",
+      "latitude": 35.6676,
+      "longitude": 139.7577,
+      "name": "Japan's first railway opens between Shimbashi and Yokohama",
+      "name_ru": "В Японии открывается первая железная дорога, Симбаси — Йокогама",
+      "source": "https://en.wikipedia.org/wiki/History_of_rail_transport_in_Japan",
+      "tags": [
+        "Japanese",
+        "Japan",
+        "Meiji",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.07.1876",
+      "description": "British merchants in Shanghai built the short Woosung Railway connecting the city to the nearby port of Wusong without first securing clear approval from Chinese officials, reasoning that a working railway would be easier to justify after the fact than to get permission for in advance. The roughly 15-kilometer line opened for traffic in the summer of 1876, making it the first operating railway on Chinese soil, and it proved popular enough with local passengers.\n\nQing dynasty officials, however, saw the line as both a legal violation and a troubling symbol of foreign economic intrusion onto Chinese territory, especially after a Chinese pedestrian was killed by one of its trains. The government negotiated to buy the railway outright and then, having acquired it, dismantled the tracks completely in 1877, shipping some of the material to Taiwan rather than let it keep operating. It would be another two decades before China built railways it intended to keep, but the episode set the tone for a recurring tension in Chinese railway history: foreign-built infrastructure seen as useful but also as something China needed to control and eventually build for itself.",
+      "description_ru": "Британские торговцы в Шанхае построили короткую Усунскую железную дорогу, связавшую город с соседним портом Усун, не получив предварительно чёткого одобрения китайских чиновников, рассудив, что действующую железную дорогу будет проще оправдать постфактум, чем заранее получить на неё разрешение. Линия протяжённостью около 15 километров открылась для движения летом 1876 года, став первой действующей железной дорогой на китайской земле, и оказалась достаточно популярной у местных пассажиров.\n\nЧиновники династии Цин, однако, видели в линии и нарушение закона, и тревожный символ иностранного экономического вторжения на китайскую территорию, особенно после того, как один из поездов насмерть сбил китайского пешехода. Правительство договорилось полностью выкупить железную дорогу, а затем, приобретя её, в 1877 году полностью разобрало пути, отправив часть материалов на Тайвань, лишь бы не дать ей продолжать работать. Пройдёт ещё два десятилетия, прежде чем Китай начнёт строить железные дороги, которые намеревался сохранить, но этот эпизод задал тон повторяющемуся напряжению в истории китайских железных дорог: построенная иностранцами инфраструктура воспринималась как полезная, но и как нечто, что Китаю нужно контролировать и в итоге строить самому.",
+      "era": "AD",
+      "latitude": 31.2304,
+      "longitude": 121.4737,
+      "name": "British investors build China's first railway, which China's own government tears up a year later",
+      "name_ru": "Британские инвесторы строят первую железную дорогу Китая, которую через год сносит само китайское правительство",
+      "source": "https://en.wikipedia.org/wiki/Woosung_Railway",
+      "tags": [
+        "Chinese",
+        "China",
+        "Qing Dynasty",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "31.05.1879",
+      "description": "Every railway so far ran on steam, burning coal or wood to boil water and drive pistons, a reliable but dirty and inefficient way to turn fuel into motion. German engineer Werner von Siemens, who had already built a career on electrical inventions including the dynamo, built a small electric locomotive that drew power not from an onboard battery but from a third rail running alongside the track, an elegant solution to the problem of how to deliver continuous electric power to a moving vehicle.\n\nHe unveiled it at the Berlin Trade Exhibition on 31 May 1879, where it pulled three small open cars seating a handful of passengers each around a short demonstration loop, a novelty act more than a practical railway. It was far too limited in range and power to replace steam on any real route yet, but it proved electric traction worked, and within a couple of years Siemens built the first electric tram line carrying real passengers, in the Berlin suburb of Lichterfelde. Electric power eventually took over city subways, trams, and finally high-speed intercity lines over the following century, starting from this small, loud demonstration at a trade fair.",
+      "description_ru": "Все железные дороги до этого момента работали на паре, сжигая уголь или дрова, чтобы вскипятить воду и привести в движение поршни, — надёжный, но грязный и неэффективный способ превращать топливо в движение. Немецкий инженер Вернер фон Сименс, уже построивший карьеру на электрических изобретениях, включая динамо-машину, построил небольшой электрический локомотив, забиравший энергию не из бортовой батареи, а от третьего рельса вдоль пути, — элегантное решение проблемы, как подавать непрерывное электропитание на движущееся транспортное средство.\n\nОн представил его на Берлинской торговой выставке 31 мая 1879 года, где локомотив тянул три маленьких открытых вагончика, в каждом по несколько пассажиров, по короткой демонстрационной петле, — скорее аттракцион, чем практичная железная дорога. По дальности и мощности она была ещё слишком ограничена, чтобы заменить пар на каком-либо настоящем маршруте, но доказала, что электрическая тяга работает, и уже через пару лет Сименс построил первую электрическую трамвайную линию, перевозившую настоящих пассажиров, в берлинском пригороде Лихтерфельде. Электрическая тяга в последующем столетии постепенно захватила городское метро, трамваи и наконец скоростные междугородние линии, начавшись с этой маленькой, шумной демонстрации на торговой выставке.",
+      "era": "AD",
+      "latitude": 52.52,
+      "longitude": 13.405,
+      "name": "Werner von Siemens demonstrates the first electric railway",
+      "name_ru": "Вернер фон Сименс демонстрирует первую электрическую железную дорогу",
+      "source": "https://en.wikipedia.org/wiki/Siemens_locomotive_of_1879",
+      "tags": [
+        "German",
+        "Germany",
+        "Innovation",
+        "Science",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "04.10.1883",
+      "description": "Belgian entrepreneur Georges Nagelmackers had spent years building a company dedicated to running luxurious sleeping-car trains across Europe, modeled partly on the comfort Pullman had introduced in America, and his most ambitious project aimed to link Western Europe to the Ottoman capital, Constantinople, then still a difficult, multi-stage journey involving several changes of train and country. His new Orient Express left Paris's Gare de l'Est on 4 October 1883, carrying a small group of journalists and dignitaries through a route across several countries, with a ferry crossing still needed for part of the journey until later improvements made it a fully continuous rail route.\n\nThe train's velvet seats, gourmet dining car, and air of exotic adventure, crossing borders and cultures in a single journey, quickly made it a symbol of elegant, cosmopolitan European travel rather than just a practical way to get east. It became one of the most famous trains in history, later immortalized in fiction and film, and it showed how railways could sell not just speed and capacity but also the experience of travel itself as a luxury worth paying for.",
+      "description_ru": "Бельгийский предприниматель Жорж Надельмакерс годами строил компанию, занимавшуюся роскошными поездами со спальными вагонами по всей Европе, отчасти беря за образец комфорт, который Пульман ввёл в Америке, и его самый амбициозный проект был нацелен на то, чтобы связать Западную Европу с османской столицей Константинополем — тогда ещё сложным, многоэтапным путешествием с несколькими пересадками между поездами и странами. Его новый Orient Express отошёл от парижского вокзала Гар-де-л'Эст 4 октября 1883 года, везя небольшую группу журналистов и высокопоставленных лиц по маршруту через несколько стран, с паромной переправой, всё ещё нужной на части пути, пока более поздние улучшения не превратили его в полностью непрерывный железнодорожный маршрут.\n\nБархатные сиденья поезда, вагон-ресторан с изысканной кухней и атмосфера экзотического приключения — пересечение границ и культур за одну поездку — быстро сделали его символом элегантных, космополитичных европейских путешествий, а не просто практичным способом добраться на восток. Он стал одним из самых знаменитых поездов в истории, позже увековеченным в литературе и кино, и показал, что железные дороги способны продавать не только скорость и вместимость, но и само путешествие как впечатление, за которое стоит платить.",
+      "era": "AD",
+      "latitude": 48.8767,
+      "longitude": 2.359,
+      "name": "The Orient Express departs Paris on its first journey toward Constantinople",
+      "name_ru": "Orient Express отправляется из Парижа в свой первый рейс в сторону Константинополя",
+      "source": "https://en.wikipedia.org/wiki/Orient_Express",
+      "tags": [
+        "French",
+        "Europe",
+        "Ottoman Empire",
+        "Culture",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "18.11.1883",
+      "description": "Before 1883, American towns each kept their own local solar time, so noon in one city might be several minutes different from noon in a city just down the rail line, a minor annoyance for daily life but a genuine hazard for a railroad trying to run trains on a precise schedule across hundreds of competing local times. Railroad companies, who needed reliable timetables to avoid collisions on shared track more than anyone else did, organized a General Time Convention and agreed among themselves to divide the country into four standard time zones, each exactly one hour apart.\n\nAt noon on 18 November 1883, railroad-connected clocks across the country reset simultaneously to the new zone times, a moment some newspapers dubbed \"the day of two noons\" since many towns experienced local noon twice as clocks were adjusted. The federal government hadn't asked for the change and took until 1918 to formally legislate it, but the railroads' private agreement worked so well in practice that the rest of the country simply adopted it, making standard time zones, something people now take entirely for granted, essentially a railroad scheduling fix that ended up reorganizing how an entire nation told time.",
+      "description_ru": "До 1883 года каждый американский город держал собственное местное солнечное время, так что полдень в одном городе мог отличаться на несколько минут от полдня в городе чуть дальше по линии, — небольшая неприятность в повседневной жизни, но настоящая опасность для железной дороги, пытающейся пускать поезда по точному расписанию через сотни конкурирующих местных времён. Железнодорожные компании, которым надёжные расписания нужны были больше, чем кому-либо, чтобы избежать столкновений на общих путях, организовали «Генеральную временную конвенцию» и договорились между собой разделить страну на четыре стандартных часовых пояса, каждый ровно на час отличающийся от соседнего.\n\nВ полдень 18 ноября 1883 года связанные с железными дорогами часы по всей стране одновременно переставили на новое поясное время — момент, который некоторые газеты прозвали «днём двух полудней», поскольку во многих городах местный полдень наступал дважды, пока часы переводили. Федеральное правительство не просило об этой перемене и законодательно закрепило её лишь в 1918 году, но частное соглашение железных дорог на практике сработало настолько хорошо, что остальная страна просто его переняла, превратив стандартные часовые пояса — то, что люди теперь воспринимают как нечто само собой разумеющееся, — по сути в железнодорожное решение проблемы расписаний, которое в итоге перестроило, как целая нация определяет время.",
+      "era": "AD",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "name": "American railroads invent standard time zones to stop the clocks from disagreeing",
+      "name_ru": "Американские железные дороги изобретают стандартные часовые пояса, чтобы часы перестали спорить",
+      "source": "https://en.wikipedia.org/wiki/Standard_time",
+      "tags": [
+        "American",
+        "USA",
+        "Innovation",
+        "Standardization",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.12.1901",
+      "description": "The British government wanted a railway running from the Indian Ocean port of Mombasa inland to Lake Victoria, partly to secure control over the headwaters of the Nile and partly to open up trade in British East Africa, and funded the ambitious, expensive project despite fierce criticism in parliament that mocked it as a railway to nowhere, earning it the nickname the Lunatic Express. Construction, which relied heavily on indentured laborers brought from British India, ran into a notorious setback in 1898 when two lions near the Tsavo River killed dozens of workers over several months before being hunted down, a story that became one of the railway's most famous, if gruesome, legacies.\n\nThe line reached Lake Victoria's shore in December 1901, after roughly 1,000 kilometers of track through difficult terrain, becoming one of the defining pieces of infrastructure in British East Africa. It reshaped the region economically and demographically, since many of the Indian laborers who built it settled permanently in East Africa afterward, and the towns that grew up along its route, including what became Nairobi, owed their existence directly to where the railway happened to need a depot.",
+      "description_ru": "Британское правительство хотело построить железную дорогу от порта Момбаса на побережье Индийского океана вглубь материка, к озеру Виктория, отчасти чтобы закрепить контроль над истоками Нила, а отчасти чтобы открыть торговлю в Британской Восточной Африке, и профинансировало амбициозный, дорогой проект, несмотря на жёсткую критику в парламенте, высмеивавшем его как «дорогу в никуда» и давшем ей прозвище «Безумный экспресс». Строительство, во многом опиравшееся на законтрактованных рабочих, привезённых из Британской Индии, наткнулось на печально известную задержку в 1898 году, когда два льва у реки Цаво за несколько месяцев убили десятки рабочих, прежде чем их выследили и застрелили, — история, ставшая одним из самых известных, пусть и жутких, следов этой дороги.\n\nЛиния достигла берега озера Виктория в декабре 1901 года после примерно 1000 километров пути по труднопроходимой местности, став одним из определяющих элементов инфраструктуры Британской Восточной Африки. Она преобразила регион экономически и демографически, поскольку многие индийские рабочие, строившие её, впоследствии навсегда осели в Восточной Африке, а города, выросшие вдоль маршрута, включая будущий Найроби, были обязаны своим существованием именно тому месту, где дороге понадобилось депо.",
+      "era": "AD",
+      "latitude": -0.0917,
+      "longitude": 34.768,
+      "name": "Britain finishes the Uganda Railway, nicknamed the Lunatic Express",
+      "name_ru": "Британия достраивает Угандийскую железную дорогу, прозванную «Безумным экспрессом»",
+      "source": "https://en.wikipedia.org/wiki/Uganda_Railway",
+      "tags": [
+        "British",
+        "Kenya",
+        "Uganda",
+        "East Africa",
+        "Innovation",
+        "Technology",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "12.09.1905",
+      "description": "British imperialist Cecil Rhodes dreamed of a railway running the length of Africa, from the Cape of Good Hope in the south to Cairo in the north, entirely through British-controlled territory, a vision meant to stitch Britain's African colonies into one continuous strip under its control and open the continent's interior to trade and settlement. Rhodes died in 1902 without seeing the dream realized, but engineers pushed his northward line forward, and one of its most celebrated achievements was a spectacular bridge across the Zambezi River gorge right next to Victoria Falls, so close that spray from the falls would sometimes reach passing trains.\n\nThe bridge opened on 12 September 1905, an engineering triumph assembled from sections shipped from England and fitted together without scaffolding across the gorge. But the Cape to Cairo railway as a whole was never completed as a single continuous line, blocked by colonial rivalries, difficult terrain, the two World Wars, and the simple scale of the ambition, and gaps remain in parts of East Africa to this day. The Victoria Falls Bridge still stands and still carries trains, a striking monument to how far the vision got and how far it fell short of Rhodes's original plan.",
+      "description_ru": "Британский империалист Сесил Родс мечтал о железной дороге через всю Африку, от мыса Доброй Надежды на юге до Каира на севере, целиком по территории, контролируемой Британией, — замысле, призванном сшить африканские колонии Британии в единую полосу под её контролем и открыть внутренние районы континента для торговли и заселения. Родс умер в 1902 году, так и не увидев мечту осуществлённой, но инженеры продолжали продвигать его северную линию, и одним из самых прославленных её достижений стал впечатляющий мост через ущелье реки Замбези прямо рядом с водопадом Виктория — настолько близко, что брызги от водопада порой долетали до проходящих поездов.\n\nМост открылся 12 сентября 1905 года — инженерный триумф, собранный из секций, доставленных морем из Англии и состыкованных над ущельем без строительных лесов. Но железная дорога Кейптаун — Каир в целом так и не была достроена как единая непрерывная линия, натолкнувшись на колониальное соперничество, труднопроходимую местность, две мировые войны и просто масштаб самого замысла, и разрывы в отдельных частях Восточной Африки остаются по сей день. Мост через Викторию до сих пор стоит и до сих пор несёт поезда — яркий памятник тому, как далеко зашло воплощение мечты и насколько оно не дотянуло до изначального плана Родса.",
+      "era": "AD",
+      "latitude": -17.9243,
+      "longitude": 25.8572,
+      "name": "The Victoria Falls Bridge opens, the high point of the Cape to Cairo railway dream",
+      "name_ru": "Открывается мост через Викторию — высшая точка мечты о железной дороге Кейптаун — Каир",
+      "source": "https://en.wikipedia.org/wiki/Victoria_Falls_Bridge",
+      "tags": [
+        "British",
+        "Africa",
+        "Zambia",
+        "Zimbabwe",
+        "Engineering ⚙️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.09.1908",
+      "description": "Ottoman Sultan Abdul Hamid II backed a railway from Damascus south to the holy city of Medina, funded largely through donations collected from Muslims across the Ottoman Empire and beyond, framed explicitly as a religious project to make the Hajj pilgrimage to Mecca faster and safer than the weeks-long desert caravan it had always required. The line also carried clear strategic value, letting the Ottoman government move troops and supplies through the Arabian Peninsula far faster than before, tightening its grip over a remote and sometimes restive region.\n\nBuilt mostly by Ottoman military engineers alongside German advisors, the line reached Medina on 1 September 1908, timed to mark the sultan's accession anniversary, cutting a pilgrimage that once took weeks by camel down to a few days by train. The railway never reached its ultimate planned destination of Mecca itself, and it came under relentless sabotage attacks during the First World War by Arab rebels, famously aided by T. E. Lawrence, that left much of the line in ruins. Large stretches sat abandoned in the desert for decades afterward, a rusting monument to an empire's last major infrastructure project before it dissolved.",
+      "description_ru": "Османский султан Абдул-Хамид II поддержал железную дорогу от Дамаска на юг до священного города Медины, профинансированную в основном пожертваниями, собранными от мусульман по всей Османской империи и за её пределами, и преподнесённую именно как религиозный проект, призванный сделать паломничество хадж в Мекку быстрее и безопаснее, чем многонедельный пустынный караван, который требовался прежде. Линия имела и очевидную стратегическую ценность, позволяя османскому правительству перебрасывать войска и снаряжение через Аравийский полуостров гораздо быстрее, чем раньше, укрепляя контроль над отдалённым и порой неспокойным регионом.\n\nПостроенная в основном османскими военными инженерами совместно с немецкими советниками, линия дошла до Медины 1 сентября 1908 года — дата, приуроченная к годовщине восшествия султана на престол, — сократив паломничество, прежде занимавшее недели на верблюдах, до нескольких дней на поезде. Железная дорога так и не дошла до своей конечной запланированной цели — самой Мекки, а в годы Первой мировой войны подверглась непрекращающимся диверсиям арабских повстанцев, которым, как известно, помогал Т. Э. Лоуренс, оставившим значительную часть линии в руинах. Большие участки десятилетиями потом стояли заброшенными в пустыне — ржавеющий памятник последнему крупному инфраструктурному проекту империи перед её распадом.",
+      "era": "AD",
+      "latitude": 24.5247,
+      "longitude": 39.5692,
+      "name": "The Hejaz Railway reaches Medina, built to carry Muslim pilgrims by rail",
+      "name_ru": "Хиджазская железная дорога доходит до Медины, построенная для перевозки паломников-мусульман",
+      "source": "https://en.wikipedia.org/wiki/Hejaz_railway",
+      "tags": [
+        "Ottoman",
+        "Middle East",
+        "Saudi Arabia",
+        "Religious",
+        "Engineering ⚙️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "02.10.1909",
+      "description": "Every railway built in China up to this point had relied on foreign capital, foreign engineers, or both, a dependence that sat uneasily with a Qing government increasingly wary of foreign economic control after decades of unequal treaties. When Britain and Russia both maneuvered to control the planned line from Beijing to Zhangjiakou, a strategically important route toward Mongolia, the Qing court instead handed the project to Zhan Tianyou, a Chinese engineer educated at Yale, specifically to prove China could build its own railways without foreign money or foreign supervision.\n\nZhan's team faced a brutal stretch of mountains at the Badaling pass, which he solved with a Z-shaped switchback track and tunnel, cutting construction time and cost far below what foreign advisors had predicted, using locally raised funds and entirely Chinese personnel throughout. The Jingzhang Railway opened on 2 October 1909, a source of enormous national pride at the time and still celebrated in China today as proof that the country's own engineers could match any foreign railway builder, laying important groundwork for the fully Chinese-run railway system that followed through the twentieth century.",
+      "description_ru": "Каждая железная дорога, построенная в Китае до этого момента, опиралась на иностранный капитал, иностранных инженеров или и то и другое — зависимость, которая всё сильнее тяготила двор Цин, с каждым десятилетием неравноправных договоров всё более опасавшийся иностранного экономического контроля. Когда и Британия, и Россия стали добиваться контроля над планируемой линией от Пекина до Чжанцзякоу — стратегически важным маршрутом в сторону Монголии, — цинский двор вместо этого передал проект Чжань Тяньюю, китайскому инженеру, получившему образование в Йеле, специально чтобы доказать, что Китай способен строить собственные железные дороги без иностранных денег и иностранного надзора.\n\nКоманда Чжаня столкнулась с суровым горным участком у перевала Бадалин, который он решил зигзагообразной путевой развязкой и тоннелем, сократив сроки и стоимость строительства намного ниже прогнозов иностранных советников, используя местно собранные средства и исключительно китайский персонал. Цзинчжанская железная дорога открылась 2 октября 1909 года, вызвав тогда огромную национальную гордость и до сих пор отмечаемая в Китае как доказательство того, что собственные инженеры страны способны сравниться с любым иностранным строителем железных дорог, заложив важную основу для полностью китайской железнодорожной системы, развивавшейся на протяжении всего XX века.",
+      "era": "AD",
+      "latitude": 39.9042,
+      "longitude": 116.4074,
+      "name": "Zhan Tianyou completes China's first railway built entirely by Chinese engineers",
+      "name_ru": "Чжань Тяньюй завершает первую железную дорогу Китая, полностью построенную китайскими инженерами",
+      "source": "https://en.wikipedia.org/wiki/Beijing%E2%80%93Zhangjiakou_Railway",
+      "tags": [
+        "Chinese",
+        "China",
+        "Qing Dynasty",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1910",
+      "description": "American-born entrepreneur William Wheelwright first proposed a railway crossing the Andes mountains to connect Argentina and Chile in the mid-1800s, but the engineering challenge of laying track over a mountain range with peaks over 6,000 meters, through heavy snow and thin air, meant construction dragged on for decades after work finally began in the 1880s. Engineers eventually settled on a rack-and-pinion system for the steepest grades, where a toothed center rail let the locomotive's own geared wheel grip the track and climb slopes too steep for ordinary friction alone, plus a tunnel bored directly under the border peak itself.\n\nThe completed line opened in 1910, finally linking Buenos Aires and Santiago by rail across one of the most dramatic mountain crossings ever built for a railway, cutting what had been a grueling multi-day mule crossing down to a single scenic train journey. The line operated for decades, carrying both passengers and freight between the two countries, before falling into disuse later in the twentieth century as road and air travel took over, leaving behind rusting locomotives and stations stranded at altitude as a reminder of the engineering ambition it took to get a train over the Andes at all.",
+      "description_ru": "Родившийся в Америке предприниматель Уильям Уилрайт ещё в середине 1800-х предложил железную дорогу через Анды, связывающую Аргентину и Чили, но инженерная сложность прокладки пути через горный хребет с пиками выше 6000 метров, сквозь глубокий снег и разреженный воздух, означала, что строительство, начавшееся наконец в 1880-х, растянулось на десятилетия. Инженеры в итоге остановились на зубчатой рельсовой системе для самых крутых участков, где зубчатый центральный рельс позволял шестерёнчатому колесу самого локомотива цепляться за путь и подниматься по склонам, слишком крутым для обычного трения, плюс тоннель, пробуренный прямо под пограничной вершиной.\n\nЗаконченная линия открылась в 1910 году, наконец связав Буэнос-Айрес и Сантьяго по рельсам через один из самых впечатляющих горных переходов, когда-либо построенных для железной дороги, сократив изнурительный многодневный переход на мулах до единой живописной поездки на поезде. Линия работала десятилетиями, перевозя и пассажиров, и грузы между двумя странами, прежде чем позже в XX веке выйти из употребления с приходом автомобильного и авиационного транспорта, оставив ржавеющие локомотивы и станции, застрявшие на высоте, — напоминание о том, какие инженерные амбиции потребовались, чтобы вообще провести поезд через Анды.",
+      "era": "AD",
+      "latitude": -32.8333,
+      "longitude": -70.5983,
+      "name": "The Transandine Railway links Argentina and Chile across the Andes",
+      "name_ru": "Трансандийская железная дорога связывает Аргентину и Чили через Анды",
+      "source": "https://en.wikipedia.org/wiki/Transandine_Railway",
+      "tags": [
+        "Argentine",
+        "Chilean",
+        "South America",
+        "Engineering ⚙️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.10.1916",
+      "description": "Tsar Alexander III ordered construction to begin in 1891 on a railway that would eventually stretch nearly 9,300 kilometers from Moscow to Vladivostok on the Pacific coast, crossing seven time zones through some of the most remote, thinly populated, and climatically brutal territory anywhere on the planet. Convict labor, exiled prisoners, and soldiers did much of the backbreaking work, blasting through Siberian permafrost and laying track across Lake Baikal's frozen surface in winter before a proper route around the lake was finished.\n\nThe line largely connected end to end by 1904, but a final, crucial piece, a bridge across the wide Amur River near Khabarovsk, wasn't completed until 1 October 1916, finally allowing trains to run the entire route on Russian territory without a ferry crossing or a detour through Chinese Manchuria. The railway transformed Siberia from an isolated frontier into a connected part of the Russian state, enabling settlement, resource extraction, and military logistics on a scale that would have been impossible before, and it remains, to this day, the longest single railway line in the world.",
+      "description_ru": "Император Александр III повелел начать в 1891 году строительство железной дороги, которая в итоге протянется почти на 9300 километров от Москвы до Владивостока на тихоокеанском побережье, пересекая семь часовых поясов через одни из самых отдалённых, малонаселённых и климатически суровых территорий на планете. Каторжники, ссыльные и солдаты выполнили значительную часть изнурительной работы, пробивая сибирскую вечную мерзлоту и укладывая путь по замёрзшей поверхности озера Байкал зимой, пока не достроили нормальный маршрут вокруг озера.\n\nЛиния в основном соединилась из конца в конец к 1904 году, но последний, решающий участок — мост через широкий Амур у Хабаровска — был достроен лишь 1 октября 1916 года, наконец позволив поездам проходить весь маршрут по российской территории без паромной переправы или объезда через китайскую Маньчжурию. Железная дорога превратила Сибирь из изолированного фронтира в связанную часть российского государства, сделав возможными заселение, добычу ресурсов и военную логистику в масштабе, немыслимом прежде, и по сей день остаётся самой длинной в мире непрерывной железнодорожной линией.",
+      "era": "AD",
+      "latitude": 48.4802,
+      "longitude": 135.0719,
+      "name": "The Trans-Siberian Railway's last bridge completes the longest railway on Earth",
+      "name_ru": "Последний мост Транссибирской магистрали завершает самую длинную железную дорогу в мире",
+      "source": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
+      "tags": [
+        "Russian",
+        "Russia",
+        "Siberia",
+        "Imperial Russia",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1939",
+      "description": "Steam locomotives had powered railways for over a century, but they were inefficient, needed constant maintenance, water stops, and skilled firemen shoveling coal by hand, and their power output dropped off sharply at low speed, exactly when a heavy freight train needed the most pulling force to get moving. Diesel-electric locomotives, which used a diesel engine to generate electricity that then drove electric traction motors on the wheels, had existed in switching yards and some passenger trains for years, but freight railroads doubted diesel could handle the sustained heavy pulling that long-haul freight demanded.\n\nGeneral Motors' Electro-Motive division built a demonstrator called the FT in 1939 and sent it on an eleven-month tour across dozens of American railroads, hauling real freight trains over real routes including steep mountain grades, to prove the point directly to skeptical railroad executives. The FT's performance converted the industry almost overnight, and American railroads spent the next two decades retiring their steam fleets wholesale in favor of diesel, which needed far less maintenance, could run far longer between refueling, and let one design of locomotive handle nearly every job a railroad needed.",
+      "description_ru": "Паровые локомотивы приводили в движение железные дороги больше века, но были неэффективны, требовали постоянного обслуживания, остановок на воду и опытных кочегаров, вручную подбрасывающих уголь, а их мощность резко падала на низкой скорости — как раз тогда, когда тяжёлому грузовому составу нужна наибольшая тяговая сила, чтобы тронуться с места. Тепловозы, использовавшие дизельный двигатель для выработки электричества, которое затем приводило электрические тяговые двигатели на колёсах, годами существовали на маневровых станциях и в некоторых пассажирских поездах, но грузовые железные дороги сомневались, что дизель справится с продолжительной тяжёлой тягой, нужной для дальних грузоперевозок.\n\nПодразделение Electro-Motive корпорации General Motors построило в 1939 году демонстрационный локомотив под названием FT и отправило его в одиннадцатимесячное турне по десяткам американских железных дорог, таская настоящие грузовые составы по настоящим маршрутам, включая крутые горные подъёмы, чтобы напрямую убедить скептически настроенных руководителей железных дорог. Результаты FT почти мгновенно переубедили отрасль, и в последующие два десятилетия американские железные дороги массово списали свой паровой парк в пользу дизеля, требовавшего гораздо меньше обслуживания, способного работать гораздо дольше между заправками и позволявшего одной модели локомотива справляться почти с любой задачей, нужной железной дороге.",
+      "era": "AD",
+      "latitude": 41.8084,
+      "longitude": -87.8723,
+      "name": "The Electro-Motive FT shows railroads that diesel can replace steam",
+      "name_ru": "Локомотив Electro-Motive FT показывает железным дорогам, что дизель может заменить пар",
+      "source": "https://en.wikipedia.org/wiki/EMD_FT",
+      "tags": [
+        "American",
+        "USA",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.10.1964",
+      "description": "Japan's existing rail network, built decades earlier to a narrower track gauge than most of the world's mainlines, was straining under the booming postwar economy's demand for travel between Tokyo and Osaka, two of the country's largest economic centers. Rather than squeeze more capacity out of the old narrow-gauge line, Japanese National Railways built an entirely new standard-gauge line, dedicated solely to passenger trains running at speeds no railway had sustained in regular service before, grade-separated from all road crossings to keep it safe at speed.\n\nThe Tokaido Shinkansen, nicknamed the \"bullet train\" for its rounded nose and speed, opened on 1 October 1964, just nine days before the Tokyo Olympics began, cutting the Tokyo-Osaka journey from about six and a half hours to around four, later improved further. It ran at up to 210 kilometers per hour in regular service, faster than any railway before it, and proved that trains, rather than losing out entirely to cars and airplanes as many had assumed, could still win on journeys of a few hundred kilometers if built right. The Shinkansen model, a dedicated high-speed line separate from older mixed-traffic track, became the template other countries copied when they built their own high-speed networks in the decades that followed.",
+      "description_ru": "Существующая железнодорожная сеть Японии, построенная десятилетиями ранее на более узкой колее, чем большинство магистралей мира, трещала под спросом бурно растущей послевоенной экономики на поездки между Токио и Осакой — двумя крупнейшими экономическими центрами страны. Вместо того чтобы выжимать больше пропускной способности из старой узкоколейной линии, Японские государственные железные дороги построили совершенно новую линию стандартной колеи, предназначенную исключительно для пассажирских поездов, движущихся со скоростями, которые ни одна железная дорога прежде не поддерживала в регулярном сообщении, с полной развязкой от всех пересечений с дорогами ради безопасности на скорости.\n\nТокайдоский синкансэн, прозванный «поездом-пулей» за округлый нос и скорость, открылся 1 октября 1964 года, всего за девять дней до начала Олимпийских игр в Токио, сократив поездку Токио — Осака с примерно шести с половиной часов до около четырёх, позже улучшенную ещё сильнее. Он ходил на скорости до 210 километров в час в регулярном сообщении — быстрее любой прежней железной дороги — и доказал, что поезда, вместо того чтобы полностью проиграть автомобилям и самолётам, как многие полагали, всё ещё способны побеждать на расстояниях в несколько сотен километров, если построены правильно. Модель синкансэна — выделенная скоростная линия, отдельная от старых путей со смешанным движением, — стала образцом, который другие страны копировали, строя собственные высокоскоростные сети в последующие десятилетия.",
+      "era": "AD",
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "name": "Japan opens the Shinkansen, the world's first true high-speed railway",
+      "name_ru": "Япония открывает синкансэн, первую в мире настоящую высокоскоростную железную дорогу",
+      "source": "https://en.wikipedia.org/wiki/Shinkansen",
+      "tags": [
+        "Japanese",
+        "Japan",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "27.09.1981",
+      "description": "France had watched Japan's Shinkansen prove that dedicated high-speed rail could work and began planning its own version in the 1960s, originally imagining a gas-turbine-powered train before the 1973 oil crisis made that approach impractical and pushed engineers toward an all-electric design instead. French engineers built a new dedicated line, the Ligne à Grande Vitesse Sud-Est, between Paris and Lyon, straighter and more gently graded than the old mixed-traffic route, letting the new train sustain speeds the existing network never could.\n\nThe TGV, short for Train à Grande Vitesse, or high-speed train, entered commercial passenger service on 27 September 1981, cutting the Paris-Lyon journey time roughly in half and later setting world speed records on test runs well above its normal operating speed. Its success turned high-speed rail into a major French export industry and a national symbol, and the network grew steadily over the following decades to connect most of France's major cities and link into neighboring countries, cementing high-speed rail as a serious long-term competitor to short-haul flying across Europe.",
+      "description_ru": "Франция наблюдала, как японский синкансэн доказал, что выделенная скоростная железная дорога работает, и начала планировать собственную версию в 1960-х, изначально представляя поезд с газотурбинным двигателем, пока нефтяной кризис 1973 года не сделал этот подход непрактичным и не подтолкнул инженеров к полностью электрической конструкции. Французские инженеры построили новую выделенную линию, Ligne à Grande Vitesse Sud-Est, между Парижем и Лионом, более прямую и с более пологими уклонами, чем старый маршрут смешанного движения, позволив новому поезду поддерживать скорости, недостижимые для существующей сети.\n\nTGV, сокращение от Train à Grande Vitesse, то есть высокоскоростной поезд, вышел на коммерческое пассажирское сообщение 27 сентября 1981 года, сократив время в пути Париж — Лион примерно вдвое и позже установив мировые рекорды скорости на тестовых заездах значительно выше обычной эксплуатационной скорости. Его успех превратил высокоскоростные железные дороги в крупную французскую экспортную отрасль и национальный символ, а сеть в последующие десятилетия стабильно росла, связав большинство крупных городов Франции и соединившись с соседними странами, закрепив высокоскоростное железнодорожное сообщение как серьёзного долгосрочного конкурента ближнемагистральным авиаперелётам по Европе.",
+      "era": "AD",
+      "latitude": 48.8443,
+      "longitude": 2.3744,
+      "name": "France's TGV enters commercial service between Paris and Lyon",
+      "name_ru": "Французский TGV выходит на коммерческое сообщение Париж — Лион",
+      "source": "https://en.wikipedia.org/wiki/TGV",
+      "tags": [
+        "French",
+        "France",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "06.05.1994",
+      "description": "Engineers and dreamers had proposed digging a tunnel under the English Channel since the early 1800s, including an attempt that actually began digging in the 1880s before British military fears about an invasion route shut it down, but the project stayed a recurring fantasy for over a century. Serious construction finally began in 1988 as a joint British-French venture, with boring machines starting from both the English and French coasts and meeting precisely in the middle beneath the seabed, a navigational feat that left almost no margin for error over many kilometers of blind drilling.\n\nQueen Elizabeth II and French President François Mitterrand jointly opened the completed tunnel on 6 May 1994, consisting of twin rail tunnels plus a service tunnel running nearly 38 kilometers under the seabed, the longest undersea tunnel section in the world. High-speed Eurostar passenger trains and vehicle-carrying shuttle trains began running through it later that year, cutting the London-Paris journey to roughly two and a half hours and finally giving Britain a fixed land link to the European continent for the first time since the last ice age.",
+      "description_ru": "Инженеры и мечтатели предлагали прорыть тоннель под Ла-Маншем ещё с начала 1800-х, включая попытку, когда копание действительно началось в 1880-х, прежде чем британские военные опасения насчёт маршрута вторжения не закрыли проект, но сама идея оставалась повторяющейся фантазией больше века. Серьёзное строительство наконец началось в 1988 году как совместное британо-французское предприятие, с проходческими машинами, стартовавшими одновременно с английского и французского берегов и встретившимися точно посередине под морским дном, — навигационный подвиг, почти не оставлявший права на ошибку на многих километрах слепого бурения.\n\nКоролева Елизавета II и президент Франции Франсуа Миттеран совместно открыли готовый тоннель 6 мая 1994 года — двойной железнодорожный тоннель плюс служебный, протянувшийся почти на 38 километров под морским дном, самый длинный подводный тоннельный участок в мире. Скоростные пассажирские поезда Eurostar и челночные составы для перевозки автомобилей начали курсировать по нему позже в том же году, сократив поездку Лондон — Париж примерно до двух с половиной часов и наконец дав Британии постоянную сухопутную связь с европейским континентом впервые со времён последнего ледникового периода.",
+      "era": "AD",
+      "latitude": 51.081,
+      "longitude": 1.167,
+      "name": "The Channel Tunnel opens, connecting Britain to mainland Europe by rail",
+      "name_ru": "Открывается Евротуннель, связавший Британию с материковой Европой по рельсам",
+      "source": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+      "tags": [
+        "British",
+        "French",
+        "Europe",
+        "Innovation",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "29.01.2004",
+      "description": "Every railway up to this point, however fast, still relied on steel wheels rolling on steel rails, a system with a hard physical ceiling on speed and acceleration set by friction and wear. Magnetic levitation technology, developed in Germany and tested in Japan for decades without either country ever opening a full commercial line, used powerful electromagnets to lift a train slightly above its guideway and propel it forward with no physical contact at all, eliminating rolling friction entirely.\n\nShanghai, eager to showcase cutting-edge infrastructure, licensed German Transrapid technology and built a roughly 30-kilometer line connecting the city to Pudong International Airport, opening it to fare-paying passengers on 29 January 2004 as the world's first commercial maglev service running at high speed. The train reaches speeds over 400 kilometers per hour on its short run, making the airport trip in about eight minutes, though the line's high construction cost and short, single-city route meant few other countries rushed to copy it directly, leaving conventional high-speed rail, not maglev, as the technology that spread worldwide instead.",
+      "description_ru": "Любая железная дорога до этого момента, какой бы быстрой она ни была, всё равно опиралась на стальные колёса, катящиеся по стальным рельсам, — систему с жёстким физическим потолком скорости и ускорения, заданным трением и износом. Технология магнитной левитации, разработанная в Германии и десятилетиями испытывавшаяся в Японии без того, чтобы хоть одна из стран открыла полноценную коммерческую линию, использовала мощные электромагниты, чтобы слегка приподнять поезд над направляющей и толкать его вперёд вообще без физического контакта, полностью исключив трение качения.\n\nШанхай, стремившийся продемонстрировать передовую инфраструктуру, приобрёл лицензию на немецкую технологию Transrapid и построил линию протяжённостью около 30 километров, связавшую город с международным аэропортом Пудун, открыв её для платных пассажиров 29 января 2004 года как первую в мире коммерческую высокоскоростную линию на магнитной подвеске. Поезд развивает скорость свыше 400 километров в час на своём коротком маршруте, преодолевая путь до аэропорта примерно за восемь минут, хотя высокая стоимость строительства линии и её короткий, замкнутый на один город маршрут означали, что немногие другие страны поспешили скопировать её напрямую, оставив именно обычные скоростные железные дороги, а не маглев, технологией, распространившейся по всему миру.",
+      "era": "AD",
+      "latitude": 31.2304,
+      "longitude": 121.4737,
+      "name": "Shanghai opens the world's first commercial high-speed maglev line",
+      "name_ru": "В Шанхае открывается первая в мире коммерческая высокоскоростная линия на магнитной подвеске",
+      "source": "https://en.wikipedia.org/wiki/Shanghai_maglev_train",
+      "tags": [
+        "Chinese",
+        "China",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.07.2006",
+      "description": "Connecting Tibet to China's rail network by any route meant crossing the Tibetan Plateau, where more than half the planned line would run above 4,000 meters in elevation, through terrain where the ground itself is frozen solid as permafrost for most of the year and prone to turning to unstable mud whenever it briefly thaws, a problem that had stumped railway engineers for decades and that some foreign experts believed was simply not solvable with existing technology. Chinese engineers eventually settled on raised embankments, special cooling pipes called thermosyphons that kept the ground beneath the track frozen even as the climate warmed around it, and elevated sections on piles where the permafrost was least stable.\n\nThe line opened on 1 July 2006, reaching a maximum elevation of over 5,000 meters, high enough that passenger cars carry supplemental oxygen systems for travelers unused to the thin air, and connecting Lhasa to the rest of China's rail network for the first time in history. It stands as the highest railway ever built and a case study in solving an engineering problem many had called impossible, though the line's construction and its effects on Tibet's economy, demographics, and environment remain genuinely contested well beyond the engineering achievement itself.",
+      "description_ru": "Связать Тибет с железнодорожной сетью Китая любым маршрутом означало пересечь Тибетское нагорье, где больше половины планируемой линии проходило бы на высоте свыше 4000 метров, по местности, где сама земля большую часть года скована вечной мерзлотой и грозит превратиться в нестабильную жижу при любом кратковременном оттаивании, — проблема, десятилетиями ставившая в тупик инженеров-железнодорожников и считавшаяся некоторыми зарубежными специалистами попросту нерешаемой существующими технологиями. Китайские инженеры в итоге остановились на приподнятых насыпях, специальных охлаждающих трубах — термосифонах, поддерживающих грунт под путём замороженным даже по мере потепления климата вокруг, и эстакадах на сваях там, где вечная мерзлота была наименее стабильна.\n\nЛиния открылась 1 июля 2006 года, достигнув максимальной высоты свыше 5000 метров — достаточной, чтобы пассажирские вагоны оснащались системами дополнительной подачи кислорода для путешественников, непривычных к разреженному воздуху, — впервые в истории связав Лхасу с остальной железнодорожной сетью Китая. Она остаётся самой высокогорной железной дорогой, когда-либо построенной, и показательным примером решения инженерной задачи, которую многие считали невозможной, хотя само строительство линии и её влияние на экономику, демографию и экологию Тибета остаются предметом споров далеко за пределами собственно инженерного достижения.",
+      "era": "AD",
+      "latitude": 29.652,
+      "longitude": 91.1721,
+      "name": "The Qinghai-Tibet Railway opens as the world's highest railway",
+      "name_ru": "Цинхай-Тибетская железная дорога открывается как самая высокогорная в мире",
+      "source": "https://en.wikipedia.org/wiki/Qinghai%E2%80%93Tibet_railway",
+      "tags": [
+        "Chinese",
+        "China",
+        "Tibet",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Railroad"
+      ],
+      "type": "scientific"
+    }
+  ],
+  "filename": "railroad.json"
+}
