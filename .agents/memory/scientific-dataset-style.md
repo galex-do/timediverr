@@ -37,6 +37,8 @@ Include events that changed a regional scientific or practical context, not only
 
 **How to apply:** Look for independent approaches, locally consequential experiments and instruments, and adaptations that enabled a scientific tradition to work in its own conditions. Explain what changed for that community. Distinguish a local introduction from a worldwide invention without repeatedly apologizing that it was not a world first.
 
+This also extends to industrial/engineering-history datasets, not just pure science: for an aviation dataset, the user explicitly asked for a richer recent-decades section built around regional aviation industries rising independently (Brazil's Embraer, Europe's Airbus consortium, Canada's Bombardier, China's COMAC), alongside the usual "world's first X" technical milestones. When a modern-era technology dataset feels thin after its initial "first achievement" events, look for a country/region building its own independent industry around that technology as a distinct, inclusion-worthy event type.
+
 ## Medical history: consequences and precise occasions
 
 Explain how a medical advance became possible, what changed for patients or medical practice, and relevant cultural consequences. Bind it to the probable region of the actual work, and prioritize verified dates, especially in modern history.
