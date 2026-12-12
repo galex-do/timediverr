@@ -1,5 +1,5 @@
 {
-  "description": "Dataset imported with 35 events",
+  "description": "Dataset imported with 38 events",
   "events": [
     {
       "date": "01.01.0875",
@@ -275,6 +275,28 @@
       "type": "scientific"
     },
     {
+      "date": "01.12.1918",
+      "description": "Revolution and civil war had cut Russia off from the research institutions, suppliers, and export markets that aviation elsewhere relied on, leaving the new Soviet government with essentially no domestic aviation science base to build on. Nikolai Zhukovsky, already known for foundational work on lift and circulation theory, proposed a single state institute that would combine aerodynamic research, wind-tunnel testing, and engineering design under one roof, with direct government backing rather than scattered private workshops.\n\nThe resulting Central Aerohydrodynamic Institute, known by its Russian acronym TsAGI, opened in Moscow and became the training ground and research base for the designers — Tupolev, Polikarpov, and others — who built the Soviet Union's own aircraft, largely independent of Western licenses or imported expertise, for the rest of the twentieth century. It was less a single invention than a deliberate decision to build an entire national aviation industry from a research institute outward, a model the Soviet state would keep using as the Cold War pushed it further apart from Western aerospace development.",
+      "description_ru": "Революция и гражданская война отрезали Россию от исследовательских институтов, поставщиков и экспортных рынков, на которые опиралась авиация в других странах, оставив новое советское правительство фактически без собственной научной базы в этой области. Николай Жуковский, уже известный основополагающими работами по теории подъёмной силы и циркуляции, предложил создать единый государственный институт, объединяющий аэродинамические исследования, испытания в аэродинамических трубах и инженерное проектирование под одной крышей, при прямой поддержке государства, а не в разрозненных частных мастерских.\n\nОбразовавшийся Центральный аэрогидродинамический институт, известный по аббревиатуре ЦАГИ, открылся в Москве и стал кузницей кадров и исследовательской базой для конструкторов — Туполева, Поликарпова и других, — которые на протяжении всего XX века строили советские самолёты в основном независимо от западных лицензий и зарубежного опыта. Это было не столько отдельное изобретение, сколько осознанное решение выстроить целую национальную авиационную отрасль, оттолкнувшись от научного института, — модель, которую советское государство продолжало применять по мере того, как холодная война всё дальше отделяла его от западной авиационной науки.",
+      "era": "AD",
+      "latitude": 55.7558,
+      "longitude": 37.6173,
+      "name": "Soviet Russia founds TsAGI, the institute that builds its aviation industry",
+      "name_ru": "Советская Россия основывает ЦАГИ — институт, с которого начнётся её авиационная промышленность",
+      "source": "https://en.wikipedia.org/wiki/Central_Aerohydrodynamic_Institute",
+      "tags": [
+        "Soviet",
+        "Russian",
+        "Soviet Union",
+        "Innovation",
+        "Science",
+        "Technology",
+        "Engineering ⚙️",
+        "Aviation"
+      ],
+      "type": "scientific"
+    },
+    {
       "date": "21.05.1927",
       "description": "Several well-funded teams with multi-person crews had already died or disappeared trying to win the Orteig Prize, $25,000 offered for the first nonstop flight between New York and Paris. Charles Lindbergh, a relatively unknown airmail pilot, took the opposite approach: fly alone, strip out every unnecessary pound including a radio and parachute, and trade the saved weight for extra fuel. His custom-built Spirit of St. Louis had no forward-facing window — the fuel tank was in the way — so he navigated and checked for other aircraft using a periscope and side windows.\n\nHe took off from Roosevelt Field on Long Island and flew for 33.5 hours, fighting sleep deprivation severe enough that he later described hallucinating \"ghostly presences\" in the cockpit near the end, before landing at Le Bourget Field outside Paris to a crowd of 150,000 people. The flight made Lindbergh the most famous man in the world overnight and triggered a surge of public and government investment in commercial aviation across the United States.",
       "description_ru": "Несколько хорошо финансируемых команд с многочисленными экипажами уже погибли или пропали без вести, пытаясь выиграть приз Ортейга — 25 000 долларов за первый беспосадочный перелёт между Нью-Йорком и Парижем. Чарльз Линдберг, малоизвестный лётчик почтовой авиации, пошёл противоположным путём: лететь в одиночку, снять всё лишнее, включая радио и парашют, и обменять сэкономленный вес на дополнительное топливо. Его специально построенный «Дух Сент-Луиса» не имел переднего окна — его место занимал топливный бак, — поэтому Линдберг следил за курсом и другими самолётами через перископ и боковые окна.\n\nОн взлетел с аэродрома Рузвельт-Филд на Лонг-Айленде и провёл в воздухе 33,5 часа, борясь с таким сильным недосыпанием, что под конец, по его собственным словам, ему мерещились «призрачные фигуры» в кабине, прежде чем он приземлился на аэродроме Ле-Бурже под Парижем перед толпой в 150 000 человек. Перелёт сделал Линдберга самым знаменитым человеком в мире за одну ночь и вызвал всплеск общественных и государственных вложений в коммерческую авиацию по всей территории США.",
@@ -490,6 +512,28 @@
       "type": "scientific"
     },
     {
+      "date": "15.09.1956",
+      "description": "After the Comet's fatal crashes grounded the world's only jet airliner in 1954, the Soviet Union had a bomber already built for the job: the Tupolev Tu-16, a long-range jet bomber whose wings, engines, and basic structure Andrei Tupolev's bureau adapted into a pressurized passenger fuselage, working largely from existing Soviet designs rather than Western airliner technology. The resulting Tu-104 began carrying paying passengers on the Moscow-Irkutsk route in September 1956, two years before Boeing's 707 entered service.\n\nFor those two years, the Tu-104 was, quite literally, the only jet airliner flying scheduled passenger routes anywhere on Earth — a fact that embarrassed Western aviation officials who had assumed Soviet civil aviation lagged well behind their own. It was cramped, thirsty on fuel, and built on a military airframe rather than a clean-sheet civilian design, but it proved a jet airliner could return to safe commercial service after the Comet disasters, and it put Soviet engineers back in the world conversation about jet-powered passenger flight years before anyone in the West expected it.",
+      "description_ru": "После того как катастрофы «Кометы» в 1954 году остановили эксплуатацию единственного в мире реактивного лайнера, у Советского Союза уже был готовый для этой роли бомбардировщик: дальний реактивный Ту-16, чьи крылья, двигатели и основную конструкцию конструкторское бюро Андрея Туполева переработало в герметичный пассажирский фюзеляж, опираясь в основном на уже существующие советские разработки, а не на западные технологии авиалайнеров. Получившийся Ту-104 начал перевозить платных пассажиров на маршруте Москва — Иркутск в сентябре 1956 года — на два года раньше, чем «Боинг 707» вышел на линии.\n\nВ течение этих двух лет Ту-104 был в буквальном смысле единственным реактивным лайнером, летавшим по регулярным пассажирским маршрутам на всей Земле, — факт, смутивший западных авиационных чиновников, полагавших, что советская гражданская авиация заметно отстаёт. Самолёт был тесным, прожорливым по топливу и построен на базе военного планера, а не спроектирован с чистого листа как гражданский, но он доказал, что реактивный лайнер способен вернуться к безопасной коммерческой эксплуатации после катастроф «Кометы», и вернул советских инженеров в мировую повестку реактивных пассажирских перевозок на годы раньше, чем кто-либо на Западе ожидал.",
+      "era": "AD",
+      "latitude": 55.5996,
+      "longitude": 37.2918,
+      "name": "The Tupolev Tu-104 becomes the world's only operating jet airliner",
+      "name_ru": "Ту-104 Туполева становится единственным эксплуатируемым в мире реактивным авиалайнером",
+      "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-104",
+      "tags": [
+        "Soviet",
+        "Russian",
+        "Soviet Union",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Aviation"
+      ],
+      "type": "scientific"
+    },
+    {
       "date": "26.10.1958",
       "description": "The Comet had proved jets could fly passengers, and its fatigue failures had proved exactly how not to build one. Boeing, which had spent years building jet bombers for the Air Force and quietly absorbing everything learned from the Comet's failure, bet its own money on a jet airliner before any airline had committed to buying one — a financial gamble large enough that a failure could have sunk the company.\n\nPan Am's 707, flying the New York-to-Paris route that Lindbergh had once crossed in 33 hours, cut the trip to about 8 hours, more than doubling the cruising speed of the piston airliners it replaced while carrying far more passengers per flight. Airlines that resisted the jump to jets found themselves unable to compete on price or schedule within a few years, and the 707 essentially created the modern template for commercial jet travel: four engines under swept wings, pressurized cabin, and a business model built on jets flying the busiest routes.",
       "description_ru": "«Комета» доказала, что реактивные самолёты способны возить пассажиров, а её усталостные разрушения в точности показали, как строить лайнер не следует. Компания Boeing, годами строившая реактивные бомбардировщики для ВВС и тихо впитывавшая все уроки из неудачи «Кометы», вложила собственные деньги в пассажирский реактивный лайнер ещё до того, как хоть одна авиакомпания согласилась его купить, — финансовая ставка настолько крупная, что провал мог бы разорить компанию.\n\n«Боинг 707» авиакомпании Pan Am на маршруте Нью-Йорк — Париж, который Линдберг когда-то пересёк за 33 часа, сократил перелёт примерно до 8 часов, более чем вдвое превысив крейсерскую скорость винтовых лайнеров, которые он вытеснял, и при этом перевозя гораздо больше пассажиров за рейс. Авиакомпании, медлившие с переходом на реактивную технику, уже через несколько лет не могли конкурировать ни по цене, ни по расписанию, а «707» фактически задал современный шаблон коммерческих реактивных перевозок: четыре двигателя под стреловидными крыльями, герметичная кабина и бизнес-модель, построенная на реактивных самолётах на самых загруженных маршрутах.",
@@ -502,6 +546,28 @@
       "tags": [
         "American",
         "United States of America",
+        "Innovation",
+        "Technology",
+        "Engineering ⚙️",
+        "Milestone ⭐️",
+        "Aviation"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "31.12.1968",
+      "description": "While Britain and France were still finalizing Concorde's design through their joint program, Soviet designers at Andrei Tupolev's bureau raced to build their own supersonic airliner in near-total secrecy, flying it from a closed test airfield outside Moscow on the last day of 1968 with no public announcement beforehand — so that if the flight had failed, the Soviet Union could simply have denied it happened. The Tu-144 beat Concorde into the air by about two months.\n\nIts close resemblance to Concorde, including a similar delta wing and droop nose, led Western journalists to nickname it \"Concordski,\" and documents later confirmed a Soviet intelligence effort, run partly through East Germany, had indeed gathered real Concorde design information during development. The full picture is more complicated than pure copying, since Tupolev's bureau also made its own distinct engineering choices, including small retractable canard wings Concorde never used. The Tu-144 entered limited passenger service in 1977 but was pulled from regular flights within months after reliability problems and a fatal crash, leaving Concorde as the only supersonic airliner that ever flew commercially for the long term.",
+      "description_ru": "Пока Великобритания и Франция всё ещё дорабатывали конструкцию Concorde в рамках совместной программы, советские конструкторы из бюро Андрея Туполева в обстановке почти полной секретности спешили построить собственный сверхзвуковой лайнер и подняли его в воздух с закрытого испытательного аэродрома под Москвой в последний день 1968 года без какого-либо предварительного объявления — чтобы в случае неудачи Советский Союз мог просто отрицать сам факт полёта. Ту-144 опередил Concorde примерно на два месяца.\n\nЕго близкое внешнее сходство с Concorde, включая похожее треугольное крыло и отклоняемый нос, заставило западных журналистов прозвать его «Конкордски», а позднее рассекреченные документы подтвердили, что советская разведка действительно добывала реальные конструкторские данные Concorde в ходе разработки, отчасти через ГДР. Впрочем, картина сложнее простого копирования: бюро Туполева приняло и собственные отличные инженерные решения, в частности небольшие убираемые дестабилизаторы-«усы», которых на Concorde не было. Ту-144 начал ограниченную пассажирскую эксплуатацию в 1977 году, но был снят с регулярных рейсов уже через несколько месяцев из-за проблем с надёжностью и катастрофы, оставив Concorde единственным сверхзвуковым лайнером, который действительно летал коммерчески на протяжении долгого времени.",
+      "era": "AD",
+      "latitude": 55.5536,
+      "longitude": 38.1547,
+      "name": "Tupolev Tu-144 flies first, beating Concorde into the supersonic airliner race",
+      "name_ru": "Ту-144 Туполева совершает первый полёт, опережая Concorde в гонке сверхзвуковых лайнеров",
+      "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-144",
+      "tags": [
+        "Soviet",
+        "Russian",
+        "Soviet Union",
         "Innovation",
         "Technology",
         "Engineering ⚙️",
