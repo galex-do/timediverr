@@ -816,6 +816,29 @@
         "Nobel Prize"
       ],
       "type": "scientific"
+    },
+    {
+      "date": "01.11.2020",
+      "description": "For nearly half a century, biologists grappled with the challenge of predicting the three-dimensional shape of a protein based on its one-dimensional chain of amino acids — a shape that directly determines how a protein functions within an organism and how new drugs can be developed. Determining the structure of just one protein in the laboratory used to require years of work and hundreds of thousands of dollars. In November 2020, the London-based company DeepMind unveiled AlphaFold 2, a system built on deep neural networks incorporating an \"attention\" mechanism, which became capable of calculating protein structures with a level of accuracy comparable to laboratory experiments — all in a matter of minutes.\n\nAt the international CASP competition, the model outperformed all other research teams by a wide margin, effectively resolving a fundamental, decades-old problem in biology. DeepMind subsequently made a database of predicted structures for over 200 million proteins — covering nearly every protein known to science — freely available to the scientific community. In 2024, the creators of AlphaFold, Demis Hassabis and John Jumper, were awarded the Nobel Prize in Chemistry for this breakthrough.",
+      "description_ru": "Почти полвека биологи бились над проблемой предсказания трёхмерной формы белка по его одномерной цепочке аминокислот — от этой формы напрямую зависит, как белок работает в организме и как создавать новые лекарства. На лабораторную расшифровку структуры всего одного белка уходили годы работы и сотни тысяч долларов. В ноябре 2020 года лондонская компания DeepMind представила систему AlphaFold 2, построенную на глубоких нейросетях с механизмом внимания, которая научилась вычислять структуру белков с точностью лабораторных экспериментов за считаные минуты.\n\nНа международном конкурсе CASP модель с огромным отрывом обошла все научные коллективы мира, фактически закрыв полувековую фундаментальную проблему биологии. Вскоре DeepMind открыла для учёных бесплатную базу данных с предсказанными структурами более 200 миллионов белков — почти всех известных науке, а в 2024 году создатели AlphaFold Демис Хассабис и Джон Джампер получили за этот прорыв Нобелевскую премию по химии.",
+      "era": "AD",
+      "latitude": 51.51611391,
+      "longitude": -0.12723863,
+      "name": "AlphaFold AI calculates protein structures",
+      "name_ru": "ИИ AlphaFold вычисляет структуру белков",
+      "source": "https://en.wikipedia.org/wiki/AlphaFold",
+      "tags": [
+        "Great Britain",
+        "Innovation",
+        "Science",
+        "Biology",
+        "Medicine",
+        "AI",
+        "Computation",
+        "Digital",
+        "Nobel Prize"
+      ],
+      "type": "scientific"
     }
   ],
   "filename": "biology.json"
