@@ -1,0 +1,376 @@
+{
+  "filename": "tea.json",
+  "description": "Dataset imported with 20 events",
+  "events": [
+    {
+      "date": "01.01.2737",
+      "era": "BC",
+      "latitude": 22.7752,
+      "longitude": 100.9735,
+      "name": "The legendary discovery of tea by Shennong",
+      "name_ru": "Легендарное открытие чая Шэньнуном",
+      "description": "According to a legend first written down many centuries after its supposed events, the mythical emperor Shennong, father of Chinese agriculture and medicine, was boiling drinking water under a wild tree when a handful of leaves drifted into the pot. Curious rather than alarmed, he tasted the accidentally brewed infusion and found it refreshing and bitter in a pleasant way, and from that single cup, tradition says, the custom of tea drinking began.\n\nThe story cannot be verified and almost certainly compresses a much slower, unrecorded process of Chinese communities in the southwest, near what is now Yunnan, learning to brew the leaves of the wild Camellia sinensis tree. But the legend endures because it captures something true: tea's origin lies in exactly this region's wild tea forests, among the oldest tea-growing areas on earth, long before any written record of the plant exists.",
+      "description_ru": "Согласно легенде, записанной спустя много веков после описываемых событий, мифический император Шэньнун, отец китайского земледелия и медицины, кипятил питьевую воду под диким деревом, когда в котёл залетела горсть листьев. Не встревожившись, а заинтересовавшись, он попробовал случайно заварившийся напиток и нашёл его освежающим и приятно горьким — и именно с этой чашки, по преданию, началась традиция чаепития.\n\nЭту историю невозможно проверить, и она почти наверняка сжимает в один миг куда более медленный, незафиксированный процесс, в ходе которого общины юго-запада Китая, в районе нынешней провинции Юньнань, научились заваривать листья дикого дерева Camellia sinensis. Но легенда живёт, потому что отражает истину: родина чая действительно находится именно в этом регионе, среди диких чайных лесов — одних из древнейших чаеводческих земель на планете, — задолго до первых письменных упоминаний о растении.",
+      "source": "https://en.wikipedia.org/wiki/History_of_tea",
+      "tags": [
+        "Chinese",
+        "Legend",
+        "Agriculture",
+        "Tea"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.0641",
+      "era": "AD",
+      "latitude": 29.65,
+      "longitude": 91.1,
+      "name": "Princess Wencheng carries tea into Tibet",
+      "name_ru": "Принцесса Вэньчэн привозит чай в Тибет",
+      "description": "When the Tang court married Princess Wencheng to the Tibetan king Songtsen Gampo to seal an alliance between two rival powers, her dowry caravan is said to have carried, alongside Buddhist statues and silk, bricks of compressed tea from the Chinese interior. Tibet's high, cold plateau grew no tea of its own, and its diet, heavy on meat and butter, badly needed the digestive and warming qualities the drink was believed to provide.\n\nWhatever the precise truth of the marriage story, tea took root in Tibetan life with unusual speed and permanence, churned with yak butter and salt into a thick, savory drink utterly unlike anything brewed in China itself. The traffic this created, tea moving west into the mountains and sturdy Tibetan warhorses moving east into Chinese armies, grew within a century into the Tea Horse Road, a network of trails as consequential to inland Asia as the Silk Road was to the coast.",
+      "description_ru": "Когда танский двор выдал принцессу Вэньчэн замуж за тибетского царя Сонгцэна Гампо, скрепляя союз двух соперничающих держав, в её свадебном караване, по преданию, везли, помимо буддийских статуй и шёлка, прессованные кирпичи чая из внутренних областей Китая. Высокогорное холодное тибетское плато своего чая не выращивало, а рацион, богатый мясом и маслом, остро нуждался в согревающих и улучшающих пищеварение свойствах, которые приписывались напитку.\n\nКакова бы ни была точная правда этой свадебной истории, чай укоренился в тибетской жизни на удивление быстро и прочно, превратившись в густой солёный напиток со сливочным маслом яка, совершенно непохожий на то, что заваривали в самом Китае. Возникший обмен — чай уходил на запад в горы, а выносливые тибетские кони шли на восток в китайские armии — за столетие вырос в Чайно-конный путь, сеть троп, не менее важную для внутренней Азии, чем Великий шёлковый путь для побережья.",
+      "source": "https://en.wikipedia.org/wiki/Tea_Horse_Road",
+      "tags": [
+        "Chinese",
+        "Tang",
+        "Tibetan",
+        "Trade",
+        "Tea"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1191",
+      "era": "AD",
+      "latitude": 35.0116,
+      "longitude": 135.7681,
+      "name": "Eisai brings Zen tea drinking to Japan",
+      "name_ru": "Эйсай приносит в Японию дзэнскую культуру чаепития",
+      "description": "Eisai, a Japanese Buddhist monk who had studied Chan Buddhism in Song-dynasty China, returned home not only with a new school of Zen practice but with tea seeds and a conviction that the drink belonged inside monastic discipline itself. In his treatise \"Kissa Yojoki\" (Drinking Tea for Health), he argued that tea sharpened the mind for meditation and genuinely improved physical health, prescribing it almost as medicine for monks and nobles alike.\n\nTea had reached Japan once before, during the Tang-influenced Heian period, but had faded from fashion; Eisai's reintroduction, backed by Zen monastery patronage and the seeds he planted at Kyoto's Kozan-ji temple, took hold permanently. The powdered green tea he promoted, prepared by whisking rather than steeping, became the basis for the elaborate aesthetic tradition that later generations of Japanese monks and tea masters would shape into the formal tea ceremony.",
+      "description_ru": "Эйсай, японский буддийский монах, изучавший чань-буддизм в Китае эпохи Сун, вернулся домой не только с новой школой дзэн, но и с семенами чая и убеждением, что напиток должен стать частью монастырской дисциплины. В трактате «Кисса Ёдзёки» («Чаепитие для поддержания здоровья») он доказывал, что чай обостряет ум для медитации и действительно укрепляет здоровье, предписывая его монахам и знати почти как лекарство.\n\nЧай уже попадал в Японию раньше, в период Хэйан под танским влиянием, но вышел из моды; повторное появление чая благодаря Эйсаю, поддержанное дзэнскими монастырями и семенами, которые он посадил при киотском храме Кодзан-дзи, закрепилось навсегда. Порошковый зелёный чай, который он продвигал, взбиваемый, а не завариваемый, лёг в основу изысканной эстетической традиции, из которой последующие поколения японских монахов и чайных мастеров создадут формальную чайную церемонию.",
+      "source": "https://en.wikipedia.org/wiki/My%C5%8Dan_Eisai",
+      "tags": [
+        "Japanese",
+        "Buddhist",
+        "Religious",
+        "Culture",
+        "Tea"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "01.01.1591",
+      "era": "AD",
+      "latitude": 34.5733,
+      "longitude": 135.483,
+      "name": "Sen no Rikyu formalizes the tea ceremony",
+      "name_ru": "Сэн-но Рикю формализует чайную церемонию",
+      "description": "By the time Sen no Rikyu became tea master to two successive warlords who ruled much of Japan, the tea gathering had already become a fashionable display of imported Chinese luxury, with wealthy hosts competing to own the rarest utensils. Rikyu pushed in the opposite direction, codifying an aesthetic called wabi-cha that prized rustic, asymmetrical, often deliberately imperfect bowls and a small, plain teahouse over ostentatious wealth.\n\nEvery gesture in his ceremony, the ladling of water, the wiping of the tea scoop, the precise angle of a bowl's presentation, was fixed with a formality that turned a simple act of hospitality into a disciplined meditation on impermanence and humility. Rikyu's chanoyu outlived him by centuries and still defines what a Japanese tea ceremony looks like today, even though his own relationship with power ended when his patron, Toyotomi Hideyoshi, ordered him to take his own life.",
+      "description_ru": "К тому времени, когда Сэн-но Рикю стал чайным мастером при двух сменявших друг друга военных правителях, владевших большей частью Японии, чайные собрания уже превратились в модную демонстрацию привозной китайской роскоши, а богатые хозяева соперничали за обладание редчайшей утварью. Рикю пошёл в противоположном направлении, оформив эстетику ваби-тя, ценившую грубые, асимметричные, нередко намеренно несовершенные чаши и скромный простой чайный домик вместо показной роскоши.\n\nКаждый жест его церемонии — зачерпывание воды, протирание чайной ложки, точный угол поднесения чаши — был закреплён с такой строгостью, что простой акт гостеприимства превращался в дисциплинированное размышление о непостоянстве и смирении. Тяною Рикю пережила его на века и до сих пор определяет облик японской чайной церемонии, хотя его собственные отношения с властью закончились тем, что покровитель, Тоётоми Хидэёси, приказал ему покончить с собой.",
+      "source": "https://en.wikipedia.org/wiki/Sen_no_Riky%C5%AB",
+      "tags": [
+        "Japanese",
+        "Culture",
+        "Zen",
+        "Tea"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1638",
+      "era": "AD",
+      "latitude": 55.7558,
+      "longitude": 37.6173,
+      "name": "Tea reaches the Tsar's court in Moscow",
+      "name_ru": "Чай попадает ко двору московского царя",
+      "description": "A Mongol ruler, Altyn Khan, sent the Russian Tsar Mikhail Fyodorovich a diplomatic gift of over sixty kilograms of pressed Chinese tea, carried by camel caravan across thousands of kilometers of steppe. The court physicians, unfamiliar with the leaves, were initially unsure what to do with the gift, but once brewed and tasted, the drink won immediate favor among Moscow's boyars.\n\nOverland camel caravans from China, a journey that could take over a year each way, remained the primary source of Russian tea for the next two centuries, making it a genuine luxury confined largely to the nobility until well into the 1800s. The drink nonetheless embedded itself in Russian domestic life distinctively, developing around the samovar, a self-heating metal urn that kept water hot for hours of unhurried drinking, into a ritual with its own social rhythm, utterly separate from how the drink was taken in China, Britain, or anywhere else it had spread.",
+      "description_ru": "Монгольский правитель Алтын-хан отправил русскому царю Михаилу Фёдоровичу дипломатический дар — свыше шестидесяти килограммов прессованного китайского чая, доставленного на верблюдах через тысячи километров степи. Придворные лекари, не знакомые с листьями, поначалу не знали, что делать с подарком, но, будучи заваренным и опробованным, напиток сразу же пришёлся по вкусу московским боярам.\n\nСухопутные верблюжьи караваны из Китая, путь которых в одну сторону мог занимать больше года, оставались основным источником русского чая следующие два столетия, делая его подлинной роскошью, доступной в основном знати вплоть до XIX века. Тем не менее напиток своеобразно укоренился в русском домашнем быту, сложившись вокруг самовара — самонагревающегося металлического сосуда, часами державшего воду горячей для неспешного чаепития, — в ритуал с собственным социальным ритмом, совершенно непохожий на то, как пили чай в Китае, Британии или где-либо ещё на пути его распространения.",
+      "source": "https://en.wikipedia.org/wiki/Samovar",
+      "tags": [
+        "Russian",
+        "Tsardom of Russia",
+        "Culture",
+        "Trade",
+        "Tea"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1662",
+      "era": "AD",
+      "latitude": 51.5072,
+      "longitude": -0.1276,
+      "name": "Catherine of Braganza popularizes tea at the English court",
+      "name_ru": "Катарина Браганса вводит моду на чай при английском дворе",
+      "description": "When the Portuguese princess Catherine of Braganza arrived in England to marry King Charles II, she brought with her a habit virtually unknown among the English nobility: drinking tea, already fashionable among the aristocracy in Portugal through its trade contacts in Asia. As queen, she served it at court functions, and what had been an obscure import carried mainly by Dutch and Portuguese traders quickly became an emblem of refined taste among England's elite.\n\nTea was, at this point, still staggeringly expensive, taxed heavily and sold more often by apothecaries as a tonic than by grocers as a beverage, which only sharpened its appeal as a marker of status. Catherine's patronage did not by itself create the British tea habit that would later define the nation's self-image, but it set the fashion moving in the direction that the East India Company's trade and, a century later, mass imports from India and Ceylon would turn into an everyday national custom.",
+      "description_ru": "Когда португальская принцесса Катарина Браганса прибыла в Англию, чтобы выйти замуж за короля Карла II, она привезла с собой почти неизвестную английской знати привычку — пить чай, уже модный среди португальской аристократии благодаря торговым связям с Азией. Став королевой, она подавала его на придворных приёмах, и малоизвестный импортный товар, который прежде везли в основном голландские и португальские купцы, быстро превратился в символ утончённого вкуса английской элиты.\n\nЧай в ту пору оставался невероятно дорогим, облагался высокими пошлинами и чаще продавался аптекарями как тонизирующее средство, чем бакалейщиками как напиток — что лишь усиливало его привлекательность в качестве признака статуса. Покровительство Катарины само по себе не создало ту британскую чайную привычку, что позже определит самоощущение нации, но задало направление, которое торговля Ост-Индской компании, а век спустя массовый импорт из Индии и Цейлона превратят в повседневный национальный обычай.",
+      "source": "https://en.wikipedia.org/wiki/Catherine_of_Braganza",
+      "tags": [
+        "Portuguese",
+        "English",
+        "Great Britain",
+        "Culture",
+        "Royalty",
+        "Tea"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1706",
+      "era": "AD",
+      "latitude": 51.5118,
+      "longitude": -0.1101,
+      "name": "Twining opens a tea house on the Strand",
+      "name_ru": "Твайнинг открывает чайный дом на Стрэнде",
+      "description": "Thomas Twining bought Tom's Coffee House on London's Strand at a moment when England's many coffeehouses served an overwhelmingly male clientele gathered for business and political talk, and tea was sold mainly dry, by weight, through apothecaries and grocers rather than brewed and served on the premises. Twining saw an opening: dry tea leaves that customers, including women who were excluded from coffeehouse society, could buy to brew at home.\n\nThe shop he built next door, which still operates today at the same address, became one of the first establishments in England dedicated specifically to selling tea rather than coffee, helping shift the center of the national drink's trade away from the coffeehouse and into the grocer's and the domestic parlor. The Twining name endured through the following three centuries of tea's expansion from aristocratic luxury into a drink every class in Britain eventually claimed as its own.",
+      "description_ru": "Томас Твайнинг купил «Кофейню Тома» на лондонском Стрэнде в тот момент, когда многочисленные английские кофейни обслуживали почти исключительно мужскую публику, собиравшуюся для деловых и политических разговоров, а чай продавался в основном сухим, на вес, через аптекарей и бакалейщиков, а не заваривался на месте. Твайнинг увидел возможность: сухие чайные листья, которые могли покупать для заваривания дома и покупатели-женщины, не допускавшиеся в кофейное общество.\n\nЛавка, которую он открыл по соседству и которая работает по тому же адресу по сей день, стала одним из первых заведений в Англии, специализировавшихся именно на продаже чая, а не кофе, и помогла сместить центр торговли национальным напитком из кофейни в бакалейную лавку и домашнюю гостиную. Имя Твайнинг пережило три последующих века распространения чая — от аристократической роскоши до напитка, который в Британии в итоге освоил каждый класс общества.",
+      "source": "https://en.wikipedia.org/wiki/Twinings",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Culture",
+        "Trade",
+        "Tea"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "16.12.1773",
+      "era": "AD",
+      "latitude": 42.3555,
+      "longitude": -71.0565,
+      "name": "The Boston Tea Party turns tea into a political symbol",
+      "name_ru": "«Бостонское чаепитие» превращает чай в политический символ",
+      "description": "Parliament's Tea Act of 1773 was meant to rescue the struggling East India Company by letting it sell surplus tea directly to the American colonies, undercutting smugglers, but colonists saw it instead as a trap designed to make them accept a tax on tea they had never consented to. In Boston harbor, a group of colonists, thinly disguised as Mohawk warriors, boarded three ships and dumped 342 chests of East India Company tea into the water over the course of one night.\n\nThe destroyed cargo, worth a fortune, provoked Parliament into the punitive Coercive Acts, which in turn pushed the colonies further toward open rebellion and, within two years, war. In the colonies themselves, drinking tea became an act suspected of loyalty to the crown, and patriotic households switched demonstratively to coffee, a habit that helped tilt the newly forming United States toward a coffee-drinking culture that persists today, in contrast to the tea-centered Britain it had just broken from.",
+      "description_ru": "Чайный закон парламента 1773 года был призван спасти терпящую убытки Ост-Индскую компанию, позволив ей продавать излишки чая напрямую американским колониям в обход контрабандистов, но колонисты увидели в нём ловушку, вынуждающую их смириться с налогом на чай, на который они никогда не давали согласия. В бостонской гавани группа колонистов, слабо замаскированных под воинов-могавков, поднялась на борт трёх кораблей и за одну ночь выбросила в воду 342 ящика чая Ост-Индской компании.\n\nУничтоженный груз стоимостью в целое состояние спровоцировал парламент на карательные «Нестерпимые законы», которые, в свою очередь, подтолкнули колонии ещё ближе к открытому восстанию и, спустя два года, к войне. В самих колониях чаепитие стало восприниматься как признак верности короне, и патриотически настроенные семьи демонстративно переходили на кофе — привычка, склонившая формирующиеся Соединённые Штаты к кофейной культуре, сохранившейся по сей день, в отличие от чайной Британии, от которой они только что откололись.",
+      "source": "https://en.wikipedia.org/wiki/Boston_Tea_Party",
+      "tags": [
+        "American",
+        "USA",
+        "English",
+        "Great Britain",
+        "Political",
+        "Tea"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1823",
+      "era": "AD",
+      "latitude": 27.1833,
+      "longitude": 95.4833,
+      "name": "Assam's native tea plant is recognized",
+      "name_ru": "Признание ассамского дикого чайного растения",
+      "description": "Robert Bruce, a Scottish adventurer trading along the Brahmaputra valley, encountered local Singpho tribespeople in Assam brewing a drink from the leaves of a wild tree they had cultivated and used for generations, long before any British trader thought to look for tea growing outside China. Bruce collected samples and sent them for botanical examination, but years passed, and he died, before anyone acted conclusively on the discovery.\n\nIt took until the 1830s, after the East India Company formed a Tea Committee in response to its fraying monopoly on Chinese supply, for botanists to confirm that the Assam plant was indeed a distinct variety of Camellia sinensis, native to India rather than an import. The finding mattered enormously: it meant Britain did not need Chinese cooperation at all to grow tea within its own empire, and the vigorous, high-yielding Assam variety went on to become the backbone of India's tea industry and the base stock for black tea production worldwide.",
+      "description_ru": "Роберт Брюс, шотландский авантюрист, торговавший в долине Брахмапутры, застал местных жителей племени сингпо в Ассаме за завариванием напитка из листьев дикого дерева, которое они возделывали и использовали поколениями — задолго до того, как кто-либо из британских торговцев задумался искать чай за пределами Китая. Брюс собрал образцы и отправил их на ботаническую экспертизу, но прошли годы, а сам он умер, прежде чем кто-либо довёл открытие до конца.\n\nЛишь в 1830-х годах, после того как Ост-Индская компания создала Чайный комитет в ответ на пошатнувшуюся монополию на китайские поставки, ботаники подтвердили, что ассамское растение действительно представляет собой отдельную разновидность Camellia sinensis, произрастающую в Индии, а не завезённую. Открытие имело огромное значение: оно означало, что Британии вообще не требовалось сотрудничество Китая, чтобы выращивать чай в пределах собственной империи, а выносливый высокоурожайный ассамский сорт стал основой индийской чайной индустрии и базовым сырьём для чёрного чая во всём мире.",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea",
+      "tags": [
+        "Indian",
+        "English",
+        "Great Britain",
+        "Trade",
+        "Tea"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1840",
+      "era": "AD",
+      "latitude": 51.4816,
+      "longitude": -0.3051,
+      "name": "The Duchess of Bedford invents afternoon tea",
+      "name_ru": "Герцогиня Бедфорд изобретает файв-о-клок",
+      "description": "Anna, the Duchess of Bedford, is credited with complaining of a \"sinking feeling\" in the long gap between a light midday lunch and a fashionably late dinner served as late as eight or nine in the evening among the Victorian upper class. Her solution, taken up sometime in the 1840s and widespread by the time it reached full fashion decades later, was to have tea, bread and butter, and small cakes brought to her room in the late afternoon.\n\nShe began inviting friends to join her, and the habit spread through aristocratic and then middle-class households as a proper social occasion with its own etiquette, china, and menu of sandwiches and pastries served in tiers. What started as one bored duchess's private fix for an awkward gap in the daily meal schedule became, over the following decades, a defining British institution, exported to hotels and tearooms across the English-speaking world as a marker of gentility.",
+      "description_ru": "Анна, герцогиня Бедфорд, по преданию, пожаловалась на «чувство упадка сил» в долгий промежуток между лёгким полуденным ланчем и модно поздним ужином, который в викторианском высшем свете подавали в восемь-девять вечера. Её решением, принятым где-то в 1840-х годах и получившим полное распространение десятилетиями позже, стало подавать себе в комнату во второй половине дня чай, хлеб с маслом и небольшие пирожные.\n\nОна начала приглашать подруг присоединиться, и привычка распространилась сперва в аристократических, а затем и в средних слоях общества как полноценное светское мероприятие со своим этикетом, фарфором и многоярусным меню из сэндвичей и выпечки. То, что начиналось как личное средство скучающей герцогини от неудобного пробела в распорядке трапез, за последующие десятилетия превратилось в определяющий британский институт, экспортированный в отели и чайные по всему англоязычному миру как признак благовоспитанности.",
+      "source": "https://en.wikipedia.org/wiki/Anna,_7th_Duchess_of_Bedford",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Culture",
+        "Tea"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1848",
+      "era": "AD",
+      "latitude": 31.2304,
+      "longitude": 121.4737,
+      "name": "Robert Fortune smuggles China's tea secrets to India",
+      "name_ru": "Роберт Форчун вывозит чайные секреты Китая в Индию",
+      "description": "The British East India Company, eager to break China's monopoly on tea and supply its own domestic market from its Indian territory instead, sent the Scottish botanist Robert Fortune into China's interior disguised in Chinese dress with a shaved head and a false queue, a region legally closed to foreigners at the time. Over several expeditions he collected tens of thousands of tea plants and seeds, smuggling them out of the country in sealed Wardian cases that kept them alive on the long sea voyage.\n\nJust as valuable as the plants themselves was the knowledge Fortune extracted: he recruited experienced Chinese tea workers and learned the closely guarded processing techniques that turned raw leaf into finished black and green tea, details the Company's own botanists in India had been unable to reproduce. The combination of Chinese expertise and Chinese cultivars, transplanted onto British-controlled land in the Himalayan foothills, built the Indian tea industry that within decades overtook China as the world's dominant tea exporter.",
+      "description_ru": "Британская Ост-Индская компания, стремясь сломить китайскую монополию на чай и снабжать собственный рынок с индийских территорий, направила шотландского ботаника Роберта Форчуна во внутренние районы Китая, закрытые в то время для иностранцев, переодетым в китайское платье, с бритой головой и фальшивой косой. За несколько экспедиций он собрал десятки тысяч чайных растений и семян, вывезя их из страны в герметичных ящиках Уорда, сохранявших растения живыми в долгом морском плавании.\n\nНе менее ценными, чем сами растения, оказались добытые Форчуном знания: он нанял опытных китайских чаеводов и выведал тщательно охраняемые методы обработки, превращавшие сырой лист в готовый чёрный и зелёный чай, — детали, которые собственные ботаники компании в Индии воспроизвести не смогли. Сочетание китайского мастерства и китайских сортов, пересаженных на подконтрольные британцам земли у подножия Гималаев, создало индийскую чайную индустрию, которая спустя десятилетия обогнала Китай и стала ведущим мировым экспортёром чая.",
+      "source": "https://en.wikipedia.org/wiki/Robert_Fortune",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Chinese",
+        "Indian",
+        "Trade",
+        "Tea"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1867",
+      "era": "AD",
+      "latitude": 7.0,
+      "longitude": 80.7667,
+      "name": "James Taylor turns Ceylon toward tea",
+      "name_ru": "Джеймс Тейлор поворачивает Цейлон к чаю",
+      "description": "Ceylon's economy had been built around coffee for decades when, in the late 1860s, a fungal disease called coffee rust tore through the island's plantations with devastating speed, wiping out an entire export industry within a few seasons. On the Loolecondera estate, the young Scottish planter James Taylor began experimenting with tea bushes as an alternative crop, clearing a small plot and, by 1872, setting up a makeshift factory to process the leaves by hand.\n\nTaylor's early plantings succeeded where coffee had just failed, and planters across the ruined coffee estates switched to tea in a rush over the following two decades, converting Ceylon from a coffee island into one of the world's major tea exporters almost overnight on a historical timescale. The crisis that destroyed one industry thus created another, and Ceylon tea, grown at the island's distinctive high-altitude estates, became one of the most recognized tea brands in the world under the name a later entrepreneur, Thomas Lipton, would make famous.",
+      "description_ru": "Экономика Цейлона десятилетиями держалась на кофе, когда в конце 1860-х годов грибковое заболевание — кофейная ржавчина — с разрушительной скоростью поразило плантации острова, за несколько сезонов уничтожив целую экспортную отрасль. На плантации Лулекондера молодой шотландский плантатор Джеймс Тейлор начал экспериментировать с чайными кустами как альтернативной культурой, расчистив небольшой участок, а к 1872 году наладил кустарную фабрику для ручной обработки листа.\n\nПервые посадки Тейлора преуспели там, где кофе только что потерпел крах, и плантаторы разорённых кофейных поместий на протяжении следующих двух десятилетий массово переходили на чай, почти в одночасье по историческим меркам превратив Цейлон из кофейного острова в одного из крупнейших мировых экспортёров чая. Кризис, уничноживший одну отрасль, породил другую, и цейлонский чай, выращенный на характерных высокогорных плантациях острова, стал одним из самых узнаваемых чайных брендов в мире под именем, которое позже прославит предприниматель Томас Липтон.",
+      "source": "https://en.wikipedia.org/wiki/James_Taylor_(tea_planter)",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Trade",
+        "Tea"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1880",
+      "era": "AD",
+      "latitude": 51.5072,
+      "longitude": -0.1276,
+      "name": "Lipton sells tea direct from garden to teapot",
+      "name_ru": "Липтон продаёт чай напрямую из сада в чайник",
+      "description": "Thomas Lipton, a Scottish grocer who had built a chain of affordable food shops across Britain, bought tea estates in Ceylon directly rather than buying leaf through London's wholesale auction houses the way every other tea seller did. Cutting out the middlemen let him sell quality tea at a price ordinary working families, not just the comfortable middle class, could afford, and his advertising made the claim explicit with the slogan \"direct from the tea garden to the teapot.\"\n\nLipton's packaging, with its bright branding and guaranteed weight, also helped standardize tea as a packaged consumer product rather than a commodity scooped loose from a grocer's bin, a shift that paralleled what was happening across the food industry in the late Victorian era. By the time of his death, Lipton's name had become so closely tied to tea itself in much of the English-speaking world that many assumed, wrongly, that he had been born on the Ceylon plantations his brand made famous.",
+      "description_ru": "Томас Липтон, шотландский бакалейщик, построивший сеть доступных продуктовых магазинов по всей Британии, покупал чайные плантации на Цейлоне напрямую, вместо того чтобы закупать лист через лондонские оптовые аукционы, как делали все остальные чайные торговцы. Устранение посредников позволило ему продавать качественный чай по цене, доступной обычным рабочим семьям, а не только благополучному среднему классу, и реклама прямо заявляла об этом лозунгом «прямо из чайного сада в чайник».\n\nУпаковка Липтона, с яркой торговой маркой и гарантированным весом, также помогла превратить чай из товара, отмериваемого бакалейщиком из бочки, в стандартизированный фасованный продукт — сдвиг, происходивший тогда во всей пищевой промышленности поздневикторианской эпохи. Ко времени его смерти имя Липтона настолько прочно срослось с самим понятием чая в значительной части англоязычного мира, что многие ошибочно считали, будто он родился на цейлонских плантациях, прославивших его бренд.",
+      "source": "https://en.wikipedia.org/wiki/Lipton",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Trade",
+        "Tea"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1904",
+      "era": "AD",
+      "latitude": 38.627,
+      "longitude": -90.1994,
+      "name": "Iced tea's breakout at the World's Fair",
+      "name_ru": "Прорыв холодного чая на Всемирной выставке",
+      "description": "Richard Blechynden, an English tea plantation agent managing a promotional booth at the sweltering 1904 Louisiana Purchase Exposition in St. Louis, found that almost no visitors wanted a hot drink in the summer heat despite his free samples. Rather than watch his booth go ignored, he poured the brewed tea over ice, and the improvised cold drink proved an immediate hit with fairgoers looking for relief from the weather.\n\nIced tea existed in various forms in the American South before this moment, so Blechynden did not strictly invent it, but the fair's enormous crowds and press coverage gave the drink a national stage it had never had, cementing it in the American imagination as a tea style distinct from, and arguably more popular than, the hot tea traditions of Britain or Asia. Today iced tea accounts for the large majority of tea consumed in the United States, a reversal almost nowhere else in the tea-drinking world shares.",
+      "description_ru": "Ричард Блечинден, английский агент чайных плантаций, работавший на рекламном стенде на знойной Всемирной выставке 1904 года в Сент-Луисе, обнаружил, что почти никто из посетителей не хочет горячий напиток в летнюю жару, несмотря на бесплатные образцы. Вместо того чтобы смотреть, как его стенд пустует, он разлил заваренный чай со льдом, и импровизированный холодный напиток мгновенно понравился публике, искавшей спасения от жары.\n\nХолодный чай в разных видах существовал на американском Юге и до этого момента, так что Блечинден его не изобрёл в строгом смысле, но огромные толпы и внимание прессы на выставке дали напитку национальную сцену, какой у него никогда не было, закрепив его в американском сознании как самостоятельный стиль чая, отдельный от горячих чайных традиций Британии или Азии и, пожалуй, более популярный. Сегодня холодный чай составляет подавляющее большинство потребляемого в США чая — разворот, почти нигде больше в чаепьющем мире не повторившийся.",
+      "source": "https://en.wikipedia.org/wiki/Iced_tea",
+      "tags": [
+        "American",
+        "USA",
+        "Culture",
+        "Tea"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1908",
+      "era": "AD",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "name": "The accidental invention of the tea bag",
+      "name_ru": "Случайное изобретение чайного пакетика",
+      "description": "Thomas Sullivan, a New York tea merchant, began sending samples to customers in small silk sachets simply to save on the cost of the tin boxes he had used before, expecting recipients to cut the bags open and brew the loose leaves as usual. Instead, several customers, perhaps assuming the sachet itself was the intended brewing method, dropped the whole thing straight into hot water, found the results convenient, and asked for more tea packaged the same way.\n\nSullivan adapted to the unplanned demand, and other manufacturers, substituting cheaper gauze and eventually heat-sealed paper for the original silk, refined the format into the small rectangular bags that became standard through the twentieth century. The tea bag never displaced loose-leaf brewing entirely, particularly in countries with strong traditional tea cultures, but it did more than any other single innovation to make tea a fast, low-effort drink compatible with an industrial-era workday, far removed from the unhurried rituals surrounding its origins.",
+      "description_ru": "Томас Салливан, нью-йоркский торговец чаем, начал рассылать клиентам образцы в небольших шёлковых мешочках просто для экономии на жестяных банках, которые использовал раньше, ожидая, что получатели разрежут мешочки и заварят рассыпной лист как обычно. Вместо этого некоторые клиенты, видимо решив, что сам мешочек и есть способ заваривания, бросали его целиком в горячую воду, сочли результат удобным и попросили присылать чай именно так.\n\nСалливан подстроился под незапланированный спрос, а другие производители, заменив исходный шёлк более дешёвой марлей, а затем термосвариваемой бумагой, довели формат до небольших прямоугольных пакетиков, ставших стандартом на протяжении XX века. Чайный пакетик так и не вытеснил полностью заваривание рассыпного листа, особенно в странах с сильной традиционной чайной культурой, но сильнее любого другого новшества превратил чай в быстрый, не требующий усилий напиток, совместимый с рабочим днём индустриальной эпохи, — совсем не похожий на неспешные ритуалы вокруг его истоков.",
+      "source": "https://en.wikipedia.org/wiki/Tea_bag",
+      "tags": [
+        "American",
+        "USA",
+        "Innovation",
+        "Technology",
+        "Tea"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1924",
+      "era": "AD",
+      "latitude": 41.0201,
+      "longitude": 40.5234,
+      "name": "Turkey plants its own tea gardens on the Black Sea",
+      "name_ru": "Турция закладывает собственные чайные сады на Черноморском побережье",
+      "description": "The young Turkish Republic, having lost easy access to the coffee-growing regions of former Ottoman territory and facing the cost of importing both coffee and tea, looked to its own Black Sea coast for an alternative. Agronomists judged the humid, rainy climate around Rize unsuitable for coffee but well matched to tea, and the government began distributing Georgian and Japanese tea seeds to farmers along the coast in the 1920s.\n\nCultivation expanded steadily through the twentieth century until tea, once a minor import, became Turkey's dominant hot drink by a wide margin, served strong and sweet in small tulip-shaped glasses at nearly every social and business occasion in the country. Turkey now ranks among the world's largest tea-consuming nations per capita, an outcome that traces directly back to a deliberate agricultural substitution made by a young state trying to reduce its dependence on foreign coffee.",
+      "description_ru": "Молодая Турецкая Республика, лишившись лёгкого доступа к кофейным регионам бывшей Османской территории и столкнувшись с расходами на импорт и кофе, и чая, обратила взгляд на собственное черноморское побережье в поисках альтернативы. Агрономы сочли влажный дождливый климат вокруг Ризе непригодным для кофе, но хорошо подходящим для чая, и в 1920-х годах правительство начало раздавать прибрежным фермерам грузинские и японские чайные семена.\n\nВозделывание неуклонно расширялось на протяжении XX века, пока чай, прежде второстепенный импортный товар, не стал безоговорочно доминирующим горячим напитком Турции, подаваемым крепким и сладким в маленьких стаканчиках-тюльпанах почти на любом светском и деловом событии страны. Сегодня Турция входит в число крупнейших потребителей чая на душу населения в мире — итог, напрямую восходящий к осознанному сельскохозяйственному манёвру молодого государства, пытавшегося снизить зависимость от иностранного кофе.",
+      "source": "https://en.wikipedia.org/wiki/Rize_Province",
+      "tags": [
+        "Turkey",
+        "Ottoman",
+        "Agriculture",
+        "Culture",
+        "Tea"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1930",
+      "era": "AD",
+      "latitude": 31.6295,
+      "longitude": -7.9811,
+      "name": "Gunpowder tea becomes Morocco's mint tea",
+      "name_ru": "Чай «порох» становится марокканским мятным чаем",
+      "description": "Chinese gunpowder green tea, so named for its tightly rolled pellet-shaped leaves, arrived in Morocco in meaningful quantity through British merchants during the nineteenth century, when blockades disrupted their usual Baltic markets and they looked for new buyers for their stock. Moroccan households combined the imported leaf with fresh spearmint grown locally and generous amounts of sugar, producing a drink distinct from both the Chinese tea it came from and the English habits of the merchants who brought it.\n\nBy the early twentieth century, the sweet, minted brew, poured from a height to aerate it and build a thin foam on top, had become inseparable from Moroccan hospitality, served to guests as an obligatory gesture of welcome across the whole of North Africa's Maghreb region. The ceremony surrounding its preparation and pouring, performed by the host rather than a servant, carries as much social weight in Morocco today as the choice of tea itself.",
+      "description_ru": "Китайский зелёный чай «порох», названный так за плотно скрученные шарики листа, попал в Марокко в заметных количествах благодаря британским торговцам в XIX веке, когда блокады нарушили их обычные балтийские рынки и они искали новых покупателей на свои запасы. Марокканские семьи сочетали привозной лист со свежей местной мятой и щедрым количеством сахара, получив напиток, непохожий ни на исходный китайский чай, ни на английские привычки торговцев, его завёзших.\n\nК началу XX века сладкий мятный напиток, разливаемый с высоты для насыщения пеной, стал неотделим от марокканского гостеприимства, подаваемый гостям как обязательный жест приветствия по всему региону Магриба в Северной Африке. Церемония его приготовления и разливания, выполняемая хозяином дома, а не слугой, несёт в современном Марокко не меньший социальный вес, чем сам выбор чая.",
+      "source": "https://en.wikipedia.org/wiki/Maghrebi_mint_tea",
+      "tags": [
+        "Morocco",
+        "Culture",
+        "Tea"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1950",
+      "era": "AD",
+      "latitude": 29.65,
+      "longitude": 91.1,
+      "name": "Butter tea sustains life on the Tibetan plateau",
+      "name_ru": "Чай с маслом как основа жизни на Тибетском плато",
+      "description": "By the mid-twentieth century, po cha, Tibet's butter tea, had been refined over centuries into a drink built for survival at extreme altitude rather than refreshment: brick tea boiled for hours, then churned vigorously with generous amounts of yak butter and salt until it emulsified into a thick, savory liquid closer to a soup than a Western idea of tea. Its high fat content supplied the dense calories needed to withstand the plateau's cold, and the salt replaced minerals lost in the dry mountain air.\n\nServed constantly throughout the day in Tibetan homes and monasteries, a guest's cup is traditionally refilled the instant it is lowered, making refusal nearly impossible without active resistance. The drink's deep integration with monastic life and nomadic herding economies made it, more than any ceremonial tea tradition elsewhere, a genuine daily necessity rather than an indulgence, illustrating how far tea had diverged from its Chinese origins once it adapted to an entirely different climate and way of life.",
+      "description_ru": "К середине XX века по ча, тибетский масляный чай, веками оттачивался как напиток, созданный для выживания на экстремальной высоте, а не для удовольствия: плиточный чай часами кипятили, затем энергично сбивали с обильным количеством масла яка и соли, пока он не превращался в густую солёную эмульсию, больше похожую на суп, чем на западное представление о чае. Высокое содержание жира давало плотные калории, необходимые для противостояния холоду плато, а соль восполняла минералы, теряемые в сухом горном воздухе.\n\nПодаваемый в тибетских домах и монастырях непрерывно в течение дня, чай гостя по традиции доливают, едва он опустит чашку, так что отказаться почти невозможно без настойчивого сопротивления. Глубокая связь напитка с монастырской жизнью и кочевым скотоводческим хозяйством сделала его, в большей степени, чем любую церемониальную чайную традицию где-либо ещё, подлинной повседневной необходимостью, а не роскошью, — пример того, насколько далеко чай ушёл от китайских истоков, приспособившись к совершенно иному климату и укладу жизни.",
+      "source": "https://en.wikipedia.org/wiki/Butter_tea",
+      "tags": [
+        "Tibetan",
+        "Culture",
+        "Tea"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1960",
+      "era": "AD",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "name": "Masala chai becomes India's national drink",
+      "name_ru": "Масала-чай становится национальным напитком Индии",
+      "description": "British colonial authorities and the Indian Tea Association had spent decades of the early twentieth century aggressively promoting tea drinking within India itself, setting up free tasting stalls at factories and railway stations to build a domestic market beyond what Britain alone could absorb from its Assam and Darjeeling estates. Indian vendors and households, however, did not adopt the drink on British terms, brewing the leaf directly in milk with sugar and a changing mix of spices such as cardamom, ginger, cloves, and cinnamon.\n\nThe resulting masala chai bore little resemblance to the plain English cup it descended from, and it spread fastest not through formal tea rooms but through chai wallahs selling small, strong glasses from roadside stalls and railway platforms across the subcontinent. By the second half of the twentieth century, this spiced, milky version had become so thoroughly Indian in character and so central to daily social life that most Indians think of it as native, with its British commercial origins almost entirely forgotten.",
+      "description_ru": "Британские колониальные власти и Индийская чайная ассоциация десятилетиями в начале XX века настойчиво продвигали чаепитие внутри самой Индии, устраивая бесплатные дегустации на фабриках и железнодорожных станциях, чтобы создать внутренний рынок сверх того, что одна Британия могла поглотить с ассамских и дарджилингских плантаций. Однако индийские торговцы и семьи приняли напиток не на британских условиях, заваривая лист прямо в молоке с сахаром и переменчивым набором специй — кардамоном, имбирём, гвоздикой, корицей.\n\nПолучившийся масала-чай мало напоминал простую английскую чашку, от которой происходил, и распространялся он быстрее всего не через формальные чайные, а через «чай-валла», продающих маленькие крепкие стаканы с придорожных лотков и железнодорожных платформ по всему субконтиненту. Во второй половине XX века эта пряная молочная версия настолько прочно обрела индийский характер и такое центральное место в повседневной социальной жизни, что большинство индийцев считают её исконной, почти полностью забыв о британском коммерческом происхождении.",
+      "source": "https://en.wikipedia.org/wiki/Masala_chai",
+      "tags": [
+        "Indian",
+        "Culture",
+        "Tea"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1986",
+      "era": "AD",
+      "latitude": 24.1477,
+      "longitude": 120.6736,
+      "name": "Bubble tea is invented in Taichung",
+      "name_ru": "Изобретение чая с шариками в Тайчжуне",
+      "description": "At the Chun Shui Tang teahouse in Taichung, staff experimenting with cold, shaken tea drinks began adding tapioca pearls, a chewy starch ball already familiar in Taiwanese desserts, straight into the glass, giving the owner's idea a texture no tea drink had offered before. Competing claims from other Taiwanese tea shops over who invented the exact combination first have never been fully resolved, but Chun Shui Tang's version is the most widely credited origin.\n\nThe drink, properly called pearl milk tea but known worldwide simply as bubble tea or boba, spread from Taiwan through East and Southeast Asia in the 1990s before reaching North America and Europe in the following decades, carried largely by diaspora-run tea shops and later by dedicated chains. Its success turned tea, a drink with millennia of often solemn ceremonial weight behind it in East Asia, into a customizable, dessert-like youth-culture product sold through brightly branded shops that look nothing like a traditional teahouse.",
+      "description_ru": "В чайной Chun Shui Tang в Тайчжуне сотрудники, экспериментировавшие с холодными взбитыми чайными напитками, начали добавлять прямо в стакан шарики тапиоки — тягучий крахмальный десертный ингредиент, уже знакомый тайваньцам, придав идее владельца текстуру, какой прежде не предлагал ни один чайный напиток. Конкурирующие претензии других тайваньских чайных на первенство в этом сочетании так и не были полностью разрешены, но версия Chun Shui Tang чаще всего считается исходной.\n\nНапиток, правильно называемый молочным чаем с жемчужинами, но известный во всём мире просто как «боба» или чай с пузырьками, в 1990-х распространился из Тайваня по Восточной и Юго-Восточной Азии, а в последующие десятилетия достиг Северной Америки и Европы, в основном благодаря чайным лавкам диаспоры, а позже и специализированным сетям. Его успех превратил чай — напиток с тысячелетним, нередко торжественным церемониальным грузом в Восточной Азии — в настраиваемый, похожий на десерт продукт молодёжной культуры, продаваемый в ярко брендированных заведениях, совершенно не похожих на традиционную чайную.",
+      "source": "https://en.wikipedia.org/wiki/Bubble_tea",
+      "tags": [
+        "Chinese",
+        "Culture",
+        "Innovation",
+        "Tea"
+      ],
+      "type": "cultural"
+    }
+  ]
+}

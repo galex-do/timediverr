@@ -1,0 +1,394 @@
+{
+  "filename": "coffee.json",
+  "description": "Dataset imported with 21 events",
+  "events": [
+    {
+      "date": "01.01.0850",
+      "era": "AD",
+      "latitude": 7.3,
+      "longitude": 36.3833,
+      "name": "The legend of Kaldi and the dancing goats",
+      "name_ru": "Легенда о Калди и танцующих козах",
+      "description": "An Ethiopian goat herder named Kaldi, according to a story first written down many centuries after it supposedly happened, noticed his goats growing unusually energetic after chewing the bright red berries of a certain highland shrub. Curious, he tried the berries himself, felt the same lift, and carried a handful to a nearby monastery, where the head monk, suspicious of anything that produced such effects, is said to have thrown them into a fire in disapproval.\n\nThe roasting beans gave off an aroma too appealing to ignore, and the monks, the story goes, raked them from the embers, crushed them, and dissolved the result in hot water to make the first cup of coffee. The tale cannot be verified and almost certainly simplifies a far slower, unrecorded process of highland Ethiopian communities learning to use the native coffee plant, but it endures because the region it names, the highlands around Kaffa, is in fact where Coffea arabica grows wild and where coffee's story genuinely begins.",
+      "description_ru": "Эфиопский пастух по имени Калди, согласно истории, записанной спустя много веков после предполагаемых событий, заметил, что его козы становятся необычно бодрыми, пожевав ярко-красные ягоды определённого нагорного кустарника. Заинтересовавшись, он попробовал ягоды сам, почувствовал тот же прилив сил и отнёс горсть в ближайший монастырь, где настоятель, заподозрив неладное в столь сильном действии, по преданию, бросил их в огонь в знак неодобрения.\n\nЗапах жареных зёрен оказался слишком притягательным, чтобы его игнорировать, и монахи, как гласит история, выгребли их из углей, растолкли и растворили в горячей воде, получив первую чашку кофе. Эту историю невозможно проверить, и она почти наверняка упрощает куда более медленный, незафиксированный процесс освоения местного кофейного растения нагорными эфиопскими общинами, но она живёт, потому что названный в ней регион, нагорья вокруг Каффы, действительно родина дикорастущей Coffea arabica и подлинное начало истории кофе.",
+      "source": "https://en.wikipedia.org/wiki/Kaldi",
+      "tags": [
+        "Ethiopian",
+        "Legend",
+        "Agriculture",
+        "Coffee"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1450",
+      "era": "AD",
+      "latitude": 13.3167,
+      "longitude": 43.25,
+      "name": "Sufi monks of Yemen brew coffee for night prayer",
+      "name_ru": "Суфийские монахи Йемена заваривают кофе для ночной молитвы",
+      "description": "By the mid-fifteenth century, coffee beans reaching the Red Sea port of Mocha from across the water in Ethiopia had found a devoted audience among Sufi Muslim monks in Yemen, who brewed and drank the beverage specifically to stay alert through the long night vigils and religious ceremonies their devotional practice demanded. The drink's bitter jolt made it ideal for exactly this purpose, and its use spread through Sufi religious networks well before it became an everyday secular habit.\n\nFrom these monasteries the practice moved outward along the same pilgrim and trade routes that carried people to Mecca, reaching that city and then Cairo, Damascus, and eventually Istanbul within less than a century. Mocha itself, though the beans it shipped were never actually grown there, lent its name permanently to coffee, surviving today in the flavored drink called a mocha and in the moka pot that brews it.",
+      "description_ru": "К середине XV века кофейные зёрна, попадавшие в красноморский порт Моха с другого берега из Эфиопии, нашли преданных почитателей среди суфийских монахов Йемена, заваривавших и пивших напиток специально для того, чтобы не засыпать во время долгих ночных бдений и религиозных церемоний, которых требовала их духовная практика. Горький бодрящий эффект напитка идеально подходил именно для этой цели, и его использование распространилось по суфийским религиозным сетям задолго до того, как он стал повседневной светской привычкой.\n\nИз этих монастырей обычай двинулся дальше по тем же паломническим и торговым путям, что вели людей в Мекку, достигнув этого города, а затем Каира, Дамаска и, в конце концов, Стамбула менее чем за столетие. Сама Моха, хотя отгружаемые ею зёрна никогда в ней не выращивались, навсегда одолжила кофе своё имя, сохранившееся сегодня в названии напитка мокко и кофеварки мока.",
+      "source": "https://en.wikipedia.org/wiki/Mocha,_Yemen",
+      "tags": [
+        "Yemen",
+        "Arabian",
+        "Religious",
+        "Trade",
+        "Coffee"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "01.01.1600",
+      "era": "AD",
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "name": "Pope Clement VIII gives coffee his blessing",
+      "name_ru": "Папа Климент VIII благословляет кофе",
+      "description": "As coffee spread through Ottoman lands and then into Catholic Europe by way of Venetian traders, some clergy argued it was a drink of the infidel and should be forbidden to Christians, a suspicious import from the Muslim world. According to a widely repeated account, advisors pressed Pope Clement VIII to ban it on exactly these grounds, but the pope decided to taste it himself before ruling.\n\nHe is said to have enjoyed it enough to remark that it would be a shame to let the infidels have such a delicious drink entirely to themselves, and to give it his effective blessing rather than a ban. Whatever the precise truth of the story, it reflects something real: Clement VIII is among the figures credited with being the first pope to drink coffee, and papal tolerance, whether through formal approval or a well-circulated legend, helped clear coffee's path into Catholic Europe at a moment when its foreign origin genuinely counted against it.",
+      "description_ru": "По мере того как кофе распространялся по османским землям, а затем через венецианских купцов проникал в католическую Европу, часть духовенства утверждала, что это напиток иноверцев и христианам его пить не следует. Согласно широко известному преданию, советники убеждали папу Климента VIII запретить кофе именно по этой причине, но папа решил сперва попробовать напиток сам, прежде чем выносить решение.\n\nГоворят, он нашёл кофе настолько приятным, что заметил: было бы жаль оставлять такой восхитительный напиток исключительно иноверцам, — и фактически благословил его вместо запрета. Какова бы ни была точная правда этой истории, она отражает нечто реальное: Климента VIII называют среди первых пап, попробовавших кофе, и папская терпимость — будь то формальное одобрение или просто широко разошедшаяся легенда — помогла кофе проложить путь в католическую Европу в момент, когда его иноземное происхождение действительно играло против него.",
+      "source": "https://en.wikipedia.org/wiki/Pope_Clement_VIII",
+      "tags": [
+        "Italian",
+        "Papal States",
+        "Religious",
+        "Culture",
+        "Coffee"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "01.01.1632",
+      "era": "AD",
+      "latitude": 41.0082,
+      "longitude": 28.9784,
+      "name": "Murad IV shuts down Istanbul's coffeehouses",
+      "name_ru": "Мурад IV закрывает стамбульские кофейни",
+      "description": "Istanbul's coffeehouses had grown, within little more than a century of coffee's arrival in the Ottoman capital, into one of the city's most vibrant social institutions, places where men gathered to talk politics, play games, and exchange news far more freely than the sultan found comfortable. Sultan Murad IV, an exceptionally severe ruler who also banned tobacco and alcohol during the same crackdown, judged the coffeehouses breeding grounds for sedition and gossip and ordered them closed.\n\nHe enforced the closures with the same brutal methods he applied to every defiance of his decrees throughout a reign remembered for its harshness. The ban did not last beyond Murad's own lifetime, and Istanbul's coffeehouse culture revived and flourished again after his death in 1640, but the episode captures how seriously Ottoman authorities took the coffeehouse as a political space, not merely a place to drink, from the very first century of its existence.",
+      "description_ru": "Стамбульские кофейни за немногим более века после появления кофе в османской столице превратились в одно из самых оживлённых общественных заведений города — место, где мужчины собирались обсуждать политику, играть в игры и обмениваться новостями куда свободнее, чем это устраивало султана. Султан Мурад IV, правитель исключительной суровости, в ходе той же кампании запретивший также табак и алкоголь, счёл кофейни рассадником смуты и сплетен и приказал их закрыть.\n\nОн проводил закрытие теми же жестокими методами, какими отвечал на любое неповиновение своим указам на протяжении правления, памятного своей жёсткостью. Запрет не пережил самого Мурада, и стамбульская кофейная культура возродилась и расцвела вновь после его смерти в 1640 году, но этот эпизод показывает, насколько серьёзно османские власти относились к кофейне как к политическому пространству, а не просто месту для питья, с самого первого века её существования.",
+      "source": "https://en.wikipedia.org/wiki/Murad_IV",
+      "tags": [
+        "Ottoman",
+        "Turkey",
+        "Political",
+        "Coffee"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1654",
+      "era": "AD",
+      "latitude": 51.752,
+      "longitude": -1.254,
+      "name": "England's first coffeehouse opens in Oxford",
+      "name_ru": "В Оксфорде открывается первая английская кофейня",
+      "description": "Cirques Jobson, a Levantine Jewish immigrant from Syria, opened a small coffeehouse in Oxford that would go on to claim the title of the oldest continually operating coffeehouse in Europe, predating London's wave of coffeehouses by several years. Oxford's academic community, already organized around clubs and informal debate, took to the new drink and the venue built around it immediately.\n\nIt was in this same coffeehouse, according to tradition, that the philosopher Jeremy Bentham first worked out the core ideas of utilitarianism over cups served there more than a century later, a small illustration of how thoroughly English intellectual life came to be woven into coffeehouse culture once it took hold. London would soon multiply the model into hundreds of competing houses, but Oxford's got there first.",
+      "description_ru": "Сиркес Джобсон, левантийский еврейский иммигрант из Сирии, открыл в Оксфорде небольшую кофейню, которой предстояло получить звание старейшей непрерывно действующей кофейни Европы, опередив лондонскую волну кофеен на несколько лет. Оксфордское академическое сообщество, уже привыкшее к клубам и неформальным дискуссиям, немедленно восприняло новый напиток и заведение, вокруг него выстроенное.\n\nИменно в этой кофейне, по преданию, философ Иеремия Бентам более века спустя за чашкой кофе впервые сформулировал основные идеи утилитаризма — небольшая иллюстрация того, насколько прочно английская интеллектуальная жизнь оказалась вплетена в кофейную культуру, едва та укоренилась. Лондон вскоре размножит эту модель в сотни конкурирующих заведений, но Оксфорд оказался первым.",
+      "source": "https://en.wikipedia.org/wiki/Queen%27s_Lane_Coffee_House",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Culture",
+        "Education",
+        "Coffee"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1686",
+      "era": "AD",
+      "latitude": 48.8517,
+      "longitude": 2.3387,
+      "name": "Café Procope becomes Paris's literary hearth",
+      "name_ru": "Кафе «Прокоп» становится литературным очагом Парижа",
+      "description": "The Sicilian chef Procopio Cutò opened a coffeehouse near the Comédie-Française that quickly distinguished itself from Parisian competitors through genuine elegance, mirrored walls, marble tables, and chandeliers, rather than the rougher taverns coffee had first been served in across France. Actors and playwrights from the theater across the street became regulars, and the café's reputation as a gathering place for writers and intellectuals grew from there.\n\nOver the following century Café Procope hosted, among many others, Voltaire, Rousseau, and Diderot, reportedly serving as a meeting point where figures of the Enlightenment traded ideas over cups of coffee rather than the wine that had dominated French social drinking before. The original establishment eventually closed in 1872, but the building survives as a restaurant still trading on the Procope name, a lasting marker of how central coffee had become to French intellectual life within just a few generations.",
+      "description_ru": "Сицилийский повар Прокопио Куто открыл кофейню неподалёку от Комеди-Франсез, быстро выделившуюся среди парижских конкурентов подлинным изяществом — зеркальными стенами, мраморными столиками, люстрами — вместо грубоватых таверн, где прежде подавали кофе по всей Франции. Актёры и драматурги из театра напротив стали завсегдатаями, и репутация кафе как места сбора писателей и мыслителей росла именно отсюда.\n\nВ течение следующего столетия «Прокоп» принимал, среди многих других, Вольтера, Руссо и Дидро, по преданию служа местом, где деятели Просвещения обменивались идеями за чашкой кофе, а не за вином, прежде безраздельно господствовавшим во французском застольном общении. Первоначальное заведение в итоге закрылось в 1872 году, но здание сохранилось как ресторан, по-прежнему носящий имя «Прокоп», — долговечное свидетельство того, насколько центральное место кофе занял во французской интеллектуальной жизни всего за несколько поколений.",
+      "source": "https://en.wikipedia.org/wiki/Caf%C3%A9_Procope",
+      "tags": [
+        "France",
+        "French",
+        "Culture",
+        "Coffee"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1688",
+      "era": "AD",
+      "latitude": 51.5133,
+      "longitude": -0.0876,
+      "name": "Lloyd's Coffee House becomes a marine insurance exchange",
+      "name_ru": "Кофейня Ллойда становится биржей морского страхования",
+      "description": "Edward Lloyd ran an unremarkable coffeehouse near London's docks, but its location made it a natural meeting place for sailors, ship captains, and merchants who gathered there to trade shipping news over their cups. Lloyd began circulating reliable shipping intelligence to his patrons, and the merchants who frequented his tables started using the venue informally to negotiate insurance on cargo and vessels, underwriting each other's risk one handshake at a time.\n\nWhat began as an incidental byproduct of serving coffee to the right regular customers grew, over the following century, into a formal insurance market with Lloyd's name permanently attached, long after the coffeehouse itself was gone. Lloyd's of London remains one of the world's largest insurance marketplaces today, one of the clearest examples of a major modern financial institution that began life purely as a place people went to drink coffee and talk.",
+      "description_ru": "Эдвард Ллойд держал ничем не примечательную кофейню близ лондонских доков, но её расположение сделало её естественным местом встреч моряков, капитанов судов и купцов, собиравшихся обменяться новостями о судоходстве за чашкой кофе. Ллойд начал распространять среди посетителей надёжные сведения о движении судов, а завсегдатаи его столов стали неформально использовать заведение для заключения страховых сделок по грузам и кораблям, разделяя риск рукопожатием.\n\nТо, что начиналось как побочный эффект обслуживания нужных постоянных клиентов кофе, за последующее столетие выросло в формальный страховой рынок, навсегда сохранивший имя Ллойда даже после исчезновения самой кофейни. «Ллойд оф Лондон» и сегодня остаётся одной из крупнейших в мире страховых площадок — один из самых ярких примеров того, как крупный современный финансовый институт начинался всего лишь как место, куда люди приходили пить кофе и разговаривать.",
+      "source": "https://en.wikipedia.org/wiki/Lloyd%27s_of_London",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Economic",
+        "Trade",
+        "Coffee"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1696",
+      "era": "AD",
+      "latitude": -6.2088,
+      "longitude": 106.8456,
+      "name": "The Dutch smuggle coffee to Java",
+      "name_ru": "Голландцы тайно вывозят кофе на Яву",
+      "description": "The Dutch, having built one of the era's dominant trading empires in Asia, wanted a coffee supply they controlled outright rather than one dependent on Yemeni exports through Ottoman-controlled Mocha. The governor of Dutch Malabar in India sent arabica coffee seedlings to the governor of Batavia, in Dutch-controlled Java, to test whether the plant could be grown as a colonial crop rather than imported.\n\nThe first shipment of seedlings died in Batavia's floods, but a second attempt took root successfully, and Java's plantations grew within a generation into a major coffee-producing region in their own right. The gamble broke Yemen's centuries-long monopoly on coffee supply for good, and \"Java\" became, and remains, a byword for coffee itself in English, a linguistic fossil of the moment the drink's cultivation first escaped the Arabian peninsula.",
+      "description_ru": "Голландцы, построившие в ту эпоху одну из главных торговых империй Азии, хотели получить собственный, полностью подконтрольный источник кофе, а не зависеть от йеменского экспорта через подконтрольную османам Моху. Губернатор голландского Малабара в Индии отправил саженцы аравийского кофе губернатору Батавии на подконтрольной голландцам Яве, чтобы проверить, можно ли выращивать растение как колониальную культуру, а не ввозить его.\n\nПервая партия саженцев погибла в батавийских наводнениях, но вторая попытка успешно прижилась, и яванские плантации за одно поколение выросли в самостоятельный крупный регион производства кофе. Эта ставка окончательно сломила многовековую монополию Йемена на поставки кофе, а слово «ява» стало — и остаётся — синонимом самого кофе в английском языке, языковым отпечатком того момента, когда возделывание напитка впервые вышло за пределы Аравийского полуострова.",
+      "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Indonesia",
+      "tags": [
+        "Dutch",
+        "Netherlands",
+        "Java",
+        "Trade",
+        "Coffee"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1720",
+      "era": "AD",
+      "latitude": 14.6415,
+      "longitude": -61.0242,
+      "name": "Gabriel de Clieu carries coffee across the Atlantic",
+      "name_ru": "Габриэль де Клие перевозит кофе через Атлантику",
+      "description": "Gabriel de Clieu, a French naval officer stationed in the Caribbean, is credited, through his own dramatic journal accounts, with carrying a single coffee seedling from Paris's Jardin du Roi to the French colony of Martinique, guarding it through a voyage plagued by a saboteur, a pirate attack, and a water shortage so severe he reportedly shared his own drinking ration with the plant. He was not, in fact, the first to bring coffee to the Caribbean, but the timing and the vividness of his story made him the version most widely remembered.\n\nThe seedling he planted in Martinique multiplied within decades into millions of coffee trees across the French Caribbean colonies, and from Martinique the plant spread further to other islands and to the South American mainland. Within less than a century, descendants of de Clieu's seedling, by most historical accounts, had become the genetic ancestor of a large share of the coffee trees planted across the Americas.",
+      "description_ru": "Габриэль де Клие, французский морской офицер, служивший на Карибах, по собственным ярким дневниковым записям считается человеком, перевёзшим единственный саженец кофе из парижского королевского сада во французскую колонию Мартиника, уберегя его в плавании, отмеченном диверсантом, нападением пиратов и такой жестокой нехваткой воды, что он, по преданию, делился с растением собственным питьевым пайком. На самом деле он не был первым, кто привёз кофе на Карибы, но время и яркость его истории сделали именно эту версию самой запоминающейся.\n\nСаженец, посаженный им на Мартинике, за несколько десятилетий размножился до миллионов кофейных деревьев по французским карибским колониям, а оттуда растение распространилось дальше, на другие острова и южноамериканский континент. Менее чем за столетие потомки саженца де Клие, по большинству исторических свидетельств, стали генетическими предками значительной доли кофейных деревьев, высаженных по всей Америке.",
+      "source": "https://en.wikipedia.org/wiki/Gabriel_de_Clieu",
+      "tags": [
+        "France",
+        "French",
+        "Caribbean",
+        "Trade",
+        "Coffee"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1727",
+      "era": "AD",
+      "latitude": -1.4558,
+      "longitude": -48.4902,
+      "name": "Francisco de Melo Palheta smuggles coffee into Brazil",
+      "name_ru": "Франсиску де Мелу Палета тайно ввозит кофе в Бразилию",
+      "description": "Portugal wanted a share of the booming coffee trade but could not obtain seeds from neighboring French Guiana, whose governor guarded his colony's coffee stock jealously against rival powers. Francisco de Melo Palheta, a Portuguese officer sent to French Guiana on an unrelated diplomatic mission to settle a border dispute, is said to have resolved the problem through seduction rather than negotiation, persuading the governor's wife to slip him a farewell bouquet secretly laced with viable coffee seeds and cuttings.\n\nPalheta planted the smuggled coffee in Pará in 1727, and from that single, slightly scandalous act of horticultural espionage, Brazil's coffee industry eventually grew into the largest in the world, a position it has held without interruption since the 1850s. Few agricultural empires anywhere trace their origin to quite so specific and improbable a legend.",
+      "description_ru": "Португалия хотела получить долю в растущей кофейной торговле, но не могла добыть семена у соседней Французской Гвианы, чей губернатор ревниво охранял колониальные запасы кофе от соперничающих держав. Франсиску де Мелу Палета, португальский офицер, направленный во Французскую Гвиану с не связанной с кофе дипломатической миссией по урегулированию пограничного спора, по преданию, решил проблему не переговорами, а обольщением, убедив жену губернатора тайно передать ему прощальный букет с жизнеспособными кофейными семенами и черенками.\n\nПалета высадил контрабандный кофе в Пара в 1727 году, и именно с этого единственного, слегка скандального акта садоводческого шпионажа в итоге выросла крупнейшая в мире бразильская кофейная индустрия, удерживающая это первенство без перерыва с 1850-х годов. Немногие аграрные империи где-либо ведут свою родословную от столь конкретной и невероятной легенды.",
+      "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil",
+      "tags": [
+        "Portuguese",
+        "Brazil",
+        "Brazilian",
+        "Trade",
+        "Coffee"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1788",
+      "era": "AD",
+      "latitude": 19.45,
+      "longitude": -72.6833,
+      "name": "Saint-Domingue supplies half the world's coffee",
+      "name_ru": "Сан-Доминго поставляет половину мирового кофе",
+      "description": "French colonists on Saint-Domingue, the western third of the island of Hispaniola that would later become Haiti, built a coffee economy of staggering scale on the backs of an enslaved workforce forced to clear mountainside forest and tend the trees under brutal conditions. By 1788, the colony alone supplied roughly half of all the coffee consumed in the world, an extraordinary concentration of global supply in a single, small Caribbean territory.\n\nThe profits flowing from that production made Saint-Domingue the single most valuable colony in any European empire at the time, and the wealth and the violence required to sustain it were themselves among the grievances that fed directly into the Haitian Revolution beginning in 1791. The uprising that followed destroyed the coffee plantation system that had built that wealth, and Haiti's coffee industry, though it survived in smaller form, never again approached the dominant share of world supply it briefly held under French colonial rule.",
+      "description_ru": "Французские колонисты Сан-Доминго, западной трети острова Эспаньола, который позже станет Гаити, построили кофейную экономику колоссального масштаба руками порабощённых работников, вынужденных расчищать горные леса и ухаживать за деревьями в жестоких условиях. К 1788 году одна эта колония поставляла примерно половину всего потребляемого в мире кофе — поразительная концентрация мирового предложения на единственной небольшой карибской территории.\n\nПрибыли от этого производства сделали Сан-Доминго самой ценной колонией любой европейской империи того времени, а богатство и насилие, необходимые для его поддержания, сами стали одной из причин, напрямую приведших к Гаитянской революции, начавшейся в 1791 году. Последовавшее восстание разрушило плантационную систему, создавшую это богатство, и кофейная индустрия Гаити, хотя и выжила в меньшем масштабе, так и не приблизилась вновь к доминирующей доле мировых поставок, которую она ненадолго удерживала при французском колониальном господстве.",
+      "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Haiti",
+      "tags": [
+        "Haiti",
+        "Caribbean",
+        "French",
+        "Economic",
+        "Coffee"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1808",
+      "era": "AD",
+      "latitude": 7.8939,
+      "longitude": -72.5078,
+      "name": "A priest's penance plants Colombia's coffee industry",
+      "name_ru": "Епитимья священника закладывает кофейную индустрию Колумбии",
+      "description": "Coffee had already reached Colombia by the late 1780s, first noted growing near a Jesuit mission on the Orinoco River, but it remained a minor curiosity rather than a crop with any real economic weight. According to a well-known local tradition, Father Francisco Romero, hearing confessions in the town of Salazar de las Palmas, assigned an unusual penance to parishioners confessing their sins: rather than prayers, he ordered them to plant coffee trees.\n\nWhatever the full truth of the story, coffee cultivation did spread rapidly through the northeastern departments around Salazar in this period, and the region's first recorded commercial export, a hundred sacks shipped from Cúcuta near the Venezuelan border, left Colombia in 1808. From that modest beginning, planted as much by habit and legend as by deliberate economic policy, Colombia built the coffee industry that would eventually make its beans and its growing regions, later recognized by UNESCO as a world heritage cultural landscape, synonymous with quality coffee worldwide.",
+      "description_ru": "Кофе попал в Колумбию ещё в конце 1780-х годов, впервые отмеченный у иезуитской миссии на реке Ориноко, но долго оставался второстепенной диковинкой, не имевшей реального экономического веса. Согласно известному местному преданию, отец Франсиско Ромеро, принимая исповеди в городке Саласар-де-лас-Пальмас, назначал прихожанам необычную епитимью: вместо молитв он велел им сажать кофейные деревья.\n\nКакова бы ни была полная правда этой истории, в этот период возделывание кофе действительно стремительно распространилось по северо-восточным департаментам вокруг Саласара, а первый зафиксированный коммерческий экспорт — сто мешков, отправленных из Кукуты близ венесуэльской границы, — покинул Колумбию в 1808 году. С этого скромного начала, обязанного своим происхождением не меньше обычаю и легенде, чем осознанной экономической политике, Колумбия построила кофейную индустрию, которая со временем сделает её зёрна и её районы выращивания, позже признанные ЮНЕСКО объектом всемирного культурного наследия, синонимом качественного кофе во всём мире.",
+      "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Colombia",
+      "tags": [
+        "Colombia",
+        "Colombian",
+        "Religious",
+        "Agriculture",
+        "Coffee"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "01.01.1857",
+      "era": "AD",
+      "latitude": 21.0278,
+      "longitude": 105.8342,
+      "name": "French missionaries bring coffee to Vietnam",
+      "name_ru": "Французские миссионеры привозят кофе во Вьетнам",
+      "description": "French Catholic missionaries introduced the coffee plant to Vietnam in 1857, decades before the French colonial administration formally established the country's first commercial plantations in the northern provinces of Tonkin in 1888. Early production relied on the arabica variety and remained modest in scale, a colonial curiosity rather than an economic pillar, for the plantation system's first several decades.\n\nVietnamese growers and roasters, working mostly with the hardier robusta variety that replaced arabica through much of the twentieth century, developed a style built around dense, strongly roasted coffee brewed slowly through a small metal drip filter directly over a glass, often sweetened with condensed milk rather than fresh dairy, a adaptation suited to a climate where fresh milk was historically scarce. After decades of disruption through the Vietnam War, renewed economic reforms let coffee production surge, and Vietnam rose to become the world's second-largest coffee producer, a transformation few observers in 1857 could have anticipated.",
+      "description_ru": "Французские католические миссионеры завезли кофейное растение во Вьетнам в 1857 году, за несколько десятилетий до того, как французская колониальная администрация официально основала первые промышленные плантации страны в северных провинциях Тонкина в 1888 году. Раннее производство опиралось на сорт арабика и оставалось скромным по масштабу — колониальной диковинкой, а не экономической опорой — на протяжении первых нескольких десятилетий существования плантационной системы.\n\nВьетнамские фермеры и обжарщики, работавшие в основном с более выносливым сортом робуста, вытеснившим арабику на протяжении большей части XX века, выработали стиль, построенный на густом, сильно обжаренном кофе, медленно заваренном через небольшой металлический капельный фильтр прямо над стаканом, часто подслащённом сгущённым молоком вместо свежего — приспособление, уместное в климате, где свежее молоко исторически было в дефиците. После десятилетий потрясений в период Вьетнамской войны возобновлённые экономические реформы позволили производству кофе резко вырасти, и Вьетнам поднялся до второго по величине мирового производителя кофе — превращение, которое мало кто в 1857 году мог предвидеть.",
+      "source": "https://en.wikipedia.org/wiki/Vietnamese_coffee",
+      "tags": [
+        "Vietnamese",
+        "French",
+        "Trade",
+        "Coffee"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "16.05.1884",
+      "era": "AD",
+      "latitude": 45.0703,
+      "longitude": 7.6869,
+      "name": "Angelo Moriondo patents the espresso machine",
+      "name_ru": "Анджело Мориондо патентует эспрессо-машину",
+      "description": "Angelo Moriondo, a hotelier and entrepreneur in Turin who ran a grand hotel and an American-style bar in the city, patented a machine designed to brew coffee faster and in greater volume than a traditional pot could manage, combining steam pressure with boiling water forced through ground coffee. His goal was speed for busy hotel and café service rather than a new flavor, since his machine, built to brew many cups simultaneously in bulk, was aimed squarely at commercial high-volume use.\n\nMoriondo's device remained largely confined to the area around Turin and never achieved wide commercial distribution, but it secured the first recorded patent for what the industry recognizes as the ancestor of the espresso machine. Within two decades, other Italian inventors, chiefly Luigi Bezzera, would refine the same basic principle into something fast and small enough to install behind a single counter, moving the technology from a curiosity into the engine of an entirely new café culture.",
+      "description_ru": "Анджело Мориондо, туринский отельер и предприниматель, владевший большой гостиницей и баром в американском стиле, запатентовал аппарат, призванный заваривать кофе быстрее и в большем объёме, чем традиционный кофейник, сочетая паровое давление с кипятком, продавливаемым через молотый кофе. Его целью была скорость для напряжённого обслуживания в отелях и кафе, а не новый вкус: аппарат, сконструированный для одновременного заваривания множества чашек, был рассчитан именно на коммерческое использование в больших объёмах.\n\nУстройство Мориондо осталось в основном распространённым лишь вокруг Турина и так и не получило широкого коммерческого сбыта, но за ним закрепился первый зарегистрированный патент на то, что отрасль признаёт предком эспрессо-машины. В течение следующих двух десятилетий другие итальянские изобретатели, прежде всего Луиджи Беццера, доведут тот же базовый принцип до аппарата достаточно быстрого и компактного, чтобы устанавливать его за одной стойкой, превратив технологию из диковинки в движитель совершенно новой культуры кафе.",
+      "source": "https://en.wikipedia.org/wiki/Angelo_Moriondo",
+      "tags": [
+        "Italian",
+        "Innovation",
+        "Technology",
+        "Coffee"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1890",
+      "era": "AD",
+      "latitude": -46.4132,
+      "longitude": 168.3538,
+      "name": "David Strang patents instant coffee",
+      "name_ru": "Дэвид Стрэнг патентует растворимый кофе",
+      "description": "David Strang, working in the small city of Invercargill at the southern tip of New Zealand, patented a method for drying brewed coffee into a soluble powder that could be reconstituted simply by adding hot water, skipping grinding, brewing equipment, and the wait altogether. His process, which he called \"soluble coffee,\" predated the better-known instant coffee innovations credited to inventors in Japan and the United States by more than a decade.\n\nStrang's own product never achieved wide commercial success or lasting fame, overshadowed by later entrants who refined the drying technology and built larger distribution networks, but the patent itself establishes New Zealand, a country better associated today with tea and wine than coffee, as the unlikely origin point for a format that would eventually account for a large share of the coffee consumed worldwide.",
+      "description_ru": "Дэвид Стрэнг, работавший в небольшом городе Инверкаргилл на южной оконечности Новой Зеландии, запатентовал способ высушивания заваренного кофе в растворимый порошок, который можно было восстановить, просто добавив горячую воду, минуя помол, оборудование для заваривания и ожидание. Его процесс, названный им «растворимым кофе», опередил более известные новшества в области растворимого кофе, приписываемые изобретателям Японии и США, более чем на десятилетие.\n\nСобственный продукт Стрэнга так и не добился широкого коммерческого успеха или долгой славы, будучи оттеснён более поздними производителями, усовершенствовавшими технологию сушки и построившими более крупные сети сбыта, но сам патент делает Новую Зеландию, сегодня куда больше ассоциирующуюся с чаем и вином, неожиданной точкой отсчёта для формата, на который со временем придётся значительная доля потребляемого в мире кофе.",
+      "source": "https://en.wikipedia.org/wiki/Instant_coffee",
+      "tags": [
+        "New Zealand",
+        "Innovation",
+        "Technology",
+        "Coffee"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "19.12.1901",
+      "era": "AD",
+      "latitude": 45.4642,
+      "longitude": 9.19,
+      "name": "Luigi Bezzera builds the modern espresso machine",
+      "name_ru": "Луиджи Беццера создаёт современную эспрессо-машину",
+      "description": "Luigi Bezzera, a Milanese mechanic, took the basic steam-and-pressure principle Angelo Moriondo had patented seventeen years earlier and reworked it into a compact, single-serving machine fitted with a removable portafilter, the component that still defines how an espresso shot is pulled today. His design forced hot water through finely ground coffee in seconds rather than minutes, producing a small, concentrated, crema-topped cup entirely unlike the slow-brewed coffee served everywhere else in Europe.\n\nBezzera's patent was soon bought and commercially developed further by Desiderio Pavoni, whose company brought the machine to market and helped standardize it across Italian cafés in the following decade. The espresso bar that resulted, fast, standing-room, built around a few seconds of pressurized brewing per cup, became and remains the defining institution of Italian coffee culture, exported in the later twentieth century to the entire world as the template for the modern coffee shop.",
+      "description_ru": "Луиджи Беццера, миланский механик, взял базовый принцип пара и давления, запатентованный Анджело Мориондо семнадцатью годами ранее, и переработал его в компактный аппарат для одной порции со съёмным портафильтром — узлом, который и по сей день определяет, как готовится порция эспрессо. Его конструкция продавливала горячую воду через тонко молотый кофе за секунды, а не минуты, давая маленькую концентрированную чашку с пенкой-кремой, совершенно непохожую на медленно заваренный кофе, подававшийся повсюду в остальной Европе.\n\nПатент Беццеры вскоре выкупил и развил коммерчески Дезидерио Павони, чья компания вывела аппарат на рынок и в следующее десятилетие помогла стандартизировать его по итальянским кафе. Возникший в итоге эспрессо-бар — быстрый, «на ногах», построенный вокруг нескольких секунд заваривания под давлением на чашку — стал и остаётся определяющим институтом итальянской кофейной культуры, экспортированным во второй половине XX века по всему миру как образец современной кофейни.",
+      "source": "https://en.wikipedia.org/wiki/Luigi_Bezzera",
+      "tags": [
+        "Italian",
+        "Innovation",
+        "Technology",
+        "Coffee"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1930",
+      "era": "AD",
+      "latitude": 48.2082,
+      "longitude": 16.3738,
+      "name": "Cappuccino takes its name from the Capuchin friars",
+      "name_ru": "Капучино получает имя в честь монахов-капуцинов",
+      "description": "Long before the espresso-based drink known today existed, Viennese coffee houses served a milder coffee lightened with cream or milk called a kapuziner, named for the brownish-grey color that resembled the hooded robes worn by Capuchin friars. As espresso machines and espresso bar culture spread through Italy in the early twentieth century, Italian baristas adapted the idea to their own stronger shots, topping espresso with steamed milk and a thick layer of foam.\n\nThe resulting drink kept the borrowed name, rendered into Italian as cappuccino, its pale, friar-robe color once again the inspiration behind the term. The drink's strict etiquette, properly drunk only before noon and never after a meal in traditional Italian custom, never survived its export abroad, where it became, along with the latte, one of the two drinks most people outside Italy associate with Italian coffee culture regardless of the hour.",
+      "description_ru": "Задолго до появления сегодняшнего напитка на основе эспрессо венские кофейни подавали более мягкий кофе, разбавленный сливками или молоком, под названием «капуцинер» — за буро-серый цвет, напоминавший капюшоны монахов-капуцинов. По мере того как эспрессо-машины и культура эспрессо-баров распространялись по Италии в начале XX века, итальянские бариста приспособили идею к собственным более крепким порциям, увенчав эспрессо взбитым молоком и густым слоем пены.\n\nПолучившийся напиток сохранил заимствованное имя, переданное по-итальянски как «капучино», где всё тот же бледный, похожий на рясу монаха цвет вновь стал источником названия. Строгий этикет напитка — пить его только до полудня и никогда после еды, по традиционному итальянскому обычаю, — не пережил его экспорта за рубеж, где капучино стал, наряду с латте, одним из двух напитков, с которыми большинство людей вне Италии ассоциируют итальянскую кофейную культуру независимо от времени суток.",
+      "source": "https://en.wikipedia.org/wiki/Cappuccino",
+      "tags": [
+        "Italian",
+        "Austrian",
+        "Culture",
+        "Coffee"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1938",
+      "era": "AD",
+      "latitude": 46.2017,
+      "longitude": 6.1466,
+      "name": "Nestle launches Nescafe",
+      "name_ru": "Nestle запускает Nescafe",
+      "description": "The Brazilian government, sitting on enormous unsold coffee surpluses after the Great Depression collapsed export prices, approached the Swiss food company Nestlé in the early 1930s and asked it to find some way to preserve and use the glut rather than let it rot in warehouses. Nestlé chemists spent years testing drying methods before settling on a spray-drying process that produced a soluble coffee powder with noticeably better flavor and stability than earlier instant coffee attempts.\n\nThe resulting product, Nescafé, launched in Switzerland in 1938 and found a far larger market than anyone expected once the Second World War broke out the following year, when militaries on multiple sides adopted instant coffee for its light weight, long shelf life, and simplicity in combat rations. Soldiers returning home after the war carried the habit into civilian life, and Nescafé's wartime distribution turned a Depression-era inventory problem into one of the best-selling coffee brands in the world.",
+      "description_ru": "Бразильское правительство, после Великой депрессии столкнувшееся с огромными непроданными запасами кофе из-за обвала экспортных цен, в начале 1930-х годов обратилось к швейцарской пищевой компании Nestlé с просьбой найти способ сохранить и использовать этот избыток, а не дать ему сгнить на складах. Химики Nestlé годами испытывали методы сушки, прежде чем остановиться на распылительной сушке, дававшей растворимый кофейный порошок заметно лучшего вкуса и стойкости, чем прежние попытки создать растворимый кофе.\n\nПолучившийся продукт, Nescafé, был выпущен в Швейцарии в 1938 году и нашёл куда более широкий рынок, чем кто-либо ожидал, когда год спустя разразилась Вторая мировая война и армии разных сторон приняли растворимый кофе на вооружение за лёгкий вес, долгий срок хранения и простоту в боевых пайках. Солдаты, вернувшиеся домой после войны, принесли эту привычку в гражданскую жизнь, и военное распространение Nescafé превратило проблему избыточных запасов эпохи Депрессии в один из самых продаваемых кофейных брендов в мире.",
+      "source": "https://en.wikipedia.org/wiki/Nescaf%C3%A9",
+      "tags": [
+        "Brazilian",
+        "Innovation",
+        "Technology",
+        "Coffee"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "30.03.1971",
+      "era": "AD",
+      "latitude": 47.6097,
+      "longitude": -122.3425,
+      "name": "Starbucks opens at Pike Place Market",
+      "name_ru": "Starbucks открывается на рынке Пайк-Плейс",
+      "description": "Three partners, a teacher, a writer, and a history teacher, opened a single small shop at Seattle's Pike Place Market to sell high-quality roasted whole coffee beans and brewing equipment, explicitly not coffee by the cup, closer to a specialty grocer than a café. The business stayed a modest regional roaster for over a decade, selling beans rather than beverages.\n\nThe transformation came after Howard Schultz, who joined the company in the early 1980s, visited Italian espresso bars and pushed the company to start serving espresso drinks directly rather than just beans, a shift the original founders initially resisted before eventually selling him the company outright. Schultz's aggressive expansion turned Starbucks from a niche Seattle roaster into what became known as the second wave of American coffee culture, standardizing espresso-based drinks nationwide and paving the way for both its own global chain and the smaller, quality-focused third-wave roasters that later reacted against its scale.",
+      "description_ru": "Трое партнёров — учитель, писатель и преподаватель истории — открыли единственную небольшую лавку на сиэтлском рынке Пайк-Плейс для продажи качественных обжаренных кофейных зёрен и оборудования для заваривания, намеренно не продавая кофе чашками, — скорее специализированная бакалея, чем кафе. Бизнес более десятилетия оставался скромным региональным обжарщиком, продающим зёрна, а не напитки.\n\nПеремена наступила после того, как Говард Шульц, присоединившийся к компании в начале 1980-х, побывал в итальянских эспрессо-барах и настоял на том, чтобы компания начала подавать напитки на основе эспрессо напрямую, а не только зёрна, — шаг, которому первоначальные основатели поначалу сопротивлялись, прежде чем в итоге продать ему компанию целиком. Агрессивная экспансия Шульца превратила Starbucks из нишевого сиэтлского обжарщика в то, что назовут второй волной американской кофейной культуры, стандартизировав напитки на основе эспрессо по всей стране и проложив дорогу как собственной глобальной сети, так и более мелким, ориентированным на качество обжарщикам третьей волны, позже выступившим против её масштаба.",
+      "source": "https://en.wikipedia.org/wiki/Starbucks",
+      "tags": [
+        "American",
+        "USA",
+        "Economic",
+        "Innovation",
+        "Coffee"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1988",
+      "era": "AD",
+      "latitude": 52.3676,
+      "longitude": 4.9041,
+      "name": "The first Fairtrade coffee label launches in the Netherlands",
+      "name_ru": "В Нидерландах запускают первую марку справедливой торговли кофе",
+      "description": "Dutch development worker Nico Roozen and a Mexican coffee cooperative leader, concerned that collapsing world coffee prices were leaving small farmers unable to cover even their production costs, created the Max Havelaar label, named after a nineteenth-century Dutch novel that had condemned the exploitation of colonial coffee workers in Java. The label certified that participating coffee had been bought from cooperatives at a guaranteed minimum price well above the volatile commodity market rate, letting conscious consumers pay a premium that flowed back to growers.\n\nThe model spread beyond the Netherlands within a few years into a wider international Fairtrade certification system covering not just coffee but tea, cocoa, bananas, and dozens of other commodities, operated today by Fairtrade International and parallel certifiers across different countries. Coffee remained the product most closely associated with the fair trade movement from its very first label, a direct response to the same volatile boom-and-bust commodity cycle that had shaped the crop's history since the Brazilian and Colombian booms of the previous century.",
+      "description_ru": "Голландский работник сферы развития Нико Розен и лидер мексиканского кофейного кооператива, обеспокоенные тем, что обвал мировых цен на кофе не позволяет мелким фермерам покрывать даже издержки производства, создали марку Max Havelaar, названную в честь нидерландского романа XIX века, обличавшего эксплуатацию колониальных кофейных работников на Яве. Марка удостоверяла, что участвующий кофе был закуплен у кооперативов по гарантированной минимальной цене, значительно превышающей неустойчивую биржевую ставку, позволяя сознательным потребителям платить надбавку, возвращавшуюся производителям.\n\nМодель за несколько лет распространилась за пределы Нидерландов в более широкую международную систему сертификации справедливой торговли, охватывающую не только кофе, но и чай, какао, бананы и десятки других товаров, управляемую сегодня Fairtrade International и параллельными сертификаторами в разных странах. Кофе с самой первой марки остался продуктом, теснее всего связанным с движением справедливой торговли, — прямой ответ на тот же неустойчивый цикл подъёмов и спадов биржевых цен, определявший историю этой культуры со времён бразильского и колумбийского бумов предыдущего столетия.",
+      "source": "https://en.wikipedia.org/wiki/Fairtrade_certification",
+      "tags": [
+        "Dutch",
+        "Netherlands",
+        "Economic",
+        "Coffee"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.2020",
+      "era": "AD",
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "name": "Dalgona coffee goes viral during global lockdowns",
+      "name_ru": "Кофе дальгона становится вирусным во время глобальных локдаунов",
+      "description": "A whipped coffee drink had existed for years at a small café in Macau, invented in 1997 by a former shipwright and served under the plain name \"hand beaten coffee,\" attracting only modest local interest until a visit from the actor Chow Yun-fat brought it a first wave of attention. The drink's real transformation came in January 2020, when the South Korean actor Jung Il-woo ordered it at the same café on a television show and likened its taste to dalgona, a Korean honeycomb toffee, giving it the name that stuck.\n\nWithin weeks, as COVID-19 lockdowns confined people to their homes worldwide, the recipe, equal parts instant coffee, sugar, and hot water whipped by hand into a thick foam and spooned over milk, spread across social media as a quick, photogenic project requiring no espresso machine or barista skill whatsoever. Dalgona coffee became, within a single global news cycle, a small case study in how fast a centuries-old drink could still be reinvented and carried worldwide, not along a trade route or a colonial supply chain, but through a phone screen.",
+      "description_ru": "Взбитый кофейный напиток годами существовал в небольшом кафе в Макао, изобретённый в 1997 году бывшим корабелом и подававшийся под простым названием «кофе, взбитый вручную», вызывая лишь скромный местный интерес, пока визит актёра Чоу Юньфата не принёс ему первую волну внимания. Настоящее преображение напитка произошло в январе 2020 года, когда южнокорейский актёр Чон Иру заказал его в том же кафе во время телепередачи и сравнил его вкус с дальгоной, корейской сахарной тянучкой, дав напитку имя, которое и закрепилось.\n\nВ течение нескольких недель, когда локдауны из-за COVID-19 заперли людей по домам по всему миру, рецепт — равные части растворимого кофе, сахара и горячей воды, взбитые вручную в густую пену и выложенные поверх молока, — разошёлся по социальным сетям как быстрый, фотогеничный проект, не требующий ни эспрессо-машины, ни мастерства бариста. Кофе дальгона за один глобальный новостной цикл стал небольшим наглядным примером того, как напиток с многовековой историей всё ещё может быть переизобретён и разнесён по всему миру — не торговым путём и не колониальной цепью поставок, а через экран телефона.",
+      "source": "https://en.wikipedia.org/wiki/Dalgona_coffee",
+      "tags": [
+        "Korean",
+        "Culture",
+        "Innovation",
+        "Coffee"
+      ],
+      "type": "cultural"
+    }
+  ]
+}
