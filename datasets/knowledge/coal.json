@@ -1,0 +1,425 @@
+{
+  "filename": "coal.json",
+  "description": "Dataset imported with 21 events",
+  "events": [
+    {
+      "date": "01.01.0100",
+      "era": "AD",
+      "latitude": 34.7466,
+      "longitude": 113.6254,
+      "name": "Han dynasty ironworkers smelt iron with coal",
+      "name_ru": "Железоделы династии Хань плавят железо на угле",
+      "description": "Archaeological digs at Han dynasty furnace sites in Henan have turned up coal cinder mixed with the iron slag, showing that Chinese smiths were already burning mined coal, sometimes coked into a cleaner-burning fuel, to reach the high and steady temperatures that iron smelting and forging demanded. Wood and charcoal remained the common household fuel, but iron furnaces consumed timber at a punishing rate, and the forests near major ironworking centers could not keep up with a state workshop system producing weapons, tools, and plowshares at scale.\n\nCoal solved the fuel problem by burning hotter and longer than an equivalent weight of charcoal while drawing on underground reserves that did not need decades to regrow. This Han-era experimentation, centuries before coal saw comparable use anywhere else, did not immediately become a loom of its own and remained tied mostly to state-run ironworking rather than general household use, but it marks the earliest well-documented link between mined coal and large-scale metal production.",
+      "description_ru": "Раскопки печей эпохи Хань в провинции Хэнань обнаружили угольный шлак, смешанный с железным, — свидетельство того, что китайские кузнецы уже жгли добытый уголь, иногда коксуя его для более чистого горения, чтобы достичь высоких и стабильных температур, необходимых для плавки и ковки железа. Дрова и древесный уголь оставались обычным бытовым топливом, но железоплавильные печи поглощали лес беспощадными темпами, и ближайшие к центрам металлургии леса не успевали восстанавливаться под нужды государственных мастерских, производивших оружие, инструменты и лемехи в промышленных масштабах.\n\nУголь решал топливную проблему: он горел жарче и дольше, чем равный вес древесного угля, и добывался из подземных запасов, которым не требовались десятилетия на восстановление. Эти ханьские эксперименты, опередившие сопоставимое использование угля где-либо ещё на века, не превратились сразу в самостоятельную отрасль и остались привязаны в основном к государственной металлургии, а не к бытовому использованию, но они отмечают самую раннюю хорошо задокументированную связь между добычей угля и крупномасштабным производством металла.",
+      "source": "https://en.wikipedia.org/wiki/History_of_coal_mining",
+      "tags": [
+        "Chinese",
+        "Han Dynasty",
+        "Mining",
+        "Metallurgy",
+        "Coal",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1298",
+      "era": "AD",
+      "latitude": 34.3416,
+      "longitude": 108.9398,
+      "name": "Marco Polo describes China's \"black stones\" that burn like fuel",
+      "name_ru": "Марко Поло описывает китайские «чёрные камни», которые горят, как дрова",
+      "description": "Dictating his travel memoir from a Genoese prison, Marco Polo told his ghostwriter about a strange practice he had witnessed across the Mongol-ruled China he had crossed decades earlier: people digging black stones out of mountainsides and burning them in place of wood. He noted, with evident astonishment, that these stones caught fire and held heat better than timber, that they were cheap and abundant enough for ordinary households to use for cooking and heating, and that the Chinese considered wood-burning almost wasteful by comparison given how widely coal was already mined and traded.\n\nTo his European readers, few of whom had ever seen coal used so casually, the passage read like another of the book's exotic claims rather than a preview of their own future. Western Europe had its own small coastal and shallow coal workings even then, but it would take England several more centuries of deforestation pressure before mined coal became an everyday household fuel on anything like the scale Marco Polo described in thirteenth-century China.",
+      "description_ru": "Диктуя мемуары о своих странствиях в генуэзской тюрьме, Марко Поло рассказал писцу о странном обычае, который наблюдал десятилетиями ранее в монгольском Китае: люди выкапывали из склонов гор чёрные камни и жгли их вместо дров. С явным изумлением он отмечал, что эти камни загорались и держали тепло лучше древесины, что они были настолько дёшевы и доступны, что ими пользовались для готовки и отопления обычные семьи, и что китайцы считали сжигание дров почти расточительством на фоне того, как широко уже добывался и продавался уголь.\n\nДля европейских читателей, почти никто из которых не видел угля в столь будничном применении, этот отрывок звучал как ещё одно экзотическое утверждение книги, а не как предвестие их собственного будущего. У Западной Европы уже тогда имелись небольшие прибрежные и неглубокие угольные разработки, но Англии предстояло ещё несколько веков давления сведения лесов, прежде чем добытый уголь стал повседневным бытовым топливом в масштабах, сравнимых с описанными Марко Поло в Китае тринадцатого века.",
+      "source": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo",
+      "tags": [
+        "Chinese",
+        "Italian",
+        "Coal",
+        "Trade",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1306",
+      "era": "AD",
+      "latitude": 51.5072,
+      "longitude": -0.1276,
+      "name": "Edward I moves to curb London's coal smoke",
+      "name_ru": "Эдуард I пытается ограничить угольный дым в Лондоне",
+      "description": "By the start of the fourteenth century, enough Newcastle \"sea coal\" was being shipped down England's coast and burned in London's lime kilns and workshops that residents and clergy were complaining of a foul, lingering smoke they blamed for fouling the air and damaging health. King Edward I responded with a commission empowered to investigate the smoke nuisance and, according to a long-repeated account, to punish offending kilns, although how far any punishment was actually carried out is poorly recorded.\n\nThe episode is usually cited as one of the first recorded instances of government action, however limited, against air pollution from burning coal, centuries before industrial smog made the problem impossible to ignore. London's appetite for coal only grew in the centuries that followed as its forests gave out and the city's population swelled, so the fourteenth-century complaints turned out to be a preview of a struggle between cheap fuel and breathable air that the city would keep fighting, with little real success, well into the twentieth century.",
+      "description_ru": "К началу XIV века вдоль побережья Англии в Лондон доставлялось достаточно ньюкаслского «морского угля», сжигаемого в известковых печах и мастерских, что жители и духовенство жаловались на едкий, стойкий дым, который они винили в порче воздуха и здоровья. Король Эдуард I в ответ учредил комиссию с полномочиями расследовать дымовую проблему и, согласно часто повторяемому преданию, наказывать провинившиеся печи, хотя насколько реально применялись наказания, источники фиксируют плохо.\n\nЭтот эпизод обычно называют одним из первых зафиксированных случаев, пусть и ограниченных, государственных мер против загрязнения воздуха угольным дымом — за века до того, как промышленный смог сделал проблему невозможной игнорировать. Аппетит Лондона к углю лишь рос в последующие века по мере истощения лесов и роста населения города, так что жалобы XIV века оказались предвестием борьбы между дешёвым топливом и чистым воздухом, которую город продолжал вести, без особого успеха, вплоть до XX века.",
+      "source": "https://en.wikipedia.org/wiki/Great_Smog_of_London",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Coal",
+        "Political",
+        "Infrastructure"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1575",
+      "era": "AD",
+      "latitude": 56.0631,
+      "longitude": -3.6306,
+      "name": "Sir George Bruce opens the Moat Pit, the first mine to run under the sea",
+      "name_ru": "Сэр Джордж Брюс открывает шахту Moat Pit, первую, уходящую под морское дно",
+      "description": "At Culross on the Firth of Forth, coal entrepreneur Sir George Bruce pushed his workings out from the Scottish shore and down under the seabed itself, supporting the tunnels well enough that miners could dig coal directly beneath the water above them. His signature achievement was an artificial island built offshore with a shaft, called the Moat Pit, that let both fresh air in and coal out through a route separate from the landward entrance, solving the twin problems of ventilation and drainage that made deep coal mining so dangerous.\n\nContemporary visitors, including reportedly King James VI, marveled at walking out to an island shaft and knowing that the sea rolled overhead while men worked below it. Bruce's operation also pioneered a horse-powered chain-and-bucket drainage system to keep the workings from flooding, technology that would remain the standard answer to mine water for over a century until steam pumps took over the job. Undersea coal mining of the kind Bruce demonstrated would later become a defining feature of British coalfields, particularly in Northumberland, Durham, and parts of Wales and Japan.",
+      "description_ru": "В Куллросе на заливе Ферт-оф-Форт угольный предприниматель сэр Джордж Брюс протянул свои выработки от шотландского берега прямо под морское дно, укрепив туннели достаточно хорошо, чтобы шахтёры могли добывать уголь непосредственно под толщей воды. Его главным достижением стал искусственный остров, построенный в море, со стволом по имени Moat Pit, через который свежий воздух поступал внутрь, а уголь вывозился отдельно от сухопутного входа, что решало сразу две проблемы — вентиляцию и откачку воды, — делавшие глубокую добычу угля столь опасной.\n\nСовременники, в том числе, по преданию, король Яков VI, поражались, выходя к стволу на острове и зная, что над работающими внизу людьми катится море. Предприятие Брюса также первым применило конно-приводную систему цепей и ковшей для откачки воды, не дававшую выработкам затопиться, — технологию, остававшуюся стандартным ответом на проблему шахтных вод более века, пока её не сменили паровые насосы. Подводная добыча угля в духе демонстрации Брюса позже станет характерной чертой британских угольных бассейнов, особенно в Нортумберленде, Дареме, части Уэльса и Японии.",
+      "source": "https://en.wikipedia.org/wiki/The_Moat_Pit_at_Culross",
+      "tags": [
+        "Scottish",
+        "Great Britain",
+        "Mining",
+        "Coal",
+        "Engineering ⚙️",
+        "Innovation"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "02.07.1698",
+      "era": "AD",
+      "latitude": 51.4545,
+      "longitude": -2.5879,
+      "name": "Thomas Savery patents the \"Miner's Friend\" steam pump",
+      "name_ru": "Томас Сейвери патентует паровой насос «Друг горняка»",
+      "description": "Flooding was the single biggest obstacle to digging coal and tin any deeper than horses and buckets could keep dry, and English engineer Thomas Savery set out to solve it with heat rather than muscle. His patented device used steam condensed inside a sealed vessel to create a vacuum that sucked water upward through a pipe, then fresh steam pressure to push a second load further up, a crude but genuinely novel way of turning fire into continuous mechanical work with no moving pistons at all.\n\nSavery marketed it bluntly as the \"Miner's Friend,\" and while its practical pumping height was limited and boiler explosions were a real hazard, it was the first steam-powered device put to commercial use in mine drainage anywhere, predating the far more capable atmospheric engines that would soon dominate the job. Savery's patent was broad enough in its wording that it blocked, and eventually had to be licensed into, every subsequent British steam engine design for over a decade, making his crude pump an unavoidable legal ancestor of the machines that powered the Industrial Revolution.",
+      "description_ru": "Затопление было главным препятствием для углубления угольных и оловянных выработок дальше, чем могли успевать осушать лошади и вёдра, и английский инженер Томас Сейвери решил справиться с этим при помощи тепла, а не мускулов. Его запатентованное устройство использовало конденсацию пара в герметичном сосуде для создания вакуума, засасывавшего воду вверх по трубе, а затем давление свежего пара, чтобы протолкнуть следующую порцию ещё выше, — грубый, но подлинно новый способ превращать огонь в непрерывную механическую работу вообще без поршней.\n\nСейвери без обиняков назвал своё изделие «Другом горняка», и хотя практическая высота подъёма была ограничена, а взрывы котла представляли реальную опасность, это было первое паровое устройство, нашедшее коммерческое применение при осушении шахт, опередив гораздо более мощные атмосферные машины, которые вскоре займут эту нишу. Патент Сейвери был сформулирован настолько широко, что блокировал, а впоследствии требовал лицензирования от, всех последующих британских конструкций паровых машин более десятилетия, сделав его грубый насос неизбежным правовым предком машин, приводивших в движение промышленную революцию.",
+      "source": "https://en.wikipedia.org/wiki/Thomas_Savery",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Mining",
+        "Coal",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1709",
+      "era": "AD",
+      "latitude": 52.6264,
+      "longitude": -2.4858,
+      "name": "Abraham Darby smelts iron with coke at Coalbrookdale",
+      "name_ru": "Абрахам Дарби выплавляет железо на коксе в Коулбрукдейле",
+      "description": "Ironmasters had long known that charcoal produced cleaner iron than raw coal, whose sulphur made the metal too brittle to forge well, but charcoal demanded whole forests of timber that England's ironworking districts were steadily running out of. At his furnace in Coalbrookdale, Shropshire, Quaker ironmaster Abraham Darby found that coking coal first, baking it to drive off the impurities the way charcoal makers already baked wood, produced a fuel pure enough to smelt good quality iron at a fraction of charcoal's cost.\n\nDarby kept the technique within his family and licensees for decades rather than publishing it, so coke smelting spread slowly at first, but once it did it broke iron production's dependence on dwindling forests and let furnaces grow far larger than charcoal supply chains could ever have supported. Coalbrookdale's coke-fired ironworks became the proving ground for the iron bridges, boilers, rails, and engine parts that the coming industrial age would need in quantities no forest could provide, tying the fortunes of the iron industry permanently to the coal seams beneath it.",
+      "description_ru": "Металлурги давно знали, что древесный уголь даёт более чистое железо, чем сырой каменный уголь, сера в котором делала металл слишком хрупким для ковки, но древесный уголь требовал целых лесов, которые в железоделательных районах Англии неуклонно истощались. На своей печи в Коулбрукдейле, графство Шропшир, металлург-квакер Абрахам Дарби обнаружил, что если предварительно коксовать уголь — обжигать его, выгоняя примеси, подобно тому как уже обжигали древесину для получения угля, — получается топливо, достаточно чистое, чтобы выплавлять качественное железо при затратах в разы ниже, чем на древесном угле.\n\nДарби десятилетиями держал технологию внутри семьи и лицензиатов, а не публиковал её, поэтому коксовая выплавка распространялась поначалу медленно, но, распространившись, она избавила производство железа от зависимости от редеющих лесов и позволила печам вырасти намного крупнее, чем когда-либо могли бы обеспечить цепочки поставок древесного угля. Коксовые заводы Коулбрукдейла стали полигоном для железных мостов, котлов, рельсов и деталей машин, которые потребует наступающая индустриальная эпоха в количествах, какие не мог бы дать ни один лес, навсегда привязав судьбу железной промышленности к угольным пластам под ней.",
+      "source": "https://en.wikipedia.org/wiki/Abraham_Darby_I",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Coal",
+        "Metallurgy",
+        "Industry",
+        "Engineering ⚙️",
+        "Innovation"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1721",
+      "era": "AD",
+      "latitude": 48.0159,
+      "longitude": 37.8028,
+      "name": "Grigory Kapustin reports the Donbas coal deposits to Peter the Great",
+      "name_ru": "Григорий Капустин докладывает Петру I о донецких залежах угля",
+      "description": "Peter the Great, chasing every mineral resource that might reduce Russia's dependence on imported iron and fuel, sent the prospector Grigory Kapustin to survey the steppe east of the Dnieper for usable ore and coal. Kapustin returned with samples and reports confirming extensive coal seams in the region that would become known as the Donets Basin, or Donbas, spanning territory in what is today eastern Ukraine and southwestern Russia.\n\nLarge-scale mining was still more than a century away, since the empire lacked the capital, transport, and industrial demand to exploit the find immediately, but Kapustin's survey entered the record as the formal discovery that put the Donbas coalfield, eventually one of the largest and most fought-over industrial regions in Eastern Europe, on the map for the Russian state. By the time serious extraction began in the nineteenth century, the Donbas would go on to anchor an entire steel and coal industrial belt whose output and control remained strategically contested for the next three centuries.",
+      "description_ru": "Пётр Великий, стремившийся заполучить любые минеральные ресурсы, способные снизить зависимость России от импортного железа и топлива, направил рудознатца Григория Капустина обследовать степь восточнее Днепра на предмет пригодной руды и угля. Капустин вернулся с образцами и донесениями, подтвердившими обширные угольные пласты в районе, который впоследствии получит название Донецкого бассейна, или Донбасса, охватывающем территории современных восточной Украины и юго-запада России.\n\nДо масштабной добычи оставалось ещё больше века, поскольку у империи не хватало капитала, транспорта и промышленного спроса, чтобы немедленно освоить находку, но изыскания Капустина вошли в историю как официальное открытие, нанёсшее Донбасский угольный бассейн — впоследствии один из крупнейших и самых оспариваемых промышленных регионов Восточной Европы — на карту для российского государства. К началу серьёзной добычи в XIX веке Донбасс станет опорой целого металлургическо-угольного промышленного пояса, контроль над которым оставался стратегически спорным ещё три столетия.",
+      "source": "https://en.wikipedia.org/wiki/Donets_Coal_Basin",
+      "tags": [
+        "Russian Empire",
+        "Ukrainian",
+        "Mining",
+        "Coal",
+        "Industry"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1799",
+      "era": "AD",
+      "latitude": -32.9283,
+      "longitude": 151.7817,
+      "name": "Convict labor ships the first coal exports from Newcastle, Australia",
+      "name_ru": "Труд каторжников даёт первый экспорт угля из австралийского Ньюкасла",
+      "description": "British officers exploring the mouth of the Hunter River north of Sydney had noted exposed coal seams in the cliffs as early as 1791, and within a few years the colony was using convict labor to dig it out and load it onto ships bound for Sydney and beyond. The settlement that grew up around the diggings took the name Newcastle, a deliberate echo of England's own great coal port, and by the end of the 1790s its coal was already being exported to India and the Cape of Good Hope, making it one of the earliest commercial industries in the fledgling Australian colonies.\n\nWhat began as a convict punishment outpost, so remote and harsh that transportation to the Newcastle coal works was used as a secondary penalty for prisoners who reoffended in Sydney, grew over the following century into one of the Southern Hemisphere's major coal ports, feeding steamships across the Pacific and Indian Ocean trade routes. Newcastle's deposits would go on to anchor New South Wales's coal industry into the twenty-first century, among the largest coal export operations in the world.",
+      "description_ru": "Британские офицеры, обследовавшие устье реки Хантер к северу от Сиднея, заметили обнажённые угольные пласты в утёсах ещё в 1791 году, и уже спустя несколько лет колония использовала труд каторжников, чтобы добывать уголь и грузить его на суда, идущие в Сидней и дальше. Поселение, выросшее вокруг разработок, получило название Ньюкасл — намеренное эхо великого угольного порта Англии, — и к концу 1790-х годов его уголь уже экспортировался в Индию и к мысу Доброй Надежды, став одной из первых коммерческих отраслей в молодых австралийских колониях.\n\nТо, что начиналось как исправительный форпост для каторжников — настолько суровый и удалённый, что отправку на ньюкаслские угольные разработки использовали как дополнительное наказание для заключённых, повторно провинившихся в Сиднее, — за следующее столетие выросло в один из крупнейших угольных портов Южного полушария, снабжавших топливом пароходы на тихоокеанских и индоокеанских торговых путях. Месторождения Ньюкасла останутся опорой угольной промышленности Нового Южного Уэльса вплоть до XXI века, среди крупнейших угольных экспортных операций в мире.",
+      "source": "https://en.wikipedia.org/wiki/Coal_mining_in_Australia",
+      "tags": [
+        "Australian",
+        "British Empire",
+        "Mining",
+        "Coal",
+        "Trade",
+        "Industry"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1815",
+      "era": "AD",
+      "latitude": 54.9783,
+      "longitude": -1.6178,
+      "name": "George Stephenson's rival \"Geordie lamp\" sparks a priority dispute with Davy",
+      "name_ru": "«Джорди-лампа» Джорджа Стефенсона вызывает спор о первенстве с Дэви",
+      "description": "Explosions of firedamp, the flammable methane that seeped from coal seams, had killed miners for generations by the time two different men in England, chemist Humphry Davy in London and self-taught colliery engineer George Stephenson on Tyneside, raced to build a flame-safe lamp within months of each other in 1815. Stephenson, working directly at a North East pit where the danger was immediate and personal, designed his own version, nicknamed the \"Geordie lamp,\" using a glass chimney and fine air holes to starve a naked flame of enough oxygen to ignite the surrounding gas.\n\nWhen Davy's design was announced to London's Royal Society first and credited nationally as the breakthrough, Tyneside miners and mine owners rallied behind Stephenson, convinced a working local engineer without formal scientific training had been overlooked in favor of a famous London chemist, and raised a public subscription in his honor. Both lamps worked on similar physical principles and both spread through British coalfields over the following decades, but the bitter credit dispute between them became one of early industrial Britain's most visible class-tinged arguments over who truly counted as an inventor.",
+      "description_ru": "Взрывы рудничного газа — горючего метана, просачивающегося из угольных пластов, — поколениями убивали шахтёров к тому моменту, когда в 1815 году два разных человека в Англии — лондонский химик Хамфри Дэви и самоучка, инженер угольной шахты Джордж Стефенсон с Тайнсайда, — независимо друг от друга, с разницей в несколько месяцев, принялись за создание взрывобезопасной лампы. Стефенсон, работавший непосредственно на шахте на северо-востоке страны, где опасность была непосредственной и личной, сконструировал собственный вариант, прозванный «Джорди-лампой», используя стеклянный дымоход и мелкие отверстия для доступа воздуха, чтобы лишить открытое пламя достаточного количества кислорода для воспламенения окружающего газа.\n\nКогда конструкцию Дэви первой представили Лондонскому королевскому обществу и по всей стране признали прорывом именно её, шахтёры и владельцы шахт Тайнсайда встали на сторону Стефенсона, убеждённые, что практикующего местного инженера без формального научного образования обошли вниманием в пользу знаменитого лондонского химика, и организовали в его честь общественный сбор средств. Обе лампы работали на схожих физических принципах и обе распространились по британским угольным бассейнам в последующие десятилетия, но ожесточённый спор о первенстве между ними стал одним из самых заметных в ранней индустриальной Британии споров с классовым оттенком о том, кого на самом деле считать изобретателем.",
+      "source": "https://en.wikipedia.org/wiki/George_Stephenson",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Mining",
+        "Coal",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1855",
+      "era": "AD",
+      "latitude": 51.6214,
+      "longitude": -3.4306,
+      "name": "The Rhondda Valley's first deep steam-coal pit opens",
+      "name_ru": "В долине Ронда открывается первая глубокая шахта по добыче паровичного угля",
+      "description": "Until the 1850s the Rhondda Valley in South Wales was a quiet sheep-farming district, its upper coal seams considered too deep and too gas-prone to be worth the risk compared with easier coalfields nearby. That calculation changed once prospectors confirmed the valley sat on thick seams of exceptionally pure \"steam coal,\" a hard, high-carbon variety that burned with intense heat and little smoke or clinker, exactly the qualities naval and merchant steamship boilers needed most.\n\nEntrepreneurs including Walter Coffin and later David Davies sank the valley's first deep pits through the 1840s and 1850s, and within a generation the Rhondda had been transformed from pastureland into one of the most intensively mined valleys on earth, its population exploding from a few thousand to well over a hundred thousand as pit villages stacked on top of each other along the valley floor. By the early twentieth century, Rhondda steam coal, shipped out through Cardiff and Barry docks, was fueling the Royal Navy, transatlantic liners, and merchant fleets across the British Empire, making a single Welsh valley one of the most strategically important fuel sources on the planet.",
+      "description_ru": "До 1850-х годов долина Ронда в Южном Уэльсе была тихим овцеводческим краем: её верхние угольные пласты считались слишком глубокими и опасными по газу, чтобы рисковать ради них на фоне более доступных угольных месторождений по соседству. Расчёт изменился, когда геологи подтвердили, что долина лежит на мощных пластах исключительно чистого «паровичного угля» — твёрдой, высокоуглеродистой разновидности, горевшей интенсивным жаром почти без дыма и шлака, то есть именно тех качеств, что были нужнее всего паровым котлам военных и торговых судов.\n\nПредприниматели, включая Уолтера Коффина, а затем Дэвида Дэвиса, заложили первые глубокие шахты долины в 1840–1850-х годах, и за одно поколение Ронда превратилась из пастбищ в одну из самых интенсивно разрабатываемых долин на планете: её население выросло с нескольких тысяч до более ста тысяч человек, а шахтёрские посёлки громоздились друг на друга вдоль дна долины. К началу XX века паровичный уголь Ронды, отгружаемый через доки Кардиффа и Барри, снабжал топливом Королевский флот, трансатлантические лайнеры и торговые флоты по всей Британской империи, сделав одну валлийскую долину одним из стратегически важнейших источников топлива на планете.",
+      "source": "https://en.wikipedia.org/wiki/Rhondda_Valley",
+      "tags": [
+        "Welsh",
+        "Great Britain",
+        "Mining",
+        "Coal",
+        "Industry",
+        "Trade"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1869",
+      "era": "AD",
+      "latitude": 48.0159,
+      "longitude": 37.8028,
+      "name": "John Hughes founds Yuzovka, igniting Donbas's coal and steel boom",
+      "name_ru": "Джон Хьюз основывает Юзовку, запуская угольно-металлургический бум Донбасса",
+      "description": "A century and a half after Kapustin's survey had merely logged the Donbas coal seams on paper, Welsh industrialist John Hughes signed a concession with the Russian imperial government to finally put them to large-scale use. Hughes shipped an entire ironworks, skilled workers, and equipment from Wales to the empty steppe, building a combined coal mine, coking plant, and steelworks around a settlement that took his name in Russified form, Yuzovka.\n\nThe venture succeeded where earlier scattered attempts at Donbas coal mining had struggled, because Hughes paired the coal directly with iron and steel production on site rather than treating it as a raw export commodity, creating a self-sustaining industrial complex rather than a simple mine. Yuzovka grew explosively around the works, drawing migrant laborers from across the empire, and the town Hughes founded eventually became Donetsk, the industrial anchor of a coal and steel region that would go on to define Soviet and post-Soviet heavy industry for the next century and a half.",
+      "description_ru": "Спустя полтора века после того, как изыскания Капустина лишь зафиксировали угольные пласты Донбасса на бумаге, валлийский промышленник Джон Хьюз подписал концессию с российским имперским правительством, чтобы наконец пустить их в крупномасштабное дело. Хьюз перевёз из Уэльса в пустую степь целый металлургический завод, квалифицированных рабочих и оборудование, построив вокруг поселения, получившего его имя в русифицированной форме — Юзовка, — комплекс из угольной шахты, коксового завода и металлургического производства.\n\nПредприятие преуспело там, где прежние разрозненные попытки добычи угля в Донбассе буксовали, потому что Хьюз напрямую связал уголь с производством железа и стали на месте, а не рассматривал его как сырьевой экспортный товар, создав самодостаточный промышленный комплекс вместо простой шахты. Юзовка стремительно разрослась вокруг завода, притягивая переселенцев-рабочих со всей империи, и основанный Хьюзом город со временем станет Донецком — промышленным оплотом угольно-металлургического региона, определявшего облик советской и постсоветской тяжёлой промышленности следующие полтора столетия.",
+      "source": "https://en.wikipedia.org/wiki/John_Hughes_(businessman)",
+      "tags": [
+        "Russian Empire",
+        "Welsh",
+        "Ukrainian",
+        "Mining",
+        "Coal",
+        "Industry",
+        "Metallurgy"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1873",
+      "era": "AD",
+      "latitude": 33.0167,
+      "longitude": 130.45,
+      "name": "The Meiji government opens the Miike coal mine to Western machinery",
+      "name_ru": "Правительство Мэйдзи открывает шахту Миикэ для западной техники",
+      "description": "Miike, on Japan's southern island of Kyushu, had been worked by hand since the sixteenth century, but its coal became strategically vital only after the Meiji government, determined to industrialize before Western powers could dominate it, took direct state control of the mine in 1873. Engineers imported European steam pumps, winding gear, and ventilation equipment and pushed the shafts far deeper and further under the seabed than hand labor alone could ever have managed, turning a modest regional pit into one of Japan's largest coal producers within a decade.\n\nThe government sold Miike to the Mitsui conglomerate in 1888, and under Mitsui's management it became a flagship of Japanese heavy industry, its coal fueling the steamships, railways, and steel mills of Japan's rapid rise as an industrial and military power through the early twentieth century. The mine's industrial-heritage sites, including its massive coal-loading pier, were later recognized by UNESCO as part of Japan's Meiji industrial revolution, a rare case of a coal mine itself being preserved as a monument to the technology transfer that built a modern industrial nation almost from scratch.",
+      "description_ru": "Шахта Миикэ на южном японском острове Кюсю разрабатывалась вручную с XVI века, но её уголь приобрёл стратегическое значение лишь после того, как правительство Мэйдзи, твёрдо настроенное провести индустриализацию прежде, чем это сделают доминирующие западные державы, в 1873 году взяло шахту под прямой государственный контроль. Инженеры завезли европейские паровые насосы, подъёмные механизмы и вентиляционное оборудование и углубили стволы гораздо сильнее и дальше под морское дно, чем когда-либо позволял ручной труд, превратив скромную региональную шахту в одного из крупнейших производителей угля Японии в течение десятилетия.\n\nВ 1888 году правительство продало Миикэ конгломерату Mitsui, и под его управлением шахта стала флагманом японской тяжёлой промышленности: её уголь питал пароходы, железные дороги и сталелитейные заводы в период стремительного превращения Японии в промышленную и военную державу начала XX века. Объекты промышленного наследия шахты, включая её огромный угольный причал, позже были признаны ЮНЕСКО частью японской промышленной революции эпохи Мэйдзи — редкий случай, когда сама угольная шахта сохраняется как памятник передаче технологий, почти с нуля построившей современную индустриальную державу.",
+      "source": "https://en.wikipedia.org/wiki/Miike_Coal_Mine",
+      "tags": [
+        "Japanese",
+        "Mining",
+        "Coal",
+        "Industry",
+        "Engineering ⚙️",
+        "Innovation"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1878",
+      "era": "AD",
+      "latitude": 39.9342,
+      "longitude": 118.4486,
+      "name": "Li Hongzhang opens the Kaiping Mines, prompting China's first railway",
+      "name_ru": "Ли Хунчжан открывает Кайпинские копи, что приводит к первой железной дороге Китая",
+      "description": "Reform-minded Qing statesman Li Hongzhang, convinced China needed modern coal to fuel the steamships and arsenals of his Self-Strengthening Movement, chartered the Kaiping Mining Company in 1878 to develop rich coal deposits northeast of Beijing using Western machinery and foreign mining engineers. The mines quickly outgrew the mule carts and canal barges available to move their output, and in 1881 the company laid a short line to haul coal to a nearby waterway, officially describing the rail cars as being pulled by mules to sidestep conservative court opposition to steam locomotives.\n\nThat subterfuge barely survived contact with practicality: within months the company was running an actual steam locomotive, assembled partly from spare mine parts and nicknamed the \"Rocket of China,\" openly making Kaiping's coal railway the true starting point of China's rail network. The mines themselves went on to become one of the largest coal operations in Qing and early Republican China, illustrating how the drive to move coal more efficiently, the same pressure that had pushed Britain's early tramways, ended up dragging railway technology into China as well.",
+      "description_ru": "Реформаторски настроенный сановник Цин Ли Хунчжан, убеждённый, что Китаю нужен современный уголь для парохода и арсеналов его Движения самоусиления, в 1878 году учредил Кайпинскую горнодобывающую компанию для разработки богатых угольных залежей к северо-востоку от Пекина с применением западной техники и иностранных горных инженеров. Шахты быстро переросли возможности мулов и канальных барж для перевозки угля, и в 1881 году компания проложила короткую линию до ближайшего водного пути, официально заявив, что вагоны тянут мулы, — чтобы обойти сопротивление консервативного двора паровозам.\n\nЭта уловка едва пережила столкновение с практикой: уже через несколько месяцев компания эксплуатировала настоящий паровоз, частично собранный из запасных шахтных деталей и прозванный «Ракетой Китая», открыто превратив угольную железную дорогу Кайпина в подлинную точку отсчёта железнодорожной сети Китая. Сами копи впоследствии стали одним из крупнейших угледобывающих предприятий цинского и раннереспубликанского Китая, наглядно показав, как стремление эффективнее возить уголь — та же сила, что в своё время подтолкнула ранние британские вагонетные дороги, — привело железнодорожную технологию и в Китай.",
+      "source": "https://en.wikipedia.org/wiki/Kaiping_Mines",
+      "tags": [
+        "Chinese",
+        "Qing Dynasty",
+        "Mining",
+        "Coal",
+        "Railroad",
+        "Industry",
+        "Innovation"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1895",
+      "era": "AD",
+      "latitude": -25.8747,
+      "longitude": 29.1686,
+      "name": "The Witbank coalfield opens to power South Africa's gold mines",
+      "name_ru": "Угольный бассейн Витбанк открывается, чтобы снабжать топливом золотые рудники ЮАР",
+      "description": "The gold rush that built Johannesburg after 1886 ran on steam, from the pumps that drained flooded shafts to the stamp mills that crushed gold ore around the clock, and all of it needed fuel the semi-arid Witwatersrand itself could not supply. Prospectors found the answer close by in the Mpumalanga highveld around the town of Witbank, where thick, accessible coal seams let mining companies open large open-pit and shallow shaft operations through the 1890s, close enough to the goldfields to supply them by the new rail lines being built across the region.\n\nWitbank coal quickly became the fuel backbone not just of the gold industry but of South Africa's wider industrialization, feeding power stations, steelworks, and eventually the country's later synthetic fuel plants built to convert coal directly into liquid fuel during periods of oil sanctions. The coalfield's close, almost symbiotic relationship with gold mining made it one of the clearest examples worldwide of one extractive industry's energy needs calling an entirely separate mining region into being.",
+      "description_ru": "Золотая лихорадка, строившая Йоханнесбург после 1886 года, работала на паре — от насосов, осушавших затопленные стволы, до дробильных установок, круглосуточно перемалывавших золотую руду, — и всему этому требовалось топливо, которого засушливый Витватерсранд сам дать не мог. Решение нашлось неподалёку, на высокогорье Мпумаланги вокруг города Витбанк, где мощные, легкодоступные угольные пласты позволили горнодобывающим компаниям в 1890-е годы открыть крупные открытые и неглубокие шахтные разработки, достаточно близко к золотым приискам, чтобы снабжать их по новым железнодорожным линиям, строившимся по всему региону.\n\nУголь Витбанка быстро стал топливной основой не только золотодобычи, но и более широкой индустриализации Южной Африки, питая электростанции, металлургические заводы и впоследствии построенные в стране заводы синтетического топлива, превращавшие уголь напрямую в жидкое горючее в периоды нефтяных санкций. Тесная, почти симбиотическая связь угольного бассейна с золотодобычей сделала его одним из самых наглядных в мире примеров того, как энергетические потребности одной добывающей отрасли порождают целый отдельный горнодобывающий регион.",
+      "source": "https://en.wikipedia.org/wiki/Witbank",
+      "tags": [
+        "South Africa",
+        "Mining",
+        "Coal",
+        "Industry"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1896",
+      "era": "AD",
+      "latitude": 53.0,
+      "longitude": -1.5,
+      "name": "Electric coal-cutting machines begin replacing the pick and shovel",
+      "name_ru": "Электрические угольные врубовые машины начинают заменять кайло и лопату",
+      "description": "For as long as coal had been mined underground, breaking it loose from the seam meant a miner swinging a hand pick for hours in a cramped, low seam, the single most physically brutal and time-consuming part of the entire job. Compressed-air powered cutters had chipped away at that bottleneck from the 1850s onward, but it was the spread of reliable electric coal-cutting machines through British and American pits in the 1890s that finally let a single crew undercut a long face of coal in a fraction of the time hand labor required.\n\nThe machines, typically dragging a chain or disc fitted with cutting picks along the base of the seam, let miners above simply lever down the undercut coal rather than hew it loose from solid rock, boosting output per worker dramatically and reshaping how coal faces were laid out underground. Mechanized cutting spread alongside the \"longwall\" method of mining a continuous advancing face rather than isolated chambers, a combination that would keep intensifying over the following century into the fully automated longwall shearers that dominate large-scale coal mining today.",
+      "description_ru": "С самого начала подземной добычи отбойка угля от пласта означала, что шахтёр часами размахивал ручным кайлом в тесном, низком забое, — самую физически изнурительную и трудоёмкую часть всей работы. Врубовые машины на сжатом воздухе понемногу прогрызали это узкое место начиная с 1850-х годов, но именно распространение надёжных электрических угольных врубовых машин по британским и американским шахтам в 1890-е годы наконец позволило одной бригаде подрубить длинный забой угля за долю времени, требовавшегося ручному труду.\n\nЭти машины, обычно тянувшие вдоль основания пласта цепь или диск с режущими резцами, позволяли шахтёрам наверху просто обрушивать подрубленный уголь рычагом, а не вырубать его из сплошной породы, резко повышая выработку на одного рабочего и меняя саму планировку подземных забоев. Механизированная подрубка распространялась вместе с «длинностолбовым» методом добычи по непрерывно продвигающемуся забою вместо изолированных камер — сочетание, которое в следующем столетии лишь усиливалось, вплоть до полностью автоматизированных длинностолбовых комбайнов, доминирующих в крупной угледобыче сегодня.",
+      "source": "https://en.wikipedia.org/wiki/Longwall_mining",
+      "tags": [
+        "English",
+        "American",
+        "Mining",
+        "Coal",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "06.12.1907",
+      "era": "AD",
+      "latitude": 39.4629,
+      "longitude": -80.2176,
+      "name": "The Monongah mine disaster kills hundreds and triggers US mine safety reform",
+      "name_ru": "Авария на шахте Мононга убивает сотни людей и запускает реформу безопасности в США",
+      "description": "Two connected coal mines at Monongah, West Virginia, erupted in a combined methane and coal-dust explosion that tore through miles of underground workings in seconds, officially killing 362 men, though the true toll, given undercounted contract miners and boys working unofficially alongside their fathers, was almost certainly higher. It remains the deadliest mining disaster in United States history, and the overwhelmingly immigrant workforce it killed, mostly Italian, Polish, and Hungarian laborers who had crossed the Atlantic for mining jobs, left whole streets of widows and orphans in a single morning.\n\nPublic outrage over Monongah and a string of similarly catastrophic explosions in the same period finally overcame mining companies' long resistance to federal oversight, leading Congress to create the United States Bureau of Mines in 1910 specifically to research mine safety and push for better ventilation, gas detection, and explosion-prevention standards. The disaster is widely credited as the single event that forced American coal mining, until then regulated loosely if at all, onto a path toward the safety standards that still govern the industry.",
+      "description_ru": "На двух соединённых угольных шахтах в Мононге, Западная Виргиния, произошёл совместный взрыв метана и угольной пыли, за секунды прокатившийся по многим километрам подземных выработок и официально унёсший жизни 362 человек, хотя истинное число жертв, учитывая недоучёт контрактных шахтёров и мальчиков, неофициально работавших рядом с отцами, почти наверняка было выше. Эта авария остаётся самой смертоносной в истории горной добычи США, а погибшие в ней рабочие — в подавляющем большинстве иммигранты, итальянцы, поляки и венгры, пересёкшие Атлантику ради работы в шахтах, — оставили целые улицы вдов и сирот за одно утро.\n\nОбщественное возмущение Мононгой и серией столь же катастрофических взрывов того же периода наконец преодолело давнее сопротивление горнодобывающих компаний федеральному надзору, и в 1910 году Конгресс учредил Горное бюро США специально для изучения безопасности шахт и продвижения лучших стандартов вентиляции, обнаружения газа и предотвращения взрывов. Эту катастрофу принято считать тем единственным событием, которое заставило американскую угледобычу, до того регулировавшуюся слабо или никак, встать на путь к стандартам безопасности, действующим в отрасли до сих пор.",
+      "source": "https://en.wikipedia.org/wiki/Monongah_mining_disaster",
+      "tags": [
+        "American",
+        "Mining",
+        "Coal",
+        "Disaster",
+        "Political"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "14.10.1913",
+      "era": "AD",
+      "latitude": 51.6167,
+      "longitude": -3.2667,
+      "name": "The Senghenydd colliery explosion becomes Britain's worst mining disaster",
+      "name_ru": "Взрыв на шахте Сенгенидд становится самой тяжёлой горной катастрофой Британии",
+      "description": "The Universal Colliery at Senghenydd in the South Wales coalfield had a well-known reputation for releasing dangerous amounts of firedamp, and had already suffered one major explosion in 1901, when a second ignition tore through its workings on the morning of 14 October 1913, killing 439 miners and rescuers in Britain's single deadliest coal mining accident. An inquiry found that ventilation and gas-testing procedures at the pit had been inadequate for years, and the company was fined a sum so small relative to the death toll, reportedly working out to under a pound per miner killed, that it became a lasting symbol of how cheaply coal owners were seen to value miners' lives.\n\nThe disaster struck at the height of South Wales's steam coal boom, when Rhondda-area pits were pushing output and profits to record levels, making Senghenydd a stark counterpoint to the region's industrial success story and a rallying point for the growing miners' union movement demanding stronger safety law. Senghenydd's death toll was never matched by a later British coal disaster, and the explosion remains the benchmark against which the country's subsequent mine-safety legislation is measured.",
+      "description_ru": "Шахта Universal Colliery в Сенгенидде, в южноуэльском угольном бассейне, имела известную репутацию места, где скапливались опасные объёмы рудничного газа, и уже пережила одну крупную аварию в 1901 году, когда утром 14 октября 1913 года повторное воспламенение прокатилось по выработкам, убив 439 шахтёров и спасателей — крупнейшую по числу жертв угольную катастрофу в истории Британии. Расследование установило, что вентиляция и проверка на газ на шахте годами были неудовлетворительными, а компанию оштрафовали на сумму настолько малую относительно числа погибших, что, по некоторым подсчётам, она составила меньше фунта за каждого убитого шахтёра, — это надолго стало символом того, насколько дёшево владельцы угольных шахт ценили жизни горняков.\n\nКатастрофа произошла на пике бума паровичного угля Южного Уэльса, когда шахты района Ронда выводили добычу и прибыли на рекордные уровни, что сделало Сенгенидд резким контрастом истории промышленного успеха региона и точкой сплочения растущего профсоюзного движения шахтёров, требовавшего более строгих законов о безопасности. Число жертв Сенгенидда так и не было превзойдено последующими британскими угольными катастрофами, и этот взрыв остаётся эталоном, по которому оценивается всё последующее законодательство страны о безопасности шахт.",
+      "source": "https://en.wikipedia.org/wiki/Senghenydd_colliery_disaster",
+      "tags": [
+        "Welsh",
+        "Great Britain",
+        "Mining",
+        "Coal",
+        "Disaster",
+        "Political"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1948",
+      "era": "AD",
+      "latitude": 40.4406,
+      "longitude": -79.9959,
+      "name": "The Joy continuous miner reshapes underground coal extraction",
+      "name_ru": "Угольный комбайн непрерывного действия Joy меняет подземную добычу угля",
+      "description": "Even with mechanical cutters and explosive charges, underground coal mining before the 1940s still broke down into separate steps, cutting, drilling, blasting, and loading, each needing its own machine or crew and its own pause in production. Joy Manufacturing, a Pittsburgh-area maker of mining machinery, answered this with a true continuous miner, a single tracked machine with a rotating, tooth-studded cutting head that ripped coal directly from the seam and loaded it straight onto a conveyor in one unbroken motion.\n\nThe design, refined and widely adopted through the late 1940s and 1950s, eliminated the need for explosives in many room-and-pillar mines and let a small crew extract coal at a pace that previously would have required a much larger gang working multiple separate stages. Continuous miners, alongside the longwall shearers mechanized cutting had set in motion decades earlier, became the backbone of modern underground coal mining, letting output per worker climb to levels that would have been unimaginable to a nineteenth-century hand-pick miner.",
+      "description_ru": "Даже с механическими врубовыми машинами и взрывчаткой подземная добыча угля до 1940-х годов по-прежнему распадалась на отдельные этапы — подрубку, бурение, взрывание и погрузку, каждый из которых требовал своей машины или бригады и своей паузы в производстве. Компания Joy Manufacturing из окрестностей Питтсбурга, производитель горного оборудования, ответила на это настоящим комбайном непрерывного действия — единой гусеничной машиной с вращающейся зубчатой режущей головкой, которая вырывала уголь прямо из пласта и сразу грузила его на конвейер одним непрерывным движением.\n\nЭта конструкция, усовершенствованная и широко внедрённая в конце 1940-х и 1950-х годах, избавила многие камерно-столбовые шахты от необходимости во взрывчатке и позволила небольшой бригаде добывать уголь темпом, для которого прежде потребовалась бы гораздо более крупная артель, работающая на нескольких отдельных этапах. Комбайны непрерывного действия вместе с длинностолбовыми струговыми установками, запущенными механизированной подрубкой десятилетиями ранее, стали основой современной подземной угледобычи, подняв выработку на одного рабочего до уровней, немыслимых для шахтёра с ручным кайлом XIX века.",
+      "source": "https://en.wikipedia.org/wiki/Joy_Global",
+      "tags": [
+        "American",
+        "Mining",
+        "Coal",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.05.1973",
+      "era": "AD",
+      "latitude": 23.7957,
+      "longitude": 86.4304,
+      "name": "India nationalizes its coal mines, creating Coal India",
+      "name_ru": "Индия национализирует угольные шахты, создавая компанию Coal India",
+      "description": "Decades of chaotic private ownership had left India's coalfields, centered on the Jharia and Raniganj belts of the eastern coal belt, plagued by unsafe mining practices, chronic underinvestment, and underground fires that had been burning uncontrolled in places for generations. Citing the strategic importance of coal to a rapidly industrializing economy and the urgent need to raise both safety and output, the Indian government nationalized coking coal mines in 1971 and extended the takeover to virtually the entire coal sector by 1973, consolidating operations under the newly formed state monopoly Coal India Limited.\n\nThe move placed one of the largest coal reserves on Earth under direct state control at a time when oil price shocks were making domestic coal even more strategically vital to Indian energy security. Coal India went on to become the single largest coal-mining company in the world by volume, and its state monopoly over Indian coal, periodically challenged and partially reformed in later decades, remained a defining feature of India's energy policy for the rest of the twentieth century and beyond.",
+      "description_ru": "Десятилетия хаотичного частного владения оставили угольные бассейны Индии, сосредоточенные в поясах Джхария и Ранигандж на востоке страны, в плену небезопасных методов добычи, хронического недофинансирования и подземных пожаров, местами неконтролируемо горевших уже не одно поколение. Ссылаясь на стратегическую важность угля для стремительно индустриализирующейся экономики и срочную необходимость повысить и безопасность, и объёмы добычи, правительство Индии в 1971 году национализировало шахты по добыче коксующегося угля, а к 1973 году распространило огосударствление практически на весь угольный сектор, объединив предприятия под новообразованной государственной монополией Coal India Limited.\n\nЭтот шаг поставил один из крупнейших угольных запасов на Земле под прямой государственный контроль именно в тот момент, когда нефтяные шоки делали отечественный уголь ещё более стратегически важным для энергетической безопасности Индии. Coal India впоследствии стала крупнейшей угледобывающей компанией мира по объёму добычи, а государственная монополия на индийский уголь, периодически оспариваемая и частично реформируемая в последующие десятилетия, оставалась определяющей чертой энергетической политики Индии до конца XX века и далее.",
+      "source": "https://en.wikipedia.org/wiki/Coal_India",
+      "tags": [
+        "Indian",
+        "Mining",
+        "Coal",
+        "Political",
+        "Industry"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1983",
+      "era": "AD",
+      "latitude": 43.6833,
+      "longitude": -105.45,
+      "name": "Wyoming's North Antelope Rochelle Mine opens as the world's largest coal mine",
+      "name_ru": "Шахта North Antelope Rochelle в Вайоминге открывается как крупнейшая угольная шахта мира",
+      "description": "Beneath the dry grassland of Wyoming's Powder River Basin lie coal seams so thick, in places more than seventy feet of nearly continuous coal, and so close to the surface that entire hillsides could be stripped away with draglines and giant shovels rather than mined through tunnels at all. Peabody Energy opened the North Antelope Rochelle Mine in the Powder River Basin in the early 1980s to exploit exactly this geology, running some of the largest earth-moving machines ever built around the clock to load mile-long unit trains that hauled the coal to power plants across the country.\n\nThe mine's low-sulphur coal, prized because it burned cleaner than the high-sulphur seams of Appalachia even though it carried less energy per ton, made the Powder River Basin the source of roughly forty percent of all coal mined in the United States by the twenty-first century, more than the entire output of Appalachia combined. North Antelope Rochelle alone has repeatedly ranked as the single largest coal mine on Earth by tonnage, demonstrating how a shift from deep shafts to vast open-pit strip mining let the industrial scale of coal extraction reach heights that nineteenth-century mine owners, however ambitious, could never have imagined.",
+      "description_ru": "Под сухими степями бассейна реки Паудер в Вайоминге залегают угольные пласты такой мощности — местами свыше двадцати метров почти сплошного угля — и так близко к поверхности, что целые склоны холмов можно было снимать драглайнами и гигантскими экскаваторами, вовсе не прибегая к подземным туннелям. Компания Peabody Energy открыла шахту North Antelope Rochelle в бассейне Паудер-Ривер в начале 1980-х годов именно ради этой геологии, круглосуточно эксплуатируя одни из крупнейших когда-либо построенных землеройных машин для загрузки составов длиной в милю, развозивших уголь на электростанции по всей стране.\n\nНизкосернистый уголь этой шахты, ценимый за более чистое горение по сравнению с высокосернистыми пластами Аппалачей, пусть и с меньшим содержанием энергии на тонну, сделал бассейн Паудер-Ривер источником примерно сорока процентов всего угля, добываемого в США к XXI веку, — больше, чем совокупная добыча всех Аппалачей. North Antelope Rochelle неоднократно занимала первое место среди угольных шахт мира по тоннажу добычи, наглядно показав, как переход от глубоких стволов к огромным открытым карьерам позволил промышленным масштабам угледобычи достичь высот, какие владельцам шахт XIX века, сколь угодно амбициозным, и не снились.",
+      "source": "https://en.wikipedia.org/wiki/Powder_River_Basin",
+      "tags": [
+        "American",
+        "Mining",
+        "Coal",
+        "Engineering ⚙️",
+        "Industry",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "06.03.1984",
+      "era": "AD",
+      "latitude": 53.3811,
+      "longitude": -1.4701,
+      "name": "Britain's miners' strike marks the political end of the coal era",
+      "name_ru": "Забастовка британских шахтёров знаменует политический конец угольной эпохи",
+      "description": "When the National Coal Board announced plans to close what it called uneconomic pits, threatening tens of thousands of mining jobs across England, Scotland, and Wales, the National Union of Mineworkers under Arthur Scargill called a strike that would stretch on for nearly a year without a national ballot, dividing coalfield communities between strikers and the miners who kept working. The confrontation became a direct test of will with Prime Minister Margaret Thatcher's government, which had stockpiled coal reserves and prepared police resources in advance specifically to outlast a walkout it had anticipated for years.\n\nThe strike ended in March 1985 without the concessions the union had sought, and pit closures accelerated afterward, shrinking an industry that had employed over a million men at its early twentieth-century peak down to a small fraction of that within a generation. Beyond its immediate economic toll on mining towns, many of which never fully recovered, the strike is remembered as the decisive political moment at which deep coal mining lost the central place it had held in Britain's economy, labor politics, and national identity since the Industrial Revolution first made coal the fuel of an empire.",
+      "description_ru": "Когда Национальное управление угольной промышленности объявило о планах закрыть «нерентабельные», по его оценке, шахты, поставив под угрозу десятки тысяч рабочих мест в Англии, Шотландии и Уэльсе, Национальный союз горняков во главе с Артуром Скаргиллом объявил забастовку, растянувшуюся почти на год без общенационального голосования и расколовшую шахтёрские общины на бастующих и тех, кто продолжал работать. Это противостояние стало прямым испытанием воли с правительством премьер-министра Маргарет Тэтчер, заранее накопившим запасы угля и подготовившим полицейские силы именно для того, чтобы пережить забастовку, которую оно предвидело годами.\n\nЗабастовка завершилась в марте 1985 года без уступок, которых добивался профсоюз, и закрытие шахт после этого ускорилось, сократив отрасль, в начале XX века дававшую работу более чем миллиону человек, до малой доли этого числа всего за одно поколение. Помимо немедленного экономического удара по шахтёрским городам, многие из которых так и не оправились полностью, забастовка запомнилась как решающий политический момент, в который глубокая угледобыча утратила центральное место, которое она занимала в экономике, трудовой политике и национальной идентичности Британии с тех пор, как промышленная революция впервые сделала уголь топливом империи.",
+      "source": "https://en.wikipedia.org/wiki/UK_miners%27_strike_(1984%E2%80%9385)",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Mining",
+        "Coal",
+        "Political",
+        "Civil War"
+      ],
+      "type": "political"
+    }
+  ]
+}
