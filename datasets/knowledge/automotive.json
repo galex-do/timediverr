@@ -1,0 +1,769 @@
+{
+  "description": "Dataset imported with 38 events",
+  "events": [
+    {
+      "date": "01.01.2000",
+      "era": "BC",
+      "latitude": 52.3167,
+      "longitude": 61.0167,
+      "name": "Sintashta chariot-builders perfect the spoked wheel",
+      "name_ru": "Строители колесниц Синташты создают спицевое колесо",
+      "description": "Solid wooden wheels were heavy, and a cart built around them could only ever move as fast as the animals dragging that weight allowed. In the fortified settlements of the Sintashta culture, on the steppe east of the Ural Mountains, chariot-builders replaced the solid disc with a wheel of thin wooden spokes set into a light rim, cutting the weight dramatically while keeping the structure strong enough to survive hard use.\n\nMounted on a narrow axle and paired with a light wooden frame, the resulting two-wheeled chariot could be pulled at a gallop by a pair of horses, something no solid-wheeled cart could manage, and dozens of chariot burials excavated at Sintashta sites preserve the wheels' spoke patterns in the soil itself. The spoked wheel spread rapidly across Europe and Asia in the centuries that followed, and the basic engineering insight behind it, that a wheel only needs rigidity at its rim and hub rather than across its whole face, still underlies the construction of a modern bicycle or car wheel.",
+      "description_ru": "Сплошные деревянные колёса были тяжёлыми, и телега на них могла двигаться не быстрее, чем позволяли тянущие этот вес животные. В укреплённых поселениях синташтинской культуры, в степи к востоку от Уральских гор, строители колесниц заменили сплошной диск колесом из тонких деревянных спиц, закреплённых в лёгком ободе, резко снизив вес конструкции при сохранении прочности, нужной для тяжёлой эксплуатации.\n\nУстановленная на узкую ось и соединённая с лёгкой деревянной рамой, такая двухколёсная колесница могла нестись галопом за парой лошадей — то, чего не могла позволить ни одна телега со сплошными колёсами, — а десятки раскопанных погребений с колесницами на синташтинских памятниках сохранили в почве сам рисунок спиц. В последующие века спицевое колесо быстро распространилось по Европе и Азии, и лежащая в его основе инженерная идея — что колесу нужна жёсткость лишь по ободу и ступице, а не по всей плоскости, — до сих пор определяет конструкцию колеса велосипеда или автомобиля.",
+      "source": "https://en.wikipedia.org/wiki/Sintashta_culture",
+      "tags": [
+        "Bronze Age",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1769",
+      "era": "AD",
+      "latitude": 48.836,
+      "longitude": 2.4306,
+      "name": "Cugnot builds the first self-propelled road vehicle",
+      "name_ru": "Кюньо строит первое самоходное дорожное транспортное средство",
+      "description": "The French army wanted a way to haul heavy artillery without teams of horses, and military engineer Nicolas-Joseph Cugnot answered with a three-wheeled tractor driven by a steam engine mounted over its single front wheel. The boiler needed refiring every fifteen minutes or so and the whole machine was nearly impossible to steer in a straight line, but it moved under its own power, which no road vehicle had ever done before.\n\nA later, larger version reportedly crashed into a wall during testing, which, true or not, became the story attached to what is usually counted as history's first traffic accident. Cugnot's patron lost interest after political upheaval in France cut off his funding, and the design went nowhere, but the basic premise, a vehicle that carried its own power source instead of being pulled, would not be seriously improved upon for another century.",
+      "description_ru": "Французской армии нужен был способ таскать тяжёлую артиллерию без упряжек лошадей, и военный инженер Никола-Жозеф Кюньо ответил трёхколёсным тягачом с паровым двигателем над единственным передним колесом. Котёл приходилось протапливать заново каждые пятнадцать минут, а управлять машиной по прямой было почти невозможно, но она двигалась сама, чего прежде не делало ни одно дорожное транспортное средство.\n\nПозднюю, более крупную версию, по легенде, разбили об стену во время испытаний — так это или нет, но именно эта история закрепилась за тем, что обычно считают первой в истории дорожной аварией. Покровитель Кюньо потерял интерес после того, как политические потрясения во Франции лишили его финансирования, и проект заглох, но сама идея — машина, носящая в себе источник энергии, а не влекомая извне, — всерьёз не улучшалась ещё целое столетие.",
+      "source": "https://en.wikipedia.org/wiki/Nicolas-Joseph_Cugnot",
+      "tags": [
+        "France",
+        "French",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1860",
+      "era": "AD",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "name": "Lenoir patents a practical internal combustion engine",
+      "name_ru": "Ленуар патентует первый практичный двигатель внутреннего сгорания",
+      "description": "Steam engines needed a firebox, a boiler, and time to build up pressure before they could do any work. Belgian-born engineer Étienne Lenoir skipped all three: his engine ignited a mixture of coal gas and air directly inside a cylinder with an electric spark, pushing a piston with the force of the explosion itself rather than with steam generated elsewhere. It was noisy, inefficient, and wasted most of its fuel as heat, but it started instantly and ran without a boiler.\n\nLenoir sold several hundred of these engines to power small workshops and pumps around Paris, and he even fitted one to a three-wheeled carriage that puttered a few kilometers outside the city, a minor stunt remembered now mainly as the first drive in a self-propelled vehicle with an internal combustion engine. His design was soon overtaken by more efficient rivals, but it proved that a gas engine could be small, self-contained, and built in series rather than one at a time, opening the door to everything that followed.",
+      "description_ru": "Паровым машинам нужны были топка, котёл и время на разогрев пара, прежде чем они могли хоть что-то делать. Бельгийский по рождению инженер Этьен Ленуар обошёлся без всего этого: его двигатель поджигал смесь светильного газа с воздухом прямо внутри цилиндра электрической искрой, и поршень толкала сила самого взрыва, а не пар, выработанный где-то ещё. Двигатель был шумным, неэффективным и большую часть топлива переводил в тепло впустую, зато запускался мгновенно и обходился без котла.\n\nЛенуар продал несколько сотен таких двигателей для небольших мастерских и насосных станций по всему Парижу и даже поставил один на трёхколёсный экипаж, проехавший несколько километров за городом, — скромный трюк, запомнившийся как первая поездка на транспортном средстве с двигателем внутреннего сгорания. Вскоре его конструкцию обогнали более эффективные соперники, но она доказала, что газовый двигатель может быть компактным, самодостаточным и выпускаться партиями, а не поштучно, — и этим открыла дорогу всему, что случилось потом.",
+      "source": "https://en.wikipedia.org/wiki/%C3%89tienne_Lenoir",
+      "tags": [
+        "Belgian",
+        "France",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1876",
+      "era": "AD",
+      "latitude": 50.9375,
+      "longitude": 6.9603,
+      "name": "Otto perfects the four-stroke combustion cycle",
+      "name_ru": "Отто доводит до совершенства четырёхтактный цикл сгорания",
+      "description": "Lenoir's engine burned fuel without first compressing it, which wasted most of the explosion's force. Working at his own engine company in Deutz, near Cologne, German engineer Nikolaus Otto worked out a four-stroke sequence, intake, compression, combustion, exhaust, that squeezed the fuel-air mixture tightly before ignition, extracting dramatically more power from the same amount of gas.\n\nThe \"Otto cycle\" ran quieter, smoother, and far more efficiently than anything before it, and Otto's firm sold tens of thousands of the engines within a decade, mostly to stationary workshops that had no interest in locomotion. Among the engineers who passed through his company, though, were Gottlieb Daimler and Wilhelm Maybach, who saw in the four-stroke engine something Otto himself never pursued seriously: a power source light and efficient enough to put wheels under.",
+      "description_ru": "Двигатель Ленуара сжигал топливо без предварительного сжатия, теряя впустую большую часть силы взрыва. Немецкий инженер Николаус Отто на собственном моторном заводе в Дойце под Кёльном вывел четырёхтактную последовательность — впуск, сжатие, сгорание, выпуск, — которая плотно сжимала топливно-воздушную смесь перед поджигом и извлекала из того же объёма газа куда больше мощности.\n\n«Цикл Отто» работал тише, ровнее и намного экономичнее всего, что было раньше, и за десятилетие фирма Отто продала десятки тысяч таких двигателей, в основном для стационарных мастерских, никак не заинтересованных в передвижении. Но среди инженеров, прошедших через его компанию, оказались Готлиб Даймлер и Вильгельм Майбах, разглядевшие в четырёхтактном двигателе то, чем сам Отто всерьёз не занимался: источник энергии достаточно лёгкий и эффективный, чтобы поставить его на колёса.",
+      "source": "https://en.wikipedia.org/wiki/Nikolaus_Otto",
+      "tags": [
+        "German",
+        "Imperial Germany",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "10.11.1885",
+      "era": "AD",
+      "latitude": 48.8065,
+      "longitude": 9.2122,
+      "name": "Daimler and Maybach build the first motorcycle",
+      "name_ru": "Даймлер и Майбах строят первый мотоцикл",
+      "description": "Gottlieb Daimler and Wilhelm Maybach left Otto's company convinced that a compact, fast-spinning gasoline engine could power vehicles no stationary engine ever would. Working in a garden shed in Bad Cannstatt, they built a small four-stroke engine and mounted it on a wooden-framed, two-wheeled vehicle they called the Reitwagen, essentially a bicycle sturdy enough to carry an engine, with a pair of small outrigger wheels for balance.\n\nDaimler's own son reportedly rode it for about three kilometers along the Neckar river, making it the first vehicle driven purely by an internal combustion engine to carry a person under its own power on two wheels. The Reitwagen itself went nowhere commercially and was destroyed in a fire years later, but Daimler and Maybach's engine, small, light, and spinning far faster than Otto's industrial units, became the template they adapted the following year for a four-wheeled carriage, pushing the automobile's engine toward the high-revving designs still used today.",
+      "description_ru": "Готлиб Даймлер и Вильгельм Майбах покинули компанию Отто с убеждением, что компактный быстровращающийся бензиновый двигатель способен приводить в движение то, для чего никакой стационарный двигатель не годился. Работая в садовом сарае в Бад-Каннштатте, они построили небольшой четырёхтактный двигатель и поставили его на деревянную двухколёсную раму, названную Reitwagen — по сути велосипед, достаточно прочный, чтобы нести двигатель, с парой маленьких боковых колёс для равновесия.\n\nПо преданию, сын самого Даймлера проехал на нём около трёх километров вдоль реки Неккар — первая в истории поездка человека на двухколёсном транспорте, приводимом исключительно двигателем внутреннего сгорания. Сам Reitwagen коммерческого продолжения не получил и позже сгорел, но двигатель Даймлера и Майбаха — маленький, лёгкий и вращавшийся намного быстрее промышленных агрегатов Отто — год спустя стал основой для четырёхколёсного экипажа, задав направление высокооборотистых моторов, которое автомобиль сохраняет и сегодня.",
+      "source": "https://en.wikipedia.org/wiki/Daimler_Reitwagen",
+      "tags": [
+        "German",
+        "Imperial Germany",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "29.01.1886",
+      "era": "AD",
+      "latitude": 49.4875,
+      "longitude": 8.466,
+      "name": "Karl Benz patents the first purpose-built automobile",
+      "name_ru": "Карл Бенц патентует первый автомобиль, созданный как единое целое",
+      "description": "Every motorized carriage before this one had started life as a carriage, with an engine bolted in afterward. German engineer Karl Benz designed his Patent-Motorwagen as a single machine from the start: a lightweight tubular frame built specifically around a small four-stroke engine mounted at the rear, driving the rear axle by chain, with three wire-spoked wheels instead of four for easier steering.\n\nIt made barely two-thirds of a horsepower and topped out at around 16 kilometers per hour, slower than a brisk walk uphill, and Benz's own neighbors in Mannheim treated the thing as a noisy curiosity rather than a glimpse of the future. The patent he filed in January 1886, describing a \"vehicle powered by a gas engine,\" is the document now used to date the birth of the automobile as a distinct category of machine, separate from the horse-drawn carriages it would eventually replace.",
+      "description_ru": "Все моторные экипажи до этого начинали жизнь как обычные кареты, в которые задним числом вставляли двигатель. Немецкий инженер Карл Бенц спроектировал свой Patent-Motorwagen как единую машину с нуля: лёгкая трубчатая рама, построенная специально вокруг небольшого четырёхтактного двигателя сзади, цепная передача на заднюю ось и три спицевых колеса вместо четырёх — ради лёгкости управления.\n\nМашина выдавала едва ли две трети лошадиной силы и разгонялась максимум до 16 километров в час — медленнее быстрого шага в гору, — а соседи Бенца в Мангейме считали это шумной диковинкой, а не наброском будущего. Патент, поданный им в январе 1886 года на «транспортное средство, приводимое в движение газовым двигателем», и есть тот документ, по которому сегодня отсчитывают рождение автомобиля как отдельного класса машин, пришедшего на смену конным экипажам.",
+      "source": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen",
+      "tags": [
+        "Milestone ⭐️",
+        "German",
+        "Imperial Germany",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "05.08.1888",
+      "era": "AD",
+      "latitude": 49.4875,
+      "longitude": 8.466,
+      "name": "Bertha Benz proves the automobile on a 100-kilometer drive",
+      "name_ru": "Берта Бенц доказывает жизнеспособность автомобиля стокилометровым пробегом",
+      "description": "Karl Benz had built a working car, but he was cautious to the point of paralysis about testing it on public roads, and sales stayed close to zero. His wife, Bertha Benz, took matters into her own hands: without telling him, she woke her two teenage sons before dawn, pushed the Patent-Motorwagen out of the workshop, and drove roughly 100 kilometers from Mannheim to her mother's home in Pforzheim, the first long-distance road trip in an automobile.\n\nAlong the way she bought ligroin solvent from a pharmacy to refuel, since gasoline was not yet sold anywhere, used a hatpin to clear a clogged fuel line, insulated a worn-through ignition wire with her garter, and asked a cobbler to nail leather onto the wooden brake blocks, inventing the brake pad in the process out of pure necessity. News of the journey, proof that the car could survive real roads and real distances, reversed public skepticism and gave Karl Benz the evidence he needed to put the Motorwagen into proper production.",
+      "description_ru": "Карл Бенц построил работающий автомобиль, но был настолько осторожен с его испытанием на дорогах общего пользования, что продажи почти стояли на нуле. Его жена Берта Бенц взяла дело в свои руки: ничего не сказав мужу, она разбудила на рассвете двух сыновей-подростков, выкатила Patent-Motorwagen из мастерской и проехала около 100 километров от Мангейма до дома своей матери в Пфорцхайме — первая в истории дальняя автомобильная поездка.\n\nПо пути она покупала в аптеках лигроин для дозаправки, поскольку бензин тогда нигде не продавался, шпилькой для волос прочищала засорившуюся топливную трубку, изолировала перетёршийся провод зажигания подвязкой от чулка и попросила сапожника прибить кожу на деревянные тормозные колодки — так, по чистой необходимости, была изобретена тормозная накладка. Новость об этой поездке, доказавшей, что автомобиль выдерживает настоящие дороги и настоящие расстояния, переломила общественный скепсис и дала Карлу Бенцу основание наконец запустить Motorwagen в серийное производство.",
+      "source": "https://en.wikipedia.org/wiki/Bertha_Benz",
+      "tags": [
+        "Milestone ⭐️",
+        "German",
+        "Imperial Germany",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "23.07.1888",
+      "era": "AD",
+      "latitude": 54.5973,
+      "longitude": -5.9301,
+      "name": "Dunlop reinvents the pneumatic tire",
+      "name_ru": "Данлоп заново изобретает пневматическую шину",
+      "description": "Solid rubber tires transmitted every bump in the road straight into the rider, which bothered Scottish-born veterinarian John Boyd Dunlop enough that he wrapped his son's tricycle wheels in rubber tubes filled with air and sealed to a canvas backing. The cushioning effect was so pronounced that the tricycle outran competitors on Belfast's cobbled streets, and Dunlop patented the design, unaware that a similar idea had already been patented decades earlier and forgotten.\n\nThe forgotten prior patent eventually cost Dunlop the legal rights to his own name, but by then pneumatic tires had already proven themselves on bicycles, cutting rolling resistance and absorbing shocks no solid tire could match. Automobile makers adopted the same principle within a decade, and the air-filled tire remains, in essentially unaltered form, the part of a car that actually touches the road.",
+      "description_ru": "Сплошные резиновые шины передавали каждую неровность дороги прямо седоку, и это настолько раздражало шотландского по рождению ветеринара Джона Бойда Данлопа, что он обмотал колёса трёхколёсного велосипеда сына резиновыми камерами, наполненными воздухом и закреплёнными на брезентовой основе. Смягчающий эффект оказался настолько заметным, что велосипед обгонял соперников на булыжных улицах Белфаста, и Данлоп запатентовал конструкцию, не зная, что похожая идея была запатентована десятилетиями раньше и давно забыта.\n\nЗабытый прежний патент в итоге лишил Данлопа юридических прав на собственное имя, но к тому моменту пневматическая шина уже доказала своё превосходство на велосипедах, снижая сопротивление качению и гася удары, недоступные сплошной резине. В течение десятилетия автопроизводители переняли тот же принцип, и шина с воздухом внутри по сей день, в почти неизменном виде, остаётся единственной частью автомобиля, касающейся дороги.",
+      "source": "https://en.wikipedia.org/wiki/John_Boyd_Dunlop",
+      "tags": [
+        "Irish",
+        "Great Britain",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1895",
+      "era": "AD",
+      "latitude": 45.7772,
+      "longitude": 3.087,
+      "name": "Michelin fits an automobile with pneumatic tires",
+      "name_ru": "Мишлен ставит на автомобиль пневматические шины",
+      "description": "Dunlop's tires worked on lightweight bicycles, but nobody had tried them under the far greater weight and jolting of a car, and most engineers assumed they would simply burst. Brothers André and Édouard Michelin, running a rubber factory in Clermont-Ferrand, built a car they called L'Éclair fitted with removable pneumatic tires and entered it in the grueling 1,200-kilometer Paris–Bordeaux–Paris race of 1895.\n\nThe tires punctured constantly, more than fifty times over the course of the race by some accounts, and L'Éclair finished nearly a full day behind the winner, a result that looked like total failure. But the car's smoother ride and better grip over the same rutted roads impressed onlookers far more than the lost time, and within a decade solid rubber tires had vanished from the automobile entirely, replaced everywhere by the cushioned, removable design the Michelin brothers had gambled on.",
+      "description_ru": "Шины Данлопа хорошо работали на лёгких велосипедах, но никто не пробовал ставить их под куда больший вес и тряску автомобиля, и большинство инженеров были уверены, что шины просто лопнут. Братья Андре и Эдуар Мишлен, владевшие резиновой фабрикой в Клермон-Ферране, построили автомобиль L'Éclair со съёмными пневматическими шинами и выставили его на изматывающую гонку Париж — Бордо — Париж 1895 года протяжённостью 1200 километров.\n\nШины прокалывались непрерывно — по некоторым данным, более пятидесяти раз за гонку, — и L'Éclair финишировал почти на сутки позже победителя: результат, выглядевший полным провалом. Но более мягкий ход и лучшее сцепление на тех же разбитых дорогах впечатлили зрителей куда сильнее, чем потерянное время, и в течение десятилетия сплошная резиновая шина полностью исчезла с автомобилей, уступив место мягкой съёмной конструкции, на которую поставили братья Мишлен.",
+      "source": "https://en.wikipedia.org/wiki/Michelin",
+      "tags": [
+        "France",
+        "French",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "23.02.1897",
+      "era": "AD",
+      "latitude": 48.3705,
+      "longitude": 10.8978,
+      "name": "Diesel runs the first compression-ignition engine",
+      "name_ru": "Дизель запускает первый двигатель с воспламенением от сжатия",
+      "description": "Otto's gasoline engine needed a spark to ignite its fuel and wasted much of its energy as heat, a thermodynamic inefficiency that bothered the German engineer Rudolf Diesel enough to spend years chasing an alternative. His solution, tested at the MAN factory in Augsburg, compressed air alone until it grew hot enough, over 500 degrees Celsius, to ignite fuel injected directly into the cylinder, with no spark plug required at all.\n\nThe first working model achieved an efficiency of around 26 percent, roughly double what the best steam engines of the era could manage, though Diesel himself would not live to see his engine's full impact: he disappeared from a cross-Channel ferry in 1913 under circumstances never fully explained. The engine that carries his name went on to power ships, trucks, trains, and generators worldwide, valued ever since for extracting more work from a liter of fuel than any gasoline engine of comparable size.",
+      "description_ru": "Бензиновый двигатель Отто нуждался в искре для поджига топлива и терял значительную часть энергии в виде тепла — эта термодинамическая неэффективность настолько занимала немецкого инженера Рудольфа Дизеля, что он потратил годы в поисках альтернативы. Его решение, испытанное на заводе MAN в Аугсбурге, сжимало один лишь воздух до температуры свыше 500 градусов Цельсия — достаточно, чтобы поджечь топливо, впрыснутое прямо в цилиндр, вообще без свечи зажигания.\n\nПервая рабочая модель достигла КПД около 26 процентов — примерно вдвое больше, чем лучшие паровые машины той эпохи, — хотя сам Дизель не дожил до полного триумфа своего изобретения: в 1913 году он бесследно исчез с парома, пересекавшего Ла-Манш, при обстоятельствах, так и не проясненных до конца. Двигатель, носящий его имя, с тех пор приводит в движение суда, грузовики, поезда и генераторы по всему миру, ценимый за то, что извлекает из литра топлива больше работы, чем любой бензиновый двигатель сравнимого размера.",
+      "source": "https://en.wikipedia.org/wiki/Rudolf_Diesel",
+      "tags": [
+        "Milestone ⭐️",
+        "German",
+        "Imperial Germany",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "25.02.1899",
+      "era": "AD",
+      "latitude": 48.8356,
+      "longitude": 2.2411,
+      "name": "Renault launches its first automobile",
+      "name_ru": "Renault выпускает свой первый автомобиль",
+      "description": "Most early cars still relied on a chain or belt to connect the engine to the rear wheels, a leftover from bicycle mechanics that wasted power and wore out quickly. Twenty-one-year-old Louis Renault, tinkering in his parents' garden shed in Boulogne-Billancourt, built a small car with a direct-drive shaft and the first gearbox, a transmission that let the engine's speed vary independently of the wheels, something none of his rivals had managed.\n\nRenault reportedly won a bet with friends by driving his prototype up a steep Paris street that stalled chain-driven cars, and the resulting orders convinced him and his two brothers to found their own company that same year. The direct-shaft drive and gearbox Louis Renault introduced became standard across the industry within a few years, and the company he started in a garden shed grew into one of Europe's largest automakers.",
+      "description_ru": "Большинство ранних автомобилей всё ещё передавали мощность на задние колёса цепью или ремнём — наследие велосипедной механики, которое теряло мощность и быстро изнашивалось. Двадцатиоднолетний Луи Рено, возившийся в садовом сарае родителей в Булонь-Бийанкуре, построил небольшой автомобиль с прямой карданной передачей и первой коробкой передач — трансмиссией, позволявшей оборотам двигателя не зависеть напрямую от колёс, чего не удавалось ни одному конкуренту.\n\nПо легенде, Рено выиграл спор с друзьями, заехав на прототипе на крутую парижскую улицу, где глохли цепные автомобили, и последовавшие заказы убедили его и двух братьев в том же году основать собственную компанию. Карданная передача и коробка передач, предложенные Луи Рено, за несколько лет стали отраслевым стандартом, а компания, начатая в садовом сарае, выросла в одного из крупнейших автопроизводителей Европы.",
+      "source": "https://en.wikipedia.org/wiki/Renault",
+      "tags": [
+        "France",
+        "French",
+        "Industry",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "11.07.1899",
+      "era": "AD",
+      "latitude": 45.0703,
+      "longitude": 7.6869,
+      "name": "Fiat is founded in Turin",
+      "name_ru": "В Турине основан концерн Fiat",
+      "description": "Italy had automobile enthusiasts and a handful of small coachbuilders by the late 1890s, but no company organized to manufacture cars as an industrial product. A group of Turin investors, including cavalry officer Giovanni Agnelli, pooled their capital to found the Fabbrica Italiana Automobili Torino, FIAT, with Agnelli soon taking charge of day-to-day operations and pushing the company toward standardized, factory-scale production rather than one-off custom builds.\n\nFiat's early models were modest, four-horsepower machines built in batches of a few dozen, but the company grew quickly into Italy's dominant automaker and one of Europe's largest industrial employers, eventually expanding into aircraft engines, trucks, and tractors as well as cars. Its founding marked Italy's entry into an industry that, within a generation, would also define cities like Turin by the factories and workers built around it.",
+      "description_ru": "К концу 1890-х в Италии хватало энтузиастов автомобиля и мелких кузовных мастерских, но не было компании, организованной для производства машин как промышленного продукта. Группа туринских инвесторов, включая кавалерийского офицера Джованни Аньелли, объединила капитал и основала Fabbrica Italiana Automobili Torino — FIAT; вскоре Аньелли взял на себя повседневное руководство и повёл компанию к стандартизированному заводскому производству вместо штучной сборки на заказ.\n\nПервые модели Fiat были скромными четырёхсильными машинами, выпускавшимися партиями по несколько десятков штук, но компания быстро выросла в доминирующего автопроизводителя Италии и одного из крупнейших промышленных работодателей Европы, со временем расширившись на авиационные двигатели, грузовики и тракторы. Основание Fiat стало вхождением Италии в отрасль, которая уже через поколение определит облик таких городов, как Турин, построенных вокруг заводов и их рабочих.",
+      "source": "https://en.wikipedia.org/wiki/Fiat",
+      "tags": [
+        "Italian",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1901",
+      "era": "AD",
+      "latitude": 42.7325,
+      "longitude": -84.5555,
+      "name": "Oldsmobile mass-produces America's first popular automobile",
+      "name_ru": "Oldsmobile запускает первый массовый автомобиль Америки",
+      "description": "After a fire destroyed most of his factory's prototypes, Ransom Olds had little choice but to focus his Lansing, Michigan company on a single, simplified design: the Curved Dash, a lightweight buggy-like car with a small single-cylinder engine, steered by a tiller rather than a wheel. Rather than building each car individually, Olds organized production around stationary assembly stands where parts, often bought from outside suppliers, were brought to the car rather than the car moving between workstations.\n\nThe arrangement let Oldsmobile build nearly twenty thousand Curved Dash cars by 1905 at a price ordinary professionals, not just the wealthy, could afford, making it the first automobile mass-produced and sold in large numbers in the United States. Olds's parts-based production system predated Henry Ford's moving assembly line by over a decade and demonstrated the basic principle, standardized components and a repeatable sequence, that the entire American auto industry would later scale up.",
+      "description_ru": "После того как пожар уничтожил большинство прототипов на заводе, у Рэнсома Олдса не осталось выбора, кроме как сосредоточить свою компанию в Лансинге, штат Мичиган, на одной упрощённой модели: Curved Dash, лёгкой коляске с небольшим одноцилиндровым двигателем и рулевым рычагом вместо руля. Вместо сборки каждой машины по отдельности Олдс организовал производство вокруг стационарных сборочных стендов, куда детали — часто закупленные у сторонних поставщиков — подвозили к автомобилю, а не наоборот.\n\nТакая организация позволила Oldsmobile выпустить к 1905 году почти двадцать тысяч Curved Dash по цене, доступной не только богачам, но и обычным специалистам, — первый автомобиль, массово выпущенный и проданный в США. Система производства Олдса на основе готовых узлов опередила конвейер Генри Форда больше чем на десятилетие и показала базовый принцип — стандартные детали и повторяемую последовательность сборки, — который позже масштабирует вся американская автомобильная промышленность.",
+      "source": "https://en.wikipedia.org/wiki/Oldsmobile_Curved_Dash",
+      "tags": [
+        "Milestone ⭐️",
+        "American 🇺🇸",
+        "USA",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "16.06.1903",
+      "era": "AD",
+      "latitude": 42.3314,
+      "longitude": -83.0458,
+      "name": "Henry Ford founds the Ford Motor Company",
+      "name_ru": "Генри Форд основывает Ford Motor Company",
+      "description": "Henry Ford had already failed twice at building a car company before a group of Detroit investors backed a third attempt, incorporating the Ford Motor Company with just under thirty thousand dollars in capital. Ford's own ambition from the start was narrower and more radical than most of his competitors': not a range of expensive models for the wealthy, but a single, durable, affordable car that an ordinary farmer or clerk could buy and repair.\n\nThe company's early models sold well enough to keep it afloat while Ford refined that idea, and within five years it would produce the car that made the vision real. Few of the investors who funded that first, uncertain incorporation could have guessed they were backing what would become, for a time, the largest automaker on Earth.",
+      "description_ru": "Генри Форд уже дважды неудачно пытался основать автомобильную компанию, прежде чем группа детройтских инвесторов поддержала третью попытку, зарегистрировав Ford Motor Company с капиталом чуть менее тридцати тысяч долларов. Собственные амбиции Форда с самого начала были уже и радикальнее, чем у большинства конкурентов: не линейка дорогих моделей для богатых, а единственный прочный и доступный автомобиль, который мог купить и починить обычный фермер или клерк.\n\nПервые модели компании продавались достаточно хорошо, чтобы удержать её на плаву, пока Форд оттачивал эту идею, и уже через пять лет компания выпустит машину, воплотившую этот замысел. Мало кто из инвесторов, финансировавших ту первую неуверенную регистрацию, мог предположить, что поддерживает будущего — на какое-то время — крупнейшего автопроизводителя планеты.",
+      "source": "https://en.wikipedia.org/wiki/Ford_Motor_Company",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "15.03.1904",
+      "era": "AD",
+      "latitude": 53.4808,
+      "longitude": -2.2426,
+      "name": "Rolls-Royce is founded to build cars without compromise",
+      "name_ru": "Основана Rolls-Royce — автомобили без компромиссов",
+      "description": "Car salesman Charles Rolls wanted to sell the best automobile money could build, and engineer Henry Royce, frustrated with the unreliable French cars he owned, had already built three quiet, meticulously engineered cars of his own in Manchester. The two met over lunch at the Midland Hotel and agreed on the spot: Royce would manufacture cars to Rolls's exacting standard, sold exclusively under the Rolls-Royce name.\n\nTheir first joint model, the Silver Ghost launched a few years later, ran so smoothly that reviewers struggled to describe its quietness and became the car against which every luxury automobile since has been measured. Royce's obsessive insistence on precision over cost, famously summarized in his instruction to \"take the best that exists and make it better,\" set Rolls-Royce apart from an industry otherwise racing to build cars as cheaply as possible.",
+      "description_ru": "Автомобильный торговец Чарльз Роллс хотел продавать лучший автомобиль, какой только можно построить за деньги, а инженер Генри Ройс, разочарованный ненадёжными французскими машинами, которыми владел, уже построил в Манчестере три собственных тихих и тщательно сконструированных автомобиля. Они встретились за обедом в отеле Midland и тут же договорились: Ройс будет строить машины по самым строгим стандартам Роллса, продаваемые исключительно под именем Rolls-Royce.\n\nИх первая совместная модель, Silver Ghost, выпущенная несколько лет спустя, ехала настолько плавно, что обозреватели с трудом подбирали слова для описания её тишины, и стала эталоном, по которому с тех пор судят о люксовых автомобилях. Одержимость Ройса точностью в ущерб стоимости, знаменито выраженная в его наставлении «взять лучшее из существующего и сделать ещё лучше», выделила Rolls-Royce среди индустрии, которая в остальном гналась за дешевизной.",
+      "source": "https://en.wikipedia.org/wiki/Rolls-Royce_Limited",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Industry",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "16.09.1908",
+      "era": "AD",
+      "latitude": 43.0125,
+      "longitude": -83.6875,
+      "name": "General Motors is founded through a wave of acquisitions",
+      "name_ru": "Через волну поглощений основана General Motors",
+      "description": "William Durant had already built the Buick Motor Company into one of America's largest carmakers through aggressive acquisitions and expansion, and he saw no reason to stop at a single brand. In Flint, Michigan, he incorporated General Motors as a holding company and spent its first eighteen months buying up Buick, Oldsmobile, Cadillac, and dozens of smaller carmakers and parts suppliers, assembling a portfolio of brands aimed at different price points rather than betting everything on one design.\n\nThe breakneck pace of acquisitions nearly bankrupted the company and cost Durant control of it within two years, but the multi-brand structure he created, distinct marques sharing underlying engineering and manufacturing, became the model General Motors and eventually most of the industry would use to sell different cars to different income levels under one corporate roof.",
+      "description_ru": "Уильям Дюрант уже превратил Buick Motor Company в одного из крупнейших автопроизводителей Америки за счёт агрессивных поглощений и расширения и не видел причин останавливаться на одной марке. Во Флинте, штат Мичиган, он зарегистрировал General Motors как холдинговую компанию и за первые полтора года скупил Buick, Oldsmobile, Cadillac и десятки более мелких автопроизводителей и поставщиков комплектующих, собрав портфель брендов, нацеленных на разные ценовые сегменты, вместо ставки на одну модель.\n\nБезудержный темп поглощений чуть не обанкротил компанию и стоил Дюранту контроля над ней уже через два года, но созданная им структура — отдельные марки, использующие общую инженерную и производственную базу, — стала моделью, по которой General Motors, а затем и большая часть отрасли, продавала разные автомобили разным сегментам покупателей под одной корпоративной крышей.",
+      "source": "https://en.wikipedia.org/wiki/General_Motors",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.10.1908",
+      "era": "AD",
+      "latitude": 42.3314,
+      "longitude": -83.0458,
+      "name": "The Ford Model T goes on sale",
+      "name_ru": "В продажу поступает Ford Model T",
+      "description": "Ford's earlier models had sold reasonably well, but each still cost more than most American families earned in a year. The Model T changed that arithmetic: a simple, rugged car built from interchangeable standardized parts, high enough off the ground for rutted rural roads, and priced at 850 dollars at launch, a figure that would fall by more than half over the following years as production scaled up.\n\nFord sold over 15 million Model Ts before production ended in 1927, putting car ownership within reach of ordinary working families for the first time anywhere in the world and reshaping American life around the assumption that most households would eventually own one. More than any single engineering innovation, the Model T is what turned the automobile from a rich man's toy into mass transportation.",
+      "description_ru": "Прежние модели Форда продавались неплохо, но каждая всё равно стоила больше, чем зарабатывала за год средняя американская семья. Model T изменила эту арифметику: простой и крепкий автомобиль из взаимозаменяемых стандартных деталей, достаточно высокий для разбитых просёлочных дорог, стоивший при запуске 850 долларов — сумма, которая за следующие годы упадёт более чем вдвое по мере роста производства.\n\nДо прекращения выпуска в 1927 году Форд продал свыше 15 миллионов Model T, впервые в мире сделав владение автомобилем доступным для обычных работающих семей и перестроив американский быт вокруг предположения, что рано или поздно машина появится почти в каждом доме. Больше, чем любое отдельное инженерное новшество, именно Model T превратила автомобиль из игрушки богача в массовый транспорт.",
+      "source": "https://en.wikipedia.org/wiki/Ford_Model_T",
+      "tags": [
+        "Milestone ⭐️",
+        "American 🇺🇸",
+        "USA",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "07.10.1913",
+      "era": "AD",
+      "latitude": 42.4042,
+      "longitude": -83.0993,
+      "name": "Ford installs the first moving assembly line for cars",
+      "name_ru": "Форд запускает первый движущийся конвейер для сборки автомобилей",
+      "description": "Even with standardized parts, building a Model T still meant workers walking from station to station carrying components to a stationary chassis, a process that took over twelve hours per car. At the Highland Park plant, Ford's engineers borrowed an idea from meatpacking disassembly lines and inverted it: a chain-driven conveyor moved each chassis past stationary workers, each performing one repeated task, so the car came to the worker instead of the other way around.\n\nAssembly time for a Model T fell from twelve and a half hours to roughly ninety minutes within a year, and the resulting cost savings let Ford cut the car's price again and again even as he raised factory wages to the famous five dollars a day. The moving assembly line became the defining technology of twentieth-century mass manufacturing, applied far beyond cars to nearly every mass-produced good that followed.",
+      "description_ru": "Даже при стандартных деталях сборка Model T всё ещё требовала, чтобы рабочие ходили от станции к станции, поднося детали к неподвижному шасси, — процесс занимал больше двенадцати часов на машину. На заводе в Хайленд-Парке инженеры Форда позаимствовали идею с разделочных линий мясокомбинатов и перевернули её: цепной конвейер проводил каждое шасси мимо неподвижных рабочих, каждый из которых выполнял одну повторяющуюся операцию, — теперь машина двигалась к рабочему, а не наоборот.\n\nВремя сборки Model T упало с двенадцати с половиной часов до примерно девяноста минут в течение года, а возникшая экономия позволила Форду снова и снова снижать цену машины, одновременно подняв заводскую зарплату до знаменитых пяти долларов в день. Движущийся конвейер стал определяющей технологией массового производства XX века, применённой далеко за пределами автопрома — почти в каждом массовом товаре, появившемся позже.",
+      "source": "https://en.wikipedia.org/wiki/Highland_Park_Ford_Plant",
+      "tags": [
+        "Milestone ⭐️",
+        "American 🇺🇸",
+        "USA",
+        "Industry",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "07.06.1919",
+      "era": "AD",
+      "latitude": 48.8396,
+      "longitude": 2.2466,
+      "name": "Citroën launches Europe's first mass-produced car",
+      "name_ru": "Citroën запускает первый по-настоящему массовый автомобиль Европы",
+      "description": "While American manufacturers had embraced assembly lines and standardized parts for over a decade, European carmakers still largely built cars in small batches, often to individual customer order. André Citroën, who had toured Ford's American factories, converted a former wartime munitions plant on Paris's Quai de Javel to produce the Type A using the same mass-production methods, selling a complete, ready-to-drive car rather than a chassis customers then had a coachbuilder finish.\n\nThe Type A came standard with an electric starter and headlights, features still sold as costly extras elsewhere, and Citroën built over 24,000 of them within its first full year, a scale no other European manufacturer approached. It marked the moment American-style mass production crossed the Atlantic and took hold in Europe's automobile industry.",
+      "description_ru": "Пока американские производители больше десятилетия применяли конвейеры и стандартные детали, европейские автозаводы всё ещё в основном собирали машины мелкими партиями, часто под индивидуальный заказ. Андре Ситроен, побывавший на американских заводах Форда, переоборудовал бывший военный завод боеприпасов на парижской набережной Жавель под выпуск модели Type A теми же методами массового производства, продавая готовый к езде автомобиль целиком, а не шасси, которое клиент затем достраивал у кузовщика.\n\nType A получила электростартер и фары в стандартной комплектации — в других компаниях это продавалось как дорогая опция, — и за первый полный год Citroën выпустил свыше 24 000 таких машин, масштаб, недостижимый ни для одного другого европейского производителя. Этот момент стал точкой, когда американский массовый конвейер пересёк Атлантику и укоренился в европейской автопромышленности.",
+      "source": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Type_A",
+      "tags": [
+        "Milestone ⭐️",
+        "France",
+        "French",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "06.08.1932",
+      "era": "AD",
+      "latitude": 50.75,
+      "longitude": 7.05,
+      "name": "Germany opens the first limited-access motorway",
+      "name_ru": "Германия открывает первое скоростное шоссе с ограниченным доступом",
+      "description": "Roads everywhere still mixed cars with pedestrians, horse carts, cross traffic, and intersections, all of which capped how fast and how safely automobiles could travel between cities. Cologne's mayor, Konrad Adenauer, championed a dual-carriageway road between Cologne and Bonn with no intersections, no oncoming traffic, and entrances limited to a handful of access points, built specifically for motor vehicles and nothing else.\n\nThe road, now part of Germany's Autobahn network, opened to the public in 1932 and is generally recognized as the world's first motorway built to that modern definition, though it initially had no speed limit enforcement and relatively light traffic. Within a few years the design was scaled up nationwide under a much larger state highway program, and the limited-access, grade-separated motorway it pioneered became the template later copied by Italy's autostrade, America's interstates, and expressway networks worldwide.",
+      "description_ru": "Дороги повсюду по-прежнему смешивали автомобили с пешеходами, конными повозками, встречным потоком и перекрёстками, что ограничивало скорость и безопасность передвижения между городами. Мэр Кёльна Конрад Аденауэр добился строительства дороги с разделёнными проезжими частями между Кёльном и Бонном — без перекрёстков, без встречного движения и с ограниченным числом съездов, построенной специально и исключительно для автомобилей.\n\nЭта дорога, ныне часть немецкой сети автобанов, открылась для публики в 1932 году и обычно считается первым в мире шоссе, построенным по современному определению скоростной автомагистрали, хотя поначалу на ней не было ни ограничения скорости, ни заметного трафика. Через несколько лет конструкцию масштабировали на всю страну в рамках куда более крупной государственной программы, и заложенный ею принцип трассы с разделёнными уровнями и ограниченным доступом позже скопировали итальянские автострады, американские хайвеи и скоростные сети по всему миру.",
+      "source": "https://en.wikipedia.org/wiki/Bundesautobahn_555",
+      "tags": [
+        "Milestone ⭐️",
+        "German",
+        "Weimar Republic",
+        "Infrastructure",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1934",
+      "era": "AD",
+      "latitude": 49.5994,
+      "longitude": 18.1442,
+      "name": "Tatra builds the streamlined, rear-engined T77",
+      "name_ru": "Tatra строит обтекаемую Т77 с задним расположением двигателя",
+      "description": "Most cars of the early 1930s were still boxy, flat-fronted shapes that pushed through the air rather than around it, wasting engine power on drag nobody had bothered to measure. Czechoslovak manufacturer Tatra, working with engineer Hans Ledwinka and aerodynamicist Paul Jaray, built the T77 with a teardrop-shaped body, a rear-mounted air-cooled V8 engine, and a drag coefficient far lower than anything else on the road, tested and refined in a wind tunnel.\n\nThe T77 could cruise near 150 kilometers per hour on a modest engine thanks almost entirely to its shape, a result that startled an industry still treating aerodynamics as an afterthought. Its rear-engine, streamlined layout influenced car design across Europe for decades and became, by way of a bitter postwar patent dispute with Volkswagen, one of the more contested bloodlines in automotive history.",
+      "description_ru": "Большинство автомобилей начала 1930-х всё ещё имели угловатые плоские формы, которые проталкивались сквозь воздух, а не обтекались им, теряя мощность двигателя на сопротивление, которое никто особо не измерял. Чехословацкий производитель Tatra вместе с инженером Хансом Ледвинкой и специалистом по аэродинамике Паулем Яраем построил T77 с каплевидным кузовом, воздушным V8-двигателем сзади и коэффициентом сопротивления куда ниже, чем у любой другой машины на дороге, — форму отработали и уточнили в аэродинамической трубе.\n\nБлагодаря почти исключительно форме кузова T77 разгонялась почти до 150 километров в час на скромном двигателе — результат, поразивший отрасль, всё ещё относившуюся к аэродинамике как к второстепенной детали. Заднемоторная обтекаемая компоновка повлияла на дизайн европейских автомобилей на десятилетия вперёд и, через ожесточённый послевоенный патентный спор с Volkswagen, стала одной из самых спорных родословных в истории автомобилестроения.",
+      "source": "https://en.wikipedia.org/wiki/Tatra_77",
+      "tags": [
+        "Czech",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "28.05.1937",
+      "era": "AD",
+      "latitude": 35.0833,
+      "longitude": 137.1561,
+      "name": "The Toyoda loom works spins off Toyota Motor",
+      "name_ru": "Ткацкая компания Тоёда выделяет Toyota Motor в отдельное предприятие",
+      "description": "Sakichi Toyoda had built his fortune on automatic textile looms, and it was his son Kiichiro who pushed the family company to diversify into an industry it knew nothing about: automobiles. Using profits from the sale of the loom patents to a British firm, Kiichiro set up a dedicated automobile department within Toyoda Automatic Loom Works, importing and reverse-engineering American engines and chassis before spinning the division off as an independent company, Toyota Motor Corporation, changing the family name's spelling for the brand along the way.\n\nThe young company's early trucks and cars were crude copies of Chevrolet and Ford designs, built with limited tooling and little automotive experience, and few outside Japan took it seriously. It would take Toyota another two decades of lean, methodical refinement of its own manufacturing process before it became the company whose production methods the rest of the world's automakers eventually studied and copied.",
+      "description_ru": "Сакити Тоёда сколотил состояние на автоматических ткацких станках, и именно его сын Киитиро настоял на выходе семейной компании в совершенно незнакомую отрасль — автомобилестроение. На выручку от продажи патентов на станки британской фирме Киитиро создал внутри Toyoda Automatic Loom Works отдельный автомобильный отдел, который импортировал и разбирал американские двигатели и шасси, а затем выделил его в самостоятельную компанию Toyota Motor Corporation, слегка изменив написание фамилии для бренда.\n\nПервые грузовики и автомобили молодой компании были грубыми копиями моделей Chevrolet и Ford, построенными на скудном оборудовании и почти без опыта, и мало кто за пределами Японии воспринимал её всерьёз. Toyota понадобится ещё два десятилетия бережливой и методичной доводки собственного производства, прежде чем её методы начнут изучать и копировать автопроизводители всего мира.",
+      "source": "https://en.wikipedia.org/wiki/Toyota",
+      "tags": [
+        "Japanese",
+        "Japan",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "26.05.1938",
+      "era": "AD",
+      "latitude": 52.4227,
+      "longitude": 10.7865,
+      "name": "The KdF-Wagen, forerunner of the Volkswagen Beetle, is unveiled",
+      "name_ru": "Представлен KdF-Wagen, предшественник Volkswagen Beetle",
+      "description": "The Nazi government wanted a cheap car ordinary German workers could buy through a state savings scheme, a propaganda project as much as an industrial one, and commissioned engineer Ferdinand Porsche to design it. His result was a simple, rounded, rear-engined, air-cooled car, cheap to build and easy to maintain, built in a purpose-made factory in a newly founded town that would later be renamed Wolfsburg.\n\nFew of the workers who paid into the savings scheme ever received a car before the factory switched entirely to military production during the war, and the postwar Allied occupation authorities initially dismissed the design as worthless. Under British military management the factory restarted production anyway, and the car, renamed simply the Volkswagen, went on to become one of the best-selling automobile designs ever built, its origins in a wartime propaganda scheme largely forgotten by the millions who later drove it.",
+      "description_ru": "Нацистское правительство хотело дешёвый автомобиль, который рядовые немецкие рабочие могли бы купить через государственную накопительную программу, — проект столько же пропагандистский, сколько промышленный, — и поручило его разработку инженеру Фердинанду Порше. Итогом стала простая округлая машина с воздушным двигателем сзади, дешёвая в производстве и простая в обслуживании, выпускавшаяся на специально построенном заводе в новом городе, позже переименованном в Вольфсбург.\n\nМало кто из рабочих, плативших взносы в накопительную программу, успел получить автомобиль до того, как завод полностью переключился на военное производство, а послевоенная союзная оккупационная администрация поначалу сочла конструкцию бесполезной. Тем не менее под британским военным управлением завод возобновил выпуск, и машина, переименованная просто в Volkswagen, стала одной из самых продаваемых автомобильных моделей в истории, а её происхождение из военной пропагандистской программы забылось для миллионов тех, кто позже на ней ездил.",
+      "source": "https://en.wikipedia.org/wiki/Volkswagen_Beetle",
+      "tags": [
+        "German",
+        "Third Reich",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "29.11.1948",
+      "era": "AD",
+      "latitude": -37.83,
+      "longitude": 144.91,
+      "name": "Holden builds Australia's first mass-produced car",
+      "name_ru": "Holden выпускает первый массовый автомобиль Австралии",
+      "description": "Australia had assembled imported car designs for decades but never manufactured a vehicle engineered specifically for its own roads and conditions. General Motors' local subsidiary, Holden, changed that with the 48-215, designed from the ground up in Australia with a six-cylinder engine suited to long distances and rough outback roads, and launched by Prime Minister Ben Chifley with the slogan that it was \"Australia's own car.\"\n\nDemand far outstripped the factory's ability to build them, with waiting lists stretching for months, and the 48-215's success turned Holden into Australia's dominant automaker for the following decades. The car became a genuine source of national identity in a country that had, until then, always driven something designed somewhere else.",
+      "description_ru": "Австралия десятилетиями собирала импортные автомобильные конструкции, но ни разу не выпускала машину, спроектированную специально под свои дороги и условия. Местное подразделение General Motors, Holden, изменило это моделью 48-215, разработанной в Австралии с нуля, с шестицилиндровым двигателем, подходящим для дальних расстояний и грунтовых дорог аутбэка, которую премьер-министр Бен Чифли представил как «собственный автомобиль Австралии».\n\nСпрос намного превысил возможности завода, и очереди на покупку растягивались на месяцы, а успех 48-215 на десятилетия сделал Holden доминирующим автопроизводителем Австралии. Машина стала настоящим символом национальной идентичности в стране, которая до этого всегда ездила на том, что спроектировано где-то ещё.",
+      "source": "https://en.wikipedia.org/wiki/Holden_48-215",
+      "tags": [
+        "Australian",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "14.07.1953",
+      "era": "AD",
+      "latitude": 43.8171,
+      "longitude": 125.3235,
+      "name": "China's First Automobile Works begins production",
+      "name_ru": "В Китае начинает работу Первый автомобильный завод",
+      "description": "Postwar China had essentially no domestic automobile industry, importing trucks and cars it had no capacity to build itself. With Soviet technical assistance and machinery, the new government broke ground on the First Automobile Works in Changchun, modeled closely on Soviet truck factories and equipped to build the Jiefang, a license-based copy of a Soviet ZIS truck, as China's first domestically manufactured motor vehicle.\n\nThe factory's first truck rolled off the line in 1956, and First Automobile Works went on to become the industrial seed from which much of China's domestic auto sector grew, eventually producing the country's first homegrown passenger car as well. Its founding marked the starting point of an automotive industry that decades later would make China the world's largest car market and manufacturer.",
+      "description_ru": "Послевоенный Китай практически не имел собственной автомобильной промышленности и ввозил грузовики и легковые машины, которые не мог производить сам. При советской технической помощи и оборудовании новое правительство заложило в Чанчуне Первый автомобильный завод, построенный по образцу советских автозаводов и рассчитанный на выпуск Jiefang — лицензионной копии советского грузовика ЗИС, ставшего первым полностью отечественным автомобилем Китая.\n\nПервый грузовик сошёл с конвейера в 1956 году, и завод стал тем промышленным ядром, из которого выросла значительная часть китайского автопрома, со временем освоив выпуск и первого отечественного легкового автомобиля страны. Его основание отметило точку отсчёта отрасли, которая десятилетия спустя сделает Китай крупнейшим в мире автомобильным рынком и производителем.",
+      "source": "https://en.wikipedia.org/wiki/FAW_Group",
+      "tags": [
+        "Chinese",
+        "PRC",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "29.06.1956",
+      "era": "AD",
+      "latitude": 38.9072,
+      "longitude": -77.0369,
+      "name": "The US launches its Interstate Highway System",
+      "name_ru": "В США запускают систему автомагистралей Interstate",
+      "description": "American roads between cities remained mostly two-lane highways choked with local traffic, a bottleneck that President Dwight Eisenhower, who remembered both a grueling cross-country military convoy in 1919 and Germany's autobahn network from the war, considered both an economic drag and a national defense weakness. He signed the Federal-Aid Highway Act of 1956, committing federal funding to build over 66,000 kilometers of limited-access, divided highways connecting the country's major cities.\n\nConstruction continued for nearly four decades and reshaped American life more thoroughly than almost any single piece of transportation legislation before or since, enabling suburban growth, long-haul trucking, and a car-dependent way of life that still defines much of the country. It remains one of the largest public works projects ever undertaken by any government.",
+      "description_ru": "Американские дороги между городами оставались в основном двухполосными шоссе, забитыми местным трафиком, — узкое место, которое президент Дуайт Эйзенхауэр, помнивший и изматывающий трансконтинентальный военный автопробег 1919 года, и немецкие автобаны времён войны, считал одновременно экономическим тормозом и слабостью национальной обороны. Он подписал Закон о федеральной помощи дорогам 1956 года, выделив федеральное финансирование на строительство более 66 000 километров скоростных разделённых магистралей, соединяющих крупнейшие города страны.\n\nСтроительство продолжалось почти четыре десятилетия и перекроило американскую жизнь основательнее, чем почти любой другой транспортный закон до или после, породив разрастание пригородов, дальние грузоперевозки и автомобильный образ жизни, который до сих пор определяет значительную часть страны. Это остаётся одним из крупнейших проектов общественных работ, когда-либо предпринятых каким-либо правительством.",
+      "source": "https://en.wikipedia.org/wiki/Interstate_Highway_System",
+      "tags": [
+        "Milestone ⭐️",
+        "American 🇺🇸",
+        "USA",
+        "Infrastructure",
+        "Machinery",
+        "Innovation"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "10.12.1958",
+      "era": "AD",
+      "latitude": 57.7089,
+      "longitude": 11.9746,
+      "name": "Volvo invents the three-point seatbelt and gives it away",
+      "name_ru": "Volvo изобретает трёхточечный ремень безопасности и отдаёт патент бесплатно",
+      "description": "Early seatbelts, where they existed at all, were simple lap straps that could cause severe internal injuries in a crash by bending the body sharply at the waist. Volvo engineer Nils Bohlin, previously an aircraft ejector-seat designer, devised a Y-shaped belt anchored at the shoulder and hip that spread crash forces across the chest and pelvis, the strongest parts of the human skeleton, and Volvo fitted it as standard equipment the same year.\n\nRather than guard the patent for competitive advantage, Volvo released the three-point seatbelt design for free use by any manufacturer, judging the lives it would save more important than any licensing revenue. The design remains, in essentially unaltered form, the seatbelt fitted in virtually every car built anywhere in the world, and it is credited with saving well over a million lives since its introduction.",
+      "description_ru": "Ранние ремни безопасности, там, где они вообще были, представляли собой простые поясные ремни, которые при аварии могли резко сложить тело в поясе и нанести тяжёлые внутренние травмы. Инженер Volvo Нильс Болин, прежде проектировавший катапультируемые кресла для самолётов, разработал Y-образный ремень, закреплённый у плеча и бедра и распределяющий силу удара по груди и тазу — самым прочным частям человеческого скелета, — и Volvo в том же году сделала его стандартным оснащением.\n\nВместо того чтобы удерживать патент ради конкурентного преимущества, Volvo бесплатно открыла конструкцию трёхточечного ремня для любого производителя, посчитав спасённые жизни важнее любых лицензионных выплат. Эта конструкция в почти неизменном виде стоит сегодня практически в каждом автомобиле в мире, и ей приписывают спасение более миллиона жизней с момента внедрения.",
+      "source": "https://en.wikipedia.org/wiki/Seat_belt",
+      "tags": [
+        "Milestone ⭐️",
+        "Swedish",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "26.08.1959",
+      "era": "AD",
+      "latitude": 52.3875,
+      "longitude": -1.985,
+      "name": "The Mini reinvents the small car",
+      "name_ru": "Mini заново изобретает компактный автомобиль",
+      "description": "A fuel shortage following the 1956 Suez Crisis had sent British buyers looking for small, economical cars, but existing small cars wasted most of their interior space on bulky mechanical layouts carried over from larger vehicles. Designer Alec Issigonis, working for the British Motor Corporation, turned the engine sideways and mounted it over the front-wheel-drive transmission instead of behind it, freeing up nearly 80 percent of the car's footprint for passengers and luggage within a body barely three meters long.\n\nThe transverse-engine, front-wheel-drive layout Issigonis pioneered in the Mini became the standard architecture for compact cars worldwide, used by nearly every small car built since, while the Mini itself became a cultural icon of 1960s Britain, raced competitively and driven by everyone from factory workers to film stars.",
+      "description_ru": "Топливный дефицит после Суэцкого кризиса 1956 года заставил британских покупателей искать маленькие экономичные машины, но существующие компактные модели тратили большую часть салона на громоздкую механическую компоновку, унаследованную от более крупных автомобилей. Дизайнер Алек Иссигонис, работавший на British Motor Corporation, развернул двигатель поперёк и поставил его над коробкой переднего привода вместо того, чтобы размещать её позади, освободив почти 80 процентов площади кузова под пассажиров и багаж при длине машины чуть больше трёх метров.\n\nПоперечная компоновка двигателя с передним приводом, впервые применённая Иссигонисом на Mini, стала стандартной архитектурой компактных автомобилей по всему миру и используется почти в каждой малолитражке, выпущенной с тех пор, а сам Mini стал культурным символом Британии 1960-х, участвовал в гонках и ездил от заводских рабочих до кинозвёзд.",
+      "source": "https://en.wikipedia.org/wiki/Mini",
+      "tags": [
+        "English",
+        "Great Britain",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1961",
+      "era": "AD",
+      "latitude": 40.2798,
+      "longitude": -74.807,
+      "name": "Unimate starts work as the first industrial robot",
+      "name_ru": "Unimate приступает к работе как первый промышленный робот",
+      "description": "Welding and handling hot die-cast parts on an assembly line was dangerous, repetitive work that wore down human operators over years of exposure to heat and fumes. Inventor George Devol patented a programmable hydraulic arm he called Unimate, and General Motors installed the first one at its Inland Fisher Guide plant in New Jersey, where it lifted hot metal die-castings from a machine and stacked them, following a sequence of movements recorded on a magnetic drum.\n\nUnimate worked reliably without complaint, fatigue, or injury, and GM's success with it spurred automakers worldwide to adopt robotic arms for welding, painting, and assembly over the following decades. The automobile industry became, and remains, the single largest user of industrial robots anywhere, a direct legacy of that first hydraulic arm quietly stacking castings in New Jersey.",
+      "description_ru": "Сварка и перемещение горячих литых деталей на конвейере были опасной монотонной работой, изматывавшей операторов годами воздействия жара и испарений. Изобретатель Джордж Девол запатентовал программируемую гидравлическую руку под названием Unimate, и General Motors установила первую из них на заводе Inland Fisher Guide в Нью-Джерси, где она поднимала горячие литые детали из станка и укладывала их стопкой по последовательности движений, записанной на магнитном барабане.\n\nUnimate работала надёжно, без жалоб, усталости и травм, и успех GM подтолкнул автопроизводителей всего мира к внедрению роботизированных рук для сварки, покраски и сборки в последующие десятилетия. Автомобильная промышленность стала и остаётся крупнейшим в мире потребителем промышленных роботов — прямое наследие той первой гидравлической руки, тихо штабелевавшей отливки в Нью-Джерси.",
+      "source": "https://en.wikipedia.org/wiki/Unimate",
+      "tags": [
+        "Milestone ⭐️",
+        "American 🇺🇸",
+        "USA",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "29.12.1967",
+      "era": "AD",
+      "latitude": 37.5665,
+      "longitude": 126.978,
+      "name": "Hyundai Motor Company is founded in Seoul",
+      "name_ru": "В Сеуле основана Hyundai Motor Company",
+      "description": "South Korea in the late 1960s had almost no automotive manufacturing base, and the construction conglomerate Hyundai Group's decision to enter the business looked, to most outside observers, like a reckless diversification. Hyundai Motor Company started by assembling the Ford Cortina under license, a modest first step that gave its engineers exposure to modern car production before the company attempted anything of its own.\n\nWithin a decade, Hyundai launched the Pony, South Korea's first mass-produced domestically designed car, styled by an Italian firm but engineered and built at home, and began exporting it soon after. The leap from licensed assembly to independent design and export within roughly ten years previewed the compressed industrialization that would make South Korea, alongside Japan, one of Asia's dominant automotive powers.",
+      "description_ru": "В конце 1960-х в Южной Корее почти не было автомобильного производства, и решение строительного конгломерата Hyundai Group выйти на этот рынок большинству сторонних наблюдателей казалось рискованной авантюрой. Hyundai Motor Company начала со сборки по лицензии Ford Cortina — скромного первого шага, давшего инженерам компании опыт современного автопроизводства, прежде чем взяться за что-то собственное.\n\nВ течение десятилетия Hyundai выпустила Pony — первый южнокорейский автомобиль массового производства собственной разработки, спроектированный итальянской студией дизайна, но инженерно решённый и построенный дома, — и вскоре начала его экспортировать. Этот скачок от лицензионной сборки до независимой разработки и экспорта всего за десять лет предвосхитил ускоренную индустриализацию, которая сделает Южную Корею, наряду с Японией, одной из ведущих автомобильных держав Азии.",
+      "source": "https://en.wikipedia.org/wiki/Hyundai_Motor_Company",
+      "tags": [
+        "Korean",
+        "Republic of Korea",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "19.04.1970",
+      "era": "AD",
+      "latitude": 53.5303,
+      "longitude": 49.3461,
+      "name": "The Soviet Union begins building Fiat-based Ladas",
+      "name_ru": "СССР начинает выпуск \"Жигулей\" на базе Fiat",
+      "description": "Soviet planners wanted to put private cars within reach of ordinary citizens on a scale the country's existing, low-volume factories could never achieve, and rather than design a new car from scratch they licensed the compact Fiat 124 and built an entirely new city, Tolyatti, around a dedicated factory to produce it. The Soviet version, extensively reinforced and simplified for the country's harsher roads and climate, launched as the VAZ-2101, known domestically as the Zhiguli and abroad as the Lada.\n\nThe Tolyatti plant, built with substantial Fiat technical assistance, became the Soviet Union's largest automobile factory and for decades the car most Soviet families who owned one actually drove, exported across the Eastern Bloc and beyond. It remains one of the clearest examples of Cold War-era East-West industrial cooperation, built inside a state otherwise committed to economic self-sufficiency.",
+      "description_ru": "Советские планировщики хотели сделать личный автомобиль доступным обычным гражданам в масштабе, недостижимом для существующих маломощных заводов страны, и вместо разработки машины с нуля купили лицензию на компактный Fiat 124, построив вокруг специального завода целый новый город — Тольятти. Советская версия, значительно усиленная и упрощённая под более суровые дороги и климат страны, вышла под индексом ВАЗ-2101, известная дома как «Жигули», а за рубежом — как Lada.\n\nТольяттинский завод, построенный при существенной технической помощи Fiat, стал крупнейшим автозаводом Советского Союза и на десятилетия машиной, которую реально водили большинство советских семей, при этом экспортировавшейся по всему Восточному блоку и за его пределы. Это остаётся одним из самых ясных примеров промышленного сотрудничества Востока и Запада времён холодной войны внутри государства, в остальном декларировавшего экономическую самодостаточность.",
+      "source": "https://en.wikipedia.org/wiki/AvtoVAZ",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "USSR",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1973",
+      "era": "AD",
+      "latitude": 35.0833,
+      "longitude": 137.1561,
+      "name": "Toyota formalizes its lean just-in-time production system",
+      "name_ru": "Toyota формализует бережливую систему производства \"точно в срок\"",
+      "description": "Postwar Japan lacked the capital and factory space to stockpile parts the way American automakers did, so Toyota executive Taiichi Ohno built a production philosophy around the opposite approach: ordering and delivering only the parts needed for immediate assembly, eliminating warehouses of inventory, and empowering any line worker to halt the entire production line the moment a defect appeared, rather than letting flawed cars continue down the line for fixing later.\n\nThe approach, refined over the previous two decades and formalized as the Toyota Production System amid the economic pressure of the 1973 oil crisis, cut costs and waste dramatically while improving quality, and Toyota's competitors spent years struggling to understand how a company with far less capital was outcompeting them. Renamed \"lean manufacturing\" when Western companies finally reverse-engineered it, the system eventually spread well beyond the auto industry into electronics, retail, and software development.",
+      "description_ru": "Послевоенная Япония не располагала капиталом и складскими площадями, чтобы хранить запасы деталей, как это делали американские автозаводы, и управляющий Toyota Тайити Оно построил философию производства на противоположном подходе: заказывать и доставлять только те детали, что нужны для немедленной сборки, отказаться от складских запасов и дать любому рабочему на линии право остановить весь конвейер в момент обнаружения брака, вместо того чтобы пропускать дефектные машины дальше с расчётом на последующий ремонт.\n\nЭтот подход, оттачивавшийся два предыдущих десятилетия и формализованный как Производственная система Toyota на фоне экономического давления нефтяного кризиса 1973 года, резко снизил издержки и потери при одновременном росте качества, и конкуренты Toyota годами пытались понять, как компания с куда меньшим капиталом их обходит. Переименованная в «бережливое производство», когда западные компании наконец разобрали её по частям, система со временем вышла далеко за пределы автопрома — в электронику, розничную торговлю и разработку программного обеспечения.",
+      "source": "https://en.wikipedia.org/wiki/Toyota_Production_System",
+      "tags": [
+        "Japanese",
+        "Japan",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1975",
+      "era": "AD",
+      "latitude": 42.3314,
+      "longitude": -83.0458,
+      "name": "The catalytic converter cleans up car exhaust",
+      "name_ru": "Каталитический нейтрализатор очищает автомобильный выхлоп",
+      "description": "New American air-quality rules set tight limits on the carbon monoxide, unburned hydrocarbons, and nitrogen oxides coming out of car tailpipes, limits no engine tuning alone could meet. Automakers and chemical suppliers developed the catalytic converter, a honeycomb coated with platinum and palladium that triggered chemical reactions converting those pollutants into carbon dioxide, water, and nitrogen as exhaust gases passed through it on the way out of the car.\n\nThe device required the switch to unleaded gasoline, since lead additives destroyed the catalyst, reshaping fuel refining alongside car manufacturing. Within a decade, catalytic converters became mandatory equipment in most of the developed world, and the technology remains the primary reason modern gasoline cars emit a small fraction of the pollutants their 1960s equivalents did.",
+      "description_ru": "Новые американские нормы качества воздуха жёстко ограничили содержание угарного газа, несгоревших углеводородов и оксидов азота в выхлопе автомобилей — пределы, которых невозможно было достичь одной лишь настройкой двигателя. Автопроизводители и химические компании разработали каталитический нейтрализатор — сотовую структуру с платиновым и палладиевым покрытием, запускающую реакции, превращающие эти загрязнители в углекислый газ, воду и азот прямо в потоке выхлопных газов.\n\nУстройство потребовало перехода на неэтилированный бензин, поскольку свинцовые присадки разрушали катализатор, что перестроило нефтепереработку вместе с автопроизводством. В течение десятилетия каталитический нейтрализатор стал обязательным оснащением в большей части развитого мира, и эта технология остаётся главной причиной того, что современные бензиновые автомобили выбрасывают лишь малую долю загрязнителей по сравнению со своими аналогами 1960-х.",
+      "source": "https://en.wikipedia.org/wiki/Catalytic_converter",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1978",
+      "era": "AD",
+      "latitude": 48.7758,
+      "longitude": 9.1829,
+      "name": "Bosch brings anti-lock brakes to production cars",
+      "name_ru": "Bosch внедряет антиблокировочную систему тормозов в серийные автомобили",
+      "description": "Slamming the brakes on a wet or icy road could lock the wheels entirely, causing a car to skid in a straight line with no steering control at all, a problem aircraft brakes had addressed decades earlier but cars had not. German supplier Bosch developed an electronic anti-lock braking system that used wheel-speed sensors and a digital controller to pulse the brakes on and off many times per second the instant it detected a wheel about to lock, letting the driver keep steering control while still slowing down.\n\nMercedes-Benz introduced the system, badged ABS, as an option on its S-Class in 1978, the first digital electronic control system fitted to a production car's safety-critical systems. ABS spread across the industry over the following two decades and became mandatory in many countries by the 2000s, remembered now as the technology that opened the door to the electronic stability and driver-assistance systems that followed it.",
+      "description_ru": "Резкое торможение на мокрой или обледенелой дороге могло полностью заблокировать колёса, из-за чего машина скользила по прямой без какого-либо управления рулём, — проблема, которую авиационные тормоза решили десятилетиями раньше, а автомобильные ещё нет. Немецкий поставщик Bosch разработал электронную антиблокировочную систему, которая с помощью датчиков скорости колёс и цифрового контроллера много раз в секунду включала и отпускала тормоза в момент, когда колесо вот-вот заблокируется, позволяя водителю сохранять управление рулём при торможении.\n\nMercedes-Benz представил эту систему под названием ABS как опцию для S-класса в 1978 году — первую цифровую электронную систему управления, встроенную в критичную для безопасности часть серийного автомобиля. За следующие два десятилетия ABS распространилась по всей отрасли и к 2000-м стала обязательной во многих странах, запомнившись как технология, открывшая дорогу последующим системам электронной стабилизации и помощи водителю.",
+      "source": "https://en.wikipedia.org/wiki/Anti-lock_braking_system",
+      "tags": [
+        "German",
+        "Machinery",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "14.12.1983",
+      "era": "AD",
+      "latitude": 28.4595,
+      "longitude": 77.0266,
+      "name": "Maruti 800 motorizes India's middle class",
+      "name_ru": "Maruti 800 открывает массовую автомобилизацию Индии",
+      "description": "India's domestic car industry had spent decades producing a single, largely unchanged model derived from a 1950s British design, leaving most Indian families with no realistic path to car ownership. A joint venture between the Indian government and Japan's Suzuki launched the Maruti 800, a compact, fuel-efficient hatchback based on a Suzuki design and built at a dedicated factory near Delhi, priced well below anything else available in the Indian market.\n\nWaiting lists for the car reportedly stretched for years at its peak, and it remained India's best-selling car for over two decades, becoming many Indian families' first car and a fixture of urban traffic across the country. The joint venture's success also set a template for foreign automakers partnering with Indian manufacturers that shaped the country's auto industry for decades afterward.",
+      "description_ru": "Индийская автомобильная промышленность десятилетиями выпускала практически без изменений одну модель, унаследованную от британской разработки 1950-х, и у большинства индийских семей не было реального пути к владению автомобилем. Совместное предприятие индийского правительства и японской Suzuki выпустило Maruti 800 — компактный экономичный хэтчбек на основе разработки Suzuki, собиравшийся на специальном заводе под Дели по цене намного ниже всего, что было доступно на индийском рынке.\n\nОчереди на покупку машины в пик спроса растягивались на годы, и она оставалась самым продаваемым автомобилем Индии больше двух десятилетий, став для множества индийских семей первой машиной и привычной частью городского трафика по всей стране. Успех этого совместного предприятия также задал образец партнёрства зарубежных автопроизводителей с индийскими компаниями, определивший облик автопрома страны на десятилетия вперёд.",
+      "source": "https://en.wikipedia.org/wiki/Maruti_800",
+      "tags": [
+        "Indian",
+        "Republic of India",
+        "Industry",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "10.12.1997",
+      "era": "AD",
+      "latitude": 35.0833,
+      "longitude": 137.1561,
+      "name": "Toyota launches the Prius, the first mass-produced hybrid",
+      "name_ru": "Toyota выпускает Prius, первый массовый гибридный автомобиль",
+      "description": "Electric cars had existed since the dawn of the automobile but never solved the problem of limited range and slow recharging, while gasoline cars wasted enormous amounts of energy braking and idling. Toyota's Prius combined both: a gasoline engine and an electric motor working together under computer control, with the electric motor handling low-speed driving and recapturing braking energy that a conventional car would simply burn off as heat.\n\nThe technology was complex and unproven at a mass-production scale, and skeptics inside and outside Toyota doubted customers would pay more for a car that still needed gasoline. The Prius proved them wrong, selling steadily and eventually becoming a global byword for hybrid technology, paving the way for the plug-in hybrids and full electric vehicles that followed over the next two decades.",
+      "description_ru": "Электромобили существовали с самого зарождения автомобиля, но так и не решили проблему ограниченного запаса хода и медленной зарядки, тогда как бензиновые машины впустую теряли огромное количество энергии при торможении и на холостом ходу. Prius компании Toyota объединил оба подхода: бензиновый двигатель и электромотор, работающие вместе под управлением компьютера, где электромотор отвечал за движение на малой скорости и возвращал энергию торможения, которую обычная машина просто теряла бы в виде тепла.\n\nТехнология была сложной и непроверенной в массовом производстве, и скептики как внутри Toyota, так и вне её сомневались, что покупатели заплатят больше за машину, которой всё равно нужен бензин. Prius доказал обратное, стабильно продаваясь и со временем став мировым синонимом гибридных технологий, проложив дорогу подключаемым гибридам и полностью электрическим автомобилям, появившимся в следующие два десятилетия.",
+      "source": "https://en.wikipedia.org/wiki/Toyota_Prius",
+      "tags": [
+        "Milestone ⭐️",
+        "Japanese",
+        "Japan",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "08.10.2005",
+      "era": "AD",
+      "latitude": 35.6033,
+      "longitude": -115.3858,
+      "name": "A driverless car wins the DARPA Grand Challenge",
+      "name_ru": "Беспилотный автомобиль побеждает в гонке DARPA Grand Challenge",
+      "description": "A year earlier, every vehicle entered in the US military research agency's first driverless car race had broken down, crashed, or gotten stuck within the opening kilometers of a 240-kilometer desert course, convincing most observers that autonomous driving over real terrain remained decades away. Stanford University's team returned with a modified Volkswagen Touareg named Stanley, using laser range finders and machine-learning software trained on hours of human driving to interpret the desert terrain in real time.\n\nStanley completed the course in under seven hours with no human intervention, finishing just ahead of a Carnegie Mellon entry, and the result convinced the robotics and automotive industries that self-driving cars were a realistic engineering goal rather than a distant fantasy. Many of the engineers on the winning and competing teams went on to found or lead the self-driving car programs at Google, Uber, and major automakers over the following decade.",
+      "description_ru": "Годом ранее все машины, участвовавшие в первой гонке беспилотных автомобилей, организованной военным исследовательским агентством США, сломались, разбились или застряли в первые километры 240-километровой пустынной трассы, убедив большинство наблюдателей, что автономное вождение по настоящей местности остаётся делом десятилетий. Команда Стэнфордского университета вернулась с переоборудованным Volkswagen Touareg по имени Stanley, использовавшим лазерные дальномеры и программы машинного обучения, натренированные на часах реального вождения, чтобы в реальном времени считывать пустынный рельеф.\n\nStanley прошёл трассу менее чем за семь часов без вмешательства человека, опередив команду Carnegie Mellon, и этот результат убедил робототехническую и автомобильную отрасли в том, что беспилотный автомобиль — реалистичная инженерная задача, а не далёкая фантазия. Многие инженеры из команд-победителей и соперников в следующее десятилетие основали или возглавили программы беспилотных автомобилей в Google, Uber и крупных автоконцернах.",
+      "source": "https://en.wikipedia.org/wiki/DARPA_Grand_Challenge",
+      "tags": [
+        "Milestone ⭐️",
+        "American 🇺🇸",
+        "USA",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "17.02.2008",
+      "era": "AD",
+      "latitude": 37.5072,
+      "longitude": -122.2605,
+      "name": "The Tesla Roadster launches modern electric cars",
+      "name_ru": "Tesla Roadster открывает эру современных электромобилей",
+      "description": "Electric cars had a reputation, largely deserved, for being slow, short-ranged, and uninspiring, a niche for commuters willing to compromise rather than a car anyone aspired to own. Startup Tesla Motors built the Roadster around a Lotus sports car chassis and thousands of small lithium-ion laptop battery cells, producing a electric car that could out-accelerate most gasoline sports cars while traveling over 320 kilometers on a single charge, numbers no electric car before it had come close to matching.\n\nThe Roadster sold only a few thousand units and lost the company money on every one, but it fundamentally changed public perception of what an electric car could be, fast and genuinely desirable rather than a compromise. The attention it drew gave Tesla the credibility to raise the capital for its far higher-volume Model S and Model 3, and pushed established automakers to take electric vehicles seriously as a mainstream product rather than a regulatory sideshow.",
+      "description_ru": "Электромобили имели, в целом заслуженную, репутацию медленных, маломощных по запасу хода и скучных машин — нишевый выбор для готовых на компромисс пассажиров пригородных поездок, а не автомобиль, о котором кто-то мечтал. Стартап Tesla Motors построил Roadster на шасси спорткара Lotus и тысячах мелких литий-ионных элементов ноутбучного типа, получив электромобиль, обгонявший в разгоне большинство бензиновых спорткаров и проезжавший свыше 320 километров на одной зарядке — показатели, которых не достигал ни один электромобиль прежде.\n\nRoadster разошёлся лишь несколькими тысячами экземпляров и приносил компании убыток на каждой проданной машине, но коренным образом изменил общественное представление о том, каким может быть электромобиль — быстрым и по-настоящему желанным, а не компромиссом. Внимание, привлечённое моделью, дало Tesla убедительность для привлечения капитала под куда более массовые Model S и Model 3 и заставило устоявшихся автопроизводителей воспринять электромобили всерьёз как массовый продукт, а не нормативную побочную линию.",
+      "source": "https://en.wikipedia.org/wiki/Tesla_Roadster_(first_generation)",
+      "tags": [
+        "American 🇺🇸",
+        "USA",
+        "Machinery",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    }
+  ],
+  "filename": "automotive.json"
+}
