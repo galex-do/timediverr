@@ -1,6 +1,6 @@
 {
   "filename": "oil.json",
-  "description": "Dataset imported with 21 events",
+  "description": "Dataset imported with 27 events",
   "events": [
     {
       "date": "01.01.2900",
@@ -254,6 +254,25 @@
       "type": "political"
     },
     {
+      "date": "07.12.1941",
+      "era": "AD",
+      "latitude": 21.3469,
+      "longitude": -157.9776,
+      "name": "A US oil embargo on Japan leads to the attack on Pearl Harbor",
+      "name_ru": "Нефтяное эмбарго США против Японии приводит к атаке на Пёрл-Харбор",
+      "description": "Japan had almost no oil of its own and depended on American shipments for roughly eighty percent of its supply, even as its forces fought a grinding war in China. When Japan pushed troops into French Indochina in 1941, the United States froze Japanese assets and cut off oil exports entirely, a move meant to force a withdrawal but one that instead left Japan's military with barely a year or two of fuel reserves.\n\nJapanese commanders concluded that without a fast, decisive strike to seize the oil fields of the Dutch East Indies, their navy and air force would simply run dry within months. To clear the American Pacific Fleet out of the way first, Japan launched a surprise attack on Pearl Harbor, pulling the United States directly into the war. The embargo meant to prevent conflict ended up triggering the very war it was designed to avoid.",
+      "description_ru": "У Японии почти не было собственной нефти, и она зависела от американских поставок примерно на восемьдесят процентов своего потребления, даже ведя изнурительную войну в Китае. Когда в 1941 году японские войска вошли во Французский Индокитай, США заморозили японские активы и полностью прекратили экспорт нефти — рассчитывая вынудить Японию отступить, но на деле оставив её армию и флот с запасом топлива едва на год-два.\n\nЯпонское командование решило, что без быстрого и решительного удара по нефтяным месторождениям Голландской Ост-Индии флот и авиация попросту останутся без топлива за считаные месяцы. Чтобы сначала убрать с пути американский Тихоокеанский флот, Япония нанесла внезапный удар по Пёрл-Харбору, втянув США прямо в войну. Эмбарго, задуманное ради предотвращения конфликта, в итоге само спровоцировало войну, которую должно было не допустить.",
+      "source": "https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor",
+      "tags": [
+        "American",
+        "Japanese",
+        "Oil",
+        "Military",
+        "Political"
+      ],
+      "type": "military"
+    },
+    {
       "date": "01.05.1951",
       "era": "AD",
       "latitude": 35.6892,
@@ -272,6 +291,44 @@
         "Revolution"
       ],
       "type": "political"
+    },
+    {
+      "date": "15.01.1956",
+      "era": "AD",
+      "latitude": 4.9167,
+      "longitude": 6.3333,
+      "name": "Shell strikes oil at Oloibiri, launching Nigeria's petroleum era",
+      "name_ru": "Shell находит нефть в Олойбири, начиная нефтяную эру Нигерии",
+      "description": "After years of fruitless exploration across the Niger Delta, geologists for Shell-BP finally struck commercial quantities of oil at the village of Oloibiri, the first successful well anywhere in Nigeria. Exports began within two years, and oil quickly displaced agricultural goods like palm oil and cocoa as the country's dominant source of export revenue, reshaping its economy just as Nigeria approached independence from Britain.\n\nThe wealth that followed never reached the Niger Delta communities living closest to the wells, who instead endured decades of oil spills, gas flaring, and polluted farmland and fishing waters. Grievances over this imbalance fed the Ogoni protest movement of the 1990s, led by writer Ken Saro-Wiwa, and years of militant unrest across the delta, making Oloibiri both the birthplace of Nigeria's oil wealth and a lasting symbol of its uneven and contested costs.",
+      "description_ru": "После долгих лет безуспешной разведки по всей дельте Нигера геологи Shell-BP наконец обнаружили промышленные запасы нефти у деревни Олойбири — первую успешную скважину в Нигерии. Экспорт начался уже через два года, и нефть быстро вытеснила пальмовое масло и какао в роли главного источника экспортной выручки страны, перекроив её экономику как раз накануне обретения независимости от Британии.\n\nБогатство, пришедшее вслед за этим, так и не дошло до общин дельты Нигера, живущих ближе всего к скважинам: вместо этого они десятилетиями страдали от разливов нефти, сжигания попутного газа и отравленных полей и рыбных угодий. Обида за это неравенство подпитала протестное движение огони 1990-х во главе с писателем Кеном Саро-Вивой и годы вооружённых волнений по всей дельте, сделав Олойбири одновременно колыбелью нефтяного богатства Нигерии и стойким символом его неравного и спорного бремени.",
+      "source": "https://en.wikipedia.org/wiki/Oloibiri_Oilfield",
+      "tags": [
+        "Nigerian",
+        "British Empire",
+        "Oil",
+        "Economic",
+        "Ecology"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "26.09.1959",
+      "era": "AD",
+      "latitude": 46.5886,
+      "longitude": 125.0032,
+      "name": "The Daqing oilfield frees China from dependence on imported oil",
+      "name_ru": "Месторождение Дацин освобождает Китай от зависимости от импортной нефти",
+      "description": "Chinese geologists drilling in the marshy plains of Heilongjiang, working from a theory that oil could form in inland basins rather than only along ancient seas, struck a massive reservoir just before the tenth anniversary of the People's Republic, and named it Daqing, \"great celebration.\" Until then China had relied heavily on Soviet oil, a dependence that worried Mao's government as relations with Moscow soured.\n\nTens of thousands of workers and demobilized soldiers were mobilized to build the field by hand in brutal winter conditions, turning Daqing into a propaganda symbol of self-reliant industrial development, the \"Daqing spirit\" cited for decades in Chinese political campaigns. Within a few years Daqing alone supplied most of China's crude oil, making the country oil self-sufficient for the first time and remaining one of its largest producing fields for over half a century afterward.",
+      "description_ru": "Китайские геологи, бурившие в заболоченных равнинах Хэйлунцзяна и опиравшиеся на теорию о том, что нефть может формироваться и во внутриконтинентальных впадинах, а не только вдоль древних морей, незадолго до десятой годовщины КНР наткнулись на гигантский резервуар и назвали его Дацин — «великое торжество». До этого Китай сильно зависел от советской нефти — зависимость, тревожившая правительство Мао на фоне охлаждения отношений с Москвой.\n\nДесятки тысяч рабочих и демобилизованных солдат были брошены на освоение месторождения вручную в суровые зимние морозы, превратив Дацин в пропагандистский символ опоры на собственные силы — «дух Дацина» десятилетиями использовали в китайских политических кампаниях. Уже через несколько лет одно только месторождение давало большую часть китайской нефти, впервые сделав страну нефтяной самодостаточной и оставаясь одним из крупнейших её промыслов больше полувека.",
+      "source": "https://en.wikipedia.org/wiki/Daqing_Oil_Field",
+      "tags": [
+        "Chinese",
+        "Oil",
+        "Engineering ⚙️",
+        "Industry",
+        "Economic"
+      ],
+      "type": "historic"
     },
     {
       "date": "14.09.1960",
@@ -332,6 +389,47 @@
         "Political",
         "Economic",
         "Crisis"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "08.06.1974",
+      "era": "AD",
+      "latitude": 24.7136,
+      "longitude": 46.6753,
+      "name": "A US-Saudi deal ties the dollar to oil",
+      "name_ru": "Соглашение США и Саудовской Аравии привязывает доллар к нефти",
+      "description": "With oil prices quadrupled after the 1973 embargo and billions of dollars suddenly flowing into Saudi coffers, the United States needed a way to keep that money flowing back into the American financial system rather than draining dollars out of it. Washington and Riyadh struck an agreement in which Saudi Arabia would continue pricing its oil exclusively in dollars and reinvest much of its oil revenue into US Treasury bonds, in exchange for American military support and equipment.\n\nOther OPEC members followed Saudi Arabia's lead, and pricing oil in dollars became the global norm, a system that came to be called the petrodollar. The arrangement gave the dollar a central, durable role in world trade well beyond America's own economic weight, let the United States finance deficits more cheaply than almost any other country, and tied Saudi and American interests together for decades to come.",
+      "description_ru": "Когда после эмбарго 1973 года цены на нефть выросли вчетверо и в саудовскую казну хлынули миллиарды долларов, Соединённым Штатам потребовался способ вернуть эти деньги в американскую финансовую систему, а не дать долларам утечь из неё. Вашингтон и Эр-Рияд заключили соглашение, по которому Саудовская Аравия продолжала назначать цену на свою нефть исключительно в долларах и вкладывала значительную часть нефтяных доходов в облигации казначейства США в обмен на американскую военную поддержку и технику.\n\nПримеру Саудовской Аравии последовали другие члены ОПЕК, и ценообразование нефти в долларах стало мировой нормой — систему прозвали «нефтедолларом». Эта договорённость закрепила за долларом центральную и устойчивую роль в мировой торговле, намного превышающую собственный экономический вес Америки, позволила США финансировать дефициты дешевле почти любой другой страны и на десятилетия связала интересы Саудовской Аравии и США.",
+      "source": "https://en.wikipedia.org/wiki/Petrodollar_recycling",
+      "tags": [
+        "American",
+        "Saudi Arabia",
+        "Oil",
+        "Economic",
+        "Currency 🪙",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "16.01.1979",
+      "era": "AD",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "name": "The Iranian Revolution triggers a second global oil shock",
+      "name_ru": "Иранская революция вызывает второй мировой нефтяной шок",
+      "description": "As revolution engulfed Iran and the Shah fled the country, Iranian oil workers went on strike and the country's oil exports collapsed almost overnight, removing a major share of the world's supply from the market within weeks. Although the actual physical shortfall was smaller than the shortages of 1973, panic buying and speculation drove oil prices to more than double over the following year.\n\nLong lines returned to gas stations across the United States, inflation surged worldwide, and the crisis contributed to a deep recession in several industrialized economies. The shock also hardened a lasting shift away from oil in electricity generation, pushed Western governments to build strategic petroleum reserves as a buffer against future disruptions, and showed that a single oil-producing nation's internal politics could still shake the entire global economy, even years after the 1973 embargo had made the danger clear.",
+      "description_ru": "Пока революция охватывала Иран, а шах бежал из страны, иранские нефтяники объявили забастовку, и экспорт нефти из страны почти мгновенно рухнул, за несколько недель убрав с рынка значительную долю мировых поставок. Хотя реальный физический дефицит был меньше, чем во время нехватки 1973 года, паническая скупка и спекуляции за следующий год подняли цену на нефть более чем вдвое.\n\nК американским автозаправкам вернулись длинные очереди, по всему миру ускорилась инфляция, а кризис способствовал глубокой рецессии в нескольких промышленно развитых странах. Шок также закрепил долгосрочный отказ от нефти в электрогенерации, подтолкнул западные правительства к созданию стратегических нефтяных резервов на случай будущих перебоев и показал, что внутренняя политика всего одной страны-производителя способна пошатнуть всю мировую экономику — даже спустя годы после того, как эмбарго 1973 года уже ясно продемонстрировало эту опасность.",
+      "source": "https://en.wikipedia.org/wiki/1979_oil_crisis",
+      "tags": [
+        "Iranian",
+        "American",
+        "Oil",
+        "Political",
+        "Economic",
+        "Crisis",
+        "Revolution"
       ],
       "type": "political"
     },
@@ -412,6 +510,24 @@
         "Economic"
       ],
       "type": "scientific"
+    },
+    {
+      "date": "20.04.2020",
+      "era": "AD",
+      "latitude": 36.0067,
+      "longitude": -96.7667,
+      "name": "Oil prices turn negative for the first time in history",
+      "name_ru": "Цены на нефть впервые в истории уходят в минус",
+      "description": "As the COVID-19 pandemic shut down travel and industry worldwide, demand for oil collapsed so sharply that storage tanks at Cushing, Oklahoma, the physical delivery point for the main US oil benchmark, were close to completely full. Traders holding contracts for May delivery had nowhere left to put the oil they would be obligated to take, and as the contract's expiration approached, they grew desperate enough to pay buyers to take it off their hands.\n\nThe benchmark price briefly collapsed to roughly minus thirty-seven dollars a barrel, meaning sellers paid buyers for the privilege of not receiving oil, an outcome no energy trader had ever seen and few had thought possible. The episode exposed how exposed the physical oil market had become to finance and storage logistics rather than supply and demand alone, and it remains the starkest single illustration of how completely a pandemic could upend even the world's most essential commodity market.",
+      "description_ru": "Когда пандемия COVID-19 остановила путешествия и промышленность по всему миру, спрос на нефть обрушился настолько резко, что хранилища в Кушинге, штат Оклахома — физической точке поставки по основному американскому нефтяному эталону, — оказались почти полностью заполнены. Трейдерам, державшим контракты на майскую поставку, было попросту некуда девать нефть, которую они были обязаны принять, и по мере приближения истечения контракта они дошли до того, что были готовы платить покупателям, лишь бы те забрали её.\n\nЭталонная цена ненадолго обрушилась примерно до минус тридцати семи долларов за баррель: продавцы платили покупателям за то, чтобы те не забирали нефть, — исход, которого ни один нефтяной трейдер прежде не видел и мало кто считал возможным. Этот эпизод показал, насколько физический нефтяной рынок стал зависим от финансов и логистики хранения, а не только от спроса и предложения, и остаётся самым ярким примером того, как пандемия способна перевернуть даже важнейший товарный рынок мира.",
+      "source": "https://en.wikipedia.org/wiki/West_Texas_Intermediate",
+      "tags": [
+        "American",
+        "Oil",
+        "Economic",
+        "Crisis"
+      ],
+      "type": "historic"
     }
   ]
 }
