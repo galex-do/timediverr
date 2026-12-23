@@ -1,0 +1,417 @@
+{
+  "filename": "oil.json",
+  "description": "Dataset imported with 21 events",
+  "events": [
+    {
+      "date": "01.01.2900",
+      "era": "BC",
+      "latitude": 33.6386,
+      "longitude": 42.8275,
+      "name": "Sumerians dig bitumen wells at Hit",
+      "name_ru": "Шумеры разрабатывают битумные колодцы в Хите",
+      "description": "On the Euphrates northwest of Babylon, natural seeps left pools of thick, black bitumen oozing from the ground at a town the Sumerians called Id, later Hit. Builders scooped it out, heated it until workable, and used it to waterproof reed and wooden boats, caulk brickwork, and bind the layered mudbrick of ziggurats and city walls.\n\nHit's bitumen supplied construction projects across Mesopotamia for millennia, including, later sources claimed, the walls of Babylon itself. The wells kept running for so long that Assyrian scribes still recorded them a thousand years later, and locals were still hauling bitumen out of the ground when Herodotus and other Greek writers passed through centuries after that.",
+      "description_ru": "На Евфрате к северо-западу от Вавилона природные выходы оставляли на поверхности лужи густого чёрного битума — в городе, который шумеры называли Ид, а позже Хит. Строители вычерпывали его, разогревали до вязкого состояния и использовали для гидроизоляции тростниковых и деревянных лодок, конопатки кладки и скрепления слоёв сырцового кирпича в зиккуратах и городских стенах.\n\nБитум Хита веками снабжал стройки по всей Месопотамии, включая, по более поздним свидетельствам, стены самого Вавилона. Колодцы работали так долго, что ассирийские писцы фиксировали их ещё тысячу лет спустя, а местные жители продолжали добывать битум и во времена, когда через эти края проезжал Геродот.",
+      "source": "https://en.wikipedia.org/wiki/Hit,_Iraq",
+      "tags": [
+        "Sumerian",
+        "Mesopotamian",
+        "Oil",
+        "Building 🏠",
+        "Engineering ⚙️"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.0673",
+      "era": "AD",
+      "latitude": 41.0082,
+      "longitude": 28.9784,
+      "name": "Byzantine engineers unleash Greek fire on an Arab fleet",
+      "name_ru": "Византийские инженеры обрушивают греческий огонь на арабский флот",
+      "description": "As an Umayyad fleet besieged Constantinople, Byzantine engineers deployed a secret incendiary weapon, a liquid fuel sprayed from bronze tubes mounted on ships, that burst into flame on contact and kept burning even on water. The formula, likely built around distilled naphtha along with sulfur and other additives, was guarded so closely that it died with the Byzantine Empire, and no one has ever fully reconstructed it.\n\nThe weapon broke the Arab siege and helped save Constantinople, buying the empire centuries more life at a moment it looked finished. Word of a fire that water could not extinguish spread fear through every navy that faced Byzantium afterward, and Greek fire remains history's clearest example of petroleum turned directly into decisive military technology.",
+      "description_ru": "Пока флот Омейядов осаждал Константинополь, византийские инженеры применили секретное зажигательное оружие — жидкое горючее, которое выбрасывали из бронзовых труб, установленных на кораблях; оно вспыхивало при контакте и продолжало гореть даже на воде. Формула, вероятно основанная на перегнанной нафте с добавлением серы и других веществ, хранилась в такой тайне, что исчезла вместе с Византийской империей, и никто так и не смог полностью её восстановить.\n\nОружие сорвало арабскую осаду и помогло спасти Константинополь, подарив империи ещё несколько веков жизни в момент, когда её уже считали обречённой. Слух об огне, который не гасит вода, наводил страх на любой флот, впоследствии сталкивавшийся с Византией, и греческий огонь остаётся самым ярким примером того, как нефть напрямую превратилась в решающую военную технологию.",
+      "source": "https://en.wikipedia.org/wiki/Greek_fire",
+      "tags": [
+        "Byzantine",
+        "Arabian",
+        "Oil",
+        "Military",
+        "Engineering ⚙️",
+        "Technology"
+      ],
+      "type": "military"
+    },
+    {
+      "date": "01.12.1298",
+      "era": "AD",
+      "latitude": 40.4093,
+      "longitude": 49.8671,
+      "name": "Marco Polo describes Baku's oil springs",
+      "name_ru": "Марко Поло описывает нефтяные источники Баку",
+      "description": "Dictating his travel memoir from a Genoese prison, Marco Polo told his ghostwriter of a fountain near Baku that gushed oil in such quantity that camel-loads of it could be drawn off at once. He noted it was not fit for eating but burned well and was prized for anointing camels afflicted with mange, and that people traveled great distances just to fetch it.\n\nThe account is one of the earliest written European records of petroleum being extracted and traded at scale, long before anyone imagined burning it for light or power. Baku's oil seeps had already supplied the region's lamps and medicine for generations by Polo's time, and the city would still be sitting on the same oil-bearing ground when, nearly six centuries later, it became the center of the world's first great oil boom.",
+      "description_ru": "Диктуя в генуэзской тюрьме воспоминания о странствиях, Марко Поло рассказал писцу об источнике близ Баку, из которого нефть била в таком изобилии, что её можно было разом набирать целыми караванами верблюдов. Он отметил, что в пищу она не годится, зато хорошо горит и ценится для смазывания верблюдов, больных чесоткой, и что за ней приезжают издалека.\n\nЭто один из самых ранних письменных европейских свидетельств о нефти, которую добывали и продавали в заметных масштабах, задолго до того, как её стали жечь ради света или силы. Нефтяные источники Баку уже поколениями снабжали регион топливом для ламп и лекарствами ко временам Поло, а спустя почти шесть веков тот же нефтеносный край станет центром первого в мире большого нефтяного бума.",
+      "source": "https://en.wikipedia.org/wiki/The_Travels_of_Marco_Polo",
+      "tags": [
+        "Azerbaijani",
+        "Italian",
+        "Oil",
+        "Trade",
+        "Marco Polo 👤"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1683",
+      "era": "AD",
+      "latitude": 40.4833,
+      "longitude": 50.0,
+      "name": "A German traveler records the eternal fires of Absheron",
+      "name_ru": "Немецкий путешественник описывает вечные огни Апшерона",
+      "description": "On the Absheron Peninsula near Baku, natural gas seeping from the rock had burned in scattered flames for as long as anyone could remember, phenomena that Zoroastrian and, later, Hindu and Sikh traders traveling the Caspian trade routes treated as sacred. Visiting in 1683, the German traveler Engelbert Kaempfer recorded seeing seven such holes burning steadily across the peninsula, one of the first detailed Western accounts of the site.\n\nPilgrims eventually built a walled fire temple, the Ateshgah, around one of the strongest flames, with cells for resident monks and inscriptions in Sanskrit, Persian, and Punjabi left by visitors over the centuries. The temple's fire finally went dark in 1969, choked out after nearly a century of oil and gas extraction had drained the underground reservoir that once fed it.",
+      "description_ru": "На Апшеронском полуострове близ Баку природный газ, просачивавшийся сквозь породу, горел разрозненными огнями столько, сколько помнили люди, — зороастрийцы, а позже индуистские и сикхские торговцы на каспийских путях считали эти огни священными. В 1683 году немецкий путешественник Энгельберт Кемпфер, посетивший эти места, описал семь таких непрерывно горящих отверстий — одно из первых подробных западных свидетельств об этом месте.\n\nСо временем паломники возвели вокруг одного из самых сильных огней обнесённый стеной храм огня, Атешгях, с кельями для монахов и надписями на санскрите, фарси и панджаби, оставленными посетителями за века. Огонь храма окончательно погас в 1969 году, задушенный почти столетием добычи нефти и газа, истощившей подземный резервуар, некогда его питавший.",
+      "source": "https://en.wikipedia.org/wiki/Ateshgah_of_Baku",
+      "tags": [
+        "Azerbaijani",
+        "Oil",
+        "Religious",
+        "Legend"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "01.01.1823",
+      "era": "AD",
+      "latitude": 43.75,
+      "longitude": 44.65,
+      "name": "The Dubinin brothers build an early oil refinery in the Caucasus",
+      "name_ru": "Братья Дубинины строят одну из первых нефтеперегонных установок на Кавказе",
+      "description": "Near the North Caucasus settlement of Mozdok, three serf brothers named Dubinin, who had learned the principles of distillation making pine tar, built a brick furnace with an iron still to heat crude oil and condense its vapors. The process separated out a lighter fraction useful for lamps from the heavier tar left behind, among the earliest known attempts anywhere to refine petroleum into a distinct, usable fuel rather than burning or applying it raw.\n\nThe Dubinins' refinery remained a small, local operation and left no lasting industry behind it, overshadowed decades later by larger refineries built in Romania and the United States. It stands nonetheless as one of the first concrete steps from crude oil as a curiosity toward crude oil as an industrial feedstock, built a generation before the word \"petroleum industry\" meant anything at all.",
+      "description_ru": "Близ северокавказского селения Моздок трое крепостных братьев Дубининых, знавших толк в перегонке смолы для дёгтя, построили кирпичную печь с железным кубом для нагрева сырой нефти и конденсации паров. Процесс отделял более лёгкую фракцию, пригодную для ламп, от тяжёлого остатка — одна из первых известных попыток в мире превратить нефть не в сырьё для прямого использования, а в отдельное переработанное топливо.\n\nУстановка Дубининых осталась скромным местным промыслом и не породила устойчивой отрасли, уступив десятилетия спустя более крупным заводам в Румынии и США. Но именно она стала одним из первых реальных шагов от нефти как диковинки к нефти как промышленному сырью — за целое поколение до того, как выражение «нефтяная промышленность» вообще обрело смысл.",
+      "source": "https://en.wikipedia.org/wiki/History_of_the_petroleum_industry",
+      "tags": [
+        "Russian Empire",
+        "Caucasus",
+        "Oil",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1853",
+      "era": "AD",
+      "latitude": 50.0412,
+      "longitude": 21.9991,
+      "name": "Łukasiewicz distills kerosene and lights the first oil lamp",
+      "name_ru": "Лукасевич получает керосин и зажигает первую нефтяную лампу",
+      "description": "Polish pharmacist Ignacy Łukasiewicz refined a method for distilling crude oil into a clean-burning lamp fuel he called kerosene, then designed a lamp built specifically to burn it safely and steadily. He demonstrated the lamp publicly in a Lwów hospital, where it lit an emergency nighttime operation, a far brighter and cheaper light than the whale oil and tallow candles hospitals relied on at the time.\n\nŁukasiewicz followed the lamp with Europe's first oil well, hand-dug in 1854, and a refinery to supply kerosene at commercial scale. Kerosene lighting spread rapidly across Europe and America over the following decade, creating the first real market for petroleum and setting the stage for a drilling industry that, within a few years, would start searching the ground specifically for crude oil rather than stumbling onto it by accident.",
+      "description_ru": "Польский аптекарь Игнаций Лукасевич разработал способ перегонки сырой нефти в чистое ламповое топливо, названное керосином, а затем сконструировал лампу, рассчитанную именно на него. Он публично продемонстрировал лампу во львовской больнице, где при её свете провели срочную ночную операцию — свет оказался куда ярче и дешевле, чем у китового жира и сальных свечей, которыми тогда пользовались больницы.\n\nВслед за лампой Лукасевич в 1854 году выкопал первую в Европе нефтяную скважину и построил нефтеперерабатывающий завод для промышленного выпуска керосина. Керосиновое освещение быстро распространилось по Европе и Америке в следующем десятилетии, создав первый настоящий рынок нефти и заложив основу для буровой отрасли, которая вскоре начала целенаправленно искать нефть в земле, а не натыкаться на неё случайно.",
+      "source": "https://en.wikipedia.org/wiki/Ignacy_%C5%81ukasiewicz",
+      "tags": [
+        "Polish",
+        "Oil",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology",
+        "Medicine"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "27.08.1859",
+      "era": "AD",
+      "latitude": 41.557,
+      "longitude": -79.6753,
+      "name": "Drake's Well launches the American oil industry",
+      "name_ru": "Скважина Дрейка запускает американскую нефтяную промышленность",
+      "description": "Hired by a group of investors convinced that crude oil, until then skimmed off springs for patent medicine, could be struck underground like water or brine, Edwin Drake adapted salt-well drilling techniques and drove a pipe down through loose rock near Titusville, Pennsylvania. At just under twenty-two meters, the drill struck oil, and crude rose to within feet of the surface, where a pump could lift it out continuously.\n\nDrake never patented his method and died in poverty, but his well proved that oil could be drilled for deliberately and extracted in steady volume, not merely gathered as a byproduct of other work. Word of the strike triggered a drilling rush across the region within months, and Pennsylvania's oil fields supplied most of the world's kerosene for the next two decades, marking the start of petroleum's industrial age.",
+      "description_ru": "Группа инвесторов наняла Эдвина Дрейка, веря, что нефть, которую прежде просто снимали с поверхности родников для патентованных снадобий, можно добывать из-под земли, как воду или рассол. Дрейк приспособил технику бурения соляных скважин и забил трубу в рыхлую породу близ Тайтусвилла в Пенсильвании. На глубине неполных двадцати двух метров бур наткнулся на нефть, которая поднялась почти до самой поверхности, откуда её можно было непрерывно откачивать насосом.\n\nДрейк так и не запатентовал свой метод и умер в бедности, но его скважина доказала, что нефть можно целенаправленно бурить и добывать стабильным потоком, а не собирать как побочный продукт. Весть о находке за считаные месяцы вызвала буровую лихорадку по всему региону, и пенсильванские промыслы следующие два десятилетия снабжали керосином большую часть мира, открыв индустриальную эпоху нефти.",
+      "source": "https://en.wikipedia.org/wiki/Drake_Well",
+      "tags": [
+        "American",
+        "Oil",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology",
+        "Mining"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "10.01.1870",
+      "era": "AD",
+      "latitude": 41.4993,
+      "longitude": -81.6944,
+      "name": "Rockefeller founds Standard Oil",
+      "name_ru": "Рокфеллер основывает Standard Oil",
+      "description": "John D. Rockefeller and his partners incorporated Standard Oil in Cleveland at a moment when dozens of small refineries were driving kerosene prices and profits down through chaotic competition. Rockefeller bought out or crushed rival refiners one by one, negotiated secret freight rebates with railroads that undercut everyone else's shipping costs, and consolidated the industry into a single, tightly run trust.\n\nWithin two decades Standard Oil controlled roughly ninety percent of American oil refining, setting prices and terms across an entire industry other companies could barely enter. The company became the defining example of a monopoly trust and the direct target of the Sherman Antitrust Act, and in 1911 the United States Supreme Court ordered it broken into more than thirty separate companies, several of which, including Exxon and Chevron, remain among the world's largest oil firms today.",
+      "description_ru": "Джон Д. Рокфеллер с партнёрами учредил в Кливленде компанию Standard Oil в момент, когда десятки мелких нефтеперерабатывающих заводов в хаотичной конкуренции обрушивали цены на керосин и собственную прибыль. Рокфеллер скупал или вытеснял конкурентов одного за другим, добивался от железных дорог тайных скидок на перевозку, недоступных остальным, и свёл отрасль в единый, жёстко управляемый трест.\n\nЗа два десятилетия Standard Oil контролировала около девяноста процентов нефтепереработки США, диктуя цены и условия целой отрасли, куда другим компаниям было почти не пробиться. Компания стала хрестоматийным примером монополистического треста и главной мишенью антимонопольного закона Шермана, а в 1911 году Верховный суд США постановил разделить её более чем на тридцать отдельных компаний, часть которых, включая Exxon и Chevron, и сегодня остаются крупнейшими нефтяными корпорациями мира.",
+      "source": "https://en.wikipedia.org/wiki/Standard_Oil",
+      "tags": [
+        "American",
+        "Oil",
+        "Economic",
+        "Currency 🪙",
+        "Industry"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1879",
+      "era": "AD",
+      "latitude": 40.3777,
+      "longitude": 49.892,
+      "name": "The Nobel brothers turn Baku into the world's oil capital",
+      "name_ru": "Братья Нобель превращают Баку в мировую нефтяную столицу",
+      "description": "Swedish industrialists Robert and Ludvig Nobel, brothers of Alfred Nobel, invested in Baku's chaotic hand-dug oil fields and rebuilt them around modern drilling rigs, pipelines, and the world's first purpose-built oil tanker, which moved crude across the Caspian without the leaking wooden barrels everyone else still used. Their company, Branobel, brought systematic engineering to a business that had, until then, run on improvisation.\n\nBaku's output exploded under this investment, and by 1900 the city, ringed by forests of wooden derricks and black with soot in its workers' district known as Black Town, was producing close to half the world's oil. The boom drew workers from across the Russian Empire into brutal conditions that fed labor unrest for decades, including early organizing by a young Joseph Stalin, and made Baku a strategic prize that outside powers would fight over well into the twentieth century.",
+      "description_ru": "Шведские промышленники Роберт и Людвиг Нобель, братья Альфреда Нобеля, вложились в хаотичные бакинские нефтяные промыслы и перестроили их вокруг современных буровых вышек, трубопроводов и первого в мире специально построенного нефтеналивного танкера, перевозившего сырую нефть через Каспий без текущих деревянных бочек, которыми пользовались все остальные. Их компания, Branobel, внесла системную инженерию в дело, прежде державшееся на импровизации.\n\nПри таких вложениях добыча в Баку резко выросла, и к 1900 году город, окружённый лесом деревянных вышек и закопчённый в рабочем квартале, прозванном Чёрным городом, давал почти половину мировой нефти. Бум привлёк рабочих со всей Российской империи в тяжелейшие условия, десятилетиями подпитывавшие трудовые волнения, включая раннюю агитацию молодого Иосифа Сталина, и сделал Баку стратегическим призом, за который внешние силы боролись ещё весь двадцатый век.",
+      "source": "https://en.wikipedia.org/wiki/Branobel",
+      "tags": [
+        "Swedish",
+        "Russian Empire",
+        "Azerbaijani",
+        "Oil",
+        "Industry",
+        "Engineering ⚙️"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "10.01.1901",
+      "era": "AD",
+      "latitude": 30.0783,
+      "longitude": -94.1097,
+      "name": "The Spindletop gusher starts the Texas oil boom",
+      "name_ru": "Фонтан Спиндлтоп запускает техасский нефтяной бум",
+      "description": "Drillers working a salt dome south of Beaumont, Texas, hit a reservoir under such pressure that oil erupted more than thirty meters into the air, a single well flowing faster than every other well in the United States combined and taking nine days to bring under control. No one in Texas had seen anything like it, and the scale of the find instantly rewrote what an oil discovery could mean.\n\nSpindletop ignited a drilling rush that filled the surrounding fields with derricks within weeks, gave birth to companies that became Texaco and Gulf Oil, and crashed the price of oil so low that it was suddenly cheap enough to replace coal in ships, factories, and locomotives. The gusher turned Texas into a major oil-producing state almost overnight and announced the twentieth century as the first era whose economy would run on abundant, cheap petroleum.",
+      "description_ru": "Буровики, работавшие на соляном куполе южнее Бомонта в Техасе, вскрыли пласт под таким давлением, что нефть ударила фонтаном выше тридцати метров — одна скважина давала больше нефти, чем все остальные скважины США вместе взятые, и её удалось обуздать лишь через девять дней. Ничего подобного в Техасе прежде не видели, и масштаб находки мгновенно изменил представления о том, чем вообще может быть нефтяное открытие.\n\nСпиндлтоп вызвал буровую лихорадку, за считаные недели уставившую окрестные поля вышками, дал начало компаниям, ставшим впоследствии Texaco и Gulf Oil, и обрушил цену на нефть настолько, что она внезапно стала дешевле угля для судов, заводов и паровозов. Фонтан почти мгновенно превратил Техас в крупный нефтедобывающий штат и возвестил двадцатый век как первую эпоху, чья экономика будет работать на дешёвой и обильной нефти.",
+      "source": "https://en.wikipedia.org/wiki/Spindletop",
+      "tags": [
+        "American",
+        "Oil",
+        "Mining",
+        "Engineering ⚙️",
+        "Economic"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "26.05.1908",
+      "era": "AD",
+      "latitude": 31.95,
+      "longitude": 49.3,
+      "name": "Oil strikes in Persia found the Anglo-Persian Oil Company",
+      "name_ru": "Нефтяной фонтан в Персии даёт начало Anglo-Persian Oil Company",
+      "description": "After years and most of his fortune spent on fruitless drilling across Persia, British speculator William Knox D'Arcy was on the verge of abandoning the search when his crew struck a gusher at Masjed Soleyman, the first major oil find anywhere in the Middle East. D'Arcy's concession became the Anglo-Persian Oil Company, later renamed BP, built around oil the British government soon judged too strategically important to leave in private hands alone.\n\nJust before the First World War, First Lord of the Admiralty Winston Churchill pushed the government to buy a controlling stake in the company and convert the entire Royal Navy from coal to oil-fired ships, trading energy independence for a faster, longer-ranged fleet that depended entirely on Persian crude. That decision tied British military power to Middle Eastern oil for the rest of the century and set the template for the deep entanglement of oil, empire, and warfare that followed.",
+      "description_ru": "После многолетних поисков по всей Персии, поглотивших почти всё его состояние, британский предприниматель Уильям Нокс Дарси был готов отказаться от затеи, когда его бригада наткнулась на фонтан нефти у Масджеде-Солеймана — первую крупную нефтяную находку на Ближнем Востоке. Концессия Дарси превратилась в Anglo-Persian Oil Company, позже переименованную в BP, вокруг нефти, которую британское правительство вскоре сочло слишком стратегически важной, чтобы оставлять в частных руках.\n\nНакануне Первой мировой войны первый лорд Адмиралтейства Уинстон Черчилль добился выкупа государством контрольного пакета компании и перевода всего британского флота с угля на нефтяное топливо, выменяв энергетическую независимость на более быстрый и дальнобойный флот, полностью зависимый от персидской нефти. Это решение привязало британскую военную мощь к ближневосточной нефти на весь оставшийся век и задало образец тесного переплетения нефти, империи и войны на десятилетия вперёд.",
+      "source": "https://en.wikipedia.org/wiki/Anglo-Persian_Oil_Company",
+      "tags": [
+        "British Empire",
+        "Persian",
+        "Oil",
+        "Political",
+        "Military",
+        "Economic"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "03.03.1938",
+      "era": "AD",
+      "latitude": 26.3927,
+      "longitude": 50.1095,
+      "name": "Dammam Well No. 7 turns Saudi Arabia into an oil giant",
+      "name_ru": "Скважина Даммам №7 превращает Саудовскую Аравию в нефтяного гиганта",
+      "description": "American geologists working for a Saudi concession later known as Aramco had drilled six disappointing wells across the Arabian desert and were close to giving up when the seventh well, re-deepened after being nearly abandoned, broke through to a massive reservoir and began flowing oil in commercial quantities. The strike confirmed that the Arabian Peninsula sat atop the largest conventional oil reserves ever found anywhere in the world.\n\nKing Abdulaziz, whose kingdom had been desperately poor, suddenly commanded a resource that would fund its entire transformation over the following decades, from a sparsely populated desert state into one of the wealthiest nations on Earth. Saudi Arabia went on to become the world's largest oil exporter and the most influential single voice in global oil markets, a position it still holds.",
+      "description_ru": "Американские геологи саудовской концессии, позже ставшей Aramco, пробурили шесть разочаровывающих скважин по всей аравийской пустыне и были готовы сдаться, когда седьмую, почти заброшенную и добуренную до большей глубины, прорвало в гигантский резервуар, давший нефть в промышленных объёмах. Находка подтвердила, что под Аравийским полуостровом залегают крупнейшие в мире разведанные запасы обычной нефти.\n\nКороль Абдул-Азиз, чьё царство прежде отчаянно бедствовало, внезапно получил ресурс, который на десятилетия вперёд профинансирует полное преображение страны — из малонаселённого пустынного государства в одну из богатейших стран мира. Саудовская Аравия стала крупнейшим в мире экспортёром нефти и самым влиятельным голосом на мировом нефтяном рынке — позицию, которую удерживает до сих пор.",
+      "source": "https://en.wikipedia.org/wiki/Dammam_No._7",
+      "tags": [
+        "Saudi Arabia",
+        "American",
+        "Oil",
+        "Economic",
+        "Engineering ⚙️"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "18.03.1938",
+      "era": "AD",
+      "latitude": 19.4326,
+      "longitude": -99.1332,
+      "name": "Mexico nationalizes its oil industry",
+      "name_ru": "Мексика национализирует нефтяную отрасль",
+      "description": "After foreign-owned oil companies repeatedly ignored Mexican court rulings in favor of striking workers, President Lázaro Cárdenas seized their wells, refineries, and pipelines outright and placed the entire industry under state control through a new company, Pemex. Britain and the United States threatened retaliation and boycotted Mexican oil for years, but Cárdenas refused to reverse the decision, and ordinary Mexicans donated jewelry, livestock, and savings to help the government pay compensation and absorb the pressure.\n\nThe expropriation was the first time a developing country had successfully wrested its oil industry away from foreign corporations and made it stick, and it became a foundational act of Mexican national identity, still marked every year as a public holiday. The move inspired a wave of oil nationalizations across the developing world over the following decades, from Iran to Venezuela, as other producing nations followed Mexico's example in asserting control over their own resources.",
+      "description_ru": "После того как иностранные нефтяные компании раз за разом игнорировали решения мексиканских судов в пользу бастующих рабочих, президент Ласаро Карденас изъял их скважины, заводы и трубопроводы и передал всю отрасль под контроль государства через новую компанию Pemex. Британия и США пригрозили ответными мерами и годами бойкотировали мексиканскую нефть, но Карденас не отступил, а простые мексиканцы жертвовали украшения, скот и сбережения, помогая правительству выплатить компенсации и выдержать давление.\n\nЭкспроприация стала первым случаем, когда развивающаяся страна успешно и окончательно отобрала свою нефтяную отрасль у иностранных корпораций, и превратилась в основополагающий акт мексиканской национальной идентичности, который до сих пор отмечают государственным праздником. Этот шаг вдохновил волну национализаций нефти по всему развивающемуся миру в последующие десятилетия, от Ирана до Венесуэлы, где другие страны-производители последовали мексиканскому примеру в борьбе за контроль над собственными ресурсами.",
+      "source": "https://en.wikipedia.org/wiki/Mexican_oil_expropriation",
+      "tags": [
+        "Mexican",
+        "Oil",
+        "Political",
+        "Economic"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.05.1951",
+      "era": "AD",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "name": "Iran nationalizes its oil, triggering a crisis and a coup",
+      "name_ru": "Иран национализирует нефть, вызывая кризис и переворот",
+      "description": "Furious that the British-controlled Anglo-Iranian Oil Company paid Iran only a small fraction of its profits while paying the British government far more in taxes alone, Prime Minister Mohammad Mosaddegh pushed a bill through parliament nationalizing the company's oil fields and refinery. Britain responded with a global boycott of Iranian oil and froze Iranian assets abroad, crushing the country's main source of revenue almost overnight.\n\nAs the standoff dragged on and Mosaddegh's government weakened, British and American intelligence agencies organized a covert coup in 1953 that removed him from power and restored the Shah to firmer control, with Western companies regaining a share of Iranian oil soon after. The episode left deep and lasting resentment toward foreign interference in Iran, and historians widely trace a direct line from the 1953 coup to the revolution that overthrew the Shah twenty-six years later.",
+      "description_ru": "Возмущённый тем, что контролируемая британцами Anglo-Iranian Oil Company платила Ирану лишь малую долю прибыли, тогда как одни только налоги компании в пользу британского правительства были куда больше, премьер-министр Мохаммед Мосаддык провёл через парламент закон о национализации нефтяных промыслов и завода компании. Британия ответила мировым бойкотом иранской нефти и заморозила иранские активы за рубежом, почти мгновенно лишив страну главного источника дохода.\n\nКогда противостояние затянулось, а правительство Мосаддыка ослабло, британская и американская разведки в 1953 году организовали тайный переворот, отстранивший его от власти и укрепивший контроль шаха, после чего западные компании вскоре вернули себе долю иранской нефти. Этот эпизод оставил в Иране глубокую и стойкую неприязнь к иностранному вмешательству, и историки прослеживают прямую линию от переворота 1953 года к революции, свергнувшей шаха двадцать шесть лет спустя.",
+      "source": "https://en.wikipedia.org/wiki/Nationalization_of_the_Iranian_oil_industry",
+      "tags": [
+        "Iranian",
+        "British Empire",
+        "American",
+        "Oil",
+        "Political",
+        "Revolution"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "14.09.1960",
+      "era": "AD",
+      "latitude": 33.3152,
+      "longitude": 44.3661,
+      "name": "Five nations found OPEC to take back control of oil prices",
+      "name_ru": "Пять стран основывают ОПЕК, чтобы вернуть контроль над ценами на нефть",
+      "description": "For decades a handful of Western oil companies had set the price paid to producing countries unilaterally, cutting it whenever it suited them with no negotiation at all. When the companies cut posted prices yet again in 1960, Saudi Arabia, Iran, Iraq, Kuwait, and Venezuela met in Baghdad and formed the Organization of the Petroleum Exporting Countries to coordinate policy and bargain with the companies as a bloc instead of alone.\n\nOPEC had little real leverage in its early years, but it steadily grew to include most of the world's major oil exporters and built the institutional machinery that would let producing nations, rather than Western oil companies, set output and prices going forward. That shift in power took over a decade to fully show itself, but it laid the groundwork for OPEC's dramatic use of oil as a geopolitical weapon in 1973.",
+      "description_ru": "Десятилетиями горстка западных нефтяных компаний в одностороннем порядке устанавливала цену, которую платили странам-производителям, снижая её по своему усмотрению без каких-либо переговоров. Когда в 1960 году компании в очередной раз урезали справочные цены, Саудовская Аравия, Иран, Ирак, Кувейт и Венесуэла собрались в Багдаде и основали Организацию стран-экспортёров нефти, чтобы согласовывать политику и торговаться с компаниями единым блоком, а не поодиночке.\n\nВ первые годы у ОПЕК было мало реального влияния, но организация постепенно охватила большинство крупных нефтеэкспортёров мира и выстроила институциональный механизм, позволивший странам-производителям, а не западным компаниям, определять добычу и цены. Этот сдвиг власти проявился в полную силу лишь спустя больше десятилетия, но заложил основу для того, как ОПЕК эффектно использовала нефть в качестве геополитического оружия в 1973 году.",
+      "source": "https://en.wikipedia.org/wiki/OPEC",
+      "tags": [
+        "Saudi Arabia",
+        "Iranian",
+        "Iraqi",
+        "Venezuelan",
+        "Kuwaiti",
+        "Oil",
+        "Political",
+        "Economic"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "25.10.1969",
+      "era": "AD",
+      "latitude": 56.545,
+      "longitude": 3.21,
+      "name": "The Ekofisk strike opens the North Sea oil era",
+      "name_ru": "Открытие Экофиска начинает эпоху североморской нефти",
+      "description": "After years of expensive, mostly dry drilling in the rough, stormy waters of the North Sea, Phillips Petroleum's rig finally struck a massive field beneath the seabed off Norway, proving that offshore engineering could reach oil in conditions far harsher than the calm, shallow Gulf of Mexico waters offshore drilling had so far been limited to. Platforms at Ekofisk had to be built to survive waves and winter storms that had sunk ordinary ships.\n\nThe find transformed Norway almost overnight from a modest fishing and shipping economy into one of the world's wealthiest oil exporters, and the country channeled much of the revenue into a sovereign wealth fund that grew into the largest of its kind on Earth. Ekofisk also proved offshore drilling technology that soon spread to deeper and stormier waters worldwide, from the North Atlantic to Brazil's pre-salt fields.",
+      "description_ru": "После долгих лет дорогостоящего, по большей части безрезультатного бурения в бурных штормовых водах Северного моря буровая установка Phillips Petroleum наконец наткнулась на гигантское месторождение под морским дном у берегов Норвегии, доказав, что морская инженерия способна добраться до нефти в условиях куда более суровых, чем спокойные мелководья Мексиканского залива, которыми прежде ограничивалась офшорная добыча. Платформы Экофиска пришлось строить так, чтобы выдерживать волны и зимние штормы, топившие обычные суда.\n\nНаходка почти мгновенно превратила Норвегию из скромной рыболовной и судоходной экономики в одного из богатейших нефтеэкспортёров мира, а страна направила значительную часть доходов в суверенный фонд, ставший крупнейшим в своём роде на планете. Экофиск также обкатал офшорные технологии бурения, которые вскоре распространились на более глубокие и штормовые воды по всему миру — от Северной Атлантики до глубоководных месторождений Бразилии.",
+      "source": "https://en.wikipedia.org/wiki/Ekofisk_oil_field",
+      "tags": [
+        "Norwegian",
+        "American",
+        "Oil",
+        "Engineering ⚙️",
+        "Economic",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "17.10.1973",
+      "era": "AD",
+      "latitude": 24.4539,
+      "longitude": 54.3773,
+      "name": "The 1973 oil embargo turns petroleum into a geopolitical weapon",
+      "name_ru": "Нефтяное эмбарго 1973 года превращает нефть в геополитическое оружие",
+      "description": "In retaliation for Western support of Israel during the Yom Kippur War, Arab members of OPEC cut production and halted oil exports to the United States and other backers, quadrupling the global price of oil within months. Gas stations across the United States and Europe saw long lines, rationing, and empty pumps, and governments scrambled to respond with lowered speed limits, daylight-saving changes, and the first serious push toward energy conservation and alternative fuels.\n\nThe embargo proved that producing nations could inflict real economic pain on even the wealthiest importers simply by restricting supply, a lesson that reshaped global energy policy for a generation. It accelerated oil exploration outside the Middle East, from the North Sea to Alaska's North Slope, and left industrialized nations permanently more conscious of how deeply their economies depended on oil they did not control.",
+      "description_ru": "В ответ на западную поддержку Израиля во время войны Судного дня арабские члены ОПЕК сократили добычу и прекратили поставки нефти в США и другие страны-союзники Израиля, за несколько месяцев увеличив мировую цену нефти в четыре раза. У автозаправок США и Европы выстроились очереди, ввели нормирование топлива, а правительства спешно отвечали снижением скоростных ограничений, переводом часов и первыми серьёзными шагами к энергосбережению и альтернативным видам топлива.\n\nЭмбарго доказало, что страны-производители способны нанести реальный экономический урон даже богатейшим импортёрам простым ограничением поставок — урок, на поколение вперёд изменивший мировую энергетическую политику. Оно ускорило поиск нефти за пределами Ближнего Востока, от Северного моря до Северного склона Аляски, и навсегда усилило в промышленно развитых странах осознание того, насколько их экономика зависит от нефти, которую они не контролируют.",
+      "source": "https://en.wikipedia.org/wiki/1973_oil_crisis",
+      "tags": [
+        "Arabian",
+        "American",
+        "Oil",
+        "Political",
+        "Economic",
+        "Crisis"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "24.03.1989",
+      "era": "AD",
+      "latitude": 61.0784,
+      "longitude": -146.3483,
+      "name": "The Exxon Valdez spill devastates Alaska's coast",
+      "name_ru": "Разлив Exxon Valdez опустошает побережье Аляски",
+      "description": "Having left the shipping lane to avoid ice, the oil tanker Exxon Valdez struck a reef in Alaska's Prince William Sound and tore open its hull, spilling roughly forty million liters of crude into one of the richest and most pristine marine ecosystems in North America. Oil spread across more than a thousand kilometers of shoreline, killing hundreds of thousands of seabirds and marine mammals and devastating local fishing communities that depended on salmon and herring.\n\nThe cleanup dragged on for years and never fully succeeded, with oil still found buried in beach gravel decades later. The disaster led directly to the Oil Pollution Act of 1990, which mandated that new oil tankers be built with double hulls, and it remains the reference point for how a single shipping accident can permanently mark a region's environment and economy.",
+      "description_ru": "Отклонившись от маршрута, чтобы обойти льды, танкер Exxon Valdez напоролся на риф в проливе Принца Уильяма на Аляске и получил пробоину, вылив в одну из богатейших и чистейших морских экосистем Северной Америки около сорока миллионов литров сырой нефти. Нефтяное пятно растянулось более чем на тысячу километров побережья, погубив сотни тысяч морских птиц и млекопитающих и разорив местные рыбацкие общины, зависевшие от лосося и сельди.\n\nОчистка растянулась на годы и так и не увенчалась полным успехом: нефть находили в прибрежной гальке ещё десятилетия спустя. Катастрофа напрямую привела к принятию закона о загрязнении нефтью 1990 года, обязавшего строить новые танкеры с двойным корпусом, и остаётся эталонным примером того, как одна авария при перевозке способна навсегда отпечататься на экологии и экономике целого региона.",
+      "source": "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill",
+      "tags": [
+        "American",
+        "Oil",
+        "Disaster",
+        "Ecology",
+        "Political"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "10.01.1991",
+      "era": "AD",
+      "latitude": 29.3759,
+      "longitude": 47.9774,
+      "name": "Retreating Iraqi forces set Kuwait's oil fields ablaze",
+      "name_ru": "Отступающие иракские войска поджигают нефтяные промыслы Кувейта",
+      "description": "As the Gulf War turned against them, retreating Iraqi troops rigged roughly seven hundred Kuwaiti oil wells with explosives and set them on fire, an act of deliberate environmental warfare meant to deny the resource to anyone else and cover their withdrawal in smoke. The fires burned for months, releasing enormous plumes of black soot that darkened skies across the region and dropped oily rain as far away as the Himalayas.\n\nFirefighting teams from around the world, using techniques developed for earlier well fires, needed roughly eight months and specialized equipment to cap every burning well, consuming an estimated billion barrels of oil and causing one of the largest deliberate environmental disasters in modern history. The Kuwaiti fires became a stark demonstration of oil's power not only to build economies but to be weaponized as a tool of destruction.",
+      "description_ru": "Когда война в Персидском заливе обернулась против них, отступающие иракские войска заминировали около семисот кувейтских нефтяных скважин и подожгли их — акт намеренной экологической войны, призванный лишить противника ресурса и прикрыть отход дымовой завесой. Пожары бушевали месяцами, выбрасывая огромные шлейфы чёрной копоти, затемнявшие небо над всем регионом, и проливаясь маслянистым дождём вплоть до Гималаев.\n\nПожарным командам со всего мира, применявшим методы, отработанные на прежних скважинных пожарах, потребовалось около восьми месяцев и специальное оборудование, чтобы заглушить каждую горящую скважину — на это ушло, по оценкам, около миллиарда баррелей нефти, что сделало произошедшее одной из крупнейших намеренных экологических катастроф современности. Кувейтские пожары наглядно показали, что нефть способна не только строить экономики, но и служить орудием разрушения.",
+      "source": "https://en.wikipedia.org/wiki/Kuwaiti_oil_fires",
+      "tags": [
+        "Iraqi",
+        "Kuwaiti",
+        "Oil",
+        "Military",
+        "Disaster",
+        "Ecology"
+      ],
+      "type": "military"
+    },
+    {
+      "date": "20.04.2010",
+      "era": "AD",
+      "latitude": 28.7368,
+      "longitude": -88.3659,
+      "name": "Deepwater Horizon explodes, spilling oil into the Gulf of Mexico",
+      "name_ru": "Взрыв Deepwater Horizon выливает нефть в Мексиканский залив",
+      "description": "A surge of gas up BP's Macondo well triggered an explosion aboard the Deepwater Horizon drilling rig, killing eleven crew members and sinking the platform, and leaving a wellhead on the seafloor gushing uncontrolled oil nearly a mile below the surface. Engineers tried and failed with one method after another before finally capping the well roughly three months later, by which point close to five million barrels of oil had spilled into the Gulf of Mexico.\n\nOil fouled beaches and marshlands across four states, devastated fishing and tourism industries, and killed vast numbers of marine animals, while the spill's true scale and its use of chemical dispersants remained hotly disputed for years afterward. The disaster triggered sweeping new regulation of offshore drilling safety and remains the largest marine oil spill in history, a reminder of how much risk accompanies pushing extraction into ever deeper water.",
+      "description_ru": "Выброс газа в скважине Macondo компании BP вызвал взрыв на буровой платформе Deepwater Horizon, погубивший одиннадцать членов экипажа и потопивший платформу, а устье скважины на дне, почти в полутора километрах под поверхностью, продолжало неконтролируемо извергать нефть. Инженеры перепробовали один способ за другим, прежде чем примерно через три месяца наконец заглушили скважину, но к тому времени в Мексиканский залив вылилось около пяти миллионов баррелей нефти.\n\nНефть загрязнила пляжи и болотистые побережья четырёх штатов, разорила рыболовство и туризм и погубила огромное число морских животных, а истинный масштаб разлива и применение химических диспергентов годами вызывали ожесточённые споры. Катастрофа повлекла за собой масштабное ужесточение норм безопасности офшорного бурения и остаётся крупнейшим морским разливом нефти в истории — напоминанием о том, каким риском оборачивается добыча на всё большей глубине.",
+      "source": "https://en.wikipedia.org/wiki/Deepwater_Horizon_oil_spill",
+      "tags": [
+        "American",
+        "Oil",
+        "Disaster",
+        "Ecology",
+        "Engineering ⚙️"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.2014",
+      "era": "AD",
+      "latitude": 47.8347,
+      "longitude": -103.5847,
+      "name": "Fracking and horizontal drilling make the US the top oil producer",
+      "name_ru": "Гидроразрыв и горизонтальное бурение делают США лидером нефтедобычи",
+      "description": "Combining horizontal drilling with hydraulic fracturing, which pumps high-pressure fluid into rock to crack it open and release trapped oil, engineers unlocked vast reserves in shale formations like North Dakota's Bakken that conventional wells could never reach economically. The techniques had existed in pieces for years, but their combination in the shale fields of Texas and North Dakota in the 2000s made previously unprofitable rock suddenly worth drilling on a massive scale.\n\nUS oil production roughly doubled within a decade, and by the mid-2010s the United States had overtaken Saudi Arabia and Russia to become the world's largest oil producer for the first time in decades, upending OPEC's influence over prices and giving Washington new leverage in energy diplomacy. The shale boom also reignited fierce debate over groundwater contamination, induced earthquakes, and methane leaks, questions still being argued as fracking continues to reshape the global oil map.",
+      "description_ru": "Сочетание горизонтального бурения с гидроразрывом пласта, при котором в породу под высоким давлением закачивают жидкость, раскалывающую её и высвобождающую запертую нефть, открыло инженерам доступ к огромным запасам в сланцевых пластах вроде северодакотского Баккена, недоступным для обычных скважин. Сами по себе эти технологии существовали давно по отдельности, но их сочетание на сланцевых месторождениях Техаса и Северной Дакоты в 2000-х внезапно сделало прежде невыгодную породу объектом масштабного бурения.\n\nДобыча нефти в США примерно удвоилась за десятилетие, и к середине 2010-х годов страна впервые за много десятилетий обогнала Саудовскую Аравию и Россию, став крупнейшим нефтедобытчиком в мире, что подорвало влияние ОПЕК на цены и дало Вашингтону новые рычаги в энергетической дипломатии. Сланцевый бум также разжёг острые споры о загрязнении подземных вод, техногенных землетрясениях и утечках метана — вопросы, которые продолжают обсуждать и сегодня, пока гидроразрыв пласта меняет мировую нефтяную карту.",
+      "source": "https://en.wikipedia.org/wiki/Bakken_formation",
+      "tags": [
+        "American",
+        "Oil",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology",
+        "Economic"
+      ],
+      "type": "scientific"
+    }
+  ]
+}
