@@ -1,0 +1,406 @@
+{
+  "filename": "gold.json",
+  "description": "Dataset imported with 21 events",
+  "events": [
+    {
+      "date": "01.01.2900",
+      "era": "BC",
+      "latitude": 41.2167,
+      "longitude": 44.55,
+      "name": "The oldest known gold mine opens at Sakdrisi",
+      "name_ru": "Открывается древнейшая известная золотая шахта Сакдриси",
+      "description": "In the hills south of modern Tbilisi, Bronze Age miners dug shafts and galleries into a quartz vein laced with gold, using stone hammers and fire to crack the rock. Georgian and German archaeologists who excavated the site dated the workings to the early third millennium BC, making Sakdrisi the oldest gold mine yet confirmed anywhere in the world.\n\nThe gold likely fed early jewelry and ritual objects across the South Caucasus rather than any single state treasury. In 2014, a mining company demolished part of the ancient site to reach the same vein, over the objections of archaeologists and Georgia's own heritage authorities, closing the story of the world's oldest gold mine with the opening of one of its newest.",
+      "description_ru": "В холмах к югу от современного Тбилиси рудокопы бронзового века пробивали шахты и галереи в кварцевой жиле с вкраплениями золота, раскалывая породу огнём и каменными молотами. Грузинские и немецкие археологи, раскопавшие это место, датировали выработки началом третьего тысячелетия до нашей эры — это делает Сакдриси древнейшей из подтверждённых золотых шахт в мире.\n\nЗолото, вероятно, шло на украшения и ритуальные предметы по всему Южному Кавказу, а не в казну единого государства. В 2014 году горнодобывающая компания снесла часть древнего памятника, чтобы добраться до той же жилы, несмотря на протесты археологов и собственного грузинского ведомства по охране наследия — так история древнейшей золотой шахты мира завершилась открытием одной из новейших.",
+      "source": "https://en.wikipedia.org/wiki/Sakdrisi",
+      "tags": [
+        "Georgian",
+        "Caucasus",
+        "Mining",
+        "Gold",
+        "Bronze Age"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1320",
+      "era": "BC",
+      "latitude": 24.5,
+      "longitude": 34.8,
+      "name": "Egypt mines Nubian gold on an industrial scale",
+      "name_ru": "Египет добывает нубийское золото в промышленных масштабах",
+      "description": "Egypt's pharaohs controlled no resource more prized than gold, and most of it came from Nubia, a name the Egyptians themselves linked to \"nub\", their word for the metal. Workers crushed gold-bearing quartz with stone mauls, ground it into powder on grinding stones, then washed the powder on sloped tables to separate the heavy gold from the lighter waste rock.\n\nA papyrus map from this period, the oldest known mining map in the world, marks roads, worker huts, and gold-bearing hills in the Eastern Desert in careful detail. The labor was brutal, performed largely by war captives and convicts under military guard, and the gold it produced paid for temples, royal tombs, and tribute that kept neighboring kingdoms friendly.",
+      "description_ru": "Ни один ресурс фараоны не ценили выше золота, и большая его часть поступала из Нубии — название, которое сами египтяне связывали со словом «нуб», их обозначением этого металла. Рабочие дробили золотоносный кварц каменными молотами, растирали его в порошок на зернотёрках, а затем промывали на наклонных столах, отделяя тяжёлое золото от более лёгкой пустой породы.\n\nПапирусная карта этого периода — древнейшая известная горная карта в мире — подробно отмечает дороги, хижины рабочих и золотоносные холмы Восточной пустыни. Труд был изнурительным и лежал в основном на пленных и осуждённых под военной охраной, а добытое золото оплачивало храмы, царские гробницы и дань, сохранявшую дружбу соседних царств.",
+      "source": "https://en.wikipedia.org/wiki/Mining_industry_of_Egypt",
+      "tags": [
+        "Egyptian",
+        "Nubian",
+        "Mining",
+        "Gold",
+        "Engineering ⚙️"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1324",
+      "era": "AD",
+      "latitude": 12.6392,
+      "longitude": -8.0029,
+      "name": "Mansa Musa's pilgrimage floods Cairo with gold",
+      "name_ru": "Паломничество Манса Мусы наводняет Каир золотом",
+      "description": "Mansa Musa, ruler of the Mali Empire, controlled gold fields in West Africa rich enough to make him one of the wealthiest men of his age. When he set out on the pilgrimage to Mecca, he brought a caravan of thousands of soldiers, servants, and camels, along with enough gold dust and bars to give lavishly to every city he passed.\n\nIn Cairo, Mansa Musa's gifts and spending were so large that gold's value in local markets reportedly collapsed, and prices stayed depressed for years afterward. The spectacle put Mali on European maps for the first time, drawing Mediterranean merchants and mapmakers toward a West African kingdom whose wealth had, until then, been mostly a rumor.",
+      "description_ru": "Манса Муса, правитель империи Мали, владел золотыми приисками Западной Африки, настолько богатыми, что стал одним из самых состоятельных людей своей эпохи. Отправившись в паломничество в Мекку, он взял караван из тысяч солдат, слуг и верблюдов, а также столько золотого песка и слитков, что щедро одаривал каждый город на пути.\n\nВ Каире его подарки и траты были так велики, что цена золота на местных рынках, по преданию, обрушилась и оставалась низкой ещё годы. Это зрелище впервые нанесло Мали на европейские карты, привлекая средиземноморских купцов и картографов к западноафриканскому царству, чьё богатство прежде было скорее слухом.",
+      "source": "https://en.wikipedia.org/wiki/Mansa_Musa",
+      "tags": [
+        "Malian",
+        "West Africa",
+        "Gold",
+        "Trade",
+        "Mansa Musa 👑"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1400",
+      "era": "AD",
+      "latitude": 6.6885,
+      "longitude": -1.6244,
+      "name": "The Akan create a gold-weighing system of brass weights",
+      "name_ru": "Акан создают систему латунных гирь для взвешивания золота",
+      "description": "In the forests of what is now Ghana and Ivory Coast, the Akan peoples built an economy on gold dust, and gold dust needed an exact way to be measured. Akan goldsmiths cast small brass weights, called mrammuo, in hundreds of distinct shapes, from plain geometric blocks to tiny figures of animals, tools, and people, each tied to a fixed unit of weight.\n\nA trader carried a set of these weights in a pouch alongside a scale and a spoon for scooping gold dust, turning every transaction into a careful, portable ritual. The system stayed in daily use for roughly five centuries, and surviving weights are now prized by museums both as early mathematical tools and as a rich record of Akan proverbs and visual culture.",
+      "description_ru": "В лесах современных Ганы и Кот-д'Ивуара народы акан построили экономику на золотом песке, а золотому песку требовался точный способ измерения. Золотых дел мастера акан отливали из латуни небольшие гири, мраммуо, сотен различных форм — от простых геометрических блоков до крошечных фигурок животных, орудий и людей, каждая из которых соответствовала определённой единице веса.\n\nТорговец носил набор таких гирь в кошеле вместе с весами и ложечкой для золотого песка, превращая каждую сделку в аккуратный переносной ритуал. Система была в повседневном обиходе около пяти веков, и сохранившиеся гири сегодня ценятся музеями и как ранние измерительные инструменты, и как богатая летопись пословиц и изобразительной культуры акан.",
+      "source": "https://en.wikipedia.org/wiki/Akan_goldweights",
+      "tags": [
+        "Akan",
+        "Ghana",
+        "West Africa",
+        "Gold",
+        "Currency 🪙",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1538",
+      "era": "AD",
+      "latitude": 5.1333,
+      "longitude": -73.7833,
+      "name": "Spaniards hear of the golden king of Lake Guatavita",
+      "name_ru": "Испанцы узнают о золотом короле озера Гуатавита",
+      "description": "Conquistadors pushing into the highlands of modern Colombia heard the Muisca people describe a ceremony held at Lake Guatavita: a new ruler, his body coated in gold dust, sailed out on a raft and plunged into the water while attendants threw gold and emerald offerings after him. By the time the Spanish arrived, the ritual itself had already stopped, but the story did not.\n\nSpanish chroniclers turned the gilded chief into \"El Dorado,\" the golden one, and the tale grew into a legend of an entire city or kingdom made of gold, somewhere deeper in the jungle. Expeditions searched for El Dorado for the next three centuries without finding it, draining men and money across South America in pursuit of a kingdom that was, from the start, a king's bath rather than a place.",
+      "description_ru": "Конкистадоры, продвигавшиеся в нагорья современной Колумбии, услышали от народа муиска об обряде на озере Гуатавита: новый правитель, тело которого покрывали золотой пылью, выплывал на плоту и погружался в воду, пока свита бросала следом золотые и изумрудные подношения. К приходу испанцев сам обряд уже прекратился, но история — нет.\n\nИспанские хронисты прозвали позолоченного вождя «Эль Дорадо», золотым человеком, и предание разрослось в легенду о целом городе или царстве из золота где-то в глубине джунглей. Экспедиции искали Эль Дорадо следующие три века, так и не найдя его, тратя людей и деньги по всей Южной Америке в погоне за царством, которое с самого начала было лишь купанием короля, а не местом на карте.",
+      "source": "https://en.wikipedia.org/wiki/Lake_Guatavita",
+      "tags": [
+        "Muisca",
+        "Colombian",
+        "Spanish",
+        "Gold",
+        "Legend"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1601",
+      "era": "AD",
+      "latitude": 38.0333,
+      "longitude": 138.3667,
+      "name": "The Sado gold mine opens, funding the Tokugawa shogunate",
+      "name_ru": "Открывается золотая шахта Садо, финансирующая сёгунат Токугава",
+      "description": "On the small island of Sado off Japan's western coast, prospectors struck one of the richest gold and silver veins in the country just as Tokugawa Ieyasu was consolidating power over all Japan. The shogunate placed the mine under direct state control, and engineers dug a dense network of hand-cut tunnels, some running far below sea level, to follow the ore.\n\nAt its peak, Sado supplied a large share of the gold behind Japan's new national currency and helped bankroll the shogunate for much of its 250-year rule. Conditions underground were severe, and the mines relied heavily on convict labor and the forced relocation of poor laborers from the mainland. Mining continued at Sado for nearly four centuries before the last shaft closed in 1989.",
+      "description_ru": "На маленьком острове Садо у западного побережья Японии старатели напали на одну из богатейших в стране золото-серебряных жил именно тогда, когда Токугава Иэясу объединял власть над всей Японией. Сёгунат взял шахту под прямой государственный контроль, и рудокопы прорубили густую сеть ручных туннелей, часть которых уходила далеко ниже уровня моря, следуя за рудой.\n\nВ лучшие годы Садо давала значительную долю золота для новой общеяпонской монеты и помогала финансировать сёгунат на протяжении почти всего его 250-летнего правления. Условия под землёй были тяжёлыми, и шахты во многом держались на труде каторжников и насильно переселённых с материка бедняков. Добыча на Садо продолжалась почти четыре века, пока последний ствол не закрыли в 1989 году.",
+      "source": "https://en.wikipedia.org/wiki/Sado_mine",
+      "tags": [
+        "Japanese",
+        "Mining",
+        "Gold",
+        "Engineering ⚙️",
+        "Tokugawa"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1680",
+      "era": "AD",
+      "latitude": 5.6919,
+      "longitude": -76.6583,
+      "name": "Spain imports enslaved Africans to pan gold in Chocó",
+      "name_ru": "Испания ввозит порабощённых африканцев для добычи золота в Чоко",
+      "description": "The rivers of Colombia's Chocó region carried gold in their gravel, but the region's tropical disease and dense jungle had already devastated the indigenous workforce the Spanish first tried to use. Spanish mine owners turned instead to importing enslaved Africans by the thousands, setting them to work panning and sluicing river gravel for gold under brutal conditions.\n\nBy the late eighteenth century, enslaved people made up the clear majority of Chocó's population, and their labor made the province one of the richest gold-producing regions in the entire Spanish Empire. Slavery in Colombia was not abolished until 1851, and the Afro-Colombian communities founded by Chocó's gold miners remain the demographic and cultural heart of the region today.",
+      "description_ru": "Реки колумбийского региона Чоко несли золото в своём гравии, но тропические болезни и густые джунгли уже выкосили коренное население, которое испанцы пытались использовать в первую очередь. Вместо этого испанские владельцы шахт стали ввозить порабощённых африканцев тысячами, заставляя их промывать и просеивать речной гравий в поисках золота в жестоких условиях.\n\nК концу XVIII века порабощённые люди составляли явное большинство населения Чоко, и их труд сделал провинцию одним из богатейших золотодобывающих регионов всей Испанской империи. Рабство в Колумбии отменили лишь в 1851 году, а афроколумбийские общины, основанные золотодобытчиками Чоко, остаются демографическим и культурным сердцем региона и сегодня.",
+      "source": "https://en.wikipedia.org/wiki/Slavery_in_Colombia",
+      "tags": [
+        "Colombian",
+        "Spanish Empire",
+        "Mining",
+        "Gold",
+        "Slavery"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1695",
+      "era": "AD",
+      "latitude": -20.3833,
+      "longitude": -43.5,
+      "name": "Gold is found in Minas Gerais, triggering Brazil's gold rush",
+      "name_ru": "В Минас-Жерайс находят золото, начиная золотую лихорадку в Бразилии",
+      "description": "Bandeirantes, Portuguese-Brazilian frontiersmen who roamed the interior hunting for slaves and minerals, found rich gold deposits in the streams of what became the province of Minas Gerais, \"General Mines.\" Word of the find set off a rush that pulled in tens of thousands of settlers from the Brazilian coast and immigrants straight from Portugal.\n\nThe gold rush reshaped Brazil's economy and geography, shifting its center of gravity inland and south, and it funded a wave of ornate colonial churches and towns such as Ouro Preto, \"Black Gold.\" Portugal's crown took a fifth of all gold mined as royal tax, and the wealth that flowed from Minas Gerais made eighteenth-century Brazil the largest single source of gold on Earth.",
+      "description_ru": "Бандейранты, португало-бразильские землепроходцы, искавшие во внутренних землях рабов и полезные ископаемые, нашли богатые залежи золота в ручьях провинции, получившей название Минас-Жерайс — «Главные рудники». Весть о находке вызвала лихорадку, которая привлекла десятки тысяч поселенцев с бразильского побережья и иммигрантов прямо из Португалии.\n\nЗолотая лихорадка перекроила экономику и географию Бразилии, сместив её центр тяжести вглубь материка и к югу, и профинансировала волну пышных колониальных церквей и городов, таких как Оуру-Прету, «Чёрное золото». Португальская корона взимала пятую часть всего добытого золота как королевский налог, а богатство, хлынувшее из Минас-Жерайс, сделало Бразилию XVIII века крупнейшим в мире источником золота.",
+      "source": "https://en.wikipedia.org/wiki/Brazilian_Gold_Rush",
+      "tags": [
+        "Brazilian",
+        "Portuguese Empire",
+        "Mining",
+        "Gold",
+        "Economic"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "24.01.1848",
+      "era": "AD",
+      "latitude": 38.8024,
+      "longitude": -120.8941,
+      "name": "Gold at Sutter's Mill ignites the California Gold Rush",
+      "name_ru": "Золото на мельнице Саттера запускает Калифорнийскую золотую лихорадку",
+      "description": "Carpenter James Marshall was building a sawmill for rancher John Sutter on the American River when he spotted flakes of gold glinting in the tailrace. Sutter tried to keep the find quiet to protect his land, but news leaked out, and by 1849 tens of thousands of fortune seekers, the \"forty-niners,\" were pouring into California from across the United States and around the world.\n\nEarly miners simply panned loose gold from streambeds, then moved on to sluice boxes and hydraulic jets that blasted entire hillsides apart to reach the ore. The rush turned a sparsely settled territory into a booming state within two years, built San Francisco into a major city almost overnight, and displaced and devastated California's Native American population through violence and disease.",
+      "description_ru": "Плотник Джеймс Маршалл строил лесопилку для ранчеро Джона Саттера на реке Американ, когда заметил блеск золотых крупинок в отводном канале. Саттер пытался скрыть находку, оберегая свои земли, но новость просочилась наружу, и к 1849 году десятки тысяч старателей, «сорокадевятников», хлынули в Калифорнию со всех концов США и мира.\n\nПервые старатели просто промывали россыпное золото из русел ручьёв, затем перешли к шлюзовым желобам и гидромониторам, размывавшим целые склоны холмов ради руды. Лихорадка за два года превратила малонаселённую территорию в процветающий штат, почти мгновенно сделала Сан-Франциско крупным городом и обернулась насилием и болезнями, вытеснившими и уничтожившими коренное население Калифорнии.",
+      "source": "https://en.wikipedia.org/wiki/California_Gold_Rush",
+      "tags": [
+        "American",
+        "Mining",
+        "Gold",
+        "Engineering ⚙️"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "12.02.1851",
+      "era": "AD",
+      "latitude": -33.4833,
+      "longitude": 149.5667,
+      "name": "Edward Hargraves announces gold at Ophir, starting Australia's rush",
+      "name_ru": "Эдвард Харгрейвс объявляет о золоте на Офире, начиная лихорадку в Австралии",
+      "description": "Edward Hargraves had tried his luck in California before returning to New South Wales convinced the Australian countryside held the same kind of gold-bearing ground. At a site he named Ophir, he and a local guide panned gold from a creek bed, and Hargraves quickly announced the discovery, more interested in claiming credit and a government reward than in prospecting himself.\n\nThe announcement triggered a rush that drew diggers away from sheep farms and city jobs alike, and further gold strikes soon followed in Victoria. The colonies' population roughly tripled within a decade, immigration surged from Britain, China, and elsewhere, and the gold wealth helped push Australia toward self-government and away from its earlier identity as a penal colony.",
+      "description_ru": "Эдвард Харгрейвс попытал счастья в Калифорнии и вернулся в Новый Южный Уэльс убеждённым, что австралийская земля скрывает такое же золото. На участке, который он назвал Офир, он вместе с местным проводником промыл золото из русла ручья и поспешил объявить об открытии, больше заботясь о славе и государственной награде, чем о самой добыче.\n\nОбъявление вызвало лихорадку, оттянувшую старателей и с овцеводческих ферм, и из городов, а вскоре последовали новые находки в Виктории. За десятилетие население колоний выросло примерно втрое, резко увеличилась иммиграция из Британии, Китая и других стран, а золотое богатство подтолкнуло Австралию к самоуправлению и прочь от прежней славы каторжной колонии.",
+      "source": "https://en.wikipedia.org/wiki/Edward_Hargraves",
+      "tags": [
+        "Australian",
+        "British Empire",
+        "Mining",
+        "Gold",
+        "Edward Hargraves 👤"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "03.12.1854",
+      "era": "AD",
+      "latitude": -37.5622,
+      "longitude": 143.8503,
+      "name": "Miners revolt against colonial rule at the Eureka Stockade",
+      "name_ru": "Старатели восстают против колониальной власти на Эврикской баррикаде",
+      "description": "Gold miners at Ballarat worked under a flat licence fee that colonial police enforced with harsh, frequent raids, regardless of whether a digger had struck any gold at all. Anger over the fee, combined with miners having no vote in the colonial government that imposed it, pushed thousands to swear an oath of defiance under the Southern Cross flag and build a timber stockade.\n\nColonial troops stormed the stockade before dawn, and the fighting killed more than twenty miners and several soldiers in under half an hour. The rebellion failed militarily, but the government scrapped the licence fee soon after and extended voting rights to miners, and the Eureka Stockade is now remembered in Australia as an early stand for democratic representation.",
+      "description_ru": "Золотоискатели Балларата платили фиксированную лицензионную пошлину, которую колониальная полиция взыскивала жёсткими и частыми облавами независимо от того, нашёл ли старатель хоть сколько-то золота. Возмущение пошлиной, помноженное на отсутствие у старателей права голоса в колониальном правительстве, которое её ввело, подтолкнуло тысячи людей принести клятву неповиновения под флагом Южного Креста и построить деревянную баррикаду.\n\nКолониальные войска взяли баррикаду штурмом ещё до рассвета, и бой унёс жизни более двадцати старателей и нескольких солдат меньше чем за полчаса. Восстание проиграло военно, но вскоре власти отменили лицензионную пошлину и предоставили старателям право голоса, и сегодня Эврикская баррикада в Австралии вспоминается как ранний рубеж борьбы за демократическое представительство.",
+      "source": "https://en.wikipedia.org/wiki/Eureka_Rebellion",
+      "tags": [
+        "Australian",
+        "British Empire",
+        "Gold",
+        "Political",
+        "Civil War"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1886",
+      "era": "AD",
+      "latitude": -26.2041,
+      "longitude": 28.0473,
+      "name": "The Witwatersrand gold reef is discovered, founding Johannesburg",
+      "name_ru": "Открытие золотоносного рифа Витватерсранда, основание Йоханнесбурга",
+      "description": "Prospectors on a farm south of Pretoria traced gold-bearing rock to a vast underground reef running for scores of kilometers beneath the Witwatersrand ridge, unlike any gold deposit found before it. The ore was low grade but present in such enormous volume that it promised decades of mining rather than a single quick rush.\n\nA mining camp sprang up almost overnight and grew into Johannesburg, soon the largest city in southern Africa. Deep, low-grade ore demanded capital, shafts, and machinery far beyond what an individual prospector could manage, so corporations and foreign investment took over almost immediately, and control of the Witwatersrand's wealth became one of the underlying causes of the Second Boer War fought fifteen years later.",
+      "description_ru": "Старатели на ферме южнее Претории проследили золотоносную породу до огромного подземного рифа, тянувшегося на десятки километров под хребтом Витватерсранд, — месторождения, не похожего ни на одно из найденных прежде. Руда была бедной, но её было так много, что она сулила не разовую лихорадку, а десятилетия добычи.\n\nПоселение старателей выросло почти мгновенно и превратилось в Йоханнесбург, вскоре ставший крупнейшим городом юга Африки. Глубокая бедная руда требовала капитала, стволов и техники, непосильных для одиночки-старателя, поэтому почти сразу контроль перешёл к корпорациям и иностранным инвесторам, а борьба за богатства Витватерсранда стала одной из подспудных причин Второй англо-бурской войны пятнадцать лет спустя.",
+      "source": "https://en.wikipedia.org/wiki/Witwatersrand_Gold_Rush",
+      "tags": [
+        "South Africa",
+        "British Empire",
+        "Mining",
+        "Gold",
+        "Industry"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1887",
+      "era": "AD",
+      "latitude": 55.9533,
+      "longitude": -3.1883,
+      "name": "The cyanide process unlocks low-grade gold ore worldwide",
+      "name_ru": "Цианирование открывает доступ к бедным золотым рудам по всему миру",
+      "description": "Earlier gold recovery methods, panning, crushing, and mixing ore with mercury, worked well on rich ore but left much of the gold behind in low-grade deposits. Scottish chemists John Stewart MacArthur and the Forrest brothers patented a process that dissolved gold out of crushed ore using a weak cyanide solution, then recovered the dissolved gold with zinc.\n\nThe process was cheap, scalable, and far more thorough than older methods, and it spread within a few years to the Witwatersrand, the American West, and goldfields across the world. Cyanide leaching made it profitable to mine ore that earlier prospectors would have discarded as worthless, and it remains, in updated form, the standard method for extracting most of the world's gold today.",
+      "description_ru": "Прежние способы добычи золота — промывка, дробление и смешивание руды с ртутью — хорошо работали на богатой руде, но оставляли большую часть золота в бедных месторождениях. Шотландские химики Джон Стюарт Макартур и братья Форрест запатентовали процесс, растворявший золото из дроблёной руды слабым раствором цианида, а затем извлекавший растворённое золото цинком.\n\nПроцесс был дешёвым, легко масштабируемым и куда более полным, чем прежние методы, и за несколько лет распространился на Витватерсранд, американский Запад и золотые прииски по всему миру. Цианирование сделало выгодной разработку руды, которую прежние старатели сочли бы бесполезной, и в усовершенствованном виде остаётся стандартным способом добычи большей части мирового золота и сегодня.",
+      "source": "https://en.wikipedia.org/wiki/Cyanide_process",
+      "tags": [
+        "Scottish",
+        "Mining",
+        "Gold",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "16.08.1896",
+      "era": "AD",
+      "latitude": 63.9181,
+      "longitude": -139.2828,
+      "name": "Gold on Bonanza Creek starts the Klondike Gold Rush",
+      "name_ru": "Золото на ручье Бонанза запускает Клондайкскую золотую лихорадку",
+      "description": "Prospector George Carmack and his Tagish relatives Skookum Jim and Dawson Charlie found coarse gold in a Yukon creek they renamed Bonanza, in Canada's remote northwest. News of the strike took almost a year to reach the outside world, but once steamships arrived in Seattle and San Francisco carrying crates of raw gold, tens of thousands set out for the Klondike.\n\nMost stampeders had to haul a year's worth of supplies over mountain passes and frozen rivers before reaching the goldfields at all, and many turned back or arrived too late to stake a claim. The rush built the boomtown of Dawson City almost overnight and opened the Yukon to lasting settlement, even though the richest ground was claimed within its first two years.",
+      "description_ru": "Старатель Джордж Кармак и его родственники тагиш, Скукум Джим и Доусон Чарли, нашли крупное золото в юконском ручье, который переименовали в Бонанза, в отдалённом северо-западе Канады. Весть о находке добиралась до внешнего мира почти год, но стоило пароходам с ящиками сырого золота прибыть в Сиэтл и Сан-Франциско, как десятки тысяч людей устремились на Клондайк.\n\nБольшинству старателей пришлось тащить годовой запас снаряжения через горные перевалы и замёрзшие реки, прежде чем они вообще добирались до приисков, и многие повернули назад или прибыли слишком поздно, чтобы застолбить участок. Лихорадка почти мгновенно построила город Доусон-Сити и открыла Юкон для постоянного заселения, хотя самые богатые земли разобрали уже за первые два года.",
+      "source": "https://en.wikipedia.org/wiki/Klondike_Gold_Rush",
+      "tags": [
+        "Canadian",
+        "Indigenous",
+        "Mining",
+        "Gold"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "17.04.1912",
+      "era": "AD",
+      "latitude": 60.1167,
+      "longitude": 114.9167,
+      "name": "Troops fire on striking gold miners at the Lena Goldfields",
+      "name_ru": "Войска стреляют в бастующих старателей на Ленских приисках",
+      "description": "Workers at the remote Lena Goldfields in Siberia endured long shifts, poor food, and wages routinely paid in company-store vouchers rather than cash. When miners struck over these conditions, the company called in troops, who opened fire on a column of unarmed strikers marching to present their demands, killing or wounding several hundred people.\n\nNews of the massacre spread through the Russian Empire and provoked outrage even within the normally cautious State Duma, turning a remote labor dispute into a national scandal about the treatment of ordinary workers under the tsarist system. The Lena massacre became a rallying symbol for Russia's revolutionary movements and helped feed the unrest that would culminate five years later in 1917.",
+      "description_ru": "Рабочие на отдалённых Ленских приисках в Сибири трудились долгими сменами, скудно питались и получали жалованье чаще всего не деньгами, а талонами компанейской лавки. Когда старатели забастовали из-за этих условий, компания вызвала войска, которые открыли огонь по колонне безоружных бастующих, шедших с требованиями, убив и ранив несколько сотен человек.\n\nВесть о расправе разнеслась по Российской империи и вызвала возмущение даже в обычно осторожной Государственной думе, превратив отдалённый трудовой спор в общенациональный скандал об отношении к простым рабочим при царском строе. Ленский расстрел стал знаменем революционного движения России и подпитал волнения, достигшие кульминации пятью годами позже, в 1917 году.",
+      "source": "https://en.wikipedia.org/wiki/Lena_massacre",
+      "tags": [
+        "Russian Empire",
+        "Siberian",
+        "Mining",
+        "Gold",
+        "Disaster",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "05.04.1933",
+      "era": "AD",
+      "latitude": 38.8951,
+      "longitude": -77.0364,
+      "name": "Roosevelt orders Americans to surrender their gold",
+      "name_ru": "Рузвельт приказывает американцам сдать своё золото",
+      "description": "With the Great Depression driving banks to collapse and the public hoarding gold out of fear, President Franklin D. Roosevelt signed an order requiring most Americans to turn in their gold coins, bars, and certificates to the Federal Reserve in exchange for paper dollars. Hoarding gold afterward became a criminal offense, punishable by fine or imprisonment.\n\nThe government's aim was to free the dollar from a rigid gold backing so it could expand the money supply and fight deflation, and shortly after the order the price of gold was raised from twenty to thirty-five dollars an ounce. The policy marked a major break from the classical gold standard and gave Washington far more control over its own currency than it had held before.",
+      "description_ru": "Пока Великая депрессия обрушивала банки, а население в страхе копило золото, президент Франклин Делано Рузвельт подписал указ, обязавший большинство американцев сдать золотые монеты, слитки и сертификаты Федеральной резервной системе в обмен на бумажные доллары. Хранение золота после этого стало уголовным преступлением, наказуемым штрафом или тюрьмой.\n\nЦель правительства состояла в том, чтобы освободить доллар от жёсткой золотой привязки и получить возможность расширять денежную массу в борьбе с дефляцией, и вскоре после указа цену золота подняли с двадцати до тридцати пяти долларов за унцию. Эта политика стала решительным разрывом с классическим золотым стандартом и дала Вашингтону куда больший контроль над собственной валютой, чем он имел прежде.",
+      "source": "https://en.wikipedia.org/wiki/Executive_Order_6102",
+      "tags": [
+        "American",
+        "Gold",
+        "Political",
+        "Currency 🪙",
+        "Franklin D. Roosevelt 👤"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.12.1937",
+      "era": "AD",
+      "latitude": 37.8914,
+      "longitude": -85.9636,
+      "name": "Fort Knox opens as the United States' gold depository",
+      "name_ru": "Форт-Нокс открывается как золотое хранилище США",
+      "description": "After gold ownership was restricted to the government, the United States needed a single, heavily defended place to store the nation's enormous gold reserve. The Treasury built a bunker-like vault at the Fort Knox army base in Kentucky, with walls and a door designed to resist tunneling, drilling, and direct assault, and soon began shipping gold there by armored train.\n\nAt its peak the depository held roughly twenty thousand tons of gold bars, a large share of the world's official gold supply at the time. Fort Knox's near-total secrecy, visitors are almost never admitted, turned it into an enduring symbol of national wealth and security in American popular culture, referenced constantly in films and fiction despite almost no outsider ever having seen inside.",
+      "description_ru": "После того как владение золотом для частных лиц ограничили, Соединённым Штатам потребовалось единое, надёжно укреплённое место для хранения огромного государственного золотого запаса. Казначейство построило похожее на бункер хранилище на военной базе Форт-Нокс в Кентукки, со стенами и дверью, рассчитанными на защиту от подкопа, бурения и прямого штурма, и вскоре начало свозить туда золото бронепоездами.\n\nВ лучшие годы хранилище держало около двадцати тысяч тонн золотых слитков — значительную долю тогдашнего мирового официального золотого запаса. Почти полная секретность Форт-Нокса, куда посетителей практически никогда не допускают, превратила его в стойкий символ национального богатства и безопасности в американской массовой культуре, постоянно упоминаемый в фильмах и книгах, хотя внутрь почти никто из посторонних не заглядывал.",
+      "source": "https://en.wikipedia.org/wiki/Fort_Knox",
+      "tags": [
+        "American",
+        "Gold",
+        "Political",
+        "Currency 🪙"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1961",
+      "era": "AD",
+      "latitude": 40.7097,
+      "longitude": -116.3858,
+      "name": "The Carlin Trend reveals gold invisible to the naked eye",
+      "name_ru": "Карлинский тренд раскрывает золото, невидимое невооружённым глазу",
+      "description": "Geologists at Newmont Mining investigating a stretch of dry Nevada hills found gold unlike anything prospectors had hunted for before: microscopic particles locked inside sedimentary rock rather than visible flecks or nuggets in streambeds or quartz veins. Traditional panning or crushing could never have revealed this gold, since much of it was invisible even under an ordinary microscope.\n\nNewmont developed large-scale open-pit mining and chemical processing methods, including heap leaching and roasting, specifically to extract gold from this kind of ore. The discovery opened up the Carlin Trend, a vast arc of similar deposits across northern Nevada, and turned the state into the largest gold-producing region in the United States, rivaling entire countries in annual output.",
+      "description_ru": "Геологи компании Newmont Mining, обследовавшие полосу сухих холмов Невады, обнаружили золото, не похожее ни на что из искомого прежде старателями: микроскопические частицы, запертые внутри осадочной породы, а не видимые крупинки или самородки в руслах ручьёв и кварцевых жилах. Обычная промывка или дробление никогда не выявили бы это золото, поскольку значительная его часть не видна даже под обычным микроскопом.\n\nNewmont разработала методы крупномасштабной открытой добычи и химической переработки, включая кучное выщелачивание и обжиг, специально для извлечения золота из такой руды. Открытие дало начало Карлинскому тренду — обширной дуге схожих месторождений на севере Невады — и превратило штат в крупнейший золотодобывающий регион США, по годовой добыче соперничающий с целыми странами.",
+      "source": "https://en.wikipedia.org/wiki/Carlin%E2%80%93type_gold_deposit",
+      "tags": [
+        "American",
+        "Mining",
+        "Gold",
+        "Engineering ⚙️",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1962",
+      "era": "AD",
+      "latitude": -26.4167,
+      "longitude": 27.4167,
+      "name": "Western Deep Levels becomes the world's deepest gold mine",
+      "name_ru": "Western Deep Levels становится глубочайшей золотой шахтой мира",
+      "description": "Decades after the Witwatersrand's shallow gold had been exhausted, mining companies kept sinking shafts deeper to follow the same reef far underground. Western Deep Levels, southwest of Johannesburg, pushed mining to depths of well over three kilometers, hot enough at the rock face that the mine needed massive refrigeration plants simply to let miners survive a working shift.\n\nEngineers pumped chilled air and ice slurry down the shafts to cut underground temperatures, while high-speed cage lifts carried workers past the equivalent of a thousand-story building's worth of rock each day. Later renamed TauTona, the mine held the record as the world's deepest mine for years, a stark demonstration of how far South Africa's gold industry would go underground to keep extracting the metal.",
+      "description_ru": "Спустя десятилетия после истощения неглубокого золота Витватерсранда горнодобывающие компании продолжали углублять стволы, следуя за тем же рифом далеко под землёй. Шахта Western Deep Levels к юго-западу от Йоханнесбурга довела добычу до глубин свыше трёх километров, где у забоя было так жарко, что для выживания шахтёров потребовались мощные холодильные установки.\n\nИнженеры закачивали в стволы охлаждённый воздух и ледяную суспензию, снижая подземную температуру, а скоростные клети ежедневно провозили рабочих мимо толщи породы, равной тысячеэтажному зданию. Позже переименованная в TauTona, шахта годами удерживала рекорд самой глубокой в мире — наглядное свидетельство того, как далеко под землю готова была зайти золотодобывающая промышленность Южной Африки ради металла.",
+      "source": "https://en.wikipedia.org/wiki/TauTona_Mine",
+      "tags": [
+        "South Africa",
+        "Mining",
+        "Gold",
+        "Engineering ⚙️",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.1967",
+      "era": "AD",
+      "latitude": 40.5833,
+      "longitude": 64.5833,
+      "name": "Muruntau opens as the world's largest open-pit gold mine",
+      "name_ru": "Мурунтау открывается как крупнейший в мире золотой карьер",
+      "description": "Soviet geologists surveying the Kyzylkum Desert in Uzbekistan identified an enormous gold deposit near the settlement of Muruntau, far larger than any single gold source then known in the USSR. Rather than tunnel underground, engineers carved a vast open pit directly into the desert floor, eventually deep and wide enough to be clearly visible from orbit.\n\nMuruntau fed gold directly into Soviet state reserves throughout the Cold War, helping fund a superpower that, unlike most of the world, kept its currency entirely disconnected from gold convertibility. After the Soviet collapse, the mine remained under Uzbek state control and kept expanding, and it still ranks as the largest gold mine on Earth by both the size of its pit and its total output.",
+      "description_ru": "Советские геологи, обследовавшие пустыню Кызылкум в Узбекистане, обнаружили близ посёлка Мурунтау гигантское месторождение золота, намного крупнее любого известного тогда в СССР источника этого металла. Вместо подземных туннелей инженеры вырубили в пустынной почве огромный открытый карьер, со временем ставший настолько глубоким и широким, что он хорошо виден из космоса.\n\nМурунтау напрямую пополнял советские государственные золотые запасы на протяжении всей холодной войны, помогая финансировать сверхдержаву, чья валюта, в отличие от большинства стран мира, была полностью отвязана от конвертируемости в золото. После распада СССР шахта осталась под контролем узбекского государства и продолжала расти, и сегодня она по-прежнему остаётся крупнейшим золотым рудником на Земле и по размеру карьера, и по общей добыче.",
+      "source": "https://en.wikipedia.org/wiki/Muruntau_gold_deposit",
+      "tags": [
+        "Soviet",
+        "Uzbek",
+        "Mining",
+        "Gold",
+        "Engineering ⚙️"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "15.08.1971",
+      "era": "AD",
+      "latitude": 38.8951,
+      "longitude": -77.0364,
+      "name": "Nixon severs the dollar's last link to gold",
+      "name_ru": "Никсон разрывает последнюю связь доллара с золотом",
+      "description": "Under the postwar Bretton Woods system, the United States had promised to exchange dollars held by foreign governments for gold at a fixed rate, but years of deficit spending left far more dollars in circulation than the country's gold reserves could actually back. As foreign governments increasingly demanded gold for their dollars, President Richard Nixon announced that the United States would simply stop honoring the exchange.\n\nThe move, announced in a televised address without warning to allies, effectively ended the international gold standard that had anchored world currencies for decades. Currencies were left to float against one another based on markets rather than a fixed gold price, a system that has defined global finance, for better and worse, ever since.",
+      "description_ru": "По послевоенной Бреттон-Вудской системе Соединённые Штаты обязались обменивать доллары, находящиеся на руках иностранных правительств, на золото по фиксированному курсу, но годы дефицитных расходов оставили в обращении куда больше долларов, чем реально могли обеспечить золотые резервы страны. Когда иностранные правительства всё чаще требовали золото в обмен на доллары, президент Ричард Никсон объявил, что США просто перестанут выполнять этот обмен.\n\nЭтот шаг, объявленный в телеобращении без предупреждения союзников, фактически положил конец международному золотому стандарту, десятилетиями служившему якорем мировых валют. Валюты оставили в свободном плавании друг относительно друга по рыночному курсу, а не по фиксированной цене золота — система, определяющая мировые финансы, к добру ли, к худу ли, по сей день.",
+      "source": "https://en.wikipedia.org/wiki/Nixon_shock",
+      "tags": [
+        "American",
+        "Gold",
+        "Political",
+        "Currency 🪙",
+        "Richard Nixon 👤"
+      ],
+      "type": "political"
+    }
+  ]
+}
