@@ -1,0 +1,560 @@
+{
+  "filename": "stock_market.json",
+  "description": "Dataset imported with 29 events",
+  "events": [
+    {
+      "date": "01.01.0215",
+      "era": "BC",
+      "latitude": 41.8925,
+      "longitude": 12.4853,
+      "name": "Rome's tax-collecting companies sell the first company shares",
+      "name_ru": "Римские налогово-откупные компании продают первые акции",
+      "description": "Centuries before anyone built a stock exchange, Roman tax-collecting firms called societates publicanorum were already selling shares, called partes, to outside investors. These companies won government contracts at public auction to collect provincial taxes, supply the army, or build public works, and spread the risk of a bad contract across hundreds of shareholders rather than one owner. Because Roman law offered no way to limit a free citizen's liability, the firms made a jointly owned slave their nominal manager, so losses fell only on the company's assets rather than on the investors personally.\n\nSenators were barred from running a business but could legally hold partes, making the companies a quiet bridge between Rome's political elite and its merchant class. Partes changed hands among investors and fluctuated in price with a contract's fortunes, the closest known ancient equivalent to buying and selling stock. The system eventually collapsed under its own corruption and extortion in the provinces, but the publicani's basic idea, pooling capital from many shareholders who were not the managers, would not reappear in anything like the same form for well over a thousand years.",
+      "description_ru": "Ещё за много веков до появления настоящих бирж римские налогово-откупные товарищества, societates publicanorum, уже продавали сторонним инвесторам паи — partes. Эти компании выигрывали на открытых торгах государственные подряды — сбор провинциальных налогов, снабжение армии, строительство общественных зданий — и распределяли риск неудачного контракта между сотнями акционеров, а не одним владельцем. Поскольку римское право не позволяло ограничить ответственность свободного гражданина, товарищества номинально назначали управляющим совместно выкупленного раба, и убытки ложились только на имущество компании, а не на самих инвесторов.\n\nСенаторам запрещалось вести собственное дело, но владеть паями закон им не возбранял, так что эти компании незаметно связывали политическую элиту Рима с купеческим сословием. Паи переходили из рук в руки и менялись в цене вместе с удачей того или иного подряда — ближайший известный античный аналог купли-продажи акций. Система в итоге рухнула под тяжестью собственной коррупции и вымогательств в провинциях, но сама идея публиканов — собирать капитал множества акционеров, не участвующих в управлении, — не повторится в подобном виде ещё больше тысячи лет.",
+      "source": "https://en.wikipedia.org/wiki/Publicani",
+      "tags": [
+        "Roman",
+        "Ancient Rome",
+        "Stock market",
+        "Economic",
+        "Company",
+        "Innovation"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1309",
+      "era": "AD",
+      "latitude": 51.2093,
+      "longitude": 3.2247,
+      "name": "Merchants at Bruges give the stock exchange its name",
+      "name_ru": "Купцы в Брюгге дают бирже её название",
+      "description": "In the Flemish trading city of Bruges, merchants from across Europe fell into the habit of gathering outside an inn owned by the van der Beurze family to haggle over bills of exchange, commodity contracts, and government debt. The square outside the building, with the family's coat of arms carved over the door showing three purses, became such a reliable meeting point for brokers that people simply started calling any such gathering a \"beurs\", the word that became bourse in French and eventually Borsa and Börse elsewhere in Europe.\n\nNo shares changed hands there; merchants mostly traded promissory notes, insurance contracts, and loans to princes and cities rather than ownership stakes in companies, since joint-stock corporations did not yet exist. But Bruges supplied something just as essential as a trading floor: a fixed, trusted place where buyers and sellers of paper claims could reliably find one another, a model that Antwerp, Amsterdam, and London would later copy and formalize into the first organized securities exchanges.",
+      "description_ru": "Во фламандском торговом городе Брюгге купцы со всей Европы повадились собираться у гостиницы семьи ван дер Бёрзе, чтобы торговать переводными векселями, товарными контрактами и государственными долговыми обязательствами. Площадь перед зданием, над дверью которого красовался герб семьи с тремя кошельками, стала настолько надёжным местом встречи маклеров, что любое подобное собрание начали называть просто «бёрс» — отсюда позже произошли французское bourse, итальянское borsa и немецкое Börse.\n\nАкциями там ещё не торговали: купцы в основном обменивались долговыми расписками, страховыми контрактами и займами князьям и городам, поскольку акционерных компаний тогда попросту не существовало. Но Брюгге дал рынку нечто не менее важное, чем торговый зал, — постоянное, проверенное место, где покупатели и продавцы долговых бумаг могли надёжно находить друг друга. Эту модель позже переняли и довели до организованных фондовых бирж Антверпен, Амстердам и Лондон.",
+      "source": "https://en.wikipedia.org/wiki/Bourse_at_Bruges",
+      "tags": [
+        "Flemish",
+        "Belgian",
+        "Stock market",
+        "Trade",
+        "Economic",
+        "Innovation"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "20.03.1602",
+      "era": "AD",
+      "latitude": 52.3676,
+      "longitude": 4.9041,
+      "name": "The Dutch East India Company launches the first modern stock exchange",
+      "name_ru": "Голландская Ост-Индская компания запускает первую современную биржу",
+      "description": "The Dutch East India Company, chartered to monopolize trade with Asia, needed far more capital than any single merchant or family could provide for ships that might not return for years. Its founders solved the problem by selling ownership shares to the general public and promising that, unlike earlier trading ventures that dissolved after one voyage, the company and its capital would remain permanently intact. Investors who wanted their money back could not demand it from the company; instead they sold their shares to someone else.\n\nThat restriction created the need for a continuous marketplace, and within months brokers in Amsterdam were trading company shares daily, forming the world's first fully functioning stock exchange. Prices rose and fell on news of fleets lost to storms, wars with Portugal, and shifting demand for spices, giving investors a visible, moving measure of a company's fortunes for the first time in history. The Amsterdam exchange's methods, including short selling and options on the company's stock, would define how equity markets worked for centuries afterward.",
+      "description_ru": "Голландская Ост-Индская компания, получившая монополию на торговлю с Азией, нуждалась в куда большем капитале, чем мог собрать один купец или семья, ведь корабли порой не возвращались годами. Основатели решили проблему, продав акции обычным горожанам и пообещав, что, в отличие от прежних предприятий, распускавшихся после одного плавания, капитал компании останется нетронутым навсегда. Инвестор, желавший вернуть деньги, не мог потребовать их у самой компании — только продать свою долю другому покупателю.\n\nЭто ограничение породило потребность в постоянном рынке, и уже через несколько месяцев амстердамские маклеры ежедневно торговали акциями компании, создав первую в мире полноценную фондовую биржу. Цены колебались вместе с вестями о флотах, погибших в штормах, войнах с Португалией и спросом на пряности, впервые дав инвесторам наглядный, живой измеритель удачи компании. Методы амстердамской биржи, включая короткие продажи и опционы на акции компании, на века вперёд определили принципы работы фондовых рынков.",
+      "source": "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
+      "tags": [
+        "Dutch",
+        "Stock market",
+        "Trade",
+        "Company",
+        "Economic",
+        "Innovation"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "03.02.1637",
+      "era": "AD",
+      "latitude": 52.3874,
+      "longitude": 4.6462,
+      "name": "Tulip mania crashes, history's first speculative bubble",
+      "name_ru": "Тюльпанная лихорадка рушится — первый спекулятивный пузырь в истории",
+      "description": "In the prosperous Dutch Republic, rare tulip bulbs infected with a mosaic virus that produced spectacular flame-streaked petals became a fashionable luxury among the wealthy, and their scarcity drove prices steadily upward through the 1630s. As the craze spread beyond collectors into ordinary tradesmen, contracts for bulbs still in the ground changed hands in taverns for sums that could buy a house, with a single prized bulb called Semper Augustus reportedly worth more than a skilled craftsman earned in years.\n\nThe market collapsed within days in February 1637, when buyers at a routine bulb auction in Haarlem simply failed to show up, and sellers across the country found no one willing to pay even a fraction of the agreed prices. Courts later ruled that bulb contracts made during the mania were bets rather than enforceable debts, sparing most buyers from ruin, but the episode entered economic history as the first well-documented speculative bubble, a cautionary tale repeated whenever a market loses touch with what it is actually selling.",
+      "description_ru": "В зажиточной Голландской республике редкие луковицы тюльпанов, заражённые мозаичным вирусом и дававшие эффектные полосатые лепестки, стали модной роскошью среди богачей, и их редкость подталкивала цены вверх на протяжении 1630-х годов. Когда увлечение перекинулось с коллекционеров на обычных ремесленников, контракты на ещё не выкопанные луковицы переходили из рук в руки в тавернах за суммы, равные стоимости дома, а одна особо ценная луковица сорта Semper Augustus, по преданию, стоила больше, чем искусный мастер зарабатывал за несколько лет.\n\nРынок рухнул за считаные дни в феврале 1637 года, когда покупатели на обычном луковичном аукционе в Харлеме просто не явились, а продавцы по всей стране не нашли желающих платить даже малую долю оговорённых цен. Суды позже признали контракты времён мании скорее пари, чем подлежащими взысканию долгами, избавив большинство покупателей от разорения, но сам эпизод вошёл в историю экономики как первый хорошо задокументированный спекулятивный пузырь — поучительная история, повторяющаяся всякий раз, когда рынок теряет связь с тем, чем он на самом деле торгует.",
+      "source": "https://en.wikipedia.org/wiki/Tulip_mania",
+      "tags": [
+        "Dutch",
+        "Stock market",
+        "Economic",
+        "Crisis",
+        "Bubble"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.09.1720",
+      "era": "AD",
+      "latitude": 51.5133,
+      "longitude": -0.0862,
+      "name": "The South Sea Bubble bursts in Britain",
+      "name_ru": "В Британии лопается «пузырь Южных морей»",
+      "description": "Britain's South Sea Company held a monopoly on trade with Spanish America that never produced much actual commerce, but its directors convinced Parliament to let the company absorb a huge share of the national debt in exchange for government bonds and stock. As the scheme spread rumors of fabulous future profits, the company's share price raced from about 128 pounds in January 1720 to over 1,000 pounds by summer, pulling in investors from dukes to servants and spawning dozens of copycat ventures so flimsy that one reportedly promised \"a company for carrying on an undertaking of great advantage, but nobody to know what it is.\"\n\nParliament passed the Bubble Act in June 1720 to shut down the copycats, but confidence in South Sea stock itself collapsed soon after, and the price crashed back below 150 pounds by the year's end, wiping out fortunes including, famously, Isaac Newton's. France's parallel Mississippi Company collapsed the same year under similar speculation, and the twin disasters left British and French investors wary of joint-stock companies for a generation.",
+      "description_ru": "Британская Компания Южных морей держала монополию на торговлю с испанской Америкой, которая так и не принесла заметных торговых оборотов, но её директора убедили парламент позволить компании взять на себя огромную часть государственного долга в обмен на облигации и акции. На волне слухов о баснословных будущих прибылях акции компании взлетели примерно со 128 фунтов в январе 1720 года до более чем 1000 фунтов к лету, втянув инвесторов от герцогов до прислуги и породив десятки сомнительных подражателей — один из них, по преданию, обещал «предприятие огромной выгоды, суть которого не должна быть известна никому».\n\nВ июне 1720 года парламент принял «Закон о мыльных пузырях», чтобы прикрыть подражателей, но вскоре рухнуло доверие и к самим акциям Компании Южных морей: к концу года цена упала ниже 150 фунтов, разорив немало состояний, включая, как гласит легенда, состояние самого Исаака Ньютона. В том же году по схожим причинам обрушилась и французская Миссисипская компания, и оба краха на целое поколение отбили у британских и французских инвесторов охоту вкладываться в акционерные общества.",
+      "source": "https://en.wikipedia.org/wiki/South_Sea_Company",
+      "tags": [
+        "British",
+        "Stock market",
+        "Economic",
+        "Crisis",
+        "Isaac Newton 👤"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "17.05.1792",
+      "era": "AD",
+      "latitude": 40.7069,
+      "longitude": -74.0113,
+      "name": "The Buttonwood Agreement founds the New York Stock Exchange",
+      "name_ru": "Соглашение под платаном основывает Нью-Йоркскую фондовую биржу",
+      "description": "After a wave of speculation and default around government debt rattled New York's small, chaotic market for stocks and bonds, twenty-four brokers met under a buttonwood tree on Wall Street and signed a short agreement to trade only among themselves, at a fixed minimum commission, rather than through unregulated outside auctioneers. The deal gave buyers and sellers of securities a predictable, trustworthy group of counterparties instead of the free-for-all that had nearly collapsed the market months earlier.\n\nThe brokers' informal club grew over the following decades into the New York Stock Exchange, eventually adopting a constitution, a physical trading floor, and listing requirements for the companies whose shares it traded. What began as two dozen men agreeing not to undercut each other became the anchor of American capital markets, channeling the savings that built railroads, factories, and, much later, the technology companies that would come to dominate the global economy.",
+      "description_ru": "После волны спекуляций и дефолтов по государственному долгу, едва не обрушившей маленький хаотичный рынок акций и облигаций Нью-Йорка, двадцать четыре брокера собрались под платаном на Уолл-стрит и подписали короткое соглашение торговать только между собой по фиксированной минимальной комиссии, а не через неподконтрольных уличных аукционистов. Сделка дала покупателям и продавцам ценных бумаг предсказуемый круг надёжных контрагентов вместо недавнего рыночного хаоса, чуть не обвалившего всю систему.\n\nЗа следующие десятилетия неформальный клуб брокеров вырос в Нью-Йоркскую фондовую биржу, обзаведясь уставом, собственным торговым залом и требованиями к компаниям, чьи акции на ней обращались. То, что начиналось как договорённость двух десятков человек не перебивать цены друг у друга, превратилось в опору американских рынков капитала, направляя сбережения на строительство железных дорог, заводов, а много позже и технологических компаний, определивших облик мировой экономики.",
+      "source": "https://en.wikipedia.org/wiki/Buttonwood_Agreement",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Company",
+        "Innovation"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "03.03.1801",
+      "era": "AD",
+      "latitude": 51.5142,
+      "longitude": -0.0904,
+      "name": "London's brokers formally establish the Stock Exchange",
+      "name_ru": "Лондонские брокеры официально учреждают фондовую биржу",
+      "description": "London's stockbrokers had traded for over a century from the coffeehouses of Exchange Alley, most famously Jonathan's Coffee House, where in 1698 one broker began posting commodity and stock prices on a regular list. The arrangement worked well enough for decades, but it left the business informal, unregulated, and vulnerable to the kind of reckless promotion that had fueled the South Sea Bubble eighty years earlier.\n\nIn 1801 the brokers raised money to build a dedicated trading building near Capel Court and adopted a formal rulebook covering membership, subscriptions, and conduct, turning a loose coffeehouse habit into an institution with the legal weight to call itself the London Stock Exchange. The new exchange gave Britain's booming industrial economy a disciplined marketplace for raising capital, and over the nineteenth century it grew into the largest securities market in the world, financing railways, mines, and overseas ventures across a global empire.",
+      "description_ru": "Лондонские биржевые маклеры больше века вели дела в кофейнях Иксчейндж-элли, прежде всего в кофейне Джонатана, где в 1698 году один из брокеров начал регулярно вывешивать список цен на товары и акции. Такой порядок неплохо работал десятилетиями, но оставлял бизнес неформальным, нерегулируемым и уязвимым для той самой безрассудной рекламы, что восемьюдесятью годами раньше раздула «пузырь Южных морей».\n\nВ 1801 году брокеры собрали деньги на строительство собственного здания у Кейпел-корт и приняли официальный устав о членстве, взносах и правилах поведения, превратив вольную кофейную привычку в учреждение, вправе называться Лондонской фондовой биржей. Новая биржа дала бурно растущей промышленной экономике Британии дисциплинированную площадку для привлечения капитала, и за весь XIX век выросла в крупнейший в мире рынок ценных бумаг, финансировавший железные дороги, рудники и заморские предприятия по всей империи.",
+      "source": "https://en.wikipedia.org/wiki/London_Stock_Exchange",
+      "tags": [
+        "British",
+        "Stock market",
+        "Economic",
+        "Company"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.12.1825",
+      "era": "AD",
+      "latitude": 51.5142,
+      "longitude": -0.0881,
+      "name": "Latin American mining stocks trigger the Panic of 1825",
+      "name_ru": "Акции латиноамериканских рудников вызывают панику 1825 года",
+      "description": "As Spain's American colonies won independence through the early 1820s, London investors rushed to buy bonds from the new Latin American governments and shares in mining companies promising fabulous silver and gold returns, some of them chasing deposits that, unknown to British buyers, barely existed. The speculative frenzy pushed the Bank of England to raise interest rates to defend its gold reserves, and when several of the new mining ventures and shaky country banks failed to deliver, confidence evaporated almost overnight in December 1825.\n\nDozens of British banks collapsed within weeks, and the crisis spread as far as Latin America itself, cutting off the new governments from the London capital they depended on. The Bank of England only stemmed the panic by acting as a lender of last resort, pouring gold and emergency loans into the banking system, a role it would be forced to repeat in nearly every major British financial crisis for the rest of the century.",
+      "description_ru": "Пока испанские колонии в Америке в начале 1820-х одна за другой обретали независимость, лондонские инвесторы бросились скупать облигации новых латиноамериканских правительств и акции горнодобывающих компаний, суливших баснословную прибыль от серебра и золота, причём часть месторождений, как позже выяснилось, едва ли вообще существовала. Спекулятивная горячка вынудила Банк Англии поднять ставку ради защиты золотых резервов, а когда несколько новых рудных предприятий и шатких провинциальных банков не смогли выполнить обязательства, доверие рухнуло почти мгновенно в декабре 1825 года.\n\nЗа считаные недели обанкротились десятки британских банков, а кризис докатился и до самой Латинской Америки, отрезав новые государства от лондонского капитала, от которого они зависели. Банк Англии остановил панику, лишь выступив кредитором последней инстанции и залив банковскую систему золотом и экстренными займами — роль, которую ему пришлось повторять почти при каждом крупном финансовом кризисе Британии до конца столетия.",
+      "source": "https://en.wikipedia.org/wiki/Panic_of_1825",
+      "tags": [
+        "British",
+        "Stock market",
+        "Economic",
+        "Crisis",
+        "Bank"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "01.01.1846",
+      "era": "AD",
+      "latitude": 51.4995,
+      "longitude": -0.1248,
+      "name": "Britain's Railway Mania peaks in a wave of speculation",
+      "name_ru": "Пик британской «железнодорожной мании»",
+      "description": "Cheap credit, genuine profits from Britain's earliest railway lines, and newspapers filled with glowing prospectuses convinced ordinary investors across the country, from clergymen to clerks, that any new rail company was a guaranteed fortune. Parliament had to approve every new line, and in its 1846 session alone it authorized roughly 9,000 kilometers of track, far more than Britain could realistically build or ever profitably operate, as promoters raced to register companies before public enthusiasm cooled.\n\nMany of the schemes existed mainly on paper, backed by deposits investors had borrowed to pay, and when the Bank of England raised interest rates and panic set in, share prices for even solid railway companies collapsed, wiping out savings across the middle class. Roughly a third of the authorized lines were never built at all, but the mania left behind a genuinely transformed country, with a rail network that, however wastefully financed, reshaped British trade, travel, and daily life for generations.",
+      "description_ru": "Дешёвый кредит, реальные прибыли первых британских железных дорог и газеты, пестревшие радужными проспектами, убедили обычных инвесторов по всей стране — от священников до конторских служащих, — что любая новая железнодорожная компания сулит верное богатство. Каждую новую линию требовалось утвердить в парламенте, и только за сессию 1846 года он одобрил около 9000 километров путей — куда больше, чем Британия реально могла построить или когда-либо прибыльно эксплуатировать, пока учредители наперегонки регистрировали компании, пока не остыл общественный энтузиазм.\n\nМногие проекты существовали в основном на бумаге, обеспеченные взносами, которые инвесторы сами же брали в долг, а когда Банк Англии поднял ставку и началась паника, рухнули акции даже солидных железнодорожных компаний, обнулив сбережения значительной части среднего класса. Примерно треть утверждённых линий так и не построили, но мания оставила по себе по-настоящему преображённую страну: железнодорожная сеть, пусть и профинансированная расточительно, на поколения вперёд изменила торговлю, передвижение и быт британцев.",
+      "source": "https://en.wikipedia.org/wiki/Railway_Mania",
+      "tags": [
+        "British",
+        "Stock market",
+        "Economic",
+        "Railway",
+        "Bubble"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "09.05.1873",
+      "era": "AD",
+      "latitude": 48.2082,
+      "longitude": 16.3738,
+      "name": "Vienna's stock exchange crash triggers a global depression",
+      "name_ru": "Крах венской биржи вызывает мировую депрессию",
+      "description": "After Austria-Hungary's 1873 World's Fair in Vienna drew an explosion of new bank and construction stocks onto the exchange, fueled by cheap credit and a wave of founding fever that followed the country's recent economic liberalization, share prices climbed to levels with no connection to the companies' actual earnings. The bubble burst on May 9, 1873, remembered afterward as Vienna's own Black Friday, when panicked selling crashed prices within hours and wiped out banks, brokerages, and ordinary savers across the empire.\n\nThe crash spread within weeks to Germany and across the Atlantic to the United States, where it helped trigger the failure of a major bank and years of economic contraction remembered as the Long Depression. The Vienna crash became one of the first clear examples of a purely financial panic in one country rippling through an interconnected global economy, a pattern that would repeat with increasing speed as markets grew more linked over the following century.",
+      "description_ru": "После того как Всемирная выставка 1873 года в Вене вызвала взрывной рост числа новых банковских и строительных акций на бирже — на фоне дешёвого кредита и учредительной горячки, последовавшей за недавней экономической либерализацией страны, — котировки взлетели до уровней, никак не связанных с реальными прибылями компаний. Пузырь лопнул 9 мая 1873 года, вошедшее в историю как венская «чёрная пятница»: паническая распродажа обрушила цены за считаные часы, разорив банки, брокерские конторы и простых вкладчиков по всей империи.\n\nКрах за несколько недель перекинулся на Германию и через Атлантику на США, где помог спровоцировать крах крупного банка и годы экономического спада, вошедшие в историю как «долгая депрессия». Венский крах стал одним из первых ясных примеров того, как чисто финансовая паника в одной стране расходится волнами по взаимосвязанной мировой экономике — закономерность, которая в следующем столетии будет повторяться всё быстрее по мере роста связности рынков.",
+      "source": "https://en.wikipedia.org/wiki/Panic_of_1873",
+      "tags": [
+        "Austrian",
+        "Stock market",
+        "Economic",
+        "Crisis"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "26.05.1896",
+      "era": "AD",
+      "latitude": 40.7069,
+      "longitude": -74.0113,
+      "name": "Charles Dow creates the first stock market index",
+      "name_ru": "Чарльз Доу создаёт первый фондовый индекс",
+      "description": "Financial journalist Charles Dow wanted a simple way to tell whether the American stock market as a whole was rising or falling, without forcing investors to track dozens of individual share prices scattered across the day's newspapers. He picked twelve of the largest industrial companies of the day, firms making sugar, leather, tobacco, and gas, and averaged their share prices into a single daily number that he began publishing in the Wall Street Journal.\n\nDow's index was crude by later statistical standards, simply adding prices together and dividing by the count of companies, but it gave investors and the public their first quick snapshot of the market's overall direction. Expanded to thirty companies in 1928 and revised many times since, the Dow Jones Industrial Average remains one of the most widely quoted market indicators in the world, even though virtually none of its original twelve companies still exist in a recognizable form today.",
+      "description_ru": "Финансовый журналист Чарльз Доу хотел найти простой способ понять, растёт или падает американский фондовый рынок в целом, не заставляя инвесторов отслеживать десятки отдельных котировок, разбросанных по газетным страницам. Он выбрал двенадцать крупнейших промышленных компаний своего времени — производителей сахара, кожи, табака и газа — и свёл их котировки в единое ежедневное число, которое начал публиковать в Wall Street Journal.\n\nПо позднейшим статистическим меркам индекс Доу был грубоват: цены просто складывались и делились на число компаний, — но он впервые дал инвесторам и широкой публике быстрый снимок общего направления рынка. Расширенный до тридцати компаний в 1928 году и с тех пор многократно пересмотренный, промышленный индекс Доу — Джонса остаётся одним из самых цитируемых биржевых показателей в мире, хотя из первоначальной дюжины компаний сегодня почти ни одна не сохранилась в узнаваемом виде.",
+      "source": "https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Innovation",
+        "Charles Dow 👤"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "22.10.1907",
+      "era": "AD",
+      "latitude": 40.7069,
+      "longitude": -74.0113,
+      "name": "J.P. Morgan personally halts the Panic of 1907",
+      "name_ru": "Джон Пирпонт Морган лично останавливает панику 1907 года",
+      "description": "A failed attempt to corner the stock of a copper company triggered a run on the Knickerbocker Trust Company, one of New York's largest trusts, and panic spread rapidly through a banking system that, with no central bank to backstop it, had no official lender of last resort. As stock prices plunged and banks across the country faced runs from depositors demanding their money, the New York Stock Exchange nearly ran out of cash to settle trades.\n\nWith the Treasury slow to act, the country's richest banker, J.P. Morgan, personally summoned the heads of New York's major banks and trust companies to his private library and pressured them into pooling tens of millions of dollars to prop up the weakest institutions, effectively acting as a one-man central bank. Morgan's intervention stopped the panic, but the fact that the financial system's survival had depended on one aging banker's personal authority convinced Congress to create a permanent institution for the job, leading directly to the Federal Reserve six years later.",
+      "description_ru": "Неудачная попытка скупить на бирже акции медной компании спровоцировала набег вкладчиков на трастовую компанию Knickerbocker, одну из крупнейших в Нью-Йорке, и паника стремительно разошлась по банковской системе, у которой — в отсутствие центрального банка — не было официального кредитора последней инстанции. Пока акции падали в цене, а банки по всей стране сталкивались с набегами вкладчиков, требующих вернуть деньги, у Нью-Йоркской фондовой биржи едва не кончилась наличность для расчётов по сделкам.\n\nПока министерство финансов медлило, богатейший банкир страны Джон Пирпонт Морган лично созвал в свою личную библиотеку глав крупнейших нью-йоркских банков и трастов и заставил их собрать десятки миллионов долларов на поддержку самых слабых учреждений, фактически выступив центральным банком в одном лице. Вмешательство Моргана остановило панику, но осознание того, что выживание финансовой системы зависело от личного авторитета одного стареющего банкира, убедило Конгресс создать постоянный институт для этой роли — так шесть лет спустя появилась Федеральная резервная система.",
+      "source": "https://en.wikipedia.org/wiki/Panic_of_1907",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Crisis",
+        "J.P. Morgan 👤"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "23.12.1913",
+      "era": "AD",
+      "latitude": 38.8977,
+      "longitude": -77.0365,
+      "name": "The Federal Reserve Act creates America's central bank",
+      "name_ru": "Закон о Федеральной резервной системе создаёт центральный банк США",
+      "description": "After the Panic of 1907 exposed how dangerously the United States depended on a single private banker to prevent financial collapse, a secret meeting of bankers and senators on Georgia's Jekyll Island in 1910 drafted the outline of a new central banking system, though the proposal only became politically viable once it was reshaped to answer fears of Wall Street controlling the plan. President Woodrow Wilson signed the Federal Reserve Act on December 23, 1913, creating a network of twelve regional reserve banks overseen by a central board in Washington.\n\nThe new Federal Reserve was given the power to issue currency, set interest rates, and act as a genuine lender of last resort to banks facing a run, functions the country had lacked entirely since its earlier central banks were shut down decades before. Its design, balancing private regional banks against federal oversight, reflected American distrust of concentrated financial power even while building the very institution meant to prevent future panics.",
+      "description_ru": "После того как Паника 1907 года показала, насколько опасно Соединённые Штаты зависят от одного частного банкира, предотвращающего финансовый коллапс, в 1910 году на тайной встрече банкиров и сенаторов на острове Джекил в Джорджии набросали план новой центральной банковской системы, хотя политически проходной она стала лишь после переработки, снявшей опасения насчёт контроля Уолл-стрит над проектом. 23 декабря 1913 года президент Вудро Вильсон подписал закон о Федеральной резервной системе, создавший сеть из двенадцати региональных резервных банков под надзором центрального совета в Вашингтоне.\n\nНовая ФРС получила право выпускать валюту, устанавливать процентные ставки и выступать настоящим кредитором последней инстанции для банков, столкнувшихся с набегом вкладчиков, — функции, которых у страны не было вовсе с тех пор, как десятилетиями ранее закрыли прежние центральные банки. Её устройство, уравновешивающее частные региональные банки федеральным надзором, отражало американское недоверие к сосредоточенной финансовой власти даже в процессе создания института, призванного предотвращать будущие паники.",
+      "source": "https://en.wikipedia.org/wiki/Federal_Reserve_Act",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Political",
+        "Bank",
+        "Woodrow Wilson 👤"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "29.10.1929",
+      "era": "AD",
+      "latitude": 40.7069,
+      "longitude": -74.0113,
+      "name": "Black Tuesday crashes Wall Street",
+      "name_ru": "«Чёрный вторник» обрушивает Уолл-стрит",
+      "description": "After years of surging stock prices fueled by easy credit and ordinary Americans buying shares on margin, borrowing most of the purchase price in the hope that prices would keep climbing, the New York Stock Exchange began losing value sharply in late October 1929. On October 29, remembered as Black Tuesday, panicked investors dumped a record sixteen million shares in a single session, and the market lost roughly a quarter of its value in under a week.\n\nMargin loans turned the crash into a chain reaction, as falling prices forced brokers to demand more collateral from borrowers who had none left to give, forcing further waves of selling. The crash alone did not cause the Great Depression that followed, but it destroyed public confidence, froze credit, and wiped out businesses and savings across the country, helping tip an already weakening economy into a decade-long global downturn and permanently changing how Americans viewed the stock market's risks.",
+      "description_ru": "После нескольких лет стремительного роста котировок, подпитанного дешёвым кредитом и привычкой обычных американцев покупать акции «с плечом», занимая большую часть суммы в расчёте на дальнейший рост цен, Нью-Йоркская фондовая биржа резко пошла вниз в конце октября 1929 года. 29 октября, вошедшее в историю как «чёрный вторник», перепуганные инвесторы сбросили рекордные шестнадцать миллионов акций за одну сессию, и рынок потерял около четверти своей стоимости меньше чем за неделю.\n\nМаржинальные займы превратили обвал в цепную реакцию: падение цен вынуждало брокеров требовать от заёмщиков дополнительное обеспечение, которого у тех уже не оставалось, провоцируя новые волны распродаж. Сам по себе крах не стал причиной последовавшей Великой депрессии, но он подорвал доверие публики, заморозил кредит и разорил предприятия и сбережения по всей стране, подтолкнув и без того слабеющую экономику к десятилетнему мировому спаду и навсегда изменив представления американцев о рисках фондового рынка.",
+      "source": "https://en.wikipedia.org/wiki/Wall_Street_Crash_of_1929",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Crisis"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "06.06.1934",
+      "era": "AD",
+      "latitude": 38.8951,
+      "longitude": -77.0364,
+      "name": "The SEC is founded to police American securities markets",
+      "name_ru": "Создание SEC для надзора за фондовым рынком США",
+      "description": "In the aftermath of the 1929 crash, congressional hearings uncovered how routinely stock promoters had manipulated prices, traded on inside information, and sold worthless securities to an unsuspecting public with no legal requirement to disclose basic financial facts. Congress responded with the Securities Exchange Act of 1934, which created the Securities and Exchange Commission as a permanent federal agency with the power to register exchanges, license brokers, and police the entire securities industry.\n\nPresident Franklin Roosevelt appointed Joseph Kennedy, a stock speculator who understood the market's tricks from the inside, as the SEC's first chairman, reasoning that someone who knew how to manipulate markets would know best how to stop others from doing it. The agency's rules requiring public companies to disclose accurate financial information became the foundation of modern securities regulation, and its basic structure, independent oversight backed by legal enforcement power, has since been copied by financial regulators around the world.",
+      "description_ru": "После краха 1929 года парламентские слушания вскрыли, насколько привычно биржевые дельцы манипулировали ценами, торговали на основе инсайдерской информации и продавали ничего не стоящие бумаги ничего не подозревающей публике при полном отсутствии требований раскрывать базовые финансовые сведения. В ответ Конгресс принял закон о фондовых биржах 1934 года, учредивший Комиссию по ценным бумагам и биржам (SEC) — постоянное федеральное агентство с правом регистрировать биржи, лицензировать брокеров и контролировать всю отрасль ценных бумаг.\n\nПрезидент Франклин Рузвельт назначил первым председателем SEC Джозефа Кеннеди, биржевого спекулянта, изнутри знавшего все рыночные уловки, рассудив, что человек, умеющий манипулировать рынком, лучше всех знает, как остановить других манипуляторов. Требования агентства к публичным компаниям раскрывать достоверную финансовую отчётность легли в основу современного регулирования ценных бумаг, а его базовое устройство — независимый надзор, подкреплённый правом принуждения, — с тех пор переняли финансовые регуляторы по всему миру.",
+      "source": "https://en.wikipedia.org/wiki/U.S._Securities_and_Exchange_Commission",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Political",
+        "Reform"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1972",
+      "era": "AD",
+      "latitude": 40.7069,
+      "longitude": -74.0113,
+      "name": "The \"Nifty Fifty\" boom grips Wall Street",
+      "name_ru": "Бум «Эффектной полусотни» захватывает Уолл-стрит",
+      "description": "By the early 1970s, institutional investors managing the growing pools of money in pension funds and mutual funds settled on roughly fifty blue-chip American companies, firms like Coca-Cola, IBM, and Polaroid, as supposedly safe \"one-decision\" stocks: buy them once and hold forever, since their growth seemed guaranteed regardless of price. Investors paid little attention to traditional valuation measures, pushing some of the Nifty Fifty to prices worth more than eighty times their annual earnings on the belief that such excellent companies could never really be overpriced.\n\nThe approach drove a genuine bull market through 1972, but when the 1973 oil shock and recession hit, the Nifty Fifty fell harder than the broader market, as stocks priced for perfection had no room left to absorb bad news. Many of the original fifty eventually recovered over the following decades, and the episode became a textbook lesson that even a wonderful company's stock can still be a terrible investment if bought at too high a price.",
+      "description_ru": "К началу 1970-х институциональные инвесторы, управлявшие растущими пенсионными и паевыми фондами, сошлись на полусотне американских голубых фишек — таких компаний, как Coca-Cola, IBM и Polaroid, — как на якобы безопасных акциях «одного решения»: купи раз и держи вечно, ведь их рост казался гарантированным вне зависимости от цены. Инвесторы почти не обращали внимания на традиционные показатели оценки, разгоняя котировки некоторых из «Эффектной полусотни» до отметок, более чем в восемьдесят раз превышающих годовую прибыль компаний, — в убеждении, что столь прекрасный бизнес попросту не может быть переоценён.\n\nТакой подход подпитывал настоящий бычий рынок вплоть до 1972 года, но когда в 1973-м грянули нефтяной шок и рецессия, акции «полусотни» упали сильнее рынка в целом: оценённые на уровне идеала бумаги не имели запаса прочности на случай плохих новостей. Многие из первоначальных пятидесяти компаний в итоге восстановились в последующие десятилетия, а сам эпизод стал хрестоматийным уроком: даже акции прекрасной компании могут обернуться чудовищной инвестицией, если куплены слишком дорого.",
+      "source": "https://en.wikipedia.org/wiki/Nifty_Fifty",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Bubble"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "26.04.1973",
+      "era": "AD",
+      "latitude": 41.8788,
+      "longitude": -87.6359,
+      "name": "The Chicago Board Options Exchange launches modern options trading",
+      "name_ru": "Чикагская биржа опционов запускает современную опционную торговлю",
+      "description": "Options contracts, giving their holder the right but not the obligation to buy or sell a stock at a set price, had existed informally for centuries but traded only through scattered, unregulated over-the-counter deals between individual brokers, with no standard terms or central marketplace. The Chicago Board of Trade addressed the problem by spinning off the Chicago Board Options Exchange, which opened trading in April 1973 with standardized contracts on just sixteen stocks, a listed exchange floor, and a clearinghouse guaranteeing that every trade would be honored.\n\nThe exchange's timing coincided almost exactly with the publication of the Black-Scholes options pricing formula, which gave traders for the first time a reliable mathematical way to value these new standardized contracts. Options volume exploded over the following decades as the exchange's model of standardized, centrally cleared derivatives spread to currencies, interest rates, and commodities, turning what had been a niche, handshake-based corner of finance into one of the largest derivatives markets in the world.",
+      "description_ru": "Опционные контракты, дающие держателю право, но не обязанность купить или продать акцию по заранее оговорённой цене, существовали неформально веками, но обращались лишь через разрозненные нерегулируемые внебиржевые сделки между отдельными брокерами без единых условий и центральной площадки. Чикагская товарная биржа решила эту проблему, выделив Чикагскую биржу опционов, которая открыла торги в апреле 1973 года со стандартизированными контрактами всего на шестнадцать акций, собственным торговым залом и клиринговой палатой, гарантировавшей исполнение каждой сделки.\n\nОткрытие биржи почти совпало по времени с публикацией формулы Блэка — Шоулза для оценки опционов, впервые давшей трейдерам надёжный математический способ оценивать новые стандартизированные контракты. Объём торгов опционами резко вырос в последующие десятилетия, когда модель биржи — стандартизированные, централизованно клирингуемые деривативы — распространилась на валюты, процентные ставки и сырьевые товары, превратив прежде нишевый, основанный на рукопожатиях уголок финансов в один из крупнейших рынков производных инструментов в мире.",
+      "source": "https://en.wikipedia.org/wiki/Chicago_Board_Options_Exchange",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Innovation",
+        "Technology"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "31.08.1976",
+      "era": "AD",
+      "latitude": 40.0989,
+      "longitude": -75.4249,
+      "name": "John Bogle launches the first index fund",
+      "name_ru": "Джон Богл запускает первый индексный фонд",
+      "description": "Jack Bogle, founder of the Vanguard mutual fund company, had grown convinced through years of research that most professional stock pickers failed to beat the broader market consistently enough to justify their fees, yet investors kept paying those fees anyway in pursuit of market-beating returns. In 1976 Vanguard launched the First Index Investment Trust, a fund that made no attempt to pick winning stocks at all and instead simply bought every company in the S&P 500 in proportion to its size, aiming only to match the market's return at the lowest possible cost.\n\nWall Street mocked the idea as \"Bogle's Folly\" and almost un-American in its refusal to try to beat anyone, and the fund's initial launch raised far less money than planned. Index investing nonetheless grew over the following decades into the dominant way ordinary people invest their retirement savings, with trillions of dollars eventually following Bogle's basic insight that most investors are better off not trying to outsmart the market at all.",
+      "description_ru": "Джек Богл, основатель фондовой компании Vanguard, за годы исследований пришёл к убеждению, что большинство профессиональных управляющих не способны стабильно обыгрывать широкий рынок настолько, чтобы оправдать свои комиссии, но инвесторы всё равно платили эти комиссии в погоне за сверхрыночной доходностью. В 1976 году Vanguard запустила Первый индексный инвестиционный траст — фонд, который вообще не пытался выбирать выигрышные акции, а просто покупал все компании индекса S&P 500 пропорционально их размеру, стремясь лишь повторить доходность рынка при минимально возможных издержках.\n\nУолл-стрит высмеяла идею как «причуду Богла», называя почти антиамериканским сам отказ пытаться кого-то обыграть, а при запуске фонд собрал куда меньше денег, чем планировалось. Тем не менее индексное инвестирование за следующие десятилетия стало доминирующим способом вложения пенсионных накоплений для простых людей, и триллионы долларов в итоге последовали за простой догадкой Богла: большинству инвесторов лучше вообще не пытаться перехитрить рынок.",
+      "source": "https://en.wikipedia.org/wiki/John_C._Bogle",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Innovation",
+        "John Bogle 👤"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "19.10.1987",
+      "era": "AD",
+      "latitude": 40.7069,
+      "longitude": -74.0113,
+      "name": "Black Monday delivers the biggest one-day crash in history",
+      "name_ru": "«Чёрный понедельник» — крупнейший однодневный обвал в истории",
+      "description": "After five years of a powerful bull market pushed stock valuations to historic highs, a combination of rising interest rates, a weakening dollar, and growing unease about an overheated market finally broke investor confidence in October 1987. On October 19, remembered as Black Monday, the Dow Jones Industrial Average fell 22.6 percent in a single session, still the largest one-day percentage drop in the index's history, as computerized \"portfolio insurance\" programs automatically sold stocks into the falling market, accelerating the crash they were designed to protect against.\n\nUnlike 1929, Black Monday did not trigger a lasting economic depression, partly because the Federal Reserve immediately pledged to supply whatever liquidity banks needed to keep functioning, and markets largely recovered their losses within about two years. The crash nonetheless exposed the dangers of automated trading strategies reacting to each other in a feedback loop, prompting exchanges to adopt circuit breakers that halt trading automatically during extreme single-day price swings.",
+      "description_ru": "После пяти лет мощного бычьего рынка, поднявшего оценки акций до исторических максимумов, сочетание растущих ставок, слабеющего доллара и растущей тревоги по поводу перегретого рынка в октябре 1987 года наконец подорвало доверие инвесторов. 19 октября, вошедшее в историю как «чёрный понедельник», промышленный индекс Доу — Джонса упал на 22,6 процента за одну сессию — крупнейшее однодневное процентное падение индекса за всю его историю, — а компьютерные программы «страхования портфеля» автоматически продавали акции на падающем рынке, лишь ускоряя обвал, от которого должны были защищать.\n\nВ отличие от 1929 года, «чёрный понедельник» не привёл к затяжной экономической депрессии — отчасти потому, что Федеральная резервная система немедленно пообещала предоставить банкам всю необходимую ликвидность, — и рынки в основном отыграли потери примерно за два года. Тем не менее крах обнажил опасность автоматизированных торговых стратегий, реагирующих друг на друга по цепочке, что подтолкнуло биржи ввести автоматические остановки торгов при экстремальных однодневных колебаниях цен.",
+      "source": "https://en.wikipedia.org/wiki/Black_Monday_(1987)",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Crisis",
+        "Technology"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "29.12.1989",
+      "era": "AD",
+      "latitude": 35.6813,
+      "longitude": 139.7738,
+      "name": "Japan's Nikkei peaks before the bursting of its asset bubble",
+      "name_ru": "Японский Nikkei достигает пика перед крахом пузыря активов",
+      "description": "Japan's stock and property markets had climbed for years on cheap credit and the belief that land and shares in Tokyo could only keep rising, pushing valuations to levels where, by some estimates, the grounds of the Imperial Palace alone were worth more than all the real estate in California. The Nikkei stock index reached its all-time peak of nearly 39,000 points on December 29, 1989, the final trading day of the decade, a milestone that seemed to confirm Japan's rise as the world's next dominant economy.\n\nJapan's central bank, alarmed by the bubble, had already begun raising interest rates, and through 1990 the Nikkei entered a prolonged collapse that eventually erased most of its gains. The crash ushered in Japan's so-called Lost Decade of stagnant growth, deflation, and zombie banks propping up insolvent borrowers, a slump that in various forms stretched on for closer to thirty years and permanently reshaped how economists think about asset bubbles and their aftermath.",
+      "description_ru": "Японские рынки акций и недвижимости годами росли на дешёвом кредите и вере в то, что земля и акции в Токио способны только дорожать, разогнав оценки до уровней, при которых, по некоторым подсчётам, одна лишь территория Императорского дворца стоила дороже всей недвижимости Калифорнии. Индекс Nikkei достиг исторического пика почти в 39 000 пунктов 29 декабря 1989 года, в последний торговый день десятилетия, — рубеж, который, казалось, подтверждал восхождение Японии в статус новой главной экономики мира.\n\nЦентральный банк Японии, встревоженный пузырём, уже начал поднимать ставки, и на протяжении 1990 года Nikkei вошёл в затяжной обвал, в итоге стерший большую часть набранного роста. Крах открыл так называемое «потерянное десятилетие» Японии — застой, дефляцию и банки-зомби, поддерживавшие неплатёжеспособных заёмщиков, — спад, который в разных формах растянулся почти на тридцать лет и навсегда изменил экономические представления о пузырях активов и их последствиях.",
+      "source": "https://en.wikipedia.org/wiki/Japanese_asset_price_bubble",
+      "tags": [
+        "Japanese",
+        "Stock market",
+        "Economic",
+        "Bubble",
+        "Crisis"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "19.12.1990",
+      "era": "AD",
+      "latitude": 31.2304,
+      "longitude": 121.4737,
+      "name": "The Shanghai Stock Exchange reopens after four decades",
+      "name_ru": "Шанхайская фондовая биржа открывается вновь спустя четыре десятилетия",
+      "description": "China's Communist government had shut down the country's stock exchanges after taking power in 1949, treating share trading as an incompatible relic of capitalism for four decades while the economy ran entirely on state planning. As Deng Xiaoping's market reforms gathered pace through the 1980s, state enterprises began experimenting with issuing shares to raise capital, creating a real, if informal, demand for a proper trading venue.\n\nThe Shanghai Stock Exchange reopened on December 19, 1990, trading shares in just a handful of companies under close government supervision, a cautious and symbolically loaded reversal of decades of Communist orthodoxy. Shanghai was quickly joined by an exchange in Shenzhen, and together they grew within a generation into some of the largest stock markets in the world, giving hundreds of millions of Chinese investors a direct stake in companies for the first time and tying China's economic rise to global capital markets in ways the country's founders could scarcely have imagined.",
+      "description_ru": "Коммунистическое правительство Китая закрыло фондовые биржи страны сразу после прихода к власти в 1949 году, считая торговлю акциями несовместимым пережитком капитализма, и четыре десятилетия экономика жила исключительно по государственному плану. По мере того как рыночные реформы Дэн Сяопина набирали ход в 1980-х, государственные предприятия начали пробовать выпускать акции для привлечения капитала, порождая реальный, пусть и неформальный, спрос на полноценную торговую площадку.\n\nШанхайская фондовая биржа вновь открылась 19 декабря 1990 года, торгуя акциями лишь горстки компаний под плотным государственным надзором, — осторожный и символически нагруженный разворот после десятилетий коммунистической ортодоксии. Вскоре к Шанхаю присоединилась биржа в Шэньчжэне, и вместе они за одно поколение выросли в одни из крупнейших фондовых рынков мира, впервые дав сотням миллионов китайских инвесторов прямую долю в компаниях и связав экономический подъём Китая с мировыми рынками капитала так, как едва ли могли представить основатели государства.",
+      "source": "https://en.wikipedia.org/wiki/Shanghai_Stock_Exchange",
+      "tags": [
+        "Chinese",
+        "Stock market",
+        "Economic",
+        "Political",
+        "Reform"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "09.08.1995",
+      "era": "AD",
+      "latitude": 37.3861,
+      "longitude": -122.0839,
+      "name": "Netscape's IPO ignites the dot-com boom",
+      "name_ru": "IPO Netscape запускает доткомовский бум",
+      "description": "Netscape Communications had existed for barely sixteen months and had never turned a profit when it went public on August 9, 1995, selling its web browser software into an internet still unfamiliar to most Americans. Underwriters had planned to price the stock modestly, but overwhelming demand pushed the offering price up beforehand, and shares that opened at 28 dollars rocketed as high as 75 dollars on their first trading day before closing at 58, more than doubling the company's value in a single session.\n\nThe frenzy around Netscape's debut convinced a generation of entrepreneurs and investors that a young, unprofitable internet company could still be worth a fortune on the promise of future growth alone, igniting a wave of dot-com startups racing to go public on similar hype. The IPO is widely credited with launching the dot-com boom of the following five years, a period of explosive innovation and reckless speculation that would eventually collapse under its own excesses in 2000.",
+      "description_ru": "Компании Netscape Communications едва исполнилось шестнадцать месяцев, и она ни разу не выходила в прибыль, когда 9 августа 1995 года провела IPO, продавая браузер в интернет, с которым большинство американцев тогда были едва знакомы. Андеррайтеры планировали скромную цену размещения, но ажиотажный спрос заставил поднять её заранее, а акции, открывшиеся на отметке в 28 долларов, в первый же торговый день взлетали до 75 долларов, закрывшись на 58 — компания более чем удвоила стоимость за одну сессию.\n\nАжиотаж вокруг дебюта Netscape убедил целое поколение предпринимателей и инвесторов, что молодая убыточная интернет-компания всё равно может стоить состояние лишь на обещании будущего роста, запустив волну доткомов, наперегонки стремившихся на биржу на той же волне шумихи. Именно это IPO принято считать стартовым выстрелом доткомовского бума последующих пяти лет — периода взрывных инноваций и безрассудных спекуляций, который в итоге рухнет под собственной тяжестью в 2000 году.",
+      "source": "https://en.wikipedia.org/wiki/Netscape",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Technology",
+        "Innovation"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "02.07.1997",
+      "era": "AD",
+      "latitude": 13.7563,
+      "longitude": 100.5018,
+      "name": "The Thai baht's collapse triggers the Asian Financial Crisis",
+      "name_ru": "Обвал тайского бата вызывает Азиатский финансовый кризис",
+      "description": "Thailand had pegged its currency to the dollar for years while its banks borrowed heavily in foreign currency to fund a property boom, a combination that left the country dangerously exposed once foreign investors began doubting the peg could hold. On July 2, 1997, Thailand abandoned the peg and the baht collapsed, and the panic spread with startling speed to Indonesia, South Korea, Malaysia, and the Philippines, all of which had built similar vulnerabilities during years of rapid, debt-fueled growth.\n\nCurrencies across the region lost half their value or more within months, stock markets crashed, and companies that had borrowed in dollars found their debts suddenly unpayable as local currencies collapsed around them. The International Monetary Fund stepped in with emergency loans tied to painful austerity conditions, and the crisis permanently changed how Asian governments managed foreign debt and currency reserves, leaving many of them determined never again to depend so heavily on short-term foreign capital.",
+      "description_ru": "Таиланд годами удерживал курс своей валюты, привязанный к доллару, пока его банки активно занимали в иностранной валюте, финансируя бум недвижимости, — сочетание, опасно обнажившее страну, как только иностранные инвесторы усомнились в устойчивости привязки. 2 июля 1997 года Таиланд отказался от привязки, и бат обрушился, а паника с пугающей скоростью перекинулась на Индонезию, Южную Корею, Малайзию и Филиппины, накопившие за годы стремительного долгового роста схожие уязвимости.\n\nВалюты региона за считаные месяцы потеряли половину и более своей стоимости, фондовые рынки рухнули, а компании, занимавшие в долларах, внезапно оказались не в состоянии обслуживать долги по мере обвала местных валют вокруг них. Международный валютный фонд вмешался с экстренными кредитами на условиях болезненной жёсткой экономии, и кризис навсегда изменил подход азиатских правительств к управлению внешним долгом и валютными резервами, заставив многих из них впредь избегать чрезмерной зависимости от краткосрочного иностранного капитала.",
+      "source": "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis",
+      "tags": [
+        "Thai",
+        "Asian",
+        "Stock market",
+        "Economic",
+        "Crisis",
+        "Currency 🪙"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "10.03.2000",
+      "era": "AD",
+      "latitude": 37.3875,
+      "longitude": -122.0575,
+      "name": "The dot-com bubble bursts on Nasdaq",
+      "name_ru": "Доткомовский пузырь лопается на Nasdaq",
+      "description": "Investors spent the late 1990s pouring money into internet startups with little or no revenue, betting that huge future growth justified sky-high valuations, while the technology-heavy Nasdaq index more than quadrupled in under two years on the strength of pure optimism about a new digital economy. The index peaked at just over 5,000 points on March 10, 2000, a level it would not reach again for fifteen years.\n\nWithin weeks a wave of disappointing earnings and growing doubts about whether many of these companies could ever turn a profit triggered a sustained sell-off, and the Nasdaq lost nearly eighty percent of its value by October 2002. Hundreds of dot-com companies that had burned through investor cash on advertising and office parties without a workable business model simply vanished, and the crash erased roughly five trillion dollars in market value, a painful but clarifying correction that separated genuine internet businesses like Amazon and eBay from the speculative wreckage around them.",
+      "description_ru": "Во второй половине 1990-х инвесторы вкладывали деньги в интернет-стартапы с минимальной выручкой или вовсе без неё, делая ставку на то, что колоссальный будущий рост оправдает заоблачные оценки, а технологический индекс Nasdaq вырос более чем вчетверо менее чем за два года на чистом оптимизме по поводу новой цифровой экономики. Индекс достиг пика чуть выше 5000 пунктов 10 марта 2000 года — уровня, к которому он вернётся лишь спустя пятнадцать лет.\n\nУже через несколько недель волна разочаровывающей отчётности и растущих сомнений в том, способны ли многие из этих компаний вообще когда-нибудь выйти в прибыль, спровоцировала затяжную распродажу, и к октябрю 2002 года Nasdaq потерял почти восемьдесят процентов стоимости. Сотни доткомов, спустивших деньги инвесторов на рекламу и офисные вечеринки без работоспособной бизнес-модели, попросту исчезли, а крах стёр около пяти триллионов долларов рыночной стоимости — болезненная, но отрезвляющая коррекция, отделившая настоящий интернет-бизнес вроде Amazon и eBay от спекулятивных обломков вокруг них.",
+      "source": "https://en.wikipedia.org/wiki/Dot-com_bubble",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Technology",
+        "Crisis",
+        "Bubble"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "02.12.2001",
+      "era": "AD",
+      "latitude": 29.7604,
+      "longitude": -95.3698,
+      "name": "Enron's collapse exposes corporate accounting fraud",
+      "name_ru": "Крах Enron вскрывает корпоративные бухгалтерские махинации",
+      "description": "Enron had grown from a regional pipeline company into Wall Street's favorite energy innovator, reporting soaring profits that in reality were manufactured through complex off-the-books partnerships that hid billions of dollars in debt and losses from investors and regulators alike. The scheme unraveled in the fall of 2001 as reporters and short-sellers questioned the company's opaque accounting, triggering a collapse in confidence that saw Enron's stock fall from over 90 dollars to under a dollar within months.\n\nEnron filed for bankruptcy on December 2, 2001, at the time the largest corporate bankruptcy in American history, wiping out employee pensions that had been heavily invested in the company's own now-worthless stock and taking down its auditor, Arthur Andersen, entirely. The scandal exposed glaring weaknesses in corporate accounting and auditor independence, leading Congress to pass the Sarbanes-Oxley Act in 2002, which imposed strict new financial reporting and internal control requirements on every publicly traded American company.",
+      "description_ru": "Enron выросла из регионального трубопроводного оператора в любимца Уолл-стрит среди энергетических новаторов, отчитываясь о стремительном росте прибыли, которую на деле создавали сложные внебалансовые партнёрства, скрывавшие от инвесторов и регуляторов миллиарды долларов долгов и убытков. Схема начала рушиться осенью 2001 года, когда журналисты и игроки на понижение усомнились в непрозрачной отчётности компании, что вызвало обвал доверия: акции Enron упали с более чем 90 долларов до менее чем доллара за считаные месяцы.\n\n2 декабря 2001 года Enron объявила о банкротстве — на тот момент крупнейшем корпоративном банкротстве в истории США, — обнулив пенсионные накопления сотрудников, вложенные в собственные, теперь ничего не стоящие акции компании, и полностью похоронив её аудитора, Arthur Andersen. Скандал обнажил вопиющие изъяны корпоративной отчётности и независимости аудиторов, подтолкнув Конгресс принять в 2002 году закон Сарбейнса — Оксли, наложивший на все публичные американские компании строгие новые требования к финансовой отчётности и внутреннему контролю.",
+      "source": "https://en.wikipedia.org/wiki/Enron_scandal",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Crisis",
+        "Political",
+        "Fraud"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "15.09.2008",
+      "era": "AD",
+      "latitude": 40.7589,
+      "longitude": -73.9851,
+      "name": "Lehman Brothers collapses, triggering the Global Financial Crisis",
+      "name_ru": "Крах Lehman Brothers вызывает мировой финансовый кризис",
+      "description": "Lehman Brothers had built much of its profit in the years before 2008 on mortgage-backed securities, bundles of home loans sold to investors as safe investments even as the underlying mortgages, many issued to borrowers with little ability to repay them, began defaulting in rising numbers as the American housing market turned down. When Lehman's own enormous holdings of these soured assets made its survival impossible, the United States government, having already rescued other major institutions, declined to bail it out.\n\nLehman filed for bankruptcy on September 15, 2008, the largest bankruptcy in American history, and the shock of watching a 158-year-old Wall Street institution simply disappear froze global credit markets almost overnight, as banks stopped trusting each other enough to lend. The ensuing panic forced emergency government interventions across the world's major economies and tipped the global financial system into the deepest crisis since the Great Depression, a recession whose effects on housing, employment, and public debt lingered for years afterward.",
+      "description_ru": "Lehman Brothers строила значительную часть своей прибыли в годы до 2008-го на ипотечных ценных бумагах — пакетах жилищных кредитов, продаваемых инвесторам как надёжные вложения, хотя сами ипотеки, многие из которых выдавались заёмщикам с минимальной платёжеспособностью, по мере спада на рынке жилья США всё чаще оказывались дефолтными. Когда собственные колоссальные вложения Lehman в эти испортившиеся активы сделали выживание компании невозможным, правительство США, уже спасшее ряд других крупных институтов, отказалось выручать и её.\n\n15 сентября 2008 года Lehman Brothers объявила о банкротстве — крупнейшем в истории США, — и шок от исчезновения 158-летнего института Уолл-стрит почти мгновенно заморозил мировые кредитные рынки, поскольку банки перестали доверять друг другу настолько, чтобы давать займы. Последовавшая паника вынудила правительства крупнейших экономик мира пойти на экстренные меры и ввергла мировую финансовую систему в глубочайший кризис со времён Великой депрессии — рецессию, последствия которой для жилья, занятости и государственного долга ощущались ещё долгие годы.",
+      "source": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Crisis",
+        "Bank"
+      ],
+      "type": "historic"
+    },
+    {
+      "date": "06.05.2010",
+      "era": "AD",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "name": "The Flash Crash exposes the risks of algorithmic trading",
+      "name_ru": "«Мгновенный обвал» обнажает риски алгоритмической торговли",
+      "description": "On the afternoon of May 6, 2010, with markets already jittery over Europe's deepening debt crisis, a single large automated sell order for S&P 500 futures in Chicago triggered a cascade among high-frequency trading algorithms that, in under five minutes, erased roughly a trillion dollars in market value across major American stock indexes. Shares of well-established companies briefly traded for pennies or, in a few bizarre cases, for more than 100,000 dollars, as automated systems reacted to each other's panicked selling faster than any human could follow or intervene.\n\nThe market recovered almost all of its losses within about twenty minutes, but regulators spent months reconstructing exactly what had happened across thousands of interlinked trading algorithms. The episode forced the introduction of new circuit breakers that pause trading in individual stocks during extreme swings, and it became a defining illustration of how automated trading, while making markets faster and cheaper on ordinary days, could also amplify a crisis to an extreme no human trader would ever have reached alone.",
+      "description_ru": "Днём 6 мая 2010 года, когда рынки и без того нервничали из-за углубляющегося долгового кризиса в Европе, один крупный автоматический ордер на продажу фьючерсов S&P 500 в Чикаго запустил цепную реакцию среди алгоритмов высокочастотной торговли, которая менее чем за пять минут стёрла около триллиона долларов рыночной стоимости по основным американским индексам. Акции солидных компаний на короткое время торговались за центы, а в нескольких курьёзных случаях — дороже 100 000 долларов, пока автоматические системы реагировали на панические продажи друг друга быстрее, чем мог уследить или вмешаться хоть один человек.\n\nРынок отыграл почти все потери примерно за двадцать минут, но регуляторам понадобились месяцы, чтобы восстановить точную картину происходившего среди тысяч взаимосвязанных торговых алгоритмов. Эпизод вынудил ввести новые автоматические остановки торгов по отдельным акциям при экстремальных колебаниях и стал наглядной иллюстрацией того, как автоматизированная торговля, в обычные дни делающая рынки быстрее и дешевле, способна также довести кризис до крайности, которой ни один трейдер-человек никогда не достиг бы в одиночку.",
+      "source": "https://en.wikipedia.org/wiki/2010_flash_crash",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Technology",
+        "Crisis"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "17.12.2017",
+      "era": "AD",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "name": "Bitcoin's price mania peaks near 20,000 dollars",
+      "name_ru": "Биткоин-мания достигает пика у отметки в 20 000 долларов",
+      "description": "Bitcoin had traded for years as a niche curiosity among programmers and libertarians since its creation in 2009, worth only fractions of a cent at first, but a wave of mainstream media coverage and retail speculation through 2017 drove its price from under 1,000 dollars in January to nearly 20,000 dollars by mid-December, a rise that made millionaires of early believers and pulled in a flood of newcomers afraid of missing out.\n\nThe Chicago Mercantile Exchange added to the frenzy by launching the first regulated Bitcoin futures contracts on December 18, 2017, giving institutional investors their first easy way to bet on the price without actually holding the cryptocurrency. The price peaked within days of the futures launch and then collapsed by more than eighty percent over the following year, a crash that wiped out many of 2017's new entrants but left behind a now-permanent financial asset class, as Bitcoin and the thousands of cryptocurrencies that followed it kept resurfacing in new speculative waves for years afterward.",
+      "description_ru": "Биткоин годами оставался нишевой диковинкой среди программистов и либертарианцев с момента своего создания в 2009 году, поначалу стоя доли цента, но волна массового освещения в СМИ и розничных спекуляций в течение 2017 года разогнала его цену с менее чем 1000 долларов в январе до почти 20 000 долларов к середине декабря — рост, сделавший миллионерами ранних энтузиастов и привлёкший поток новичков, боявшихся упустить шанс.\n\nЧикагская товарная биржа подогрела ажиотаж, запустив 18 декабря 2017 года первые регулируемые фьючерсы на биткоин, впервые дав институциональным инвесторам простой способ делать ставку на цену, не владея самой криптовалютой. Цена достигла пика в считаные дни после запуска фьючерсов, а затем за следующий год рухнула более чем на восемьдесят процентов — крах, обнуливший состояния многих новичков 2017 года, но оставивший после себя уже постоянный класс финансовых активов, поскольку биткоин и тысячи криптовалют вслед за ним ещё годами возвращались на поверхность новыми спекулятивными волнами.",
+      "source": "https://en.wikipedia.org/wiki/Cryptocurrency_bubble",
+      "tags": [
+        "Stock market",
+        "Economic",
+        "Technology",
+        "Bubble",
+        "Innovation"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "28.01.2021",
+      "era": "AD",
+      "latitude": 40.7069,
+      "longitude": -74.0113,
+      "name": "The GameStop short squeeze upends Wall Street",
+      "name_ru": "Шорт-сквиз GameStop переворачивает Уолл-стрит",
+      "description": "Professional hedge funds had bet heavily against GameStop, a struggling chain of video game stores, by short selling more shares of the company than technically existed, confident that its business was doomed in an increasingly digital gaming market. Amateur traders organized on the Reddit forum WallStreetBets noticed the unusually large short position and began buying GameStop shares and call options en masse, partly as a genuine bet on a turnaround and partly as a deliberate campaign to punish the hedge funds betting against ordinary retail investors.\n\nAs the buying forced short sellers to purchase shares at any price to cover their losing bets, GameStop's stock rocketed from under 20 dollars to a peak near 483 dollars in late January 2021, and several hedge funds suffered billions of dollars in losses. The popular trading app Robinhood temporarily restricted purchases of GameStop and other targeted stocks, prompting accusations of market manipulation, congressional hearings, and a lasting demonstration that organized retail investors, coordinating through social media, could move markets in ways once reserved for professional institutions.",
+      "description_ru": "Крупные хедж-фонды активно играли против GameStop, испытывающей трудности сети магазинов видеоигр, открыв короткие позиции на объём акций, технически превышающий их количество в обращении, уверенные, что бизнес сети обречён на фоне роста цифрового игрового рынка. Любители-трейдеры, объединившиеся на форуме WallStreetBets платформы Reddit, заметили необычно крупную короткую позицию и начали массово скупать акции и колл-опционы GameStop — отчасти как искреннюю ставку на разворот бизнеса, отчасти как намеренную кампанию против фондов, играющих против рядовых частных инвесторов.\n\nПоскольку скупка вынуждала продавцов в короткую покупать акции по любой цене, чтобы закрыть убыточные позиции, акции GameStop взлетели с менее чем 20 долларов до пика около 483 долларов в конце января 2021 года, а несколько хедж-фондов понесли убытки на миллиарды долларов. Популярное торговое приложение Robinhood временно ограничило покупку GameStop и других целевых акций, что вызвало обвинения в манипулировании рынком, слушания в Конгрессе и наглядную демонстрацию того, как организованные частные инвесторы, координируясь через соцсети, способны двигать рынки способами, прежде доступными лишь профессиональным институтам.",
+      "source": "https://en.wikipedia.org/wiki/GameStop_short_squeeze",
+      "tags": [
+        "American",
+        "Stock market",
+        "Economic",
+        "Technology",
+        "Crisis"
+      ],
+      "type": "cultural"
+    }
+  ]
+}
