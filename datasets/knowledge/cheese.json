@@ -13,11 +13,11 @@
       "source": "https://en.wikipedia.org/wiki/History_of_cheese",
       "tags": [
         "Ancient",
+        "Neolithic",
+        "Innovation",
         "Cheese",
         "Conservation",
-        "Food",
-        "Innovation",
-        "Neolithic"
+        "Food"
       ],
       "type": "historic"
     },
@@ -45,16 +45,16 @@
       "description": "The Greeks distinguished several types of cheese based on the animal, age, and origin. Soft fresh cheese (oxygala) was eaten with honey; hard pressed cheeses were traded throughout the Aegean Sea. Cheese was a staple of the Greek warrior and sailor's diet—light, nutritious, and durable—and figured in the army rations described by Thucydides and Xenophon. Cheese was offered to the Olympian gods; athletes preparing for competitions ate it as a source of protein. The cultural centrality of cheese in ancient Greece is so pervasive that it appears in almost every genre of surviving literature.\n\nIn Homer's Odyssey. but based on much older oral traditions, the Cyclops Polyphemus is described as a skilled cheesemaker: his cave is full of wicker baskets with drying cheeses, buckets and bowls with whey, and pens with lambs and kids.",
       "description_ru": "Греки различали несколько видов сыра по виду животного, возрасту и происхождению. Мягкий свежий сыр (оксигала) ели с мёдом; твёрдые прессованные сыры торговались по всему Эгейскому морю. Сыр был основой рациона греческого воина и моряка — лёгкий, калорийный, долговечный — и фигурировал в пайках армий, описанных Фукидидом и Ксенофонтом. Олимпийским богам подносили сыр; атлеты, готовящиеся к соревнованиям, ели его как источник белка. Культурная центральность сыра в Древней Греции настолько всепроникающа, что он появляется почти в каждом жанре сохранившейся литературы.\n\nВ «Одиссее», созданной Гомером. но опирающейся на значительно более древние устные традиции, Циклоп Полифем описывается как умелый сыровар: его пещера полна плетёных корзин с сохнущими сырами, ведёр и чаш с сывороткой и загонами с ягнятами и козлятами.",
       "era": "BC",
-      "latitude": 37.9794,
-      "longitude": 23.7268,
+      "latitude": 37.9755,
+      "longitude": 23.7348,
       "name": "Cheese in Greek culture",
       "name_ru": "Сыр в культуре греков",
       "source": "https://en.wikipedia.org/wiki/History_of_cheese",
       "tags": [
         "Greek",
+        "Culture",
         "Ancient",
         "Cheese",
-        "Culture",
         "Fermentation",
         "Food"
       ],
@@ -72,12 +72,12 @@
       "source": "https://en.wikipedia.org/wiki/Columella",
       "tags": [
         "Roman",
-        "Cheese",
         "Culture",
-        "Fermentation",
-        "Food",
         "Science",
         "Technology",
+        "Cheese",
+        "Fermentation",
+        "Food",
         "Text"
       ],
       "type": "scientific"
@@ -93,14 +93,14 @@
       "name_ru": "Курут — сушёный творог, питавший степь",
       "source": "https://en.wikipedia.org/wiki/Aaruul",
       "tags": [
+        "Turkic",
+        "Mongolian",
+        "Culture",
         "Cheese",
         "Conservation",
-        "Culture",
         "Fermentation",
         "Food",
-        "Mongolian",
-        "Nomads",
-        "Turkic"
+        "Nomads"
       ],
       "type": "cultural"
     },
@@ -116,13 +116,13 @@
       "source": "https://en.wikipedia.org/wiki/Paneer",
       "tags": [
         "Indian",
-        "Cheese",
-        "Culture",
-        "Fermentation",
-        "Food",
-        "Hinduism",
         "Religious",
-        "Technology"
+        "Hinduism",
+        "Culture",
+        "Technology",
+        "Cheese",
+        "Fermentation",
+        "Food"
       ],
       "type": "cultural"
     },
@@ -137,12 +137,12 @@
       "name_ru": "Европейское монастырское сыроделие",
       "source": "https://en.wikipedia.org/wiki/Munster_cheese",
       "tags": [
-        "Cheese",
+        "Religious",
         "Christian",
         "Culture",
+        "Cheese",
         "Food",
-        "Monastery",
-        "Religious"
+        "Monastery"
       ],
       "type": "religious"
     },
@@ -157,12 +157,12 @@
       "name_ru": "Рокфор — первый именованный сыр в Европе",
       "source": "https://en.wikipedia.org/wiki/Roquefort_cheese",
       "tags": [
-        "Cheese",
-        "Culture",
-        "Fermentation",
-        "Food",
         "France",
-        "French"
+        "French",
+        "Culture",
+        "Cheese",
+        "Fermentation",
+        "Food"
       ],
       "type": "historic"
     },
@@ -177,16 +177,15 @@
       "name_ru": "Грюйер — сыр из альпийского молока",
       "source": "https://en.wikipedia.org/wiki/Gruy%C3%A8re_cheese",
       "tags": [
+        "Swiss",
+        "Culture",
+        "Technology",
         "Alpine",
         "Cheese",
-        "Communication",
         "Conservation",
-        "Culture",
         "Fermentation",
         "Food",
-        "Logistics",
-        "Swiss",
-        "Technology"
+        "Logistics"
       ],
       "type": "historic"
     },
@@ -201,14 +200,14 @@
       "name_ru": "Появление английского чеддера",
       "source": "https://en.wikipedia.org/wiki/Cheddar_cheese",
       "tags": [
-        "Cheese",
-        "Culture",
         "England",
         "English",
-        "Fermentation",
-        "Food",
+        "Culture",
         "Innovation",
-        "Technology"
+        "Technology",
+        "Cheese",
+        "Fermentation",
+        "Food"
       ],
       "type": "historic"
     },
@@ -224,12 +223,12 @@
       "source": "https://en.wikipedia.org/wiki/Parmigiano-Reggiano",
       "tags": [
         "Italian",
+        "Culture",
+        "Trade",
         "Cheese",
         "Conservation",
-        "Culture",
         "Fermentation",
-        "Food",
-        "Trade"
+        "Food"
       ],
       "type": "historic"
     },
@@ -244,12 +243,12 @@
       "name_ru": "Эмменталь — сыр с дырками и наука о них",
       "source": "https://en.wikipedia.org/wiki/Emmental_cheese",
       "tags": [
-        "Cheese",
+        "Swiss",
         "Culture",
-        "Fermentation",
-        "Food",
         "Science",
-        "Swiss"
+        "Cheese",
+        "Fermentation",
+        "Food"
       ],
       "type": "historic"
     },
@@ -264,16 +263,16 @@
       "name_ru": "Гауда и Эдам — голландские сыры",
       "source": "https://en.wikipedia.org/wiki/Gouda_cheese",
       "tags": [
+        "Dutch",
+        "Seventeen Provinces",
+        "Culture",
+        "Industry",
+        "Trade",
+        "Technology",
         "Cheese",
         "Conservation",
-        "Culture",
-        "Dutch",
         "Fermentation",
-        "Industry",
-        "Logistics",
-        "Netherlands",
-        "Technology",
-        "Trade"
+        "Logistics"
       ],
       "type": "historic"
     },
@@ -288,10 +287,10 @@
       "name_ru": "Стилтон — английский «король сыров»",
       "source": "https://en.wikipedia.org/wiki/Stilton_cheese",
       "tags": [
-        "Cheese",
-        "Culture",
-        "England",
         "English",
+        "Great Britain",
+        "Culture",
+        "Cheese",
         "Fermentation",
         "Food"
       ],
@@ -308,15 +307,15 @@
       "name_ru": "Камамбер — сыр времен французской Революции",
       "source": "https://en.wikipedia.org/wiki/Camembert",
       "tags": [
-        "Legend",
-        "Cheese",
-        "Culture",
-        "Fermentation",
-        "Food",
         "France",
         "French",
-        "French Revolution",
-        "Normandy"
+        "Normandy",
+        "Culture",
+        "Legend",
+        "Revolution",
+        "Cheese",
+        "Fermentation",
+        "Food"
       ],
       "type": "cultural"
     },
@@ -331,14 +330,15 @@
       "name_ru": "Сырный завод Джесси Уильямса",
       "source": "https://en.wikipedia.org/wiki/History_of_cheese",
       "tags": [
-        "American",
-        "Cheese",
-        "Factory",
-        "Food",
+        "American 🇺🇸",
+        "USA",
         "Industry",
-        "Standardization",
         "Trade",
-        "USA"
+        "Factory",
+        "Mass production",
+        "Standardization",
+        "Cheese",
+        "Food"
       ],
       "type": "historic"
     },
@@ -353,15 +353,16 @@
       "name_ru": "Изобретение коммерческого сычуга",
       "source": "https://en.wikipedia.org/wiki/Rennet",
       "tags": [
-        "Cheese",
+        "Danish",
         "Denmark",
-        "Fermentation",
-        "Food",
         "Industry",
+        "Standardization",
         "Innovation",
         "Science",
-        "Standardization",
-        "Technology"
+        "Technology",
+        "Cheese",
+        "Fermentation",
+        "Food"
       ],
       "type": "scientific"
     },
@@ -376,15 +377,15 @@
       "name_ru": "Джеймс Крафт патентует плавленый сыр",
       "source": "https://en.wikipedia.org/wiki/Processed_cheese",
       "tags": [
-        "American",
+        "American 🇺🇸",
+        "USA",
+        "Industry",
+        "Innovation",
+        "Technology",
         "Cheese",
         "Conservation",
         "Food",
-        "Industry",
-        "Innovation",
         "Logistics",
-        "Technology",
-        "USA",
         "WWI"
       ],
       "type": "historic"

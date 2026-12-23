@@ -34,7 +34,7 @@
       "source": "https://en.wikipedia.org/wiki/Analytical_Engine",
       "tags": [
         "English",
-        "Great Britain",
+        "UK",
         "Engineering ⚙️",
         "Innovation",
         "Science",
@@ -55,7 +55,7 @@
       "source": "https://en.wikipedia.org/wiki/Ada_Lovelace",
       "tags": [
         "English",
-        "Great Britain",
+        "UK",
         "Innovation",
         "Science",
         "Mathematics",
@@ -69,8 +69,8 @@
       "description": "Counting the 1880 US census by hand had taken almost eight years, and with a growing population the 1890 count threatened to take even longer, dragging on past the point where the numbers would still be useful. Engineer Herman Hollerith, who had worked on the earlier census, built a machine to do it instead: clerks punched each person's details as holes in a card, and Hollerith's tabulator read the holes electrically, with pins dropping through to close a circuit and advance a mechanical counter.\n\nThe 1890 census was tallied in about a year, saving the government millions of dollars in clerical costs and proving that punched-card data processing could handle a real, large-scale job. Hollerith's company later merged with three others into the Computing-Tabulating-Recording Company, which was renamed International Business Machines in 1924.",
       "description_ru": "Перепись 1880 года в США обрабатывали вручную почти восемь лет, а с ростом населения подсчёт 1890 года грозил растянуться ещё дольше, теряя всякую практическую пользу. Инженер Герман Холлерит, работавший на прошлой переписи, построил машину взамен ручного труда: служащие пробивали данные каждого человека отверстиями на карте, а табулятор Холлерита считывал их электрически — штырьки проходили сквозь отверстия, замыкали цепь и сдвигали механический счётчик.\n\nПерепись 1890 года подвели за год, сэкономив государству миллионы долларов на труде клерков и доказав, что обработка данных с перфокарт годится для реальной крупной задачи. Компания Холлерита позже слилась с тремя другими в Computing-Tabulating-Recording Company, переименованную в 1924 году в International Business Machines.",
       "era": "AD",
-      "latitude": 38.8951,
-      "longitude": -77.0364,
+      "latitude": 38.88979691,
+      "longitude": -77.00888157,
       "name": "Hollerith's punched-card tabulator processes the US Census",
       "name_ru": "Табулятор Холлерита обрабатывает перепись населения США",
       "source": "https://en.wikipedia.org/wiki/Herman_Hollerith",
@@ -96,7 +96,7 @@
       "source": "https://en.wikipedia.org/wiki/Bombe",
       "tags": [
         "English",
-        "Great Britain",
+        "UK",
         "Engineering ⚙️",
         "Innovation",
         "Military",
@@ -140,7 +140,7 @@
       "source": "https://en.wikipedia.org/wiki/Colossus_computer",
       "tags": [
         "English",
-        "Great Britain",
+        "UK",
         "Engineering ⚙️",
         "Innovation",
         "Military",
@@ -207,7 +207,7 @@
       "source": "https://en.wikipedia.org/wiki/Manchester_Baby",
       "tags": [
         "English",
-        "Great Britain",
+        "UK",
         "Engineering ⚙️",
         "Innovation",
         "Technology",
@@ -228,7 +228,7 @@
       "source": "https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence",
       "tags": [
         "English",
-        "Great Britain",
+        "UK",
         "Philosophy",
         "Innovation",
         "Science",
@@ -544,7 +544,8 @@
         "Technology",
         "Communication",
         "Computation",
-        "Digital"
+        "Digital",
+        "Internet"
       ],
       "type": "scientific"
     },
@@ -610,7 +611,8 @@
         "Innovation",
         "Altruism",
         "Computation",
-        "Digital"
+        "Digital",
+        "Internet"
       ],
       "type": "scientific"
     },
@@ -652,7 +654,8 @@
         "Technology",
         "Communication",
         "Computation",
-        "Digital"
+        "Digital",
+        "Internet"
       ],
       "type": "scientific"
     },
@@ -695,6 +698,7 @@
         "Russian",
         "USA",
         "Foundation",
+        "Company",
         "Innovation",
         "Technology",
         "Computation",
@@ -718,7 +722,8 @@
         "Innovation",
         "Science",
         "Crowdfunding",
-        "Digital"
+        "Digital",
+        "Internet"
       ],
       "type": "historic"
     },
@@ -800,8 +805,8 @@
       "source": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
       "tags": [
         "Korean",
-        "Great Britain",
         "Republic of Korea",
+        "UK",
         "Games",
         "Innovation",
         "AI",

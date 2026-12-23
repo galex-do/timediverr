@@ -51,8 +51,8 @@
         "Culture",
         "Economic",
         "Ancient",
-        "Beer",
-        "Technology"
+        "Technology",
+        "Beer"
       ],
       "type": "historic"
     },
@@ -72,9 +72,9 @@
         "Religious",
         "Divination",
         "Culture",
+        "Technology",
         "Beer",
-        "Fermentation",
-        "Technology"
+        "Fermentation"
       ],
       "type": "cultural"
     },
@@ -90,9 +90,10 @@
       "source": "https://en.wikipedia.org/wiki/Ebers_Papyrus",
       "tags": [
         "Egypt",
-        "Beer",
-        "Medicine",
+        "Old Kingdom",
         "Science",
+        "Medicine",
+        "Beer",
         "Text"
       ],
       "type": "scientific"
@@ -132,10 +133,10 @@
       "tags": [
         "Chinese",
         "Culture",
-        "Beer",
-        "Fermentation",
         "Science",
-        "Technology"
+        "Technology",
+        "Beer",
+        "Fermentation"
       ],
       "type": "historic"
     },
@@ -173,11 +174,11 @@
       "tags": [
         "Korean",
         "Culture",
+        "Technology",
         "Beer",
         "Fermentation",
         "Food",
-        "Rice",
-        "Technology"
+        "Rice"
       ],
       "type": "historic"
     },
@@ -192,12 +193,12 @@
       "name_ru": "Хмель входит в европейское пивоварение",
       "source": "https://en.wikipedia.org/wiki/Hops",
       "tags": [
+        "Innovation",
+        "Technology",
         "Agriculture",
         "Beer",
         "Conservation",
-        "Hop",
-        "Innovation",
-        "Technology"
+        "Hop"
       ],
       "type": "historic"
     },
@@ -213,7 +214,6 @@
       "source": "https://en.wikipedia.org/wiki/Weihenstephan_Brewery",
       "tags": [
         "German",
-        "Bavarian",
         "Christian",
         "Beer",
         "Hop",
@@ -234,11 +234,11 @@
       "tags": [
         "Japanese",
         "Culture",
-        "Fermentation",
         "Innovation",
+        "Technology",
+        "Fermentation",
         "Rice",
-        "Sake",
-        "Technology"
+        "Sake"
       ],
       "type": "cultural"
     },
@@ -274,6 +274,7 @@
       "source": "https://en.wikipedia.org/wiki/Chicha",
       "tags": [
         "American",
+        "Andean",
         "Inca",
         "Culture",
         "Ancient",
@@ -295,12 +296,11 @@
       "source": "https://en.wikipedia.org/wiki/Reinheitsgebot",
       "tags": [
         "German",
-        "Bavarian",
         "Culture",
         "Economic",
+        "Law",
         "Beer",
-        "Hop",
-        "Law"
+        "Hop"
       ],
       "type": "political"
     },
@@ -311,8 +311,8 @@
       "era": "AD",
       "latitude": 41.958,
       "longitude": -70.667,
-      "name": "Beer on the Mayflower — why the Pilgrims landed at Plymouth",
-      "name_ru": "«Мэйфлауэр» прибывает в Америку",
+      "name": "The Mayflower arrives in America",
+      "name_ru": "\"Мэйфлауэр\" прибывает в Америку",
       "source": "https://en.wikipedia.org/wiki/Mayflower",
       "tags": [
         "American",
@@ -321,6 +321,7 @@
         "Culture",
         "Beer",
         "Colonization",
+        "Expedition",
         "Navigation"
       ],
       "type": "historic"
@@ -330,21 +331,21 @@
       "description": "Porter — a dark, deeply roasted, rich ale — was first documented under this name in 1721 and is associated with the stevedores (\"porters\") of London's markets, who consumed it in large quantities. Brewers discovered that blending deeply roasted malts with pale ones produced a consistent dark color without the variability of older cask-blending systems.\n\nIt was the first beer style consciously developed for mass production. Firms such as Whitbread and Barclay Perkins invested in massive vats and developed accounting, supply chain management, and quality control systems that defined the industrial production of porter in England. Porter spread from London to Ireland—where it became the basis for stout—throughout the British Empire and to Russia, where Catherine the Great's preference for Baltic porter created a major export market.",
       "description_ru": "Портер — тёмный, сильно обжаренный, насыщенный эль — впервые задокументирован под этим именем в 1721 году и связан с портовыми грузчиками («портерами») лондонских рынков, потреблявшими его в больших количествах. Пивовары обнаружили, что смешивание сильно обжаренных солодов со светлыми даёт стабильный тёмный цвет без изменчивости старых систем смешения из бочек.\n\nЭто был первый стиль пива, сознательно разработанный для массового производства. Такие фирмы, как Whitbread и Barclay Perkins, инвестировали в огромные чаны и разрабатывали бухгалтерский учёт, управление цепочками поставок и контроль качества, определившие промышленное производство портера в Англии. Портер распространился из Лондона в Ирландию — где стал основой стаута, — по всей Британской империи и в Россию, где предпочтение Екатерины Великой к балтийскому портеру создало крупный экспортный рынок.",
       "era": "AD",
-      "latitude": 51.507,
-      "longitude": -0.1276,
+      "latitude": 51.52386466,
+      "longitude": -0.07606745,
       "name": "Porter — the pioneer of the beer industry",
       "name_ru": "Портер — первая пивная промышленность",
       "source": "https://en.wikipedia.org/wiki/Porter_(beer)",
       "tags": [
-        "England",
         "English",
+        "Great Britain",
         "Culture",
         "Industry",
         "Trade",
-        "Beer",
-        "Expansion",
         "Innovation",
-        "Technology"
+        "Technology",
+        "Beer",
+        "Expansion"
       ],
       "type": "historic"
     },
@@ -353,23 +354,23 @@
       "description": "The India Pale Ale style emerged from the practical challenge of shipping beer to British India: the six-month voyage around the Cape of Good Hope, through tropical heat, rotted ordinary porter and ale. Burton-on-Trent brewer George Hodgson — and later the Burton brewers Allsopp and Bass — found that heavily hopped, high-alcohol pale ales arrived in India not merely preserved but improved by the voyage, developing a refined, complex flavour. The hop acids and high alcohol worked synergistically to prevent spoilage; the temperature cycling apparently accelerated beneficial chemical reactions.\n\nIPA was essentially a technological hack: maximise the two known natural preservatives — alcohol and hop bitterness — to a degree no one would accept domestically, then let the ocean voyage condition the result into something drinkable. When refrigeration later made long-distance shipping of ordinary beer practical, IPA became unnecessary as a logistics solution. It survived as a style, declined into obscurity by the mid-twentieth century, and was rediscovered by American craft brewers in the 1980s who amplified its bitterness further using American high-alpha hop varieties, creating the double and imperial IPA substyles that now define the craft beer market.",
       "description_ru": "India Pale Ale возник из практической задачи доставки пива в Британскую Индию: шестимесячное плавание вокруг мыса Доброй Надежды через тропики портили портер и эль. Пивовар из Bow Brewery Джордж Ходжсон — а позднее бёртонские пивовары Оллсопп и Басс — обнаружили, что сильно захмелённые крепкие светлые эли прибывают в Индию не просто сохранившись, но и приобретают утончённый сложный вкус. \n\nIPA был по существу технологическим хаком: максимизировать два известных природных консерванта — алкоголь и горечь хмеля — до степени, неприемлемой для внутреннего потребления, а затем позволить долгому плаванию превратить результат во что-то выпиваемое. Когда рефрижерация сделала практичной дальнюю перевозку обычного пива, IPA утратил необходимость как логистическое решение, оставшись элементом культуры.",
       "era": "AD",
-      "latitude": 51.507,
-      "longitude": -0.1276,
+      "latitude": 51.51801667,
+      "longitude": -0.02766967,
       "name": "India Pale Ale — hopping for the voyage to empire",
       "name_ru": "Изобретение India Pale Ale",
       "source": "https://en.wikipedia.org/wiki/India_pale_ale",
       "tags": [
-        "England",
         "English",
+        "Great Britain",
         "Culture",
         "Trade",
+        "Technology",
         "Beer",
         "Conservation",
         "Hop",
-        "Logistics",
-        "Technology"
+        "Logistics"
       ],
-      "type": "historic"
+      "type": "scientific"
     },
     {
       "date": "05.10.1842",
@@ -385,32 +386,34 @@
         "Czech",
         "Culture",
         "Industry",
-        "Beer",
         "Innovation",
-        "Technology"
+        "Technology",
+        "Beer"
       ],
       "type": "historic"
     },
     {
-      "date": "01.01.1857",
+      "date": "30.11.1857",
       "description": "Louis Pasteur's 1857 paper 'Mémoire sur la fermentation appelée lactique' and his subsequent work through the 1860s established conclusively that fermentation was caused by living microorganisms — yeast — not by purely chemical processes as the dominant Liebig theory held. Pasteur demonstrated that different fermentation outcomes (lactic, alcoholic, acetic) were caused by different microorganisms, and that contamination by the wrong organisms caused spoilage.",
-      "description_ru": "Статья Луи Пастера 1857 года «Mémoire sur la fermentation appelée lactique» и его последующие работы 1860-х годов окончательно установили: брожение вызывается живыми микроорганизмами — дрожжами, — а не чисто химическими процессами, как утверждала господствующая теория Либиха. Пастер показал, что различные результаты брожения (молочнокислое, спиртовое, уксуснокислое) вызываются разными микроорганизмами, а заражение нежелательными организмами вызывает порчу. ",
+      "description_ru": "Статья Луи Пастера 1857 года \"Mémoire sur la fermentation appelée lactique\" и его последующие работы 1860-х годов окончательно установили: брожение вызывается живыми микроорганизмами — дрожжами, — а не чисто химическими процессами, как утверждала господствующая теория Либиха. Пастер показал, что различные результаты брожения (молочнокислое, спиртовое, уксуснокислое) вызываются разными микроорганизмами, а заражение нежелательными организмами вызывает порчу. ",
       "era": "AD",
-      "latitude": 48.8566,
-      "longitude": 2.3522,
+      "latitude": 48.85758583,
+      "longitude": 2.33711064,
       "name": "Pasteur decodes fermentation",
       "name_ru": "Пастер расшифровывает ферментацию",
       "source": "https://en.wikipedia.org/wiki/Louis_Pasteur",
       "tags": [
         "France",
+        "French",
         "Industry",
-        "Beer",
+        "Science",
         "Biology",
+        "Beer",
         "Conservation",
         "Fermentation",
         "Food",
+        "Microbiology",
         "Pasteur 👤",
-        "Science",
         "Text"
       ],
       "type": "scientific"
@@ -428,11 +431,12 @@
       "tags": [
         "German",
         "Industry",
-        "Beer",
-        "Expansion",
         "Innovation",
         "Science",
-        "Technology"
+        "Technology",
+        "Beer",
+        "Conservation",
+        "Expansion"
       ],
       "type": "scientific"
     },
@@ -447,15 +451,17 @@
       "name_ru": "Эмиль Хансен выделяет чистые дрожжи",
       "source": "https://en.wikipedia.org/wiki/Emil_Christian_Hansen",
       "tags": [
-        "Industry",
-        "Altruism",
-        "Beer",
-        "Biology",
+        "Danish",
         "Denmark",
-        "Fermentation",
+        "Industry",
         "Innovation",
         "Science",
-        "Technology"
+        "Technology",
+        "Biology",
+        "Altruism",
+        "Beer",
+        "Fermentation",
+        "Microbiology"
       ],
       "type": "scientific"
     },
@@ -464,19 +470,19 @@
       "description": "The Eighteenth Amendment to the US Constitution banned the manufacture, sale, and transportation of distilled spirits, effectively shutting down the American alcohol industry for thirteen years. Large breweries survived by refocusing: Anheuser-Busch produced malt syrup (marketed for \"home baking\" and widely used in home brewing), ice cream, soft drinks, and truck beds; Coors focused on malted milk and ceramics. Smaller breweries simply closed, many permanently.\nProhibition's legacy on American beer was lasting and largely negative. When repeal came in 1933, only the largest and most capitalised brewers could afford to restart; consolidation accelerated dramatically. The brewing industry that emerged from Prohibition was dominated by a handful of national corporations producing a deliberately bland, inoffensive pale lager designed for maximum market breadth. Regional character, craft variation, and the diversity of styles that had characterised American brewing before 1920 took another fifty years to re-emerge. Prohibition also created the infrastructure and culture of home brewing that would eventually seed the craft beer revolution — an inadvertent gift from the temperance movement to the very culture it sought to destroy.",
       "description_ru": "Восемнадцатая поправка к Конституции США запретила производство, продажу и перевозку крепких спиртных напитков, фактически закрыв американскую алкогольную промышленность на тринадцать лет. Крупные пивоварни выжили, переориентировавшись: Anheuser-Busch производил солодовый сироп (продаваемый для «домашней выпечки» и широко использовавшийся для домашнего пивоварения), мороженое, безалкогольные напитки и кузова грузовиков; Coors сосредоточился на солодовом молоке и керамике. Меньшие производства просто закрылись, многие — навсегда.",
       "era": "AD",
-      "latitude": 38.9072,
-      "longitude": -77.0368,
+      "latitude": 38.88979691,
+      "longitude": -77.00888157,
       "name": "Prohibition in USA",
       "name_ru": "Сухой закон в США",
       "source": "https://en.wikipedia.org/wiki/Prohibition_in_the_United_States",
       "tags": [
-        "American",
+        "American 🇺🇸",
+        "USA",
         "Industry",
         "Political",
-        "Beer",
         "Law",
-        "Prohibition",
-        "USA"
+        "Beer",
+        "Prohibition"
       ],
       "type": "political"
     },
@@ -485,19 +491,19 @@
       "description": "In 1965, Fritz Maytag, heir to the Maytag washing machine fortune, acquired a controlling stake in the failing San Francisco Anchor Brewing Company for $5,000, reportedly to salvage the last steam beer he'd ever tasted. Anchor produced California Common (\"steam beer\"), a hybrid style fermented with lager yeast at ale temperatures, a relic of Gold Rush-era brewing before refrigeration arrived on the West Coast.\n\nMaytag invested, modernized his equipment, and set a course for producing traditional beer with traditional ingredients in an era when American brewing was completely dominated by light lagers. Anchor's revival is considered the starting point of the American craft brewing movement. By the late 1970s, Maytag launched Anchor Liberty Ale (1975)—the first modern American dry-hopped IPA—and Anchor Porter, reintroducing nearly extinct historic styles to the American market.",
       "description_ru": "В 1965 году Фриц Мэйтаг — наследник состояния производителя стиральных машин Maytag — приобрёл контрольный пакет акций потерпевшей неудачу San Francisco Anchor Brewing Company за $5000, по сообщениям, чтобы спасти последнее паровое пиво, которое он когда-либо пробовал. Anchor производила California Common («паровое пиво») — гибридный стиль, сбраживаемый дрожжами лагера при температурах эля, реликт пивоварения эпохи золотой лихорадки до прихода рефрижерации на Западное побережье. \n\nМэйтаг вложился, модернизировал оборудование и взял курс на производство традиционного пива из традиционных ингредиентов в эпоху, когда американское пивоварение полностью доминировалось лёгким лагером. Возрождение Anchor считается отправной точкой американского движения крафтового пивоварения. К концу 1970-х Мэйтаг запустил Anchor Liberty Ale (1975) — первый современный американский IPA с сухим охмелением — и Anchor Porter, вернув на американский рынок почти исчезнувшие исторические стили. ",
       "era": "AD",
-      "latitude": 37.7749,
-      "longitude": -122.4194,
+      "latitude": 37.76326822,
+      "longitude": -122.40082741,
       "name": "The Birth of Craft Brewing in the United States",
       "name_ru": "Рождение крафтового пивоварения в США",
       "source": "https://en.wikipedia.org/wiki/Anchor_Brewing_Company",
       "tags": [
-        "American",
+        "American 🇺🇸",
+        "USA",
         "Culture",
         "Craft",
         "Industry",
         "Beer",
-        "Restoration",
-        "USA"
+        "Restoration"
       ],
       "type": "historic"
     },
@@ -506,18 +512,18 @@
       "description": "US President Jimmy Carter signed H.R. 1337, legalizing homebrewing and winemaking for personal consumption—up to 100 gallons per adult per year. The law corrected a technical oversight from the repeal of Prohibition in 1933, when Congress legalized homebrewing but neglected to explicitly legalize homebrewing. The federal ban on homebrewing was weakly enforced for decades, but its legal uncertainty kept the hobby small-scale and underground.\n\nLegalization unleashed a wave of experimentation that proved fertile ground for commercial craft brewing. By the mid-1980s, homebrew clubs across the country were producing ales, stouts, porters, and specialty beers that bore no resemblance to the light lagers dominating the shelves. Many craft brewery founders—Sierra Nevada's Ken Grossman, Sam Adams' Jim Koch—came straight from homebrewing.",
       "description_ru": "Президент США Джимми Картер подписал H.R. 1337, легализовавший домашнее пивоварение и виноделие для личного употребления — до 100 галлонов на взрослого в год. Закон исправлял техническую оплошность от отмены сухого закона в 1933 году, когда Конгресс легализовал домашнее виноделие, но забыл явно легализовать домашнее пивоварение. Федеральный запрет домашнего пивоварения десятилетиями слабо применялся, но его правовая неопределённость удерживала хобби в малом и подпольном состоянии.\n\nЛегализация высвободила волну экспериментирования, оказавшуюся питательной средой для коммерческого крафтового пивоварения. К середине 1980-х домашние пивоваренные клубы по всей стране производили эли, стауты, портеры и специальные сорта, не имевшие ничего общего с лёгким лагером, доминировавшим на прилавках. Многие основатели крафтовых пивоварен — Кен Гроссман из Sierra Nevada, Джим Кох из Sam Adams — пришли непосредственно из домашнего пивоварения.",
       "era": "AD",
-      "latitude": 38.9072,
-      "longitude": -77.0368,
+      "latitude": 38.88979691,
+      "longitude": -77.00888157,
       "name": "Home brewing legalized in the US",
       "name_ru": "В США легализовано домашнее пивоварение",
       "source": "https://en.wikipedia.org/wiki/Homebrewing_in_the_United_States",
       "tags": [
-        "American",
+        "American 🇺🇸",
+        "USA",
         "Craft",
         "Political",
-        "Beer",
         "Law",
-        "USA"
+        "Beer"
       ],
       "type": "political"
     }
