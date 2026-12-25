@@ -168,11 +168,11 @@
     },
     {
       "date": "01.01.1717",
-      "description": "In 1699, the great physicist Isaac Newton took on the role of Warden — and subsequently Master — of the Royal Mint in England. At the time, the country operated under a bimetallic system, with both gold and silver coins in circulation. In 1717, Newton performed a series of calculations and set the value of a gold guinea at 21 silver shillings; however, he slightly overvalued gold relative to its global market price.\n\nAn economic principle then took effect: it became more profitable to melt down silver and export it abroad, leaving England with an economy based almost exclusively on gold. Thus, a simple arithmetic miscalculation by Newton effectively shifted the British Empire onto a gold standard — a system that would later become the primary financial framework for the entire world.",
-      "description_ru": "В 1699 году великий физик Исаак Ньютон занял пост смотрителя, а затем и мастера Королевского монетного двора Англии. В то время страна жила при биметаллизме — в обращении ходили и золотые, и серебряные монеты. В 1717 году Ньютон провёл расчёты и зафиксировал курс золотой гинеи на уровне 21 серебряного шиллинга, однако слегка переоценил золото по отношению к мировым ценам.\n\nСработал экономический закон: серебро стало выгоднее переплавлять и вывозить за границу, а в самой Англии для расчётов осталось почти исключительно золото. Так простая арифметическая неточность Ньютона де-факто перевела Британскую империю на золотой стандарт, который позднее стал главной финансовой системой всего мира.",
+      "description": "In 1699, the great physicist Isaac Newton took on the role of Warden — and subsequently Master — of the Royal Mint in England. At the time, the country operated under a bimetallic system, with both gold and silver coins in circulation. In 1717, Newton performed a series of calculations and set the value of a gold guinea at 21 silver shillings; however, he slightly overvalued gold relative to its global market price.\n\nAn economic law took effect: it became more profitable to melt down silver and export it to Europe and Asia, where it commanded a higher value. England might have been left without a circulating currency, but the country was saved by an influx of gold from the Minas Gerais region of Brazil. Under the terms of trade agreements, Portugal paid for English goods with gold ingots and coins; these arrived in London weekly and were minted into guineas at the Royal Mint, then overseen by Isaac Newton. Thus, an arithmetic miscalculation by the scientist — combined with the gold extracted from Brazil — effectively shifted the British Empire onto a gold standard, which would go on to become the world’s primary financial system in the 19th century.",
+      "description_ru": "В 1699 году великий физик Исаак Ньютон занял пост смотрителя, а затем и мастера Королевского монетного двора Англии. В то время страна жила при биметаллизме — в обращении ходили и золотые, и серебряные монеты. В 1717 году Ньютон провёл расчёты и зафиксировал курс золотой гинеи на уровне 21 серебряного шиллинга, однако слегка переоценил золото по отношению к мировым ценам.\n\nСработал экономический закон: серебро стало выгоднее переплавлять и вывозить в Европу и Азию, где оно ценилось выше. Англия могла бы остаться без наличных денег, но страну спас поток золота из бразильского Минас-Жерайс. По торговым договорам Португалия расплачивалась за английские товары золотыми слитками и монетами, которые еженедельно прибывали в Лондон и переплавлялись в гинеи на Монетном дворе Ньютона. Так арифметическая неточность учёного в связке с бразильской добычей де-факто перевела Британскую империю на золотой стандарт, ставший в XIX веке главной финансовой системой мира.",
       "era": "AD",
-      "latitude": 51.50854213,
-      "longitude": -0.07600307,
+      "latitude": 51.50853,
+      "longitude": -0.07573,
       "name": "Isaac Newton accidentally introduces the gold standard in Britain",
       "name_ru": "Исаак Ньютон случайно вводит золотой стандарт в Британии",
       "source": "https://en.wikipedia.org/wiki/Gold_standard",
@@ -180,6 +180,7 @@
         "English",
         "Great Britain",
         "Gold",
+        "Trade",
         "Currency 🪙",
         "Economic",
         "Stock market",
@@ -347,7 +348,8 @@
         "UK",
         "Gold",
         "Mining",
-        "Stock market"
+        "Stock market",
+        "Investments"
       ],
       "type": "historic"
     },
@@ -377,8 +379,8 @@
       "description": "With the Great Depression driving banks to collapse and the public hoarding gold out of fear, President Franklin D. Roosevelt signed an order requiring most Americans to turn in their gold coins, bars, and certificates to the Federal Reserve in exchange for paper dollars. Hoarding gold afterward became a criminal offense, punishable by fine or imprisonment.\n\nThe government's aim was to free the dollar from a rigid gold backing so it could expand the money supply and fight deflation, and shortly after the order the price of gold was raised from twenty to thirty-five dollars an ounce. The policy marked a major break from the classical gold standard and gave Washington far more control over its own currency than it had held before.",
       "description_ru": "Пока Великая депрессия обрушивала банки, а население в страхе копило золото, президент Франклин Делано Рузвельт подписал указ, обязавший большинство американцев сдать золотые монеты, слитки и сертификаты Федеральной резервной системе в обмен на бумажные доллары. Хранение золота после этого стало уголовным преступлением, наказуемым штрафом или тюрьмой.\n\nЦель правительства состояла в том, чтобы освободить доллар от жёсткой золотой привязки и получить возможность расширять денежную массу в борьбе с дефляцией, и вскоре после указа цену золота подняли с двадцати до тридцати пяти долларов за унцию. Эта политика стала решительным разрывом с классическим золотым стандартом и дала Вашингтону куда больший контроль над собственной валютой, чем он имел прежде.",
       "era": "AD",
-      "latitude": 38.88979691,
-      "longitude": -77.00888157,
+      "latitude": 38.8976254,
+      "longitude": -77.03659415,
       "name": "Roosevelt orders Americans to surrender their gold",
       "name_ru": "Рузвельт приказывает американцам сдать своё золото",
       "source": "https://en.wikipedia.org/wiki/Executive_Order_6102",
@@ -387,6 +389,7 @@
         "USA",
         "Gold",
         "Currency 🪙",
+        "Stock market",
         "Political",
         "Law",
         "Franklin D. Roosevelt 👤",
@@ -433,7 +436,8 @@
         "United Nations",
         "Gold",
         "Currency 🪙",
-        "Standardization"
+        "Standardization",
+        "Stock market"
       ],
       "type": "political"
     },
@@ -502,8 +506,8 @@
       "description": "Under the postwar Bretton Woods system, the United States had promised to exchange dollars held by foreign governments for gold at a fixed rate, but years of deficit spending left far more dollars in circulation than the country's gold reserves could actually back. As foreign governments increasingly demanded gold for their dollars, President Richard Nixon announced that the United States would simply stop honoring the exchange.\n\nThe move, announced in a televised address without warning to allies, effectively ended the international gold standard that had anchored world currencies for decades. Currencies were left to float against one another based on markets rather than a fixed gold price, a system that has defined global finance, for better and worse, ever since.",
       "description_ru": "По послевоенной Бреттон-Вудской системе США обязались обменивать доллары иностранных правительств на золото по твёрдому курсу тридцать пять долларов за унцию. Однако годы бюджетного дефицита и военных расходов оставили в мире куда больше бумажных долларов, чем могли покрыть американские золотые резервы. Когда европейские союзники начали массово требовать золото в обмен на накопленную валюту, президент Ричард Никсон в августе 1971 года в прямом телеэфире объявил, что США в одностороннем порядке прекращают этот обмен.\n\nНеожиданный шаг Вашингтона, сделанный без предупреждения союзников, положил конец международному золотому стандарту. Мировые валюты окончательно отвязали от драгоценного металла и отпустили в свободное рыночное плавание — система плавающих курсов, рождённая тем вечером, определяет глобальные финансы до сих пор.",
       "era": "AD",
-      "latitude": 38.88979691,
-      "longitude": -77.00888157,
+      "latitude": 38.8976254,
+      "longitude": -77.03659415,
       "name": "Nixon severs the dollar's last link to gold",
       "name_ru": "«Никсоновский шок» и конец золотого стандарта",
       "source": "https://en.wikipedia.org/wiki/Nixon_shock",
@@ -514,6 +518,7 @@
         "Gold",
         "Currency 🪙",
         "Economic",
+        "Stock market",
         "Political",
         "Richard Nixon 👤"
       ],

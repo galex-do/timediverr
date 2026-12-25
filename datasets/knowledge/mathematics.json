@@ -479,8 +479,8 @@
       "name_ru": "Буквенная алгебра Франсуа Виета",
       "source": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Vi%C3%A8te",
       "tags": [
-        "France",
         "French",
+        "France",
         "Writing",
         "Innovation",
         "Science",
@@ -788,8 +788,8 @@
       "name_ru": "\"Аналитическая механика\" Лагранжа",
       "source": "https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange",
       "tags": [
-        "France",
         "French",
+        "France",
         "Engineering ⚙️",
         "Innovation",
         "Science",
@@ -812,8 +812,8 @@
       "name_ru": "\"Метод наименьших квадратов\" Лежандра",
       "source": "https://en.wikipedia.org/wiki/Least_squares",
       "tags": [
-        "France",
         "French",
+        "France",
         "Innovation",
         "Science",
         "Astronomy",
@@ -859,8 +859,8 @@
       "name_ru": "\"Аналитическая теория тепла\" Фурье",
       "source": "https://en.wikipedia.org/wiki/Joseph_Fourier",
       "tags": [
-        "France",
         "French",
+        "France",
         "Engineering ⚙️",
         "Science",
         "Mathematics",
@@ -903,8 +903,8 @@
       "name_ru": "Симметрии и теория групп Эвариста Галуа",
       "source": "https://en.wikipedia.org/wiki/%C3%89variste_Galois",
       "tags": [
-        "France",
         "French",
+        "France",
         "Writing",
         "Philosophy",
         "Innovation",
@@ -1325,7 +1325,7 @@
       "type": "scientific"
     },
     {
-      "date": "01.01.1973",
+      "date": "01.05.1973",
       "description": "An option is a financial contract that grants the right — but not the obligation — to buy or sell a stock at a predetermined price in the future. Until 1973, no one knew exactly how much such a contract should be worth at any given time. The problem of pricing an option seemed unsolvable because it depends on the future movement of the stock price, which is inherently unpredictable.\n\nBlack and Scholes realized that to value an option, one does not need to guess where the stock price will head. Instead, they applied methods from theoretical physics — specifically, the heat equation — and derived a formula based on the concept of dynamic hedging. They demonstrated that an investor could construct a risk-free (\"ideal\") portfolio, consisting of the stock itself and borrowing at a risk-free rate, which would perfectly replicate the behavior of an option.\n\nJust a month after their paper was published, the Chicago Board Options Exchange (CBOE) opened. Traders began using the Black-Scholes formula on a massive scale, programming it into early Texas Instruments calculators.",
       "description_ru": "Опцион — это финансовый контракт, который дает право (но не обязанность) купить или продать акцию в будущем по заранее определенной цене. До 1973 года никто в мире не знал, сколько именно должен стоить сам этот контракт прямо сейчас. Проблема расчета цены опциона казалась неразрешимой, потому что она зависит от будущего движения цены акции, которое принципиально непредсказуемо.\n\nБлэк и Шоулз поняли: чтобы оценить опцион, не нужно пытаться угадать, куда пойдет цена акции. Вместо этого они применили методы теоретической физики (уравнение теплопроводности) и вывели формулу, основанную на идее динамического хеджирования. Они доказали, что инвестор может создать безубыточный («идеальный») портфель, состоящий из самой акции и займов под безрисковую ставку, который будет в точности имитировать поведение опциона.\n\nБуквально через месяц после публикации статьи открылась Чикагская биржа опционов (CBOE). Трейдеры начали массово использовать формулу Блэка — Шоулза, программируя её в первые калькуляторы Texas Instruments. ",
       "era": "AD",
@@ -1341,6 +1341,7 @@
         "Stock market",
         "Science",
         "Mathematics",
+        "Nobel Prize",
         "Statistics",
         "Text"
       ],
