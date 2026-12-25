@@ -1,0 +1,547 @@
+{
+  "filename": "sport.json",
+  "description": "Dataset imported with 30 events",
+  "events": [
+    {
+      "date": "01.01.1900",
+      "era": "BC",
+      "latitude": 27.7167,
+      "longitude": 30.8667,
+      "name": "Wrestlers are painted on the walls of Beni Hasan",
+      "name_ru": "В Бени-Хасане расписывают стены сценами борьбы",
+      "description": "Inside tombs cut into a cliff above the Nile, Egyptian artists painted roughly 400 pairs of wrestlers locked in holds, throws, and pins, frame by frame like a flip-book of technique. The paintings belong to local governors who wanted their athletic prowess remembered forever, and the poses are precise enough that modern wrestlers can still recognize specific throws.\n\nNo earlier record shows sport in this kind of technical detail anywhere in the world. The images capture wrestling as both entertainment and training, suggesting organized bouts with agreed rules rather than random brawling, centuries before Greek wrestlers stepped into an Olympic ring.",
+      "description_ru": "В гробницах в скале над Нилом египетские художники изобразили около 400 пар борцов в захватах, бросках и удержаниях — кадр за кадром, как в книжке-комиксе о технике. Росписи принадлежат местным правителям, желавшим навеки запечатлеть свою спортивную удаль, а позы настолько точны, что современные борцы узнают в них конкретные приёмы.\n\nНи один более ранний памятник не фиксирует спорт с такой технической точностью нигде в мире. Изображения показывают борьбу одновременно как зрелище и как тренировку, намекая на организованные поединки по согласованным правилам — за много веков до того, как греческие борцы впервые вышли на олимпийский ринг.",
+      "source": "https://en.wikipedia.org/wiki/Beni_Hasan",
+      "tags": [
+        "Egyptian",
+        "Sport",
+        "Ancient",
+        "Wrestling",
+        "Art"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.0648",
+      "era": "BC",
+      "latitude": 37.6383,
+      "longitude": 21.6303,
+      "name": "Pankration enters the Olympic Games",
+      "name_ru": "Панкратион включают в программу Олимпийских игр",
+      "description": "The Greeks already had boxing and wrestling at Olympia, but in 648 BC they added something rougher: pankration, a bare-knuckle mix of striking, choking, and joint locks with only two rules, no eye-gouging and no biting. Fighters competed naked and barefoot in a sand pit, and a bout ended only by submission, knockout, or a judge's whip.\n\nThe event produced Olympia's most feared champions, including Arrhachion, who supposedly won his final match by breaking his opponent's ankle at the exact moment he himself died of strangulation. Pankration stayed on the Olympic program for over a thousand years and is often called the ancestor of modern mixed martial arts.",
+      "description_ru": "В Олимпии уже были борьба и кулачный бой, но в 648 году до н. э. добавили кое-что пожёстче: панкратион — смесь ударов, удушений и болевых приёмов голыми руками, всего с двумя запретами: не выдавливать глаза и не кусаться. Бойцы состязались обнажёнными и босиком на песчаной площадке, а поединок заканчивался только сдачей, нокаутом или ударом судейского хлыста.\n\nЭта дисциплина дала Олимпии самых грозных чемпионов, включая Аррахиона, который якобы выиграл финальный бой, сломав сопернику лодыжку в тот самый миг, когда сам умирал от удушения. Панкратион продержался в олимпийской программе более тысячи лет, и его часто называют прародителем современных смешанных единоборств.",
+      "source": "https://en.wikipedia.org/wiki/Pankration",
+      "tags": [
+        "Greek",
+        "Sport",
+        "Olympics",
+        "Combat"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.0582",
+      "era": "BC",
+      "latitude": 38.4824,
+      "longitude": 22.501,
+      "name": "Delphi founds the Pythian Games",
+      "name_ru": "В Дельфах основывают Пифийские игры",
+      "description": "Every four years, pilgrims already crowded into Delphi to consult Apollo's oracle, and in 582 BC the sanctuary turned that traffic into Greece's second-greatest athletic festival. Unlike Olympia's olive wreath, Pythian champions were crowned with laurel cut from a sacred tree, honoring the myth of Apollo's slain serpent, Python.\n\nThe games paired athletics with music and poetry contests, since Apollo was patron of both, making Delphi a stage for runners and lyre players alike. Along with the Olympic, Nemean, and Isthmian Games, the Pythian Games formed the Panhellenic circuit that united rival Greek city-states in shared competition, a rare moment of common ground in a famously fractious world.",
+      "description_ru": "Каждые четыре года паломники и так съезжались в Дельфы к оракулу Аполлона, и в 582 году до н. э. святилище превратило этот поток людей во второй по значимости спортивный праздник Греции. В отличие от оливкового венка Олимпии, пифийских чемпионов венчали лавром со священного дерева — в память о мифе про убитого Аполлоном змея Пифона.\n\nИгры сочетали атлетику с состязаниями музыкантов и поэтов, ведь Аполлон покровительствовал и тем, и другим, превращая Дельфы в сцену и для бегунов, и для кифаредов. Вместе с Олимпийскими, Немейскими и Истмийскими играми Пифийские игры составляли панэллинский цикл, объединявший соперничающие греческие полисы в общем состязании — редкий островок согласия в крайне раздробленном мире.",
+      "source": "https://en.wikipedia.org/wiki/Pythian_Games",
+      "tags": [
+        "Greek",
+        "Sport",
+        "Religious",
+        "Music"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.0264",
+      "era": "BC",
+      "latitude": 41.8919,
+      "longitude": 12.4858,
+      "name": "Rome stages its first gladiator fight",
+      "name_ru": "В Риме проходит первый гладиаторский бой",
+      "description": "When the nobleman Decimus Junius Brutus Pera died, his sons honored him in a way no Roman had seen before: they had three pairs of slaves fight to the death in the city's Forum Boarium cattle market. The custom, borrowed from Etruscan or Campanian funeral rites where blood was thought to nourish the dead, was meant as a sacrifice, not entertainment.\n\nThat small, grim tribute grew over the following centuries into state-sponsored spectacle, with professional gladiator schools, celebrity fighters, and crowds numbering in the tens of thousands. What began as three pairs of men fighting for a funeral eventually filled the Colosseum itself.",
+      "description_ru": "Когда скончался знатный Децим Юний Брут Пера, его сыновья почтили отца невиданным прежде образом: на римском Бычьем рынке три пары рабов сражались насмерть. Обычай, заимствованный из этрусских или кампанских погребальных обрядов, где кровь считалась пищей для мёртвых, задумывался как жертвоприношение, а не развлечение.\n\nЭта скромная и мрачная дань памяти за следующие века выросла в зрелище государственного масштаба — с профессиональными школами гладиаторов, бойцами-знаменитостями и десятками тысяч зрителей. То, что начиналось как три пары бойцов на похоронах, в итоге заполнило собой Колизей.",
+      "source": "https://en.wikipedia.org/wiki/Gladiator",
+      "tags": [
+        "Roman",
+        "Sport",
+        "Ancient Rome",
+        "Combat"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1206",
+      "era": "AD",
+      "latitude": 47.918,
+      "longitude": 106.9177,
+      "name": "Genghis Khan formalizes Mongolia's three manly games",
+      "name_ru": "Чингисхан закрепляет монгольские «три игры мужей»",
+      "description": "When Mongol chieftains declared Temüjin their Genghis Khan in 1206, the gathering was sealed the way Mongol unity always had been: with wrestling, horse racing, and archery. These \"three manly games\" tested exactly the skills an empire built on cavalry needed, and Naadam festivals turned them into a standing institution held across the steppe every summer.\n\nWrestlers wear no weight classes and compete in an open-air field wearing a tight jacket designed, legend says, after a woman once won and the fighters bared their chests to prove sex afterward. Centuries later, Naadam remains Mongolia's national festival, still opening with the same three contests that helped forge the Mongol Empire.",
+      "description_ru": "Когда монгольские вожди в 1206 году провозгласили Тэмуджина Чингисханом, собрание скрепили так, как всегда скрепляли единство монголов: борьбой, скачками и стрельбой из лука. Эти «три игры мужей» проверяли ровно те навыки, что требовались империи, построенной на коннице, а праздник Наадам превратил их в постоянный институт, проводимый по всей степи каждое лето.\n\nБорцы выступают без весовых категорий на открытом поле в облегающей куртке, появившейся, по легенде, после того как однажды победу одержала женщина, и бойцы с тех пор обнажают грудь, доказывая свой пол. Спустя века Наадам остаётся национальным праздником Монголии и по-прежнему открывается теми же тремя состязаниями, что некогда помогли выковать Монгольскую империю.",
+      "source": "https://en.wikipedia.org/wiki/Naadam",
+      "tags": [
+        "Mongolian",
+        "Sport",
+        "Wrestling",
+        "Cultural"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "13.04.1314",
+      "era": "AD",
+      "latitude": 51.5072,
+      "longitude": -0.1276,
+      "name": "London bans football in the streets",
+      "name_ru": "Лондон запрещает футбол на улицах",
+      "description": "Medieval English football had almost no rules at all: mobs from rival parishes shoved an inflated pig's bladder toward distant goals through streets, fields, and rivers, with injuries and property damage along the way. In 1314, London's mayor issued a royal proclamation banning the game within the city, warning that the \"great noise\" and chaos it caused could lead to breaches of the peace.\n\nIt was the first of many such bans; English kings outlawed football repeatedly over the following centuries, partly because the brawling game drew young men away from archery practice the crown needed for war. The sport survived every ban and, five centuries later, English schools would tame its chaos into the modern rules of football and rugby.",
+      "description_ru": "В средневековой Англии футбол почти не знал правил: толпы из соседних приходов гнали надутый свиной пузырь к дальним воротам через улицы, поля и реки, оставляя за собой травмы и разрушения. В 1314 году мэр Лондона издал королевское предписание, запрещающее игру в черте города, предупреждая, что поднимаемый ею «великий шум» и хаос грозят нарушением общественного порядка.\n\nЭто был первый из множества подобных запретов: английские короли не раз объявляли футбол вне закона в последующие века — отчасти потому, что буйная игра отвлекала молодёжь от стрельбы из лука, нужной короне для войны. Спорт пережил все запреты, и спустя пять столетий английские школы превратят этот хаос в современные правила футбола и регби.",
+      "source": "https://en.wikipedia.org/wiki/Medieval_football",
+      "tags": [
+        "English",
+        "Sport",
+        "Medieval",
+        "Football"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1580",
+      "era": "AD",
+      "latitude": 43.7696,
+      "longitude": 11.2558,
+      "name": "Florence writes down the rules of Calcio Fiorentino",
+      "name_ru": "Флоренция записывает правила кальчо фьорентино",
+      "description": "Florentine noblemen had been playing a violent hybrid of football, rugby, and wrestling in the city's piazzas for generations, with 27 players per side allowed to punch, tackle, and choke opponents while trying to throw a ball into the rival end. In the 1580s, courtier Giovanni de' Bardi finally wrote the game's unwritten customs into a formal rulebook.\n\nMatches were staged in elaborate costume on sand spread over the Piazza Santa Croce, often timed to religious festivals, and teams represented the city's historic quarters. Calcio Fiorentino nearly vanished after the Renaissance but was deliberately revived in the 20th century and is still played today, brutal tackles and all, as a proud piece of living Florentine heritage.",
+      "description_ru": "Флорентийские дворяне из поколения в поколение играли на площадях города в жестокий гибрид футбола, регби и борьбы: 27 игроков с каждой стороны могли бить, валить с ног и душить соперников, пытаясь забросить мяч на чужую половину. В 1580-х годах придворный Джованни де Барди наконец записал неписаные обычаи этой игры в полноценный свод правил.\n\nМатчи устраивали в пышных костюмах на песке, рассыпанном по площади Санта-Кроче, часто приурочивая их к религиозным праздникам, а команды представляли исторические кварталы города. Кальчо фьорентино почти исчезло после эпохи Возрождения, но было намеренно возрождено в XX веке и играется до сих пор, со всеми его жёсткими силовыми приёмами, как гордая часть живого флорентийского наследия.",
+      "source": "https://en.wikipedia.org/wiki/Calcio_Fiorentino",
+      "tags": [
+        "Italian",
+        "Sport",
+        "Renaissance",
+        "Football"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1637",
+      "era": "AD",
+      "latitude": 44.6501,
+      "longitude": -79.38,
+      "name": "A French missionary describes the Huron game of lacrosse",
+      "name_ru": "Французский миссионер описывает гуронскую игру ляукросс",
+      "description": "Jean de Brébeuf, a Jesuit missionary living among the Huron-Wendat in present-day Ontario, wrote the first detailed European account of a ball game played with a webbed stick that French settlers later nicknamed \"la crosse\" after the stick's curved shape. Teams representing entire villages sometimes numbered in the hundreds and played across miles of open ground.\n\nIndigenous nations across North America had played versions of the game for centuries before Europeans arrived, often to settle disputes, train warriors, or honor the Creator, with contests that could last from sunrise to sunset over several days. Brébeuf's account became the gateway through which the game eventually reached European settlers, who adapted it into the codified modern sport of lacrosse.",
+      "description_ru": "Жан де Бребёф, иезуитский миссионер, живший среди гуронов-вендатов на территории нынешнего Онтарио, оставил первое подробное европейское описание игры в мяч клюшкой с плетёной сеткой, которую французские поселенцы позже прозвали «la crosse» за изогнутую форму этой клюшки. Команды, представлявшие целые селения, порой насчитывали сотни игроков и состязались на полях площадью в несколько миль.\n\nКоренные народы Северной Америки играли в разные варианты этой игры за века до прихода европейцев — нередко чтобы уладить споры, подготовить воинов или почтить Создателя, причём состязания могли длиться от рассвета до заката по несколько дней подряд. Записи Бребёфа стали тем мостиком, через который игра в итоге дошла до европейских поселенцев, превративших её в кодифицированный современный лакросс.",
+      "source": "https://en.wikipedia.org/wiki/Lacrosse",
+      "tags": [
+        "Indigenous",
+        "Sport",
+        "North America",
+        "Religious"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1744",
+      "era": "AD",
+      "latitude": 51.4817,
+      "longitude": -0.1947,
+      "name": "Cricket gets its first written rulebook",
+      "name_ru": "Крикет получает первый письменный свод правил",
+      "description": "Cricket had already been played informally across southern England for over a century, with village teams betting heavily on the outcome, before a group of noblemen at London's Artillery Ground wrote the game's customs down as a formal Code of Laws in 1744. The document fixed the pitch at 22 yards and set basic rules for bowling, batting, and dismissals.\n\nThe Marylebone Cricket Club later took over as the game's governing authority in 1787 and still updates the Laws of Cricket today, making it one of the oldest continuously maintained rulebooks in sport. From those London gambling matches grew a game now played by hundreds of millions across the former British Empire, from India to Australia to the Caribbean.",
+      "description_ru": "Крикет уже больше века неформально играли по всей южной Англии, причём деревенские команды делали на исход крупные ставки, когда в 1744 году группа лондонских дворян на Артиллерийском поле впервые записала обычаи игры в официальный свод законов. Документ закрепил длину поля в 22 ярда и базовые правила подачи, отбивания и выбывания игроков.\n\nВ 1787 году управление игрой перешло к клубу «Мэрилебон», который обновляет «Законы крикета» и по сей день, что делает их одним из старейших непрерывно действующих сводов правил в спорте. Из тех лондонских азартных матчей вырос вид спорта, в который сегодня играют сотни миллионов человек по всей бывшей Британской империи — от Индии до Австралии и стран Карибского бассейна.",
+      "source": "https://en.wikipedia.org/wiki/Laws_of_Cricket",
+      "tags": [
+        "English",
+        "Sport",
+        "Cricket",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1779",
+      "era": "AD",
+      "latitude": 19.4721,
+      "longitude": -155.9242,
+      "name": "Captain Cook's crew writes down the first European account of surfing",
+      "name_ru": "Экипаж капитана Кука впервые описывает сёрфинг для европейцев",
+      "description": "Hawaiians had practiced he'e nalu, \"wave sliding\", for centuries before Europeans arrived, riding carved wooden boards that could stretch over 15 feet long and were reserved by custom for chiefs, while commoners rode shorter boards. The sport carried real social weight: skill at reading waves and riding them with style reflected a surfer's rank and courage.\n\nWhen Captain James Cook's expedition anchored off Hawaii in 1779, officer James King watched surfers at Kealakekua Bay and wrote the first detailed European account, confessing he could not grasp how anyone found \"balance\" and \"pleasure\" in deliberately riding \"the most fearful\" crashing waves. Missionaries later suppressed the practice as frivolous, but 20th-century revivalists rebuilt it into a sport now contested at the Olympics.",
+      "description_ru": "Гавайцы веками практиковали хеэ-налу, «скольжение по волне», задолго до прихода европейцев, катаясь на резных деревянных досках длиной более 15 футов, которые по обычаю полагались вождям, тогда как простолюдины катались на досках покороче. У этого занятия был реальный социальный вес: умение читать волны и красиво кататься по ним отражало ранг и смелость сёрфера.\n\nКогда экспедиция капитана Джеймса Кука бросила якорь у Гавайев в 1779 году, офицер Джеймс Кинг наблюдал за сёрферами в бухте Кеалакекуа и оставил первое подробное европейское описание этого занятия, признавшись, что не может понять, как кто-то находит «равновесие» и «удовольствие», намеренно катаясь на «самых устрашающих» волнах. Позже миссионеры подавляли эту практику как легкомысленную, но возрожденцы XX века восстановили её в вид спорта, который теперь входит в олимпийскую программу.",
+      "source": "https://en.wikipedia.org/wiki/History_of_surfing",
+      "tags": [
+        "Hawaiian",
+        "Sport",
+        "Polynesian",
+        "Cultural"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1823",
+      "era": "AD",
+      "latitude": 52.3709,
+      "longitude": -1.2585,
+      "name": "A schoolboy's reckless move supposedly invents rugby",
+      "name_ru": "Дерзкая выходка школьника якобы изобретает регби",
+      "description": "According to a legend written down decades after the fact, a Rugby School pupil named William Webb Ellis, \"with a fine disregard for the rules of football as played in his time,\" picked up the ball during a match in 1823 and ran with it toward the opposing goal instead of kicking it, breaking the game's most basic convention.\n\nHistorians doubt the story happened exactly as told, since handling the ball was not actually forbidden at the time, but the legend stuck hard enough that the sport born from running-with-the-ball football was named rugby after his school, and the Rugby World Cup trophy still bears his name. Whatever really happened on that field, it marked the moment football's two future codes, soccer and rugby, began pulling apart.",
+      "description_ru": "Согласно легенде, записанной спустя десятилетия после событий, ученик школы Рагби Уильям Уэбб Эллис «с прекрасным пренебрежением к правилам футбола своего времени» во время матча 1823 года схватил мяч руками и побежал с ним к воротам соперника вместо того, чтобы бить по нему ногой, нарушив самое базовое соглашение игры.\n\nИсторики сомневаются, что всё случилось в точности так, поскольку брать мяч в руки тогда формально не запрещалось, но легенда прижилась настолько прочно, что вид спорта, родившийся из футбола с беготнёй с мячом в руках, назвали регби в честь его школы, а кубок чемпионата мира по регби до сих пор носит имя Уэбба Эллиса. Что бы ни произошло на том поле на самом деле, этот момент стал точкой, с которой футбол начал расходиться на два будущих направления — соккер и регби.",
+      "source": "https://en.wikipedia.org/wiki/William_Webb_Ellis",
+      "tags": [
+        "English",
+        "Sport",
+        "Rugby",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "23.09.1845",
+      "era": "AD",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "name": "The Knickerbocker Rules set modern baseball's foundation",
+      "name_ru": "«Правила Никербокеров» закладывают основу бейсбола",
+      "description": "Alexander Cartwright and fellow members of New York's Knickerbocker Base Ball Club wrote down a set of rules in 1845 meant to tame a sprawling, informal bat-and-ball game played on sandlots across the city. Their rulebook introduced foul lines, three strikes for an out, three outs per side, and, crucially, banned the old practice of throwing the ball directly at a runner to put him out.\n\nThe Knickerbockers played what is often called the first organized baseball game under these rules in 1846 at Hoboken's Elysian Fields, losing badly to a rival club. The rules spread through New York clubs and then across the country, giving baseball the structural bones, bases, innings, and outs, that still define America's self-styled national pastime.",
+      "description_ru": "В 1845 году Александр Картрайт и другие члены нью-йоркского клуба «Никербокер» записали свод правил, призванный упорядочить разрозненную неформальную игру с битой и мячом, в которую играли на пустырях по всему городу. Их свод ввёл линии фола, три страйка на аут, три аута на команду и, что важнее всего, запретил старую практику выбивать бегущего игрока, бросая мяч прямо в него.\n\nПо этим правилам «Никербокеры» в 1846 году на Элизиан-Филдс в Хобокене сыграли матч, который часто называют первой организованной игрой в бейсбол, с разгромным счётом проиграв команде соперников. Правила распространились через нью-йоркские клубы по всей стране, дав бейсболу тот структурный костяк — базы, иннинги, ауты, — который и сегодня определяет облик американской «национальной игры».",
+      "source": "https://en.wikipedia.org/wiki/Knickerbocker_Rules",
+      "tags": [
+        "American",
+        "Sport",
+        "Baseball",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "26.10.1863",
+      "era": "AD",
+      "latitude": 51.5118,
+      "longitude": -0.109,
+      "name": "The Football Association splits soccer from rugby for good",
+      "name_ru": "Футбольная ассоциация окончательно отделяет соккер от регби",
+      "description": "Representatives of a dozen London football clubs met at the Freemasons' Tavern in 1863 to settle a question that had divided English football for years: whether players could pick the ball up and run, as at Rugby School, or had to keep it on the ground. After several heated meetings, the clubs that wanted handling and hacking walked out to form their own rugby code.\n\nThe remaining clubs founded the Football Association and wrote a single standardized rulebook that banned carrying the ball by hand, creating the sport the world now calls football or soccer. That split meeting is the exact moment the two codes stopped being dialects of the same game and became permanently separate sports, one of which would go on to become the most popular game on Earth.",
+      "description_ru": "В 1863 году представители дюжины лондонских футбольных клубов собрались в таверне масонской ложи, чтобы решить вопрос, годами раскалывавший английский футбол: можно ли брать мяч в руки и бежать с ним, как в школе Рагби, или его нужно вести только ногами. После нескольких бурных заседаний клубы, настаивавшие на игре руками и силовых приёмах, покинули собрание и основали собственный регбийный кодекс.\n\nОставшиеся клубы учредили Футбольную ассоциацию и записали единый стандартный свод правил, запретивший переносить мяч руками, — так родился вид спорта, который весь мир теперь называет футболом или соккером. Именно это раскольное собрание стало моментом, когда два направления перестали быть диалектами одной игры и навсегда разошлись в отдельные виды спорта, один из которых со временем станет самой популярной игрой на Земле.",
+      "source": "https://en.wikipedia.org/wiki/The_Football_Association",
+      "tags": [
+        "English",
+        "Sport",
+        "Football",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1867",
+      "era": "AD",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "name": "The Queensberry Rules civilize boxing",
+      "name_ru": "«Правила Куинсберри» облагораживают бокс",
+      "description": "Bare-knuckle prizefighting in 19th-century Britain was brutal and barely regulated, with bouts that could run for over a hundred rounds and end only when one fighter could no longer stand. In 1867, sportsman John Graham Chambers drafted a new rulebook, published under the patronage of the Marquess of Queensberry, that required padded gloves, three-minute rounds with rest breaks, and a ten-second count for a knocked-down fighter.\n\nThe rules also banned wrestling holds and hitting a downed opponent, turning boxing from an endurance contest of attrition into a sport built around skill, speed, and defense. Adopted gradually over the following decades, the Queensberry Rules became the foundation for essentially all modern boxing, amateur and professional alike, right down to the gloves still worn in rings today.",
+      "description_ru": "Кулачные бои без перчаток в Британии XIX века были жестоким и почти никак не регулируемым зрелищем: поединки могли длиться больше сотни раундов и заканчивались лишь тогда, когда один из бойцов уже не мог стоять на ногах. В 1867 году спортсмен Джон Грэм Чемберс составил новый свод правил, изданный под патронажем маркиза Куинсберри, который ввёл обязательные набивные перчатки, трёхминутные раунды с перерывами и счёт до десяти для бойца, оказавшегося на полу.\n\nПравила также запретили борцовские захваты и удары по лежащему сопернику, превратив бокс из состязания на выносливость и изматывание в спорт, построенный на технике, скорости и защите. Постепенно принятые в последующие десятилетия, «Правила Куинсберри» легли в основу практически всего современного бокса, любительского и профессионального, вплоть до перчаток, которые боксёры носят на ринге и сегодня.",
+      "source": "https://en.wikipedia.org/wiki/Marquess_of_Queensberry_rules",
+      "tags": [
+        "English",
+        "Sport",
+        "Boxing",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "23.02.1874",
+      "era": "AD",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "name": "Walter Wingfield patents a new game for garden parties",
+      "name_ru": "Уолтер Уингфилд патентует новую игру для садовых приёмов",
+      "description": "British army officer Walter Clopton Wingfield packaged a portable net, rackets, and rubber balls into a boxed set he called \"sphairistikè\", Greek for \"ball game\", and patented it in 1874 as a lawn game Victorian hosts could set up on any garden croquet lawn. The awkward Greek name never caught on, but English players quickly nicknamed it lawn tennis.\n\nWingfield's game borrowed its scoring from an older indoor sport called real tennis, played by French monks and English royalty for centuries, but made it accessible to anyone with a patch of grass. Within three years, the All England Club in Wimbledon had organized the first official lawn tennis championship, launching a sport that would spread to country clubs across the world.",
+      "description_ru": "Британский офицер Уолтер Клоптон Уингфилд упаковал переносную сетку, ракетки и резиновые мячи в единый набор, названный «сфайристике» — по-гречески «игра в мяч», — и запатентовал его в 1874 году как садовую игру, которую викторианские хозяева могли разбить на любой лужайке для крокета. Неуклюжее греческое название не прижилось, зато английские игроки быстро окрестили игру «лаун-теннисом».\n\nСистему счёта Уингфилд позаимствовал у более старой закрытой игры — же-де-пом, которой веками увлекались французские монахи и английские монархи, — но сделал её доступной каждому, у кого есть клочок травы. Уже через три года клуб «Олл Ингленд» в Уимблдоне провёл первый официальный чемпионат по лаун-теннису, дав начало виду спорта, который распространится по загородным клубам всего мира.",
+      "source": "https://en.wikipedia.org/wiki/Walter_Clopton_Wingfield",
+      "tags": [
+        "English",
+        "Sport",
+        "Tennis",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1882",
+      "era": "AD",
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "name": "Jigoro Kano founds judo in a small Tokyo temple",
+      "name_ru": "Дзигоро Кано основывает дзюдо в небольшом токийском храме",
+      "description": "Jigoro Kano, a slight 22-year-old who had taken up jujutsu to defend himself against bullies, grew convinced that traditional jujutsu's most dangerous techniques made it impossible to practice safely at full force. In 1882, he opened a 12-mat school in a Tokyo temple and distilled the old combat art into judo, \"the gentle way\", keeping its throws and pins but removing strikes that could maim a training partner.\n\nKano's innovation was philosophical as much as technical: by making full-contact practice safe, judoka could actually test techniques against resisting opponents instead of only rehearsing forms. That safety made judo spread fast through Japanese schools and police academies, and in 1964 it became the first Japanese martial art admitted to the Olympic Games.",
+      "description_ru": "Дзигоро Кано, щуплый 22-летний юноша, занявшийся дзюдзюцу, чтобы защищаться от задир, пришёл к выводу, что самые опасные приёмы традиционного дзюдзюцу делают невозможной полноценную тренировку в полную силу. В 1882 году он открыл школу на 12 татами в токийском храме и переработал старое боевое искусство в дзюдо — «мягкий путь», сохранив броски и удержания, но убрав удары, способные покалечить партнёра по тренировке.\n\nНоваторство Кано было не только техническим, но и философским: сделав контактную практику безопасной, дзюдоисты получили возможность по-настоящему проверять приёмы против сопротивляющегося соперника, а не просто отрабатывать формы. Эта безопасность позволила дзюдо быстро распространиться по японским школам и полицейским академиям, а в 1964 году оно стало первым японским боевым искусством, включённым в программу Олимпийских игр.",
+      "source": "https://en.wikipedia.org/wiki/Jigoro_Kano",
+      "tags": [
+        "Japanese",
+        "Sport",
+        "Judo",
+        "Jigoro Kano 👤"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "21.12.1891",
+      "era": "AD",
+      "latitude": 42.1015,
+      "longitude": -72.5898,
+      "name": "James Naismith nails up two peach baskets and invents basketball",
+      "name_ru": "Джеймс Нейсмит прибивает две персиковые корзины и изобретает баскетбол",
+      "description": "Faced with a class of restless young men stuck indoors during a harsh Massachusetts winter, physical education teacher James Naismith had two weeks to invent a game that was active but safe enough to play in a small gymnasium. He nailed a peach basket to each end of the balcony railing, wrote 13 simple rules banning tackling and running with the ball, and had his class try it out.\n\nThe first game ended 1-0, players had to fetch a ladder to retrieve the ball after every basket until someone finally cut the bottom out, and most students thought little of it. Within a decade basketball had spread to YMCAs across the United States and abroad, becoming one of the only major sports invented by a single named person on a specific afternoon.",
+      "description_ru": "Столкнувшись с классом неугомонных юношей, запертых в помещении суровой массачусетской зимой, учитель физкультуры Джеймс Нейсмит получил две недели на изобретение игры — активной, но достаточно безопасной для небольшого спортзала. Он прибил по персиковой корзине к перилам балкона с каждой стороны, написал 13 простых правил, запрещающих захваты и бег с мячом, и предложил классу попробовать.\n\nПервый матч закончился со счётом 1:0: после каждого заброшенного мяча игрокам приходилось доставать лестницу, чтобы его вынуть, пока кто-то наконец не прорезал дно корзины, а большинство учеников отнеслось к игре без особого восторга. Но уже через десятилетие баскетбол распространился по отделениям YMCA в США и за рубежом, став одним из немногих крупных видов спорта, изобретённых конкретным человеком в конкретный день.",
+      "source": "https://en.wikipedia.org/wiki/James_Naismith",
+      "tags": [
+        "American",
+        "Sport",
+        "Basketball",
+        "James Naismith 👤"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "09.02.1895",
+      "era": "AD",
+      "latitude": 42.1015,
+      "longitude": -72.5898,
+      "name": "William Morgan invents a gentler alternative to basketball",
+      "name_ru": "Уильям Морган изобретает более спокойную альтернативу баскетболу",
+      "description": "At a YMCA just ten miles from where basketball had been invented four years earlier, physical director William G. Morgan was looking for a sport his older businessmen members could play without the exhausting running and jumping of basketball. He raised a tennis net to about six and a half feet and had players bat a rubber bladder back and forth over it by hand.\n\nMorgan called his invention \"mintonette\", but a colleague who watched players volleying the ball suggested the name volleyball instead, and it stuck. Within a few years the YMCA network carried the game worldwide, and by the 1960s it had grown far beyond a mild office pastime into an Olympic sport and one of the most widely played team games on the planet.",
+      "description_ru": "В отделении YMCA всего в десяти милях от места, где четырьмя годами ранее изобрели баскетбол, физкультурный директор Уильям Г. Морган искал вид спорта, в который его немолодые клиенты-бизнесмены могли бы играть без изматывающего бега и прыжков баскетбола. Он поднял теннисную сетку примерно на два метра и предложил игрокам перебрасывать через неё руками резиновую камеру от мяча.\n\nСвоё изобретение Морган назвал «минтонет», но коллега, наблюдавший за тем, как игроки перекидывают мяч друг другу, предложил название «волейбол» — оно и прижилось. Через несколько лет сеть YMCA разнесла игру по всему миру, а к 1960-м годам она выросла из мягкого офисного развлечения в олимпийский вид спорта и одну из самых массовых командных игр на планете.",
+      "source": "https://en.wikipedia.org/wiki/William_G._Morgan",
+      "tags": [
+        "American",
+        "Sport",
+        "Volleyball",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "06.04.1896",
+      "era": "AD",
+      "latitude": 37.9715,
+      "longitude": 23.7257,
+      "name": "Athens revives the Olympic Games after 1,500 years",
+      "name_ru": "Афины возрождают Олимпийские игры спустя 1500 лет",
+      "description": "French educator Pierre de Coubertin, convinced that international sport could build understanding between nations and that Greek antiquity had something to teach modern Europe, persuaded delegates from 14 countries to revive the ancient Olympics at a Paris congress in 1894. Athens hosted the first modern Games in 1896, with 241 athletes from 14 nations competing in the same marble stadium style the ancient Greeks had used.\n\nThe closing event, a 25-mile run from the battlefield of Marathon to Athens honoring the legendary messenger Pheidippides, was won by a Greek water-carrier named Spyridon Louis, sending the home crowd into delirium. What Coubertin imagined as a modest revival grew into the largest recurring sporting event on Earth, now held every four years across nearly every nation on the planet.",
+      "description_ru": "Французский педагог Пьер де Кубертен, убеждённый, что международный спорт способен сблизить народы, а греческая античность ещё может многому научить современную Европу, в 1894 году на парижском конгрессе убедил делегатов из 14 стран возродить древние Олимпийские игры. В 1896 году Афины приняли первые Игры современности: 241 спортсмен из 14 стран состязался на том же мраморном стадионе в античном стиле.\n\nЗаключительное состязание — забег на 25 миль от поля битвы при Марафоне до Афин в честь легендарного гонца Фидиппида — выиграл греческий водонос по имени Спиридон Луис, повергнув местную публику в неистовый восторг. То, что Кубертен задумывал как скромное возрождение, выросло в крупнейшее регулярно проводимое спортивное событие на Земле, которое теперь раз в четыре года собирает почти все страны мира.",
+      "source": "https://en.wikipedia.org/wiki/1896_Summer_Olympics",
+      "tags": [
+        "Greek",
+        "Sport",
+        "Olympics",
+        "Pierre de Coubertin 👤"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.07.1903",
+      "era": "AD",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "name": "A newspaper circulation war launches the Tour de France",
+      "name_ru": "Газетная война за тиражи запускает Тур де Франс",
+      "description": "L'Auto, a struggling Paris sports newspaper locked in a bitter rivalry with a competing publication, needed a stunt dramatic enough to sell papers, and cycling journalist Géo Lefèvre proposed something nobody had tried: a multi-stage bicycle race around the entire country. The first Tour de France in 1903 covered nearly 2,500 kilometers over six brutal stages, some lasting more than 24 hours on unpaved roads.\n\nRiders slept by the roadside, fixed their own punctures, and occasionally resorted to sabotage against rivals, including scattering nails on the course. The gamble worked spectacularly: L'Auto's circulation multiplied several times over during the race, and the Tour de France grew into cycling's most prestigious event and one of the most grueling annual competitions in any sport.",
+      "description_ru": "Парижская спортивная газета L'Auto, терпевшая убытки в жёсткой конкуренции с соперничающим изданием, искала трюк, достаточно эффектный, чтобы поднять тиражи, и велосипедный журналист Жео Лефевр предложил нечто небывалое: многоэтапную велогонку вокруг всей страны. Первый Тур де Франс в 1903 году охватил почти 2500 километров за шесть изнурительных этапов, некоторые из которых длились больше суток по немощёным дорогам.\n\nГонщики ночевали прямо у дороги, сами чинили проколы, а порой прибегали к саботажу против соперников, включая рассыпание гвоздей по трассе. Расчёт блестяще оправдался: тираж L'Auto за время гонки вырос в несколько раз, а Тур де Франс превратился в самое престижное событие велоспорта и одно из самых изматывающих ежегодных состязаний в любом виде спорта.",
+      "source": "https://en.wikipedia.org/wiki/1903_Tour_de_France",
+      "tags": [
+        "French",
+        "Sport",
+        "Cycling",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "13.07.1930",
+      "era": "AD",
+      "latitude": -34.9011,
+      "longitude": -56.1645,
+      "name": "Uruguay hosts the first FIFA World Cup",
+      "name_ru": "Уругвай принимает первый чемпионат мира по футболу",
+      "description": "FIFA had wanted a global football championship for years, but getting European teams to cross the Atlantic by boat for weeks was a hard sell until Uruguay, reigning Olympic champion and celebrating its centennial, offered to cover travel costs and build a brand-new stadium. Only four European teams made the crossing, while seven South American and two North American sides filled out the field of 13.\n\nUruguay beat Argentina 4-2 in the final before 93,000 fans at the newly built Estadio Centenario, reportedly prompting Argentine fans to riot and the Uruguayan government to declare a national holiday. What started as a modest, poorly attended tournament by European federations became the most-watched sporting event on Earth, now followed by billions every four years.",
+      "description_ru": "ФИФА годами мечтала о глобальном футбольном первенстве, но уговорить европейские команды на многонедельное плавание через Атлантику было непросто — пока Уругвай, действующий олимпийский чемпион, отмечавший столетие независимости, не предложил оплатить дорогу и построить новый стадион. Через океан отважились переправиться лишь четыре европейские команды, а остальные места в турнире из 13 сборных заняли семь южноамериканских и две североамериканские команды.\n\nВ финале Уругвай обыграл Аргентину 4:2 перед 93 тысячами зрителей на новеньком стадионе «Сентенарио», что, по сообщениям, вызвало беспорядки среди аргентинских болельщиков и побудило уругвайское правительство объявить национальный праздник. То, что начиналось как скромный турнир с низкой явкой европейских федераций, превратилось в самое просматриваемое спортивное событие на Земле, за которым каждые четыре года следят миллиарды людей.",
+      "source": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+      "tags": [
+        "Uruguayan",
+        "Sport",
+        "Football",
+        "Olympics"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "09.08.1936",
+      "era": "AD",
+      "latitude": 52.5145,
+      "longitude": 13.2395,
+      "name": "Jesse Owens wins four golds under Hitler's gaze",
+      "name_ru": "Джесси Оуэнс выигрывает четыре золота на глазах у Гитлера",
+      "description": "Adolf Hitler had intended the 1936 Berlin Olympics to showcase Nazi theories of Aryan racial superiority, filling the city with propaganda about German athletic dominance. Jesse Owens, the Black son of an Alabama sharecropper and grandson of enslaved people, answered by winning four gold medals, in the 100m, 200m, long jump, and 4x100m relay, more than any other athlete at those Games.\n\nGerman crowds in the packed stadium cheered Owens enthusiastically even as Nazi officials fumed, and his long jump rival Luz Long publicly embraced him after losing, a gesture captured in widely published photographs. Owens returned home to a United States still practicing segregation, receiving no White House invitation or sponsorship deals, making his Berlin triumph as much a verdict on America's own contradictions as on Hitler's ideology.",
+      "description_ru": "Адольф Гитлер рассчитывал, что Олимпиада 1936 года в Берлине станет витриной нацистских теорий об арийском расовом превосходстве, наполнив город пропагандой о немецком спортивном господстве. Джесси Оуэнс, чернокожий сын алабамского издольщика и внук бывших рабов, ответил на это четырьмя золотыми медалями — в беге на 100 и 200 метров, прыжках в длину и эстафете 4×100 метров, — больше, чем любой другой атлет на тех Играх.\n\nНемецкая публика на переполненном стадионе восторженно приветствовала Оуэнса, несмотря на бешенство нацистских чиновников, а его соперник по прыжкам в длину Лутц Лонг после своего поражения публично обнял американца — этот жест облетел мировые фотохроники. Дома в США, где всё ещё царила сегрегация, Оуэнса не пригласили в Белый дом и не предложили ни одного спонсорского контракта, так что его берлинский триумф стал приговором не только идеологии Гитлера, но и собственным противоречиям Америки.",
+      "source": "https://en.wikipedia.org/wiki/Jesse_Owens",
+      "tags": [
+        "American",
+        "Sport",
+        "Olympics",
+        "Jesse Owens 👤"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "15.04.1947",
+      "era": "AD",
+      "latitude": 40.8296,
+      "longitude": -73.9262,
+      "name": "Jackie Robinson breaks Major League Baseball's color line",
+      "name_ru": "Джеки Робинсон ломает цветной барьер высшей бейсбольной лиги",
+      "description": "Major League Baseball had operated under an unwritten but absolute color line for six decades, confining Black players to separate Negro Leagues no matter how talented. Brooklyn Dodgers executive Branch Rickey deliberately chose Jackie Robinson, a college-educated Army veteran with exceptional self-control, knowing he would need to absorb racist abuse from fans, opposing players, and even some teammates without retaliating.\n\nRobinson took the field at Ebbets Field on April 15, 1947, enduring death threats, intentional beanballs, and hotels that refused him a room while his own teammates sometimes threatened to strike rather than play alongside him. He went on to win Rookie of the Year and later the National League MVP, and his number 42 is now retired across every MLB team, the only number honored league-wide in American professional sports.",
+      "description_ru": "Высшая бейсбольная лига шесть десятилетий жила по неписаному, но абсолютному цветному барьеру, запирая темнокожих игроков в отдельных «Негритянских лигах» независимо от их таланта. Руководитель «Бруклин Доджерс» Бранч Рики сознательно выбрал Джеки Робинсона — ветерана армии с университетским образованием и исключительной выдержкой, понимая, что тому придётся молча сносить расистские оскорбления болельщиков, соперников и даже части собственных одноклубников.\n\n15 апреля 1947 года Робинсон вышел на поле «Эббетс Филд», терпя угрозы расправы, намеренные удары мячом по корпусу и отели, отказывавшие ему в номере, пока некоторые его же товарищи по команде грозили забастовкой, лишь бы не играть рядом с ним. Он стал новичком года, а позже и самым ценным игроком Национальной лиги, и его номер 42 сегодня выведен из обращения во всех клубах МЛБ — единственный номер, почитаемый по всей лиге в американском профессиональном спорте.",
+      "source": "https://en.wikipedia.org/wiki/Jackie_Robinson",
+      "tags": [
+        "American",
+        "Sport",
+        "Baseball",
+        "Jackie Robinson 👤"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "29.07.1948",
+      "era": "AD",
+      "latitude": 51.7967,
+      "longitude": -0.789,
+      "name": "Paralyzed veterans compete at Stoke Mandeville, seeding the Paralympics",
+      "name_ru": "Парализованные ветераны соревнуются в Сток-Мандевиле, положив начало Паралимпиаде",
+      "description": "At a British hospital treating spinal injuries, neurologist Ludwig Guttmann refused to accept the era's grim assumption that paralyzed patients should simply be kept comfortable until they died. He organized a wheelchair archery competition for 16 injured World War II veterans, timed deliberately to open on the same day as the 1948 London Olympics.\n\nGuttmann believed sport could restore not just physical strength but dignity and purpose to patients everyone else had written off. The Stoke Mandeville Games grew yearly, added international competitors in 1952, and eventually became the direct forerunner of the Paralympic Games, now held alongside the Olympics in the same host city, a worldwide stage Guttmann's 16 archers could scarcely have imagined.",
+      "description_ru": "В британской больнице, лечившей травмы позвоночника, невролог Людвиг Гуттман отказался принять мрачное убеждение своего времени, что парализованным пациентам остаётся лишь обеспечить покой до конца дней. Он организовал соревнование по стрельбе из лука на инвалидных колясках для 16 раненых ветеранов Второй мировой войны, нарочно назначив его открытие на тот же день, что и открытие Олимпиады 1948 года в Лондоне.\n\nГуттман верил, что спорт способен вернуть пациентам, которых все уже списали со счетов, не только физическую силу, но и достоинство, и смысл жизни. Игры в Сток-Мандевиле росли год от года, в 1952 году приняли иностранных участников и в итоге стали прямым предшественником Паралимпийских игр, которые теперь проходят в том же городе, что и Олимпиада, — на мировой сцене, которую 16 лучников Гуттмана едва ли могли себе представить.",
+      "source": "https://en.wikipedia.org/wiki/Stoke_Mandeville_Games",
+      "tags": [
+        "English",
+        "Sport",
+        "Paralympics",
+        "Ludwig Guttmann 👤"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "16.10.1968",
+      "era": "AD",
+      "latitude": 19.4326,
+      "longitude": -99.1332,
+      "name": "Two raised fists on the Olympic podium shake the world",
+      "name_ru": "Два поднятых кулака на олимпийском пьедестале потрясают мир",
+      "description": "After finishing first and third in the 200 meters at the 1968 Mexico City Olympics, American sprinters Tommie Smith and John Carlos stepped onto the medal podium shoeless, wearing black socks to represent Black poverty, and each raised a black-gloved fist as the American anthem played, a silent protest against racism in the United States.\n\nAustralian silver medalist Peter Norman, who had helped them find enough gloves for the gesture by splitting his own pair, wore a human rights badge on the podium in solidarity. The International Olympic Committee expelled Smith and Carlos from the Games within days and both faced death threats and years of professional hardship at home, but the image became one of the most recognized political statements in sports history.",
+      "description_ru": "Заняв первое и третье места в беге на 200 метров на Олимпиаде 1968 года в Мехико, американские спринтеры Томми Смит и Джон Карлос поднялись на пьедестал без обуви, в чёрных носках в знак бедности чернокожего населения, и во время исполнения американского гимна каждый поднял кулак в чёрной перчатке — молчаливый протест против расизма в США.\n\nСеребряный призёр из Австралии Питер Норман, помогший им найти перчатки на двоих, разделив свою пару, в знак солидарности прикрепил на пьедестале значок в поддержку прав человека. Международный олимпийский комитет в считаные дни исключил Смита и Карлоса из Игр, а на родине обоих ждали угрозы расправой и годы профессиональных трудностей, но этот кадр стал одним из самых узнаваемых политических жестов в истории спорта.",
+      "source": "https://en.wikipedia.org/wiki/1968_Olympics_Black_Power_salute",
+      "tags": [
+        "American",
+        "Sport",
+        "Olympics",
+        "Crisis"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "05.09.1972",
+      "era": "AD",
+      "latitude": 48.1722,
+      "longitude": 11.5469,
+      "name": "Palestinian militants attack Israeli athletes at the Munich Olympics",
+      "name_ru": "Палестинские боевики нападают на израильских спортсменов на Мюнхенской Олимпиаде",
+      "description": "Eight members of the Palestinian militant group Black September scaled a fence into the Munich Olympic Village before dawn and stormed the apartments housing Israel's team, killing two athletes immediately and taking nine others hostage while demanding the release of Palestinian prisoners. German authorities, lacking a trained counterterrorism unit, negotiated for nearly 20 hours before attempting a rescue at a military airport.\n\nThe botched rescue operation ended in a gun battle that killed all nine hostages along with five of the eight hostage-takers and a police officer. Olympic officials controversially allowed the Games to continue after a one-day pause, and the massacre reshaped global security forever, prompting West Germany to form the GSG 9 counterterrorism unit and the IOC to permanently add dedicated security operations to every future Olympics.",
+      "description_ru": "Восемь боевиков палестинской группировки «Чёрный сентябрь» ещё до рассвета перелезли через забор Олимпийской деревни в Мюнхене и ворвались в квартиры израильской сборной, сразу убив двух спортсменов и взяв в заложники ещё девятерых, требуя освобождения палестинских заключённых. Немецкие власти, не имевшие обученного антитеррористического подразделения, почти 20 часов вели переговоры, прежде чем попытались провести операцию по освобождению заложников в военном аэропорту.\n\nПроваленная операция закончилась перестрелкой, в которой погибли все девять заложников, пятеро из восьми террористов и один полицейский. Организаторы Олимпиады, вызвав волну критики, позволили Играм продолжиться после однодневной паузы, а теракт навсегда изменил систему мировой безопасности: ФРГ сформировала антитеррористическое подразделение GSG 9, а МОК с тех пор постоянно включает полноценные меры безопасности в программу каждой Олимпиады.",
+      "source": "https://en.wikipedia.org/wiki/Munich_massacre",
+      "tags": [
+        "German",
+        "Sport",
+        "Olympics",
+        "Crisis"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "20.09.1973",
+      "era": "AD",
+      "latitude": 29.7174,
+      "longitude": -95.4089,
+      "name": "Billie Jean King beats Bobby Riggs in the Battle of the Sexes",
+      "name_ru": "Билли Джин Кинг обыгрывает Бобби Риггса в «Битве полов»",
+      "description": "Bobby Riggs, a 55-year-old former Wimbledon champion, publicly boasted that even an aging man could beat any top female player and goaded 29-year-old Billie Jean King, a leading women's rights advocate in tennis, into a nationally televised match at Houston's Astrodome. King, carried onto the court on a feather-adorned litter like Cleopatra in a pointed piece of theater, faced 90 million television viewers worldwide.\n\nKing dismantled Riggs in straight sets, 6-4, 6-3, 6-3, undercutting his claims with a dominant, tactically disciplined performance rather than a lucky upset. The match arrived the same year King had helped found the Women's Tennis Association and fought for equal prize money at the US Open, turning one carnival-like exhibition match into a lasting symbol of the broader fight for gender equality in sport.",
+      "description_ru": "Бобби Риггс, 55-летний экс-чемпион Уимблдона, публично заявил, что даже стареющий мужчина способен обыграть любую топовую теннисистку, и втянул 29-летнюю Билли Джин Кинг, одну из главных поборниц прав женщин в теннисе, в показательный матч, транслировавшийся на всю страну из хьюстонского «Астродома». Кинг под аплодисменты вынесли на корт на украшенных перьями носилках, как Клеопатру, — демонстративный театральный жест перед 90 миллионами телезрителей по всему миру.\n\nКинг разгромила Риггса в трёх сетах — 6:4, 6:3, 6:3, — опровергнув его заявления не везучей случайностью, а доминирующей, тактически выверенной игрой. Матч состоялся в тот же год, когда Кинг помогла основать Женскую теннисную ассоциацию и боролась за равные призовые на Открытом чемпионате США, превратив одну показательную встречу почти карнавального формата в долговечный символ борьбы за гендерное равенство в спорте.",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_Sexes_(tennis)",
+      "tags": [
+        "American",
+        "Sport",
+        "Tennis",
+        "Billie Jean King 👤"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "30.10.1974",
+      "era": "AD",
+      "latitude": -4.4419,
+      "longitude": 15.2663,
+      "name": "Muhammad Ali stuns George Foreman in the Rumble in the Jungle",
+      "name_ru": "Мухаммед Али повергает Джорджа Формана в «Грохоте в джунглях»",
+      "description": "George Foreman entered his heavyweight title fight against Muhammad Ali in Kinshasa, Zaire, as a feared, undefeated puncher who had demolished every opponent put in front of him, and Ali, at 32, was widely expected to be physically overwhelmed. Promoter Don King had lured both fighters to Africa with a then-unprecedented five-million-dollar purse each, backed by Zairean president Mobutu Sese Seko as a prestige project.\n\nAli devised a tactic on the spot that he called \"rope-a-dope,\" leaning back against the ropes and absorbing Foreman's heaviest punches round after round while letting his opponent exhaust himself. In the eighth round, with Foreman's punches finally slowing, Ali exploded with a combination that knocked him out cold, reclaiming the heavyweight title in one of boxing's most celebrated upsets.",
+      "description_ru": "Джордж Форман вышел на бой за звание чемпиона мира в тяжёлом весе против Мухаммеда Али в Киншасе, Заир, как грозный непобеждённый нокаутёр, разносивший всех соперников подряд, а от 32-летнего Али мало кто ждал ничего, кроме физического разгрома. Промоутер Дон Кинг заманил обоих бойцов в Африку беспрецедентным по тем временам гонораром в пять миллионов долларов каждому, который профинансировал президент Заира Мобуту Сесе Секо как имиджевый проект.\n\nАли прямо по ходу боя придумал тактику, которую назвал «rope-a-dope»: он откидывался на канаты и раунд за раундом принимал на себя самые тяжёлые удары Формана, позволяя сопернику вымотаться. В восьмом раунде, когда удары Формана наконец ослабли, Али взорвался комбинацией, отправившей соперника в глубокий нокаут, вернув себе титул чемпиона мира в одном из самых знаменитых сенсационных боёв в истории бокса.",
+      "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle",
+      "tags": [
+        "American",
+        "Sport",
+        "Boxing",
+        "Muhammad Ali 👤"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "22.02.1980",
+      "era": "AD",
+      "latitude": 44.2795,
+      "longitude": -73.9799,
+      "name": "College amateurs beat the Soviet hockey machine in the Miracle on Ice",
+      "name_ru": "Студенты-любители обыгрывают советскую хоккейную машину в «Чуде на льду»",
+      "description": "The Soviet Union's national hockey team had won gold in four of the previous five Winter Olympics with a roster of seasoned professionals, and had crushed an NHL all-star team 6-0 just days before the 1980 Lake Placid Games began. The American squad, by contrast, was the youngest in US national team history, a group of college players assembled and drilled hard by coach Herb Brooks.\n\nWith Cold War tensions running high and the US having recently boycotted the upcoming Moscow Olympics in protest of the Soviet invasion of Afghanistan, the American team rallied from behind to beat the Soviets 4-3 in the medal round, prompting broadcaster Al Michaels's famous call, \"Do you believe in miracles?\" The underdog Americans then beat Finland two days later to claim the gold medal outright, in what is still widely called the greatest upset in sports history.",
+      "description_ru": "Сборная СССР по хоккею выигрывала золото на четырёх из пяти предыдущих зимних Олимпиад составом из опытных профессионалов и всего за несколько дней до начала Игр 1980 года в Лейк-Плэсиде разгромила сборную всех звёзд НХЛ со счётом 6:0. Американская же команда была самой молодой в истории сборной США — группа студентов-любителей, собранная и выжатая до предела тренером Хербом Бруксом.\n\nНа фоне обострения холодной войны и недавнего бойкота США предстоящей Олимпиады в Москве в знак протеста против советского вторжения в Афганистан американцы отыгрались и обыграли сборную СССР 4:3 в раунде за медали, что породило знаменитую фразу комментатора Эла Майклза: «Вы верите в чудеса?» Через два дня та же команда аутсайдеров обыграла Финляндию и забрала золото, в матче, который до сих пор часто называют величайшей сенсацией в истории спорта.",
+      "source": "https://en.wikipedia.org/wiki/Miracle_on_Ice",
+      "tags": [
+        "American",
+        "Sport",
+        "Hockey",
+        "Crisis"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "24.06.1995",
+      "era": "AD",
+      "latitude": -26.142,
+      "longitude": 28.0587,
+      "name": "Nelson Mandela unites South Africa through the Rugby World Cup",
+      "name_ru": "Нельсон Мандела объединяет ЮАР через чемпионат мира по регби",
+      "description": "The Springboks, South Africa's national rugby team, had long been a symbol of white Afrikaner identity, so despised by the country's Black majority during apartheid that many had cheered against them. Just a year after becoming South Africa's first Black president following apartheid's end, Nelson Mandela made a calculated gamble: he embraced the nearly all-white team hosting the 1995 World Cup as a symbol of a single, unified nation.\n\nMandela walked onto the field before the final wearing a Springbok jersey and cap, once a uniform of his own oppressors, drawing a roar from the overwhelmingly white crowd of 62,000 chanting his name. South Africa beat New Zealand in extra time to win the tournament, and the moment, later dramatized in the film \"Invictus,\" became a defining symbol of Mandela's effort to reconcile a deeply divided nation through a single shared sporting triumph.",
+      "description_ru": "«Спрингбокс», сборная ЮАР по регби, долгое время служила символом идентичности белых африканеров и настолько презиралась чернокожим большинством страны в годы апартеида, что многие болели против неё. Всего через год после того, как Нельсон Мандела стал первым чернокожим президентом ЮАР после отмены апартеида, он пошёл на расчётливый шаг: сделал почти полностью белую команду, принимавшую чемпионат мира 1995 года, символом единой объединённой нации.\n\nПеред финалом Мандела вышел на поле в футболке и кепке «Спрингбокс» — некогда форме его собственных угнетателей, — вызвав рёв восторга у преимущественно белой 62-тысячной толпы, скандировавшей его имя. ЮАР обыграла Новую Зеландию в дополнительное время и выиграла турнир, и этот момент, позже показанный в фильме «Непокорённый», стал знаковым символом усилий Манделы примирить глубоко расколотую страну через общий спортивный триумф.",
+      "source": "https://en.wikipedia.org/wiki/1995_Rugby_World_Cup",
+      "tags": [
+        "South African",
+        "Sport",
+        "Rugby",
+        "Nelson Mandela 👤"
+      ],
+      "type": "political"
+    }
+  ]
+}
