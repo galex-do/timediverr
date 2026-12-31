@@ -246,14 +246,15 @@
         "Astronomy",
         "Physics",
         "Printing",
+        "Renaissance",
         "Text"
       ],
       "type": "scientific"
     },
     {
       "date": "01.01.1584",
-      "description": "If an instrument were tuned using pure, natural intervals (such as perfect fifths), the notes would sound significantly out of tune when shifting from one key to another — a process known as modulation. Consequently, musicians were effectively confined to just one or two keys on any given instrument.\n\nZhu Zaiyu brought about a revolution: he proposed dividing the octave into 12 perfectly equal semitones. With this tuning system, the interval between any two adjacent notes became uniform, allowing musicians to move freely into any key. In China, this monumental breakthrough by the Ming dynasty prince has earned him the respectful title of \"Saint of Music.\"",
-      "description_ru": "Если настраивать инструмент по чистым природным интервалам (например, по квинтам), то при переходе из одной тональности в другую (модуляции) звуки начинали сильно фальшивить. Музыканты были заперты в рамках одной-двух тональностей на одном инструменте.\n\nЧжу Цзаюй совершил революцию: он предложил разделить октаву на 12 абсолютно равных полутонов. При таком строе расстояние между любыми соседними нотами стало одинаковым, что позволило музыкантам свободно переходить в любую тональность. В Китае за этот колоссальный прорыв принца из династии Мин уважительно называют «Святым музыки»",
+      "description": "For centuries, musicians grappled with a treacherous acoustic trap: if an instrument were tuned using pure, natural intervals, any attempt to shift to a different key would immediately result in jarring dissonance — effectively confining performers to the narrow limits of just one or two keys. Zhu Zaiyu, a Chinese prince of the Ming dynasty who voluntarily renounced his claim to the throne in favor of scientific pursuit, solved this puzzle through mathematics. Armed with an abacus, he divided the octave into twelve perfectly equal semitones, becoming the first person in history to precisely calculate a system of equal temperament.\n\nIn this new tuning, the interval between any two adjacent notes was made uniform, granting musicians the freedom to navigate all twenty-four keys without needing to retune their instruments. By anticipating the work of European mathematicians by decades, Zhu Zaiyu laid the foundation for all of modern harmony — an achievement for which he is revered in his homeland and honored with the title \"Saint of Music\".",
+      "description_ru": "Веками музыканты сталкивались с коварной ловушкой акустики: если настроить инструмент по чистым природным интервалам, попытка перейти в другую тональность тут же оборачивалась резкой фальшью, запирая исполнителей в тесных рамках одной-двух тональностей. Китайский принц из династии Мин Чжу Цзаюй, добровольно отказавшийся от престола ради науки, решил эту головоломку с помощью математики. Вооружившись счётами, он  разделил октаву на двенадцать абсолютно равных полутонов, впервые в истории строго вычислив систему равномерной темперации.\n\nВ новом строе расстояние между любыми соседними нотами стало одинаковым, открыв музыкантам свободный путь во все двадцать четыре тональности без перестройки инструмента. Опередив европейских математиков на десятилетия, Чжу Цзаюй заложил фундамент всей современной гармонии, за что на родине его с глубоким почтением прозвали «Святым музыки».\n",
       "era": "AD",
       "latitude": 35.09,
       "longitude": 112.95,
@@ -357,7 +358,8 @@
         "Astronomy",
         "Physics",
         "Optics",
-        "Printing"
+        "Printing",
+        "Renaissance"
       ],
       "type": "scientific"
     },

@@ -335,7 +335,8 @@
         "Food",
         "Healthcare",
         "Naval",
-        "Nutrition"
+        "Nutrition",
+        "Seafaring"
       ],
       "type": "scientific"
     },
@@ -676,7 +677,8 @@
         "Disease",
         "Food",
         "Healthcare",
-        "Nutrition"
+        "Nutrition",
+        "Seafaring"
       ],
       "type": "scientific"
     },
@@ -1440,7 +1442,7 @@
       "latitude": 23.77963577,
       "longitude": 90.4004699,
       "name": "Oral rehydration treatment for cholera",
-      "name_ru": "Оральная регидратация при холере",
+      "name_ru": "Оральная регидратация как метод лечения холеры",
       "source": "https://en.wikipedia.org/wiki/Oral_rehydration_therapy",
       "tags": [
         "American 🇺🇸",
