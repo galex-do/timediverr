@@ -1,0 +1,708 @@
+{
+  "description": "Dataset imported with 39 events",
+  "events": [
+    {
+      "date": "01.01.2500",
+      "era": "BC",
+      "latitude": 26.1844,
+      "longitude": 31.919,
+      "name": "Egyptians stage the world's earliest known religious drama at Abydos",
+      "name_ru": "Египтяне разыгрывают древнейшую известную религиозную драму в Абидосе",
+      "description": "At the sacred city of Abydos, Egyptian priests staged an annual public reenactment of Osiris's murder by his brother Set, his mourning by Isis, and his resurrection as ruler of the dead, performed by costumed actors before crowds of pilgrims rather than read as scripture. A stela left by the official Ikhernofret describes directing the production around 1850 BC, listing processions, staged combat, and a ritual journey across the Nile standing in for Osiris's death and return.\n\nNo script survives, since the performance was transmitted through priestly practice rather than a fixed text, but Egyptologists consider it the earliest documented example of staged religious drama anywhere, predating Greek tragedy by well over a thousand years and showing that turning sacred myth into live performance for a public audience is a far older impulse than theater history usually credits.",
+      "description_ru": "В священном городе Абидос египетские жрецы ежегодно разыгрывали перед паломниками убийство Осириса его братом Сетом, скорбь Исиды и воскрешение Осириса как владыки мёртвых — силами актёров в костюмах, а не в виде читаемого писания. Стела чиновника Ихернофрета описывает постановку около 1850 года до н. э., перечисляя процессии, постановочные сражения и ритуальное путешествие через Нил, изображавшее смерть и возвращение Осириса.\n\nСценарий не сохранился, поскольку представление передавалось через жреческую практику, а не фиксированный текст, но египтологи считают его древнейшим задокументированным примером театрализованной религиозной драмы, опередившим греческую трагедию более чем на тысячу лет и показывающим, что превращение священного мифа в живое представление для публики — куда более древний импульс, чем принято считать в истории театра.",
+      "source": "https://en.wikipedia.org/wiki/Osiris",
+      "tags": [
+        "Egyptian",
+        "Theater",
+        "Religious",
+        "Culture"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "01.01.0335",
+      "era": "BC",
+      "latitude": 37.9838,
+      "longitude": 23.7275,
+      "name": "Aristotle writes the first theory of drama in his 'Poetics'",
+      "name_ru": "Аристотель пишет первую теорию драмы в своей «Поэтике»",
+      "description": "Teaching at his school the Lyceum, Aristotle set out to systematically explain why tragedy moves an audience, breaking drama down into components, plot, character, language, spectacle, and arguing that a well-built tragic plot should provoke catharsis, a purgation of pity and fear, through a protagonist's reversal of fortune caused by a flaw in judgment rather than pure bad luck.\n\nWritten partly as a response to Plato, who had argued drama corrupted audiences by encouraging emotional excess, Aristotle's \"Poetics\" survives only in fragmentary form, yet it became the single most influential work of dramatic theory in Western history. Renaissance and Enlightenment playwrights treated its rules on plot structure and the three unities as binding law for centuries, and terms it coined, catharsis, hamartia, remain standard vocabulary for discussing drama today.",
+      "description_ru": "Преподавая в своей школе Ликей, Аристотель задался целью систематически объяснить, почему трагедия трогает зрителя, разложив драму на составляющие — сюжет, характер, язык, зрелище — и утверждая, что хорошо выстроенный трагический сюжет должен вызывать катарсис, очищение через жалость и страх, через крушение судьбы героя, вызванное ошибкой суждения, а не чистым невезением.\n\nНаписанная отчасти в ответ Платону, утверждавшему, что драма развращает зрителей, поощряя чрезмерные эмоции, «Поэтика» Аристотеля сохранилась лишь фрагментарно, но стала самым влиятельным трудом по теории драмы в западной истории. Драматурги Возрождения и Просвещения веками относились к её правилам построения сюжета и трём единствам как к непреложному закону, а введённые ею термины — катарсис, хамартия — остаются стандартным словарём для разговора о драме и сегодня.",
+      "source": "https://en.wikipedia.org/wiki/Poetics_(Aristotle)",
+      "tags": [
+        "Greek",
+        "Theater",
+        "Scientific",
+        "Culture"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.0321",
+      "era": "BC",
+      "latitude": 37.9838,
+      "longitude": 23.7275,
+      "name": "Menander swaps gods and politics for ordinary people falling in love",
+      "name_ru": "Менандр меняет богов и политику на обычных людей, влюбляющихся друг в друга",
+      "description": "Where Aristophanes's Old Comedy had skewered living politicians and mocked the gods directly, Menander's plays, beginning with his Athenian debut around 321 BC, dropped mythological plots and political satire entirely in favor of invented ordinary citizens: mistaken identities, squabbling fathers and sons, clever slaves, and young lovers kept apart by misunderstanding until a tidy happy ending. This shift, called New Comedy, built the template nearly every romantic comedy since has followed.\n\nOnly one of his roughly hundred plays, \"Dyskolos,\" survives complete, the rest known mainly through Roman adaptations and papyrus fragments rediscovered in the 20th century, yet his influence runs in an unbroken line through Roman comic playwrights into Shakespeare, Molière, and modern sitcoms, making Menander arguably theater's most influential writer whose actual work almost nobody has read.",
+      "description_ru": "Если старая комедия Аристофана высмеивала живых политиков и напрямую издевалась над богами, то пьесы Менандра, начиная с его афинского дебюта около 321 года до н. э., полностью отказались от мифологических сюжетов и политической сатиры в пользу вымышленных обычных горожан: путаницы личностей, ссорящихся отцов и сыновей, хитрых рабов и юных влюблённых, разлучённых недоразумением до аккуратного счастливого финала. Этот сдвиг, названный новой комедией, заложил шаблон, которому с тех пор следует почти каждая романтическая комедия.\n\nЛишь одна из примерно сотни его пьес, «Брюзга», сохранилась полностью, остальные известны в основном по римским переработкам и папирусным фрагментам, найденным заново в XX веке, но его влияние непрерывной линией проходит через римских комедиографов к Шекспиру, Мольеру и современным ситкомам, что делает Менандра, пожалуй, самым влиятельным драматургом театра, чьи подлинные произведения почти никто не читал.",
+      "source": "https://en.wikipedia.org/wiki/Menander",
+      "tags": [
+        "Greek",
+        "Theater",
+        "Culture",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.0200",
+      "era": "BC",
+      "latitude": 23.1765,
+      "longitude": 75.7885,
+      "name": "The Natyashastra lays down India's complete rulebook for drama",
+      "name_ru": "«Натьяшастра» закладывает полный свод правил индийской драмы",
+      "description": "Attributed to the sage Bharata Muni and compiled over several centuries starting around 200 BC, the Natyashastra is a vast Sanskrit treatise covering nearly every element of dramatic production at once: plot construction, the eight core emotions called rasas a performance should evoke in its audience, precise hand gestures and facial expressions, music, costume, even acceptable stage dimensions and architecture.\n\nUnlike Aristotle's narrower focus on tragic plot, the Natyashastra treats theater as a near-total art form meant to produce a specific aesthetic and emotional experience, rasa, in the audience rather than just tell a moral story. It remains the foundational theoretical text behind virtually every Indian classical performance tradition that followed, from Sanskrit drama to the classical dance forms of Bharatanatyam and Kathak, making it one of the oldest continuously influential texts on performance anywhere in the world.",
+      "description_ru": "Приписываемая мудрецу Бхарате Муни и составлявшаяся на протяжении нескольких веков начиная примерно с 200 года до н. э., «Натьяшастра» — это обширный санскритский трактат, охватывающий почти все элементы драматической постановки сразу: построение сюжета, восемь базовых эмоций — раса, — которые представление должно вызывать у зрителя, точные жесты рук и мимику, музыку, костюм и даже допустимые размеры и архитектуру сцены.\n\nВ отличие от более узкой сосредоточенности Аристотеля на трагическом сюжете, «Натьяшастра» трактует театр как почти целостное искусство, призванное вызвать у зрителя определённое эстетическое и эмоциональное переживание — расу, — а не просто рассказать нравоучительную историю. Она остаётся основополагающим теоретическим текстом почти для всех последовавших индийских классических исполнительских традиций, от санскритской драмы до классических танцевальных форм бхаратанатьям и катхак, что делает её одним из древнейших непрерывно влиятельных текстов об исполнительском искусстве в мире.",
+      "source": "https://en.wikipedia.org/wiki/Natya_Shastra",
+      "tags": [
+        "Indian",
+        "Theater",
+        "Scientific",
+        "Culture"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.01.0166",
+      "era": "BC",
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "name": "A freed African slave becomes Rome's most refined comic playwright",
+      "name_ru": "Освобождённый африканский раб становится самым утончённым комедиографом Рима",
+      "description": "Terence arrived in Rome as an enslaved North African, brought by a senator who recognized his talent, educated him, and eventually freed him. His debut play \"Andria,\" staged in 166 BC at the Ludi Megalenses religious festival, adapted Greek New Comedy into polished, naturalistic Latin dialogue far subtler than the broad slapstick of his predecessor Plautus, with intricate double plots and characters who felt like real people rather than stock types.\n\nAncient critics already debated whether his elegant style played better to educated elites than general festival crowds, a tension between literary refinement and mass appeal that has recurred in theater ever since. His six surviving plays became standard Latin-language schoolroom texts for over a thousand years, shaping how generations of European students learned both Latin grammar and dramatic structure at once.",
+      "description_ru": "Теренций попал в Рим порабощённым североафриканцем, купленным сенатором, разглядевшим его талант, давшим ему образование и в итоге освободившим его. Его дебютная пьеса «Девушка с Андроса», поставленная в 166 году до н. э. на религиозном празднике Мегалесий, переработала греческую новую комедию в отточенный, натуралистичный латинский диалог, куда более тонкий, чем грубый фарс его предшественника Плавта, с замысловатыми двойными сюжетами и персонажами, похожими на живых людей, а не на типажи.\n\nУже античные критики спорили, лучше ли его изящный стиль воспринимается образованной знатью, чем обычной праздничной толпой, — напряжение между литературной утончённостью и массовой привлекательностью, повторяющееся в театре с тех пор. Его шесть сохранившихся пьес более тысячи лет служили стандартными учебными текстами на латыни, формируя то, как поколения европейских школьников одновременно изучали латинскую грамматику и драматическую структуру.",
+      "source": "https://en.wikipedia.org/wiki/Terence",
+      "tags": [
+        "Roman",
+        "Theater",
+        "Culture",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.0022",
+      "era": "BC",
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "name": "A silent dancer named Pylades turns Rome's biggest stage genre into pantomime",
+      "name_ru": "Безмолвный танцор Пилад превращает крупнейший сценический жанр Рима в пантомиму",
+      "description": "Rome had no real equivalent to Greek spoken tragedy as mass entertainment until the dancer Pylades of Cilicia, performing in the capital under Emperor Augustus around 22 BC, perfected pantomime: a single masked performer silently dancing out an entire mythological story, switching characters and masks mid-scene, backed by a singing chorus and orchestra rather than speaking any lines himself.\n\nThe form exploded in popularity across the Roman world specifically because it required no shared language, letting a performer win huge audiences from Spain to Syria. Pylades and his rival Bathyllus became the first genuine celebrity performers in Roman theater, with organized fan factions that occasionally rioted over which star's company was better, a level of stage-driven public passion previously unseen in antiquity.",
+      "description_ru": "У Рима не было настоящего аналога греческой разговорной трагедии как массового развлечения, пока танцор Пилад Киликийский, выступавший в столице при императоре Августе около 22 года до н. э., не довёл до совершенства пантомиму: один актёр в маске молча танцевал целый мифологический сюжет, меняя персонажей и маски прямо по ходу сцены, под аккомпанемент поющего хора и оркестра, не произнося ни слова сам.\n\nЖанр взорвался популярностью по всему римскому миру именно потому, что не требовал общего языка, позволяя исполнителю собирать огромную публику от Испании до Сирии. Пилад и его соперник Батилл стали первыми настоящими звёздами римского театра с организованными фанатскими группировками, иногда устраивавшими беспорядки из-за того, чья труппа лучше, — уровень сценической страсти публики, невиданный прежде в античности.",
+      "source": "https://en.wikipedia.org/wiki/Pylades",
+      "tags": [
+        "Roman",
+        "Theater",
+        "Culture",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.0400",
+      "era": "AD",
+      "latitude": 23.1765,
+      "longitude": 75.7885,
+      "name": "Kalidasa's 'Shakuntala' becomes Sanskrit drama's undisputed masterpiece",
+      "name_ru": "«Шакунтала» Калидасы становится бесспорным шедевром санскритской драмы",
+      "description": "Working at the height of the Gupta Empire's cultural flowering, court poet Kalidasa wrote \"Abhijnanashakuntalam,\" The Recognition of Shakuntala, retelling an episode from the Mahabharata about a king who falls in love with a forest-dwelling woman, forgets her under a sage's curse, then must win her back after recognizing a ring he once gave her. The play wove Sanskrit's rasa aesthetic theory directly into practice, balancing romance, comedy, and devotional reverence for nature in verse widely considered the high point of classical Sanskrit literature.\n\nWhen German translations reached Europe in the 1790s, Johann Wolfgang von Goethe was reportedly so struck by the play that it influenced the structure of his own \"Faust.\" Shakuntala remains the most performed and translated work of classical Indian drama worldwide, still staged regularly in India today over fifteen centuries after it was written.",
+      "description_ru": "Работая в период расцвета культуры империи Гуптов, придворный поэт Калидаса написал «Абхиджнянашакунталам» — «Узнавание Шакунталы», пересказ эпизода из «Махабхараты» о царе, влюбившемся в лесную отшельницу, забывшем о ней из-за проклятия мудреца и вынужденном вернуть её после того, как он узнаёт подаренное ей кольцо. Пьеса напрямую воплощала на практике эстетическую теорию расы, уравновешивая романтику, комедию и благоговейное почитание природы в стихах, которые принято считать вершиной классической санскритской литературы.\n\nКогда немецкие переводы дошли до Европы в 1790-х годах, Иоганн Вольфганг фон Гёте, по свидетельствам, был настолько поражён пьесой, что это повлияло на структуру его собственного «Фауста». «Шакунтала» остаётся самым исполняемым и переводимым произведением классической индийской драмы в мире, регулярно идя на сцене в Индии и сегодня, спустя более пятнадцати веков после написания.",
+      "source": "https://en.wikipedia.org/wiki/Abhijnanasakuntalam",
+      "tags": [
+        "Indian",
+        "Theater",
+        "Culture",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.04.0527",
+      "era": "AD",
+      "latitude": 41.0082,
+      "longitude": 28.9784,
+      "name": "A mime actress becomes empress as the Church brands theater sinful",
+      "name_ru": "Актриса мимического театра становится императрицей, пока церковь клеймит театр грехом",
+      "description": "Theodora worked as a mime performer and comic actress in Constantinople's theaters, a profession so disreputable under Byzantine law that actresses were legally barred from several forms of respectable marriage, before Emperor Justinian I defied convention, changed the law to marry her, and crowned her empress in 527. She went on to wield real political power, pushing legal reforms that protected women and actresses specifically from the exploitation she had witnessed firsthand.\n\nHer rise happened even as the Byzantine Church intensified its campaign against theater as a pagan, morally corrupting holdover from Rome, a hostility that steadily starved Eastern Roman drama of patronage for centuries. Theodora's story captures that contradiction exactly: an actress reaching the empire's highest position while the institution that trained her was being actively strangled by the state she now helped rule.",
+      "description_ru": "Феодора работала мимической и комической актрисой в театрах Константинополя — профессии, настолько сомнительной по византийским законам, что актрисам законодательно запрещалось вступать в ряд уважаемых браков, — пока император Юстиниан I не бросил вызов условностям, не изменил закон, чтобы жениться на ней, и не короновал её императрицей в 527 году. Она получила реальную политическую власть, продвигая правовые реформы, защищавшие женщин и актрис именно от той эксплуатации, которую сама видела изнутри.\n\nЕё возвышение произошло как раз тогда, когда византийская церковь усиливала кампанию против театра как языческого, морально разлагающего наследия Рима — враждебность, которая веками лишала восточноримскую драму покровительства. История Феодоры точно отражает это противоречие: актриса достигает высшего положения в империи, пока институт, который её воспитал, активно душится государством, которым она теперь помогает управлять.",
+      "source": "https://en.wikipedia.org/wiki/Theodora_(6th_century)",
+      "tags": [
+        "Byzantine",
+        "Theater",
+        "Political",
+        "Religious"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.0930",
+      "era": "AD",
+      "latitude": -7.7956,
+      "longitude": 110.3695,
+      "name": "Java's shadow puppets turn Hindu epics into an all-night ritual art",
+      "name_ru": "Теневые куклы Явы превращают индуистский эпос в ночное ритуальное искусство",
+      "description": "A Javanese inscription dated to 930 AD contains the earliest known written reference to \"a-ringgit,\" a shadow puppeteer, showing that wayang kulit, intricately carved leather puppets manipulated behind a backlit screen while a single puppeteer called a dalang voices every character and narrates the story overnight accompanied by a gamelan orchestra, was already an established art form on Java over a thousand years ago.\n\nPerformances traditionally retell episodes from the Hindu epics the Ramayana and Mahabharata, absorbed into Javanese culture centuries before Islam became the island's dominant religion, and the dalang's role as sole narrator, puppeteer, and often spiritual mediator demanded years of training and memorization of enormous oral repertoire. Wayang kulit survived Java's religious transition to Islam by adapting its stories and absorbing new moral framing, and UNESCO recognized it as a masterpiece of intangible heritage in 2003, honoring one of the world's oldest continuously performed theatrical traditions.",
+      "description_ru": "Яванская надпись, датированная 930 годом, содержит древнейшее известное письменное упоминание «a-ringgit» — кукловода теневого театра, — показывая, что ваянг кулит, искусно вырезанные кожаные куклы, управляемые за подсвеченным экраном, где единственный кукловод, даланг, озвучивает каждого персонажа и ведёт рассказ всю ночь под аккомпанемент оркестра гамелан, уже был устоявшимся искусством на Яве более тысячи лет назад.\n\nПредставления традиционно пересказывают эпизоды из индуистских эпосов «Рамаяна» и «Махабхарата», вошедших в яванскую культуру за века до того, как ислам стал господствующей религией острова, а роль даланга как единственного рассказчика, кукловода и часто духовного посредника требовала многолетней подготовки и заучивания огромного устного репертуара. Ваянг кулит пережил религиозный переход Явы к исламу, адаптировав свои сюжеты и вобрав новое нравственное обрамление, а в 2003 году ЮНЕСКО признала его шедевром нематериального наследия, почтив одну из старейших непрерывно исполняемых театральных традиций мира.",
+      "source": "https://en.wikipedia.org/wiki/Wayang",
+      "tags": [
+        "Indonesian",
+        "Javanese",
+        "Theater",
+        "Religious"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "01.01.1200",
+      "era": "AD",
+      "latitude": 15.0894,
+      "longitude": -90.4953,
+      "name": "The Rabinal Achí preserves a Maya kingdom's drama through oral memory alone",
+      "name_ru": "«Рабиналь-Ачи» сохраняет драму майя исключительно через устную память",
+      "description": "Composed in the Achi Mayan language, the Rabinal Achí dramatizes the capture and ritual execution of a rival warrior-prince by the Kʼicheʼ kingdom's forces, performed with masks, elaborate feathered costumes, and a script built from formal, repetitive, highly stylized speeches rather than naturalistic dialogue. The town of Rabinal in Guatemala's highlands kept the performance alive by pure oral transmission across generations, through the Spanish conquest and centuries of colonial suppression of Indigenous ritual, until a French priest transcribed it in the 1850s.\n\nIt stands as one of the only pre-Columbian American dramatic works to survive in continuous performance into the present day, still staged annually in Rabinal, and UNESCO recognized it as a masterpiece of intangible cultural heritage in 2005, a rare case of a conquered civilization's theater outliving the empire that tried to erase it.",
+      "description_ru": "Написанная на языке майя-ачи, драма «Рабиналь-Ачи» изображает пленение и ритуальную казнь вражеского воина-принца войсками царства киче, исполняемую в масках, пышных костюмах из перьев и по сценарию, построенному на формальных, повторяющихся, сильно стилизованных речах, а не натуралистичном диалоге. Город Рабиналь в горной Гватемале сохранял представление живым исключительно устной передачей из поколения в поколение — через испанское завоевание и века колониального подавления коренных ритуалов, — пока французский священник не записал его в 1850-х годах.\n\nЭто одно из немногих доколумбовых американских драматических произведений, сохранившихся в непрерывном исполнении до наших дней: его до сих пор ежегодно ставят в Рабинале, а в 2005 году ЮНЕСКО признала его шедевром нематериального культурного наследия — редкий случай, когда театр покорённой цивилизации пережил империю, пытавшуюся его стереть.",
+      "source": "https://en.wikipedia.org/wiki/Rabinal_Achí",
+      "tags": [
+        "Maya",
+        "Guatemalan",
+        "Theater",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1267",
+      "era": "AD",
+      "latitude": 30.0444,
+      "longitude": 31.2357,
+      "name": "Cairo's shadow puppets get their first literary playwright",
+      "name_ru": "Каирские теневые куклы обретают первого литературного драматурга",
+      "description": "Shadow puppetry, performers casting lit figures of leather or parchment onto a screen, had entertained Egyptian audiences for generations as crude improvised comedy before physician and poet Ibn Daniyal, writing in Cairo around 1267, composed the first known literary shadow plays with fixed scripts, structured scenes, and sharp satirical verse mocking corrupt officials, fake holy men, and social hypocrisy under Mamluk rule.\n\nHis best-known work, \"Tayf al-Khayal,\" The Shadow Spirit, elevated what had been dismissed as lowbrow street entertainment into a respected literary genre read and copied for centuries across the Arabic-speaking world. Shadow theater built on this Egyptian foundation while continuing to evolve differently in Ottoman Turkey and Southeast Asia, each region developing its own characters and visual style from the same basic technique of light, a screen, and a puppet.",
+      "description_ru": "Теневой театр — артисты, отбрасывающие на экран силуэты фигур из кожи или пергамента, — веками развлекал египетскую публику грубой импровизированной комедией, пока врач и поэт Ибн Даниял, писавший в Каире около 1267 года, не сочинил первые известные литературные теневые пьесы с фиксированным текстом, выстроенными сценами и острыми сатирическими стихами, высмеивающими коррумпированных чиновников, лжесвятых и социальное лицемерие при мамлюкском правлении.\n\nЕго самое известное произведение, «Тайф аль-Хайяль» («Дух тени»), возвысило то, что прежде считалось низкопробным уличным развлечением, до уважаемого литературного жанра, который переписывали и читали веками по всему арабоязычному миру. Теневой театр, опираясь на этот египетский фундамент, продолжал по-разному развиваться в Османской Турции и Юго-Восточной Азии, и в каждом регионе на основе одной и той же техники — света, экрана и куклы — появились свои персонажи и визуальный стиль.",
+      "source": "https://en.wikipedia.org/wiki/Shadow_play",
+      "tags": [
+        "Egyptian",
+        "Theater",
+        "Culture",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1280",
+      "era": "AD",
+      "latitude": 39.9042,
+      "longitude": 116.4074,
+      "name": "Mongol rule accidentally triggers a golden age of Chinese drama",
+      "name_ru": "Монгольское правление случайно запускает золотой век китайской драмы",
+      "description": "When the Mongol Yuan dynasty suspended China's civil service examinations for decades, educated scholars who would normally have pursued government careers found themselves writing for the theater instead, and playwrights like Guan Hanqing turned zaju, a mixed-verse musical drama format, into serious literature rather than low entertainment. Guan's most famous play, \"The Injustice to Dou E,\" told the story of a wrongly executed woman whose dying curses come true, blending supernatural justice with blunt social criticism of a corrupt legal system.\n\nZaju's strict four-act structure with a single singing lead role became the dominant dramatic form of the era, and the scholars displaced from bureaucratic careers produced a body of plays still considered classical Chinese literature's dramatic peak. The genre's rise shows how political exclusion can accidentally redirect a society's most talented writers toward an art form they might never have chosen otherwise.",
+      "description_ru": "Когда монгольская династия Юань на десятилетия отменила государственные экзамены, образованные учёные, которые в обычное время делали бы карьеру чиновников, вместо этого начали писать для театра, и драматурги вроде Гуань Ханьцина превратили цзацзюй — смешанную стихотворно-музыкальную драму — из низкого развлечения в серьёзную литературу. Самая знаменитая пьеса Гуаня, «Обида Доу Э», рассказывает о несправедливо казнённой женщине, чьи предсмертные проклятия сбываются, соединяя сверхъестественное правосудие с прямой социальной критикой коррумпированной судебной системы.\n\nСтрогая четырёхактная структура цзацзюй с единственной поющей главной ролью стала господствующей драматической формой эпохи, а учёные, вытесненные из чиновничьей карьеры, создали корпус пьес, до сих пор считающийся вершиной классической китайской драматургии. Расцвет жанра показывает, как политическое исключение может случайно направить самых талантливых писателей общества к искусству, которое они иначе никогда бы не выбрали.",
+      "source": "https://en.wikipedia.org/wiki/Guan_Hanqing",
+      "tags": [
+        "Chinese",
+        "Theater",
+        "Culture",
+        "Political"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1375",
+      "era": "AD",
+      "latitude": 53.9591,
+      "longitude": -1.0815,
+      "name": "York's tradesmen stage the entire Bible on wagons through the streets",
+      "name_ru": "Ремесленники Йорка разыгрывают всю Библию на повозках прямо на улицах",
+      "description": "Unable to read Latin scripture, most medieval English villagers encountered the Bible mainly through the York Mystery Plays, a cycle of roughly 48 short dramas staged annually on movable wooden wagons that processed through the city, each guild responsible for one episode matched cleverly to its trade: shipwrights staged Noah's Ark, bakers staged the Last Supper.\n\nPerformed in English rather than Latin and often laced with earthy humor and local slang rather than solemn piety, the cycle ran from Creation to the Last Judgment in a single day, giving ordinary townspeople, most of them illiterate, direct narrative access to the entire biblical story as moving, costumed spectacle rather than a sermon. The York cycle and similar mystery play traditions across medieval Europe effectively kept large-scale public theater alive through the centuries before professional playhouses existed.",
+      "description_ru": "Не умея читать Писание на латыни, большинство средневековых английских горожан знакомились с Библией в основном через Йоркский цикл мистерий — около 48 коротких драм, ежегодно разыгрываемых на передвижных деревянных повозках, проезжавших через город, причём каждая гильдия отвечала за один эпизод, хитро подобранный под своё ремесло: корабелы ставили Ноев ковчег, пекари — Тайную вечерю.\n\nИсполняемый на английском, а не на латыни, и часто сдобренный грубоватым юмором и местным просторечием вместо торжественного благочестия, цикл за один день проходил путь от Сотворения мира до Страшного суда, давая простым горожанам, в основном неграмотным, прямой доступ ко всей библейской истории в виде движущегося костюмированного зрелища, а не проповеди. Йоркский цикл и подобные традиции мистерий по всей средневековой Европе фактически поддерживали крупномасштабный публичный театр живым на протяжении веков до появления профессиональных театров.",
+      "source": "https://en.wikipedia.org/wiki/York_Mystery_Plays",
+      "tags": [
+        "English",
+        "Theater",
+        "Religious",
+        "Culture"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "01.01.1545",
+      "era": "AD",
+      "latitude": 45.4064,
+      "longitude": 11.8768,
+      "name": "Italian troupes invent theater with no script, just stock masks",
+      "name_ru": "Итальянские труппы изобретают театр без сценария, с одними масками",
+      "description": "A 1545 contract between performers in Padua is the earliest surviving documentation of commedia dell'arte, professional traveling troupes performing comedies built not from a written script but from a scenario, a rough outline of plot points, which masked stock characters, the scheming servant Arlecchino, the greedy old merchant Pantalone, the pompous braggart soldier Capitano, fleshed out live through improvised dialogue and well-rehearsed comic routines called lazzi.\n\nBecause troupes relied on physical comedy, broad gesture, and recognizable masks rather than language-dependent scripts, commedia dell'arte toured successfully across language barriers throughout Europe for over two centuries. Its stock character types and improvisational technique fed directly into later clown traditions, Molière's comedies, and eventually modern sketch comedy and improv theater, making it one of the most commercially durable theatrical formats ever devised.",
+      "description_ru": "Контракт 1545 года между артистами в Падуе — древнейший сохранившийся документ о комедии дель арте, профессиональных бродячих труппах, игравших комедии не по письменному сценарию, а по канве — грубому наброску сюжетных поворотов, — где закреплённые маски-типажи (хитрый слуга Арлекин, жадный старый купец Панталоне, напыщенный хвастливый вояка Капитан) оживали через импровизированный диалог и отрепетированные комические трюки, называемые лацци.\n\nПоскольку труппы полагались на физическую комедию, размашистый жест и узнаваемые маски, а не на зависящий от языка текст, комедия дель арте успешно гастролировала по Европе сквозь языковые барьеры более двух веков. Её типажи и техника импровизации напрямую повлияли на позднейшую клоунскую традицию, комедии Мольера, а со временем и на современный скетч-комеди и импровизационный театр, что делает её одним из самых коммерчески долговечных театральных форматов из когда-либо созданных.",
+      "source": "https://en.wikipedia.org/wiki/Commedia_dell%27arte",
+      "tags": [
+        "Italian",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "03.03.1585",
+      "era": "AD",
+      "latitude": 45.5455,
+      "longitude": 11.5353,
+      "name": "Vicenza builds a theater that fakes infinite streets out of painted wood",
+      "name_ru": "Виченца строит театр, подделывающий бесконечные улицы из крашеного дерева",
+      "description": "Architect Andrea Palladio designed the Teatro Olimpico to revive ancient Roman theater architecture, but died before its 1585 opening, leaving his student Vincenzo Scamozzi to solve a problem Roman theaters never had to: how to depict a deep city street receding into the distance on a shallow indoor stage. Scamozzi built seven permanent streets in sharply forced perspective, with floors angled upward and buildings shrinking toward painted vanishing points, creating a convincing illusion of depth that was physically only a few meters deep.\n\nThe opening production, Sophocles's \"Oedipus Rex,\" proved the trick worked on a live audience, and Scamozzi's forced-perspective technique became a foundational tool of Western stage design, directly inspiring the elaborate painted backdrops and raked stages that dominated European theater for the next three centuries. The Teatro Olimpico survives intact today as the oldest surviving indoor theater in the world.",
+      "description_ru": "Архитектор Андреа Палладио спроектировал Театро Олимпико для возрождения древнеримской театральной архитектуры, но умер до его открытия в 1585 году, оставив своему ученику Винченцо Скамоцци решать задачу, с которой римские театры никогда не сталкивались: как изобразить уходящую вдаль глубокую городскую улицу на неглубокой закрытой сцене. Скамоцци построил семь постоянных улиц в резко форсированной перспективе, с полом, поднимающимся вверх, и зданиями, уменьшающимися к нарисованным точкам схода, создав убедительную иллюзию глубины, физически занимавшую всего несколько метров.\n\nПремьерная постановка, «Царь Эдип» Софокла, доказала, что трюк работает на живой публике, и форсированная перспектива Скамоцци стала основополагающим приёмом западного сценического дизайна, напрямую вдохновив пышные расписные задники и наклонные сцены, доминировавшие в европейском театре следующие три века. Театро Олимпико сохранился нетронутым и сегодня, оставаясь старейшим крытым театром в мире.",
+      "source": "https://en.wikipedia.org/wiki/Teatro_Olimpico",
+      "tags": [
+        "Italian",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.06.1599",
+      "era": "AD",
+      "latitude": 51.5081,
+      "longitude": -0.0972,
+      "name": "Shakespeare's company builds the Globe from its own dismantled theater",
+      "name_ru": "Труппа Шекспира строит «Глобус» из разобранного собственного театра",
+      "description": "When a landlord dispute threatened to evict Shakespeare's theater company from their playhouse, the Lord Chamberlain's Men literally dismantled their old theater, The Theatre, beam by beam overnight in late 1598, ferried the timber across the Thames, and reconstructed it as the Globe in Southwark the following year, with Shakespeare himself a part-owner and shareholder rather than just a hired playwright.\n\nThe Globe's open-air, three-tiered round design packed up to 3,000 spectators around a thrust stage close enough that groundlings standing in the yard could almost touch the actors, an intimacy that shaped how Shakespeare wrote his later plays. Nearly all his mature masterpieces, \"Hamlet,\" \"Othello,\" \"King Lear,\" \"Macbeth,\" premiered on its stage, and the Globe's reconstruction in the 1990s near the original site, run largely without modern amplification or lighting, still lets audiences experience something close to Elizabethan theatrical conditions today.",
+      "description_ru": "Когда спор с арендодателем грозил труппе Шекспира выселением из театра, «Слуги лорда-камергера» буквально разобрали свой старый театр, «Театр», по брёвнышку за одну ночь в конце 1598 года, переправили брёвна через Темзу и на следующий год возвели из них «Глобус» в Саутуорке, причём сам Шекспир был совладельцем и пайщиком, а не просто наёмным драматургом.\n\nОткрытая трёхъярусная круглая конструкция «Глобуса» вмещала до 3000 зрителей вокруг выступающей сцены, настолько близкой, что стоявшие во дворе зрители почти могли коснуться актёров, — интимность, повлиявшая на то, как Шекспир писал свои поздние пьесы. Почти все его зрелые шедевры — «Гамлет», «Отелло», «Король Лир», «Макбет» — впервые были показаны на этой сцене, а восстановленный в 1990-х годах «Глобус» рядом с исходным местом, работающий в основном без современного усиления звука и освещения, до сих пор позволяет зрителям почувствовать нечто близкое к елизаветинским театральным условиям.",
+      "source": "https://en.wikipedia.org/wiki/Globe_Theatre",
+      "tags": [
+        "English",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1600",
+      "era": "AD",
+      "latitude": 32.6546,
+      "longitude": 51.668,
+      "name": "Persia turns a religious tragedy into its only indigenous form of theater",
+      "name_ru": "Персия превращает религиозную трагедию в единственную исконную форму своего театра",
+      "description": "Shia Muslims had mourned the 7th-century martyrdom of Imam Hussein at Karbala through processions and recitation for centuries, but under Safavid patronage in Isfahan during the 1600s that mourning crystallized into ta'ziyeh, a fully staged passion play with actors, costumes, music, and even trained horses reenacting Hussein's final battle and death before weeping audiences who often openly mourn along with the performance as an act of devotion rather than entertainment.\n\nPerformers playing Hussein's allies traditionally dress in green and recite in melodic chant, while actors playing his enemies wear red and speak in harsh, unmusical tones the audience is primed to recognize as villainous. Because conservative Islamic tradition generally discouraged dramatic representation, ta'ziyeh developed as Iran's major indigenous theatrical form almost independent of the spoken and shadow-puppet traditions found elsewhere in the Islamic world, and it is still performed annually during the mourning month of Muharram today.",
+      "description_ru": "Шииты веками оплакивали мученическую смерть имама Хусейна при Кербеле в VII веке через процессии и декламацию, но при покровительстве Сефевидов в Исфахане в XVII веке этот траур кристаллизовался в тазие — полноценную постановочную пьесу-страсть с актёрами, костюмами, музыкой и даже обученными лошадьми, воспроизводящую последний бой и смерть Хусейна перед плачущей публикой, часто открыто скорбящей вместе с представлением как актом благочестия, а не развлечения.\n\nАктёры, играющие союзников Хусейна, традиционно одеваются в зелёное и декламируют нараспев, тогда как исполнители его врагов носят красное и говорят резким, немелодичным тоном, который публика заранее настроена воспринимать как злодейский. Поскольку консервативная исламская традиция в целом не поощряла драматическое изображение, тазие развилось как главная исконная театральная форма Ирана почти независимо от разговорных и теневых кукольных традиций, встречающихся в остальном исламском мире, и до сих пор ежегодно исполняется в траурный месяц мухаррам.",
+      "source": "https://en.wikipedia.org/wiki/Taziyeh",
+      "tags": [
+        "Persian",
+        "Theater",
+        "Religious",
+        "Culture"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "01.01.1603",
+      "era": "AD",
+      "latitude": 35.0116,
+      "longitude": 135.7681,
+      "name": "A shrine dancer invents Kabuki, then the shogunate bans women from it",
+      "name_ru": "Храмовая танцовщица изобретает кабуки, а сёгунат запрещает в нём женщин",
+      "description": "Izumo no Okuni, a dancer associated with the Izumo Grand Shrine, began performing bold, stylized dance-dramas on a dry riverbed stage in Kyoto around 1603, often playing male roles herself in costumes that mixed religious ritual with eyebrow-raising suggestiveness. Her troupe's style, called kabuki from a verb meaning to lean or tilt, meaning unconventional or outrageous, was wildly popular and quickly imitated.\n\nAlarmed by the genre's association with prostitution and public disorder, the Tokugawa shogunate banned women from performing kabuki entirely in 1629, then banned young boys too after similar concerns, forcing the art form to rebuild itself around adult male actors who specialized in playing female roles, called onnagata. That restriction, born from moral panic over a female innovator, permanently shaped kabuki into the all-male theatrical tradition still performed in Japan today.",
+      "description_ru": "Идзумо-но Окуни, танцовщица, связанная со святилищем Идзумо-тайся, около 1603 года начала исполнять смелые стилизованные танцевальные драмы на сцене на сухом русле реки в Киото, часто сама играя мужские роли в костюмах, смешивавших религиозный ритуал с вызывающей провокационностью. Стиль её труппы, названный кабуки от глагола, означающего «крениться», то есть нечто вызывающее и необычное, стал бешено популярен и быстро обрёл подражателей.\n\nВстревоженный связью жанра с проституцией и общественными беспорядками, сёгунат Токугава в 1629 году полностью запретил женщинам выступать в кабуки, а затем, из схожих опасений, запретил и мальчиков, вынудив это искусство перестроиться вокруг взрослых актёров-мужчин, специализирующихся на женских ролях, — оннагата. Это ограничение, рождённое моральной паникой вокруг женщины-новатора, навсегда сформировало кабуки как исключительно мужскую театральную традицию, исполняемую в Японии и сегодня.",
+      "source": "https://en.wikipedia.org/wiki/Izumo_no_Okuni",
+      "tags": [
+        "Japanese",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1609",
+      "era": "AD",
+      "latitude": 40.4168,
+      "longitude": -3.7038,
+      "name": "Lope de Vega writes the rulebook for breaking all the rules",
+      "name_ru": "Лопе де Вега пишет свод правил о том, как нарушать все правила",
+      "description": "Spain's commercial theaters, the corrales, demanded a constant supply of new plays for a paying public that wanted action and romance, not classical restraint, so playwright Lope de Vega, who claimed to have written around 1,500 plays in his lifetime, published a 1609 verse manifesto, \"The New Art of Writing Plays,\" openly defending his decision to ignore Aristotle's unities of time and place whenever drama demanded it.\n\nHis enormous output and crowd-pleasing instincts made him Spain's most popular playwright and effectively launched the Spanish Golden Age of theater, a tradition his successor Calderón de la Barca would later deepen with more philosophical works. Lope de Vega's willingness to prioritize audience excitement over inherited classical rules marked an early, influential break from Renaissance orthodoxy that other national theaters, including England's, were making independently around the same time.",
+      "description_ru": "Коммерческие театры Испании, корралес, требовали постоянного потока новых пьес для платящей публики, жаждавшей действия и романтики, а не классической сдержанности, поэтому драматург Лопе де Вега, утверждавший, что за жизнь написал около 1500 пьес, в 1609 году опубликовал стихотворный манифест «Новое искусство сочинять комедии», открыто защищая своё решение игнорировать аристотелевские единства времени и места всякий раз, когда этого требовала драма.\n\nЕго колоссальная продуктивность и чутьё к публике сделали его самым популярным драматургом Испании и фактически запустили испанский золотой век театра — традицию, которую позже углубил его преемник Кальдерон де ла Барка более философскими произведениями. Готовность Лопе де Веги ставить зрительский интерес выше унаследованных классических правил стала ранним и влиятельным разрывом с ренессансной ортодоксией, который другие национальные театры, включая английский, совершали независимо примерно в то же время.",
+      "source": "https://en.wikipedia.org/wiki/Lope_de_Vega",
+      "tags": [
+        "Spanish",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "08.12.1660",
+      "era": "AD",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "name": "Margaret Hughes becomes the first woman on a professional English stage",
+      "name_ru": "Маргарет Хьюз становится первой женщиной на профессиональной английской сцене",
+      "description": "Elizabethan and Jacobean English theater, including Shakespeare's own company, had always cast adolescent boys to play female roles, since women appearing on a public stage was considered indecent. When King Charles II returned from exile in France, where women already performed professionally, and reopened England's theaters after Puritan rule had banned them entirely, he issued a royal warrant specifically permitting women to act, and actress Margaret Hughes is recorded playing Desdemona in \"Othello\" at London's Vere Street Theatre in December 1660.\n\nThe change was partly practical, since many boy-actor traditions had lapsed during the eighteen-year Puritan theater ban, but it permanently transformed English drama, opening a profession to women that within decades produced celebrated stars and, eventually, the first female professional playwrights like Aphra Behn.",
+      "description_ru": "Елизаветинский и якобианский английский театр, включая труппу самого Шекспира, всегда отдавал женские роли юношам, поскольку появление женщины на публичной сцене считалось неприличным. Когда король Карл II вернулся из французского изгнания, где женщины уже выступали профессионально, и вновь открыл английские театры после полного пуританского запрета, он издал королевский указ, прямо разрешающий женщинам играть на сцене, и актриса Маргарет Хьюз зафиксирована в роли Дездемоны в «Отелло» в лондонском театре на Вер-стрит в декабре 1660 года.\n\nПеремена была отчасти практической, поскольку многие традиции обучения актёров-мальчиков прервались за восемнадцать лет пуританского запрета театра, но она навсегда преобразила английскую драму, открыв женщинам профессию, которая за десятилетия дала признанных звёзд и в итоге первых женщин-драматургов, таких как Афра Бен.",
+      "source": "https://en.wikipedia.org/wiki/Margaret_Hughes",
+      "tags": [
+        "English",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "25.08.1680",
+      "era": "AD",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "name": "Louis XIV merges rival troupes into France's first national theater",
+      "name_ru": "Людовик XIV объединяет соперничающие труппы в первый национальный театр Франции",
+      "description": "Molière's own acting company had already dissolved following his death in 1673 after he collapsed on stage mid-performance, and Paris's remaining theater troupes spent years in bitter financial and artistic rivalry until King Louis XIV, seeking to consolidate French theatrical talent under royal control, ordered two competing companies merged by decree in 1680, creating the Comédie-Française, France's first state-sponsored national theater with a company of actors holding shares in its success.\n\nGranted an effective monopoly on performing serious spoken French drama in Paris, the company built its core repertoire around Molière's own comedies alongside Racine and Corneille's tragedies, codifying what would count as the French dramatic canon for centuries. Still state-funded and still performing today, the Comédie-Française is the oldest continuously active theater company in the world.",
+      "description_ru": "Собственная актёрская труппа Мольера уже распалась после его смерти в 1673 году, когда он рухнул прямо на сцене во время представления, и оставшиеся парижские труппы годами вели ожесточённое финансовое и творческое соперничество, пока король Людовик XIV, стремясь объединить французский театральный талант под королевским контролем, не приказал указом 1680 года слить две конкурирующие труппы, создав Комеди-Франсез — первый французский государственный национальный театр с труппой актёров-пайщиков, разделявших доход от успеха.\n\nПолучив фактическую монополию на исполнение серьёзной разговорной французской драмы в Париже, труппа выстроила свой основной репертуар вокруг комедий самого Мольера наряду с трагедиями Расина и Корнеля, закрепив на века то, что считалось французским драматическим каноном. По-прежнему финансируемый государством и действующий сегодня, Комеди-Франсез — старейшая непрерывно действующая театральная труппа в мире.",
+      "source": "https://en.wikipedia.org/wiki/Comédie-Française",
+      "tags": [
+        "French",
+        "Theater",
+        "Innovation",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1684",
+      "era": "AD",
+      "latitude": 34.6937,
+      "longitude": 135.5023,
+      "name": "Osaka's puppets get a tragic playwright and become a full art form",
+      "name_ru": "Куклы Осаки обретают трагического драматурга и становятся полноценным искусством",
+      "description": "Japanese puppet theater had existed for generations as simple traveling entertainment before chanter Takemoto Gidayu opened a dedicated puppet theater in Osaka in 1684 and began performing scripts by playwright Chikamatsu Monzaemon, whose tragedies about doomed lovers and merchant-class moral conflicts, written specifically for puppets rather than adapted from human actors' plays, gave the form serious literary weight for the first time.\n\nThe mature style, now called bunraku, requires three operators working a single large puppet in full view of the audience, one controlling the head and right arm, two others the left arm and legs, moving in such precise unison that audiences quickly stop noticing the human performers at all. Chikamatsu's plays, particularly his \"double suicide\" dramas about forbidden love, remain core bunraku repertoire and were later adapted directly into kabuki, cementing bunraku's reputation as Japan's most emotionally intense traditional theater form.",
+      "description_ru": "Японский кукольный театр существовал поколениями как простое бродячее развлечение, пока сказитель Такэмото Гидаю не открыл в Осаке в 1684 году специальный кукольный театр и не начал исполнять тексты драматурга Тикамацу Мондзаэмона, чьи трагедии об обречённых влюблённых и нравственных конфликтах купеческого сословия, написанные специально для кукол, а не переделанные из пьес для живых актёров, впервые придали этой форме серьёзный литературный вес.\n\nЗрелый стиль, ныне называемый бунраку, требует трёх кукловодов, управляющих одной крупной куклой на виду у публики: один контролирует голову и правую руку, двое других — левую руку и ноги, двигаясь настолько слаженно, что зрители быстро перестают замечать самих людей-исполнителей. Пьесы Тикамацу, особенно его драмы о «двойном самоубийстве» ради запретной любви, остаются основой репертуара бунраку и позже были напрямую переработаны в кабуки, закрепив за бунраку репутацию самого эмоционально насыщенного традиционного театра Японии.",
+      "source": "https://en.wikipedia.org/wiki/Bunraku",
+      "tags": [
+        "Japanese",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "04.04.1768",
+      "era": "AD",
+      "latitude": 51.5074,
+      "longitude": -0.1278,
+      "name": "A cavalry sergeant invents the circus to show off trick riding",
+      "name_ru": "Кавалерийский сержант изобретает цирк, чтобы показывать трюковую езду",
+      "description": "Philip Astley, a skilled former cavalry sergeant, opened an outdoor riding school near Westminster Bridge in 1768 to teach and display equestrian tricks, performing stunts like standing upright on a galloping horse's back. He discovered through trial and error that riding in a tight circle, rather than a straight line, used centrifugal force to help a rider keep balance, and he fixed his performance ring at exactly 42 feet in diameter, a measurement still used in circus rings worldwide.\n\nTo fill time between riding acts, Astley added jugglers, acrobats, a clown, and trained animals, accidentally assembling the complete template of the modern circus, a mixed variety show built around a central ring, from what started as a riding demonstration. His amphitheater, later roofed to allow year-round shows, became the direct ancestor of the touring circus format that spread across Europe and America over the following century.",
+      "description_ru": "Филип Эстли, умелый бывший кавалерийский сержант, открыл в 1768 году открытую школу верховой езды у Вестминстерского моста, чтобы обучать и демонстрировать конные трюки, включая стойку в полный рост на спине скачущей лошади. Методом проб и ошибок он обнаружил, что езда по тесному кругу, а не по прямой, использует центробежную силу, помогающую наезднику удерживать равновесие, и закрепил диаметр своей арены ровно в 13 метров — размер, до сих пор используемый в цирковых манежах по всему миру.\n\nЧтобы заполнить паузы между конными номерами, Эстли добавил жонглёров, акробатов, клоуна и дрессированных животных, случайно собрав полный шаблон современного цирка — смешанное варьете, выстроенное вокруг центрального манежа, — из того, что начиналось как демонстрация верховой езды. Его амфитеатр, позже накрытый крышей для круглогодичных представлений, стал прямым предком гастрольного циркового формата, распространившегося по Европе и Америке в следующем столетии.",
+      "source": "https://en.wikipedia.org/wiki/Philip_Astley",
+      "tags": [
+        "British",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1800",
+      "era": "AD",
+      "latitude": 41.0082,
+      "longitude": 28.9784,
+      "name": "Two rude puppet friends become the Ottoman Empire's favorite comedy",
+      "name_ru": "Два грубоватых кукольных приятеля становятся любимой комедией Османской империи",
+      "description": "Karagöz and Hacivat, an uneducated, crude-talking troublemaker and his more refined, pretentious friend, headlined Ottoman shadow puppet theater, performed with colorful leather figures pressed against a backlit cloth screen, that reached its peak popularity in coffeehouses across Istanbul and the wider empire during the 19th century. Unlike court-sponsored art forms, Karagöz shows relied on sharp improvisation, regional dialect jokes, and frank social satire mocking ethnic stereotypes, corrupt officials, and everyday Ottoman life with a bluntness rarely permitted in more formal theater.\n\nThe tradition's folk legend claims it began centuries earlier when the sultan, grieving two executed workers who had entertained fellow laborers with jokes, had their likenesses immortalized in shadow puppetry, though its real documented flourishing came later. Karagöz performances declined with the rise of cinema in the 20th century but survive today as a recognized symbol of Turkish folk culture and a direct ancestor of Greek shadow theater's own Karagiozis tradition.",
+      "description_ru": "Карагёз и Хадживат — необразованный, грубоватый смутьян и его более утончённый, напыщенный приятель — были главными героями османского теневого театра, исполняемого цветными кожаными фигурами на просвечиваемом экране, который достиг пика популярности в стамбульских кофейнях и по всей империи в XIX веке. В отличие от придворных форм искусства, представления Карагёза опирались на острую импровизацию, шутки на диалектах и прямую социальную сатиру, высмеивающую этнические стереотипы, продажных чиновников и повседневную османскую жизнь с прямотой, редко допускавшейся в более официальном театре.\n\nНародная легенда связывает его происхождение с более ранними веками, когда султан, скорбя о двух казнённых рабочих, веселивших шутками товарищей по труду, якобы увековечил их образы в теневых куклах, хотя реальный документированный расцвет пришёлся на более позднее время. Представления Карагёза пошли на спад с распространением кино в XX веке, но сохранились сегодня как признанный символ турецкой народной культуры и прямой предок греческой теневой традиции Карагиозиса.",
+      "source": "https://en.wikipedia.org/wiki/Karagöz_and_Hacivat",
+      "tags": [
+        "Turkish",
+        "Theater",
+        "Culture",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1800",
+      "era": "AD",
+      "latitude": 36.5396,
+      "longitude": 128.5164,
+      "name": "Korean mask dancers mock corrupt nobles right to their faces",
+      "name_ru": "Корейские танцоры в масках высмеивают продажную знать прямо в лицо",
+      "description": "Talchum, Korean masked dance-drama performed by traveling commoner troupes, reached its fullest development during the late Joseon dynasty, blending vigorous dance, percussion music, and loud comic dialogue into outdoor performances that openly mocked corrupt aristocrats, degenerate Buddhist monks, and henpecked husbands, often directly to audience members who could talk back or join the dancing. Performers wore exaggerated carved wooden or papier-mâché masks representing fixed stock types, letting commoners say through a mask what would have been dangerous to say with an uncovered face in Korea's rigid class society.\n\nVillage performances like the Hahoe byeolsin-gut in Andong tied talchum to annual shamanistic rituals meant to ward off evil and ensure a good harvest, fusing social satire with religious function in a single event. Suppressed for a time under Japanese colonial rule for its subversive content, talchum survived through folk preservation efforts and is now recognized as one of Korea's defining traditional performing arts.",
+      "description_ru": "Тальчум, корейская маскированная танцевальная драма в исполнении бродячих простонародных трупп, достигла полного расцвета в поздний период династии Чосон, соединяя энергичный танец, ударную музыку и громкий комический диалог в уличных представлениях, открыто высмеивавших продажных аристократов, развращённых буддийских монахов и мужей под каблуком, часто напрямую обращаясь к зрителям, которые могли отвечать или присоединяться к танцу. Исполнители носили утрированные резные деревянные или папье-маше маски фиксированных типажей, позволяя простолюдинам говорить под маской то, что было опасно сказать открытым лицом в жёстком сословном обществе Кореи.\n\nДеревенские представления вроде Хахве пёльсингут в Андоне связывали тальчум с ежегодными шаманскими ритуалами, призванными отогнать зло и обеспечить хороший урожай, соединяя социальную сатиру с религиозной функцией в одном событии. Подавляемый некоторое время при японском колониальном правлении за подрывное содержание, тальчум пережил это благодаря усилиям по сохранению народной культуры и сегодня признан одним из определяющих традиционных исполнительских искусств Кореи.",
+      "source": "https://en.wikipedia.org/wiki/Talchum",
+      "tags": [
+        "Korean",
+        "Theater",
+        "Culture",
+        "Religious"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "05.10.1876",
+      "era": "AD",
+      "latitude": 47.1585,
+      "longitude": 27.6014,
+      "name": "A poet in a Romanian wine garden invents professional Yiddish theater",
+      "name_ru": "Поэт в румынском винном саду изобретает профессиональный еврейский театр",
+      "description": "Abraham Goldfaden, a Russian-Jewish poet and songwriter, staged his first professional Yiddish production in October 1876 at the Green Tree wine garden in Iași, Romania, hiring local singers to perform his own songs and sketches between acts, an arrangement that quickly grew into full Yiddish-language musical comedies and operettas. No professional, scripted Yiddish-language theater tradition had existed before him anywhere in the world.\n\nThe new theater spread rapidly through Jewish communities across Eastern Europe and, following mass Jewish emigration, to New York's Lower East Side, where Yiddish theater flourished into a major cultural institution for decades, launching careers and theatrical conventions that influenced American Broadway and Hollywood through the generations of Jewish immigrant performers and writers who passed through it. Goldfaden is still remembered as \"the father of Yiddish theater\" for creating an entire national dramatic tradition essentially from scratch.",
+      "description_ru": "Абрам Гольдфаден, русско-еврейский поэт и песенник, в октябре 1876 года поставил свой первый профессиональный еврейский спектакль в винном саду «Зелёное дерево» в Яссах, Румыния, наняв местных певцов исполнять его собственные песни и сценки между актами — формат, быстро переросший в полноценные музыкальные комедии и оперетты на идише. До него нигде в мире не существовало профессиональной, написанной по сценарию театральной традиции на идише.\n\nНовый театр быстро распространился по еврейским общинам Восточной Европы, а после массовой еврейской эмиграции — и на Нижний Ист-Сайд Нью-Йорка, где театр на идише десятилетиями процветал как крупный культурный институт, порождая карьеры и театральные условности, повлиявшие на американский Бродвей и Голливуд через поколения еврейских иммигрантов-артистов и писателей, прошедших через него. Гольдфадена до сих пор называют «отцом еврейского театра» за создание целой национальной драматической традиции практически с нуля.",
+      "source": "https://en.wikipedia.org/wiki/Abraham_Goldfaden",
+      "tags": [
+        "Jewish",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "21.12.1879",
+      "era": "AD",
+      "latitude": 55.6761,
+      "longitude": 12.5683,
+      "name": "Ibsen's heroine slams a door and modern drama begins",
+      "name_ru": "Героиня Ибсена хлопает дверью, и начинается современная драма",
+      "description": "Henrik Ibsen's \"A Doll's House,\" premiering in Copenhagen in December 1879, ends with its heroine Nora Helmer walking out on her husband and children to find her own identity, closing with the sound of a slammed front door that became one of the most famous and controversial endings in theater history. Where earlier popular drama relied on melodrama, villains, and tidy moral resolutions, Ibsen wrote ordinary middle-class characters trapped by social convention and economic dependence, with no clear villain beyond society itself.\n\nThe ending scandalized audiences across Europe, and some productions were forced to stage an altered, softer finale where Nora stayed, but the original version's unflinching realism established the template for modern psychological drama. Ibsen's refusal to resolve his characters' problems neatly directly influenced Chekhov, Strindberg, and the realist and naturalist theater movements that dominated the following century.",
+      "description_ru": "«Кукольный дом» Генрика Ибсена, впервые показанный в Копенгагене в декабре 1879 года, заканчивается тем, что героиня Нора Хельмер уходит от мужа и детей в поисках собственной идентичности, завершаясь звуком хлопнувшей входной двери — одним из самых знаменитых и скандальных финалов в истории театра. Если прежняя популярная драма опиралась на мелодраму, злодеев и аккуратные моральные развязки, Ибсен писал обычных персонажей среднего класса, запертых общественными условностями и экономической зависимостью, без явного злодея, кроме самого общества.\n\nФинал возмутил публику по всей Европе, и некоторые постановки были вынуждены ставить изменённый, смягчённый вариант, где Нора оставалась, но бескомпромиссный реализм оригинала задал шаблон современной психологической драмы. Отказ Ибсена аккуратно разрешать проблемы своих персонажей напрямую повлиял на Чехова, Стриндберга и реалистические и натуралистические театральные движения, доминировавшие в следующем столетии.",
+      "source": "https://en.wikipedia.org/wiki/A_Doll%27s_House",
+      "tags": [
+        "Norwegian",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "17.12.1898",
+      "era": "AD",
+      "latitude": 55.7558,
+      "longitude": 37.6173,
+      "name": "Stanislavski teaches actors to actually feel what their character feels",
+      "name_ru": "Станиславский учит актёров по-настоящему чувствовать то, что чувствует персонаж",
+      "description": "Most 19th-century acting relied on broad, declamatory gestures signaling emotion from a distance rather than depicting it convincingly up close. Konstantin Stanislavski, co-founding the Moscow Art Theatre in 1898, developed a rigorous training system asking actors to draw on personal memory and genuine psychological truth to actually experience a character's emotional state on stage rather than merely perform its outward signs.\n\nThe theater's 1898 production of Anton Chekhov's \"The Seagull,\" a play that had flopped disastrously in its original Saint Petersburg staging, became a landmark success under Stanislavski's naturalistic approach, cementing both Chekhov's reputation as a major playwright and Stanislavski's method as a serious discipline. Exported to the United States in the 1920s and adapted into what Americans called simply \"the Method,\" Stanislavski's system became the dominant approach to actor training across Hollywood and Western theater for the rest of the 20th century.",
+      "description_ru": "Большая часть актёрской игры XIX века полагалась на размашистые, декламационные жесты, сигнализирующие эмоцию издалека, а не убедительно передающие её вблизи. Константин Станиславский, соучредитель Московского художественного театра в 1898 году, разработал строгую систему подготовки, требующую от актёров опираться на личную память и подлинную психологическую правду, чтобы действительно переживать эмоциональное состояние персонажа на сцене, а не просто изображать его внешние признаки.\n\nПостановка театром в 1898 году чеховской «Чайки» — пьесы, с треском провалившейся при первой постановке в Санкт-Петербурге, — стала знаковым успехом благодаря натуралистическому подходу Станиславского, закрепив репутацию и Чехова как крупного драматурга, и системы Станиславского как серьёзной дисциплины. Экспортированная в США в 1920-х годах и переработанная в то, что американцы попросту назвали «методом», система Станиславского стала господствующим подходом к подготовке актёров в Голливуде и западном театре до конца XX века.",
+      "source": "https://en.wikipedia.org/wiki/Moscow_Art_Theatre",
+      "tags": [
+        "Russian",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1905",
+      "era": "AD",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "name": "A Chicago gambler opens America's first Black-owned theater",
+      "name_ru": "Чикагский игрок открывает первый чернокожий театр Америки",
+      "description": "Robert T. Motts, a former professional gambler, converted his State Street saloon into the Pekin Theatre in 1905, building it into one of the first theaters in the United States owned, operated, and staffed entirely by African Americans at a time when Black performers were largely confined to demeaning minstrel-show roles in white-owned venues. The Pekin staged original musicals, comedies, and dramas written by and starring Black artists, presenting Black characters with a dignity rarely allowed on American stages.\n\nThe theater became a training ground for performers who went on to national careers and inspired similar Black-owned theaters in other cities, functioning as both a cultural landmark and a direct economic response to segregation in entertainment. Though it closed within a decade of financial struggles following Motts's death, the Pekin's brief run demonstrated Black ownership and self-representation in American theater decades before the Harlem Renaissance brought wider attention to Black artistic achievement.",
+      "description_ru": "Роберт Т. Моттс, бывший профессиональный игрок, в 1905 году переоборудовал свой салун на Стейт-стрит в театр «Пекин», превратив его в один из первых театров США, полностью принадлежавших, управляемых и укомплектованных афроамериканцами в эпоху, когда чернокожих артистов в основном ограничивали унизительными ролями менестрель-шоу в заведениях белых владельцев. «Пекин» ставил оригинальные мюзиклы, комедии и драмы, написанные чернокожими авторами и с их участием, изображая чернокожих персонажей с достоинством, редко допускавшимся на американской сцене.\n\nТеатр стал кузницей кадров для артистов, сделавших впоследствии национальную карьеру, и вдохновил появление похожих чернокожих театров в других городах, выступая одновременно культурной вехой и прямым экономическим ответом на сегрегацию в индустрии развлечений. Хотя он закрылся спустя десятилетие из-за финансовых трудностей после смерти Моттса, короткая история «Пекина» показала возможность чернокожего владения и самопредставления в американском театре за десятилетия до того, как Гарлемский ренессанс привлёк более широкое внимание к достижениям чернокожих деятелей искусства.",
+      "source": "https://en.wikipedia.org/wiki/Pekin_Theatre",
+      "tags": [
+        "American",
+        "Theater",
+        "Innovation",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.06.1907",
+      "era": "AD",
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "name": "Chinese students in Tokyo invent modern Chinese spoken drama",
+      "name_ru": "Китайские студенты в Токио изобретают современную китайскую разговорную драму",
+      "description": "Traditional Chinese theater, including Peking opera, relied on stylized singing, acrobatics, and symbolic convention rather than naturalistic spoken dialogue. A group of Chinese students studying in Tokyo, exposed to Western and Japanese shingeki spoken theater, founded the Spring Willow Society in 1906 and staged an adaptation of \"La Dame aux Camélias\" in Tokyo in 1907, followed soon after by \"Black Slave's Cry to Heaven,\" based on \"Uncle Tom's Cabin,\" using ordinary spoken dialogue and Western-style realistic staging for the first time in Chinese-language theater.\n\nThe new form, later called huaju, spoken drama, spread back to China and became the dominant vehicle for socially engaged, Western-influenced Chinese theater through the Republican era and beyond, existing alongside rather than replacing traditional opera forms. The movement's origin among expatriate students in Japan rather than at home in China illustrates how early 20th-century Asian theatrical modernization often traveled through international student networks before reaching its country of origin.",
+      "description_ru": "Традиционный китайский театр, включая пекинскую оперу, опирался на стилизованное пение, акробатику и символическую условность, а не на натуралистичный разговорный диалог. Группа китайских студентов, учившихся в Токио и знакомых с западным и японским разговорным театром синдзюгэки, в 1906 году основала Общество весенней ивы и в 1907 году поставила в Токио переработку «Дамы с камелиями», а вскоре и «Крик чёрного раба к небу» по мотивам «Хижины дяди Тома», впервые в китайскоязычном театре используя обычный разговорный диалог и реалистичную западную постановку.\n\nНовая форма, позже названная хуацзюй — разговорная драма, — вернулась в Китай и стала главным средством социально вовлечённого, подверженного западному влиянию китайского театра на протяжении республиканской эпохи и позже, существуя рядом с традиционными оперными формами, а не вытесняя их. То, что движение зародилось среди студентов-эмигрантов в Японии, а не на родине в Китае, показывает, как ранняя модернизация азиатского театра в XX веке часто проходила через международные студенческие сети, прежде чем достичь страны происхождения.",
+      "source": "https://en.wikipedia.org/wiki/Spring_Willow_Society",
+      "tags": [
+        "Chinese",
+        "Japanese",
+        "Theater",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "27.12.1927",
+      "era": "AD",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "name": "'Show Boat' fuses songs into the story and invents the modern musical",
+      "name_ru": "«Пароход-театр» вплетает песни в сюжет и изобретает современный мюзикл",
+      "description": "Before 1927, Broadway musicals were mostly loose collections of songs, comedy sketches, and dance numbers strung together with a thin excuse for a plot, built for spectacle rather than storytelling. \"Show Boat,\" with music by Jerome Kern and a book by Oscar Hammerstein II adapting Edna Ferber's novel, broke that pattern by making every song serve and advance a serious, continuous plot about a Mississippi riverboat theater troupe, interracial marriage, and racial injustice in the American South.\n\nIts song \"Ol' Man River\" used the musical form itself to comment directly on Black suffering and endurance, a level of social seriousness unprecedented in a commercial musical comedy. \"Show Boat\" is widely credited as the first fully integrated American musical, where music, lyrics, and story function as one unified dramatic work rather than separate attractions, directly setting up the template that Rodgers and Hammerstein and virtually every Broadway musical since would follow.",
+      "description_ru": "До 1927 года бродвейские мюзиклы в основном представляли собой рыхлые наборы песен, комических сценок и танцевальных номеров, нанизанных на тонкий сюжетный предлог, созданные ради зрелища, а не повествования. «Пароход-театр» с музыкой Джерома Керна и либретто Оскара Хаммерстайна II по роману Эдны Фербер сломал этот шаблон, заставив каждую песню служить и двигать серьёзный, цельный сюжет о театральной труппе на миссисипском пароходе, межрасовом браке и расовой несправедливости на американском Юге.\n\nПесня «Ol' Man River» использовала саму форму мюзикла, чтобы напрямую высказаться о страданиях и стойкости чернокожих, — уровень социальной серьёзности, невиданный прежде в коммерческой музыкальной комедии. «Пароход-театр» широко признан первым полностью интегрированным американским мюзиклом, где музыка, текст и сюжет работают как единое драматическое произведение, а не отдельные аттракционы, напрямую задав шаблон, которому следовали Роджерс и Хаммерстайн и практически каждый бродвейский мюзикл с тех пор.",
+      "source": "https://en.wikipedia.org/wiki/Show_Boat",
+      "tags": [
+        "American",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1930",
+      "era": "AD",
+      "latitude": 52.52,
+      "longitude": 13.405,
+      "name": "Brecht wants audiences thinking, not crying, so he breaks the illusion on purpose",
+      "name_ru": "Брехт хочет, чтобы зрители думали, а не плакали, и нарочно ломает иллюзию",
+      "description": "Working in Weimar-era Berlin, playwright and director Bertolt Brecht grew suspicious of naturalistic theater's power to make audiences emotionally absorbed and passive, worrying that losing yourself in a character's feelings left no room to critically judge the social and political conditions the play depicted. He developed \"epic theater,\" built around the Verfremdungseffekt, the alienation or distancing effect, using techniques like actors addressing the audience directly, visible stage machinery, songs that interrupt the action, and placards announcing plot points in advance specifically to stop viewers from forgetting they were watching a constructed argument rather than real life.\n\nBrecht intended his plays, including \"Mother Courage and Her Children\" and \"The Threepenny Opera,\" to provoke analysis and political action rather than catharsis, directly opposing the emotional immersion Stanislavski's method was built to achieve. His techniques influenced political and experimental theater worldwide and remain a standard alternative toolkit taught alongside naturalism in drama schools today.",
+      "description_ru": "Работая в Берлине веймарской эпохи, драматург и режиссёр Бертольт Брехт стал с подозрением относиться к способности натуралистического театра эмоционально поглощать и пассивировать зрителя, опасаясь, что погружение в чувства персонажа не оставляет места для критической оценки социальных и политических условий, изображённых в пьесе. Он разработал «эпический театр», построенный на эффекте очуждения, используя приёмы вроде прямого обращения актёров к залу, видимых сценических механизмов, песен, прерывающих действие, и плакатов, заранее объявляющих сюжетные повороты, — специально чтобы зритель не забывал, что смотрит сконструированное рассуждение, а не реальную жизнь.\n\nБрехт хотел, чтобы его пьесы, включая «Мамашу Кураж и её детей» и «Трёхгрошовую оперу», провоцировали анализ и политическое действие, а не катарсис, напрямую противостоя эмоциональному погружению, на которое был рассчитан метод Станиславского. Его приёмы повлияли на политический и экспериментальный театр по всему миру и остаются стандартным альтернативным инструментарием, который преподают наряду с натурализмом в театральных школах и сегодня.",
+      "source": "https://en.wikipedia.org/wiki/Bertolt_Brecht",
+      "tags": [
+        "German",
+        "Theater",
+        "Innovation",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "02.02.1940",
+      "era": "AD",
+      "latitude": 55.7558,
+      "longitude": 37.6173,
+      "name": "Stalin's regime executes Russia's most inventive director for his art",
+      "name_ru": "Сталинский режим казнит самого изобретательного режиссёра России за его искусство",
+      "description": "Vsevolod Meyerhold had been one of Russian theater's most radical innovators, pioneering biomechanics, a highly physical, stylized actor-training system, and abstract, non-realistic stage design that broke sharply from his former teacher Stanislavski's naturalism. As Stalin's government tightened cultural control under socialist realism during the 1930s, demanding art that was accessible, optimistic, and ideologically straightforward, Meyerhold's formal experimentation became politically dangerous, and authorities shut down his theater in 1938, branding it \"alien to Soviet art.\"\n\nArrested in 1939, Meyerhold was tortured into a false confession and executed by firing squad in February 1940 on fabricated espionage charges, his wife murdered shortly afterward in their apartment. His name and work were erased from Soviet record for decades until his formal rehabilitation in 1955, a stark historical example, alongside the Shostakovich affair, of Stalinist cultural policy treating artistic innovation itself as a form of political dissent worth killing for.",
+      "description_ru": "Всеволод Мейерхольд был одним из самых радикальных новаторов русского театра, разработавшим биомеханику — предельно физическую, стилизованную систему подготовки актёров — и абстрактное, нереалистичное сценическое оформление, резко порывавшее с натурализмом его бывшего учителя Станиславского. Когда в 1930-х годах сталинское правительство ужесточило культурный контроль под лозунгом социалистического реализма, требуя искусства доступного, оптимистичного и идеологически прямолинейного, формальные эксперименты Мейерхольда стали политически опасны, и власти закрыли его театр в 1938 году, объявив его «чуждым советскому искусству».\n\nАрестованный в 1939 году, Мейерхольд под пытками подписал ложное признание и был расстрелян в феврале 1940 года по сфабрикованному обвинению в шпионаже, а вскоре после этого в их квартире была убита его жена. Его имя и творчество были стёрты из советской памяти на десятилетия до официальной реабилитации в 1955 году — яркий исторический пример того, как сталинская культурная политика наряду с делом Шостаковича относилась к самому художественному новаторству как к форме политического инакомыслия, достойной смерти.",
+      "source": "https://en.wikipedia.org/wiki/Vsevolod_Meyerhold",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Theater",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1945",
+      "era": "AD",
+      "latitude": 6.5244,
+      "longitude": 3.3792,
+      "name": "Ogunde builds Nigeria's first professional theater company from a church choir",
+      "name_ru": "Огунде строит первую профессиональную театральную труппу Нигерии из церковного хора",
+      "description": "Hubert Ogunde began writing and staging Yoruba-language musical operas for his Lagos church choir in the late 1930s, blending Yoruba folklore, Christian narrative, music, and dance into vivid traveling productions, before founding the Ogunde Concert Party in 1945, Nigeria's first fully professional theater company supporting its members as paid, full-time performers rather than amateurs with other jobs.\n\nHis troupe toured across Nigeria and West Africa performing in Yoruba for ordinary audiences rather than colonial elites, and his later plays grew openly political, criticizing British colonial rule so directly that colonial authorities banned some of his productions outright. Ogunde's model, popular, vernacular-language, musically rich traveling theater addressing current social and political concerns, became the direct template for the Yoruba traveling theater tradition and modern Nigerian film industry, earning him recognition as the founding father of professional Nigerian theater.",
+      "description_ru": "Хуберт Огунде в конце 1930-х годов начал писать и ставить музыкальные оперы на языке йоруба для своего лагосского церковного хора, соединяя фольклор йоруба, христианское повествование, музыку и танец в яркие гастрольные постановки, а в 1945 году основал Ogunde Concert Party — первую полностью профессиональную театральную труппу Нигерии, где участники работали как оплачиваемые постоянные артисты, а не любители с другой работой.\n\nЕго труппа гастролировала по Нигерии и Западной Африке, выступая на йоруба для простой публики, а не колониальной элиты, а его поздние пьесы становились всё более политическими, настолько прямо критикуя британское колониальное правление, что колониальные власти прямо запрещали некоторые его постановки. Модель Огунде — популярный, на местном языке, музыкально насыщенный гастрольный театр, затрагивающий актуальные социальные и политические проблемы, — стала прямым шаблоном для традиции странствующего театра йоруба и современной нигерийской киноиндустрии, принеся ему признание как отцу-основателю профессионального нигерийского театра.",
+      "source": "https://en.wikipedia.org/wiki/Hubert_Ogunde",
+      "tags": [
+        "Nigerian",
+        "Theater",
+        "Innovation",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "05.01.1953",
+      "era": "AD",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "name": "Two tramps wait for a man who never comes, and theater changes forever",
+      "name_ru": "Два бродяги ждут человека, который так и не придёт, и театр меняется навсегда",
+      "description": "Samuel Beckett's \"Waiting for Godot,\" premiering in Paris in January 1953, strips theater down to almost nothing happening: two tramps, Vladimir and Estragon, wait by a bare tree for a man named Godot who never arrives, filling the time with circular, often absurd conversation that goes nowhere and resolves nothing by the final curtain. Critics and early audiences were baffled or hostile, with one famous reviewer joking the play had two acts in which nothing happens, twice.\n\nYet the play became the defining work of what critic Martin Esslin later named the Theatre of the Absurd, a movement reflecting postwar disillusionment by abandoning conventional plot, resolution, and meaning entirely rather than merely depicting a meaningless world. Beckett's willingness to let a play simply sit in uncertainty, without explanation, permanently expanded what serious theater was allowed to be, and \"Godot\" is now routinely ranked among the most significant English-language plays of the 20th century.",
+      "description_ru": "«В ожидании Годо» Сэмюэля Беккета, впервые показанная в Париже в январе 1953 года, сводит театр почти к полному бездействию: два бродяги, Владимир и Эстрагон, ждут у голого дерева человека по имени Годо, который так и не приходит, заполняя время кружащимся, часто абсурдным разговором, ведущим в никуда и ничего не разрешающим к финальному занавесу. Критики и первые зрители были озадачены или враждебны, а один знаменитый рецензент пошутил, что в пьесе дважды ничего не происходит в течение двух актов.\n\nТем не менее пьеса стала определяющим произведением того, что критик Мартин Эсслин позже назвал театром абсурда, — движения, отразившего послевоенное разочарование, полностью отказавшись от условного сюжета, развязки и смысла, а не просто изображая бессмысленный мир. Готовность Беккета позволить пьесе просто оставаться в неопределённости, без объяснений, навсегда расширила границы того, чем мог быть серьёзный театр, и «Годо» сегодня регулярно входит в число самых значимых англоязычных пьес XX века.",
+      "source": "https://en.wikipedia.org/wiki/Waiting_for_Godot",
+      "tags": [
+        "Irish",
+        "French",
+        "Theater",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "08.10.1972",
+      "era": "AD",
+      "latitude": -33.9608,
+      "longitude": 25.6022,
+      "name": "A play built from improvisation exposes apartheid's identity-pass system",
+      "name_ru": "Пьеса, рождённая из импровизации, разоблачает пропускную систему апартеида",
+      "description": "Playwright Athol Fugard devised \"Sizwe Banzi is Dead\" in Port Elizabeth together with actors John Kani and Winston Ntshona, building the play through improvisation under South Africa's apartheid-era pass laws, which required Black citizens to carry identity documents restricting where they could live and work. The plot follows a man who assumes a dead stranger's pass book to escape unemployment and forced removal, a story Kani and Ntshona helped shape from lived experience under the same laws being dramatized.\n\nPerformed to small, often multiracial audiences in defiance of strict apartheid censorship and surveillance of political theater, the play became an internationally celebrated indictment of the pass system when it toured abroad, and Kani and Ntshona jointly won a Tony Award for their performances. The production demonstrated theater's capacity to document and resist a specific unjust law from inside the society enforcing it, using the actors' own legal vulnerability as the material of the art itself.",
+      "description_ru": "Драматург Атол Фугард создал «Сизве Банзи мёртв» в Порт-Элизабете вместе с актёрами Джоном Кани и Уинстоном Нцоной, выстроив пьесу через импровизацию в условиях пропускных законов эпохи апартеида в ЮАР, требовавших от чернокожих граждан носить удостоверения личности, ограничивавшие, где они могут жить и работать. Сюжет следует за человеком, который присваивает пропускную книжку мёртвого незнакомца, чтобы избежать безработицы и принудительного выселения, — историю, которую Кани и Нцона помогли сформировать из собственного опыта жизни по тем же законам, которые они изображали.\n\nИсполняемая перед небольшой, часто многорасовой публикой вопреки жёсткой цензуре апартеида и слежке за политическим театром, пьеса стала международно признанным обвинением пропускной системы, когда отправилась на зарубежные гастроли, а Кани и Нцона совместно получили премию «Тони» за свою игру. Постановка показала способность театра документировать и сопротивляться конкретному несправедливому закону изнутри общества, которое его применяет, используя собственную правовую уязвимость актёров как материал самого искусства.",
+      "source": "https://en.wikipedia.org/wiki/Sizwe_Banzi_is_Dead",
+      "tags": [
+        "South African",
+        "Theater",
+        "Political",
+        "Innovation"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1974",
+      "era": "AD",
+      "latitude": -34.6037,
+      "longitude": -58.3816,
+      "name": "Boal turns theater's audience into its co-authors to fight oppression",
+      "name_ru": "Боаль превращает зрителей театра в соавторов в борьбе с угнетением",
+      "description": "Brazilian director Augusto Boal spent the 1960s and early 1970s developing participatory theater techniques through Brazil's Arena Theatre and later Peru's national literacy campaign, growing convinced that traditional theater, where a passive audience simply watches actors perform, reinforced the very social passivity that let oppression continue unchallenged. Exiled from Brazil's military dictatorship and writing from Buenos Aires, he published \"Theatre of the Oppressed\" in 1974, formalizing techniques like Forum Theatre, where audience members, renamed \"spect-actors,\" could stop a scene depicting injustice and step on stage to try out their own solutions in real time.\n\nDrawing explicitly on educator Paulo Freire's ideas about turning oppressed people into active agents of their own liberation rather than passive recipients of charity, Boal's methods spread from Latin American community organizing into prisons, schools, and activist movements worldwide, becoming one of the most widely adopted socially engaged theater practices in the world.",
+      "description_ru": "Бразильский режиссёр Аугусту Боаль в 1960-х и начале 1970-х годов разрабатывал техники интерактивного театра через бразильский Театр Арена, а позже перуанскую национальную кампанию по ликвидации неграмотности, всё больше убеждаясь, что традиционный театр, где пассивная публика просто смотрит на игру актёров, закрепляет ту самую общественную пассивность, которая позволяет угнетению продолжаться беспрепятственно. Находясь в изгнании от бразильской военной диктатуры и работая из Буэнос-Айреса, он опубликовал в 1974 году «Театр угнетённых», формализовав такие техники, как «Театр форума», где зрители, переименованные в «зрите-лей» (spect-actors), могли остановить сцену, изображающую несправедливость, и выйти на сцену, чтобы опробовать собственные решения в реальном времени.\n\nЯвно опираясь на идеи педагога Паулу Фрейре о превращении угнетённых людей в активных деятелей собственного освобождения, а не пассивных получателей благотворительности, методы Боаля распространились из латиноамериканского общественного организаторства в тюрьмы, школы и активистские движения по всему миру, став одной из самых широко применяемых практик социально вовлечённого театра в мире.",
+      "source": "https://en.wikipedia.org/wiki/Theatre_of_the_Oppressed",
+      "tags": [
+        "Brazilian",
+        "Theater",
+        "Political",
+        "Innovation"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "17.10.1986",
+      "era": "AD",
+      "latitude": 6.5244,
+      "longitude": 3.3792,
+      "name": "Soyinka becomes the first African playwright to win the Nobel Prize",
+      "name_ru": "Шойинка становится первым африканским драматургом, получившим Нобелевскую премию",
+      "description": "Nigerian playwright Wole Soyinka, whose plays like \"Death and the King's Horseman\" fused Yoruba mythology, ritual, and language with Western dramatic form to explore colonialism, corruption, and the clash between traditional and modern African identity, became the first African writer awarded the Nobel Prize in Literature in 1986. He had already spent 22 months imprisoned in solitary confinement during Nigeria's civil war in the late 1960s for publicly criticizing the conflict, writing poetry on prison toilet paper and cigarette packets when denied other materials.\n\nThe award, recognized at the time as a milestone for African literature on the world stage, gave international prestige and visibility to a broader generation of postcolonial African playwrights working in English, French, and African languages alike. Soyinka continued using theater and public writing as tools of political dissent throughout his career, later facing exile and a death sentence in absentia under a different Nigerian military government for his continued criticism of authoritarian rule.",
+      "description_ru": "Нигерийский драматург Воле Шойинка, чьи пьесы вроде «Смерти и королевского конюшего» соединяли мифологию, ритуал и язык йоруба с западной драматической формой, исследуя колониализм, коррупцию и столкновение традиционной и современной африканской идентичности, в 1986 году стал первым африканским писателем, удостоенным Нобелевской премии по литературе. К тому времени он уже провёл 22 месяца в одиночном заключении во время гражданской войны в Нигерии в конце 1960-х годов за открытую критику конфликта, сочиняя стихи на тюремной туалетной бумаге и пачках от сигарет, когда ему отказывали в других материалах.\n\nНаграда, воспринятая тогда как веха для африканской литературы на мировой сцене, принесла международный престиж и видимость более широкому поколению постколониальных африканских драматургов, писавших на английском, французском и африканских языках. Шойинка продолжал использовать театр и публицистику как инструменты политического инакомыслия на протяжении всей карьеры, позже столкнувшись с изгнанием и заочным смертным приговором при другом нигерийском военном правительстве за продолжающуюся критику авторитарного правления.",
+      "source": "https://en.wikipedia.org/wiki/Wole_Soyinka",
+      "tags": [
+        "Nigerian",
+        "Theater",
+        "Political",
+        "Culture"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "06.08.2015",
+      "era": "AD",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "name": "'Hamilton' recasts the Founding Fathers through hip-hop and actors of color",
+      "name_ru": "«Гамильтон» переосмысляет отцов-основателей через хип-хоп и цветных актёров",
+      "description": "Lin-Manuel Miranda's \"Hamilton,\" opening on Broadway in August 2015, told the story of American founding father Alexander Hamilton almost entirely through hip-hop, R&B, and rap rather than traditional musical theater ballads, and deliberately cast Black, Latino, and Asian American actors to play Hamilton, Washington, Jefferson, and the rest of the overwhelmingly white historical founders, a choice Miranda described as reclaiming the story for a contemporary America the founders themselves never imagined including.\n\nThe show's dense, rapid-fire lyrical density drew direct inspiration from rap artists like Notorious B.I.G. and Eminem, treating historical narration itself as a showcase for virtuosic wordplay rather than simple exposition. \"Hamilton\" became one of the most commercially successful and culturally discussed musicals in Broadway history, demonstrating that hip-hop, a genre born on New York streets decades earlier, could carry an entire work of mainstream musical theater rather than appearing as a novelty number within one.",
+      "description_ru": "«Гамильтон» Лин-Мануэля Миранды, открывшийся на Бродвее в августе 2015 года, рассказывал историю отца-основателя США Александра Гамильтона почти целиком через хип-хоп, ритм-энд-блюз и рэп, а не традиционные баллады мюзикла, и намеренно отдал роли Гамильтона, Вашингтона, Джефферсона и остальных по большей части белых исторических основателей чернокожим, латиноамериканским и азиатско-американским актёрам — выбор, который Миранда описал как возвращение истории современной Америке, какой её сами основатели никогда не представляли.\n\nПлотная, стремительная словесная насыщенность текстов шоу напрямую вдохновлялась такими рэп-артистами, как Notorious B.I.G. и Eminem, превращая само историческое повествование в витрину виртуозной игры слов, а не простое изложение событий. «Гамильтон» стал одним из самых коммерчески успешных и широко обсуждаемых мюзиклов в истории Бродвея, доказав, что хип-хоп, жанр, рождённый на улицах Нью-Йорка десятилетиями ранее, способен нести целое произведение мейнстримного музыкального театра, а не появляться в нём как номер-диковинка.",
+      "source": "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+      "tags": [
+        "American",
+        "Theater",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    }
+  ],
+  "filename": "theater.json"
+}
