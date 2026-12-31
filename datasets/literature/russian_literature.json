@@ -1,0 +1,688 @@
+{
+  "description": "Dataset imported with 38 events",
+  "events": [
+    {
+      "date": "01.01.1471",
+      "era": "AD",
+      "latitude": 17.9104,
+      "longitude": 77.5199,
+      "name": "A Tver merchant writes Russia's first travelogue of India",
+      "name_ru": "Тверской купец пишет первое русское описание путешествия по Индии",
+      "description": "Robbed of his goods on the Volga, merchant Afanasy Nikitin of Tver kept traveling rather than turn back, drifting through Persia and across the Arabian Sea into the Deccan sultanates of India, where he lived for roughly three years, far longer and deeper than any recorded Russian traveler before him. With nothing left to trade, he instead kept a diary, \"A Journey Beyond Three Seas,\" mixing trade notes and descriptions of Bidar's court with a homesick Orthodox Christian's private prayers in a mix of Russian, Arabic, and Persian.\n\nWritten as a personal record never meant for an official or religious purpose, it survived by chance in later chronicle compilations and stands as the first detailed Russian eyewitness account of India, predating Vasco da Gama's sea route by decades and giving medieval Russia an unusually intimate window onto a civilization it otherwise knew only through hearsay.",
+      "description_ru": "Ограбленный на Волге, тверской купец Афанасий Никитин не повернул назад, а продолжил путь через Персию и Аравийское море в деканские султанаты Индии, где прожил около трёх лет — дольше и глубже, чем любой зафиксированный русский путешественник до него. Не имея больше товара для торговли, он вместо этого вёл дневник — «Хожение за три моря», смешивая торговые заметки и описания двора Бидара с тоскующими по родине православными молитвами на смеси русского, арабского и персидского языков.\n\nНаписанный как личная запись, никогда не предназначавшаяся для официальных или церковных целей, он случайно уцелел в позднейших летописных сводах и остаётся первым подробным русским свидетельством об Индии, опередив морской путь Васко да Гамы на десятилетия и дав средневековой Руси необычно близкий взгляд на цивилизацию, о которой она иначе знала лишь понаслышке.",
+      "source": "https://en.wikipedia.org/wiki/Afanasy_Nikitin",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Culture",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "14.03.1564",
+      "era": "AD",
+      "latitude": 55.7558,
+      "longitude": 37.6176,
+      "name": "Ivan Fyodorov prints the first dated book in Russian history",
+      "name_ru": "Иван Фёдоров печатает первую точно датированную книгу в истории Руси",
+      "description": "Working at the newly built Moscow Print Yard under Ivan the Terrible's patronage, deacon Ivan Fyodorov set type for the Apostol, a liturgical book of the Acts and Epistles, finishing it on 1 March 1564, the first Russian book to carry a precise, verifiable printing date rather than relying purely on hand-copied scribal tradition. The project survived despite resistance from scribes who saw mechanical printing as a threat to their livelihood and, in some clerical quarters, as a dangerously foreign innovation.\n\nHostility toward the press eventually drove Fyodorov out of Moscow entirely; his workshop was burned, reportedly by an arsonist mob, and he fled west to Lithuania and then Ukraine to continue printing. His single surviving Moscow edition nonetheless marks the formal beginning of printed, standardized Russian-language literature, replacing the variability of individual scribes with a text every reader could trust to be identical.",
+      "description_ru": "Работая в новопостроенном Московском печатном дворе под покровительством Ивана Грозного, дьякон Иван Фёдоров набрал «Апостол» — богослужебную книгу Деяний и Посланий, — закончив её 1 марта 1564 года: первую русскую книгу с точной, проверяемой датой печати, а не основанную исключительно на рукописной переписческой традиции. Проект уцелел вопреки сопротивлению переписчиков, видевших в механической печати угрозу своему ремеслу, а в некоторых церковных кругах — опасное иноземное новшество.\n\nВраждебность к печатному делу в итоге вынудила Фёдорова покинуть Москву: его мастерская была сожжена, по преданию, поджигателями из толпы, и он бежал на запад в Литву, а затем в Украину, чтобы продолжать печатать. Тем не менее его единственное сохранившееся московское издание отмечает формальное начало печатной, стандартизированной русскоязычной литературы, заменившей изменчивость отдельных переписчиков текстом, идентичность которого мог доверять каждый читатель.",
+      "source": "https://en.wikipedia.org/wiki/Ivan_Fyodorov",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1673",
+      "era": "AD",
+      "latitude": 67.5,
+      "longitude": 52.0,
+      "name": "A condemned priest writes Russia's first autobiography from an Arctic prison pit",
+      "name_ru": "Осуждённый протопоп пишет первую русскую автобиографию из арктической земляной тюрьмы",
+      "description": "Archpriest Avvakum led the Old Believers, Orthodox Christians who violently rejected Patriarch Nikon's liturgical reforms, and paid for his defiance with fifteen years imprisoned in an underground log pit at Pustozyorsk, an isolated Arctic settlement near the Pechora River. There, awaiting execution, he dictated \"The Life of Archpriest Avvakum, Written by Himself\" around 1672 to 1673, describing his sufferings, visions, and theological arguments in blunt, vivid everyday Russian rather than the formal Church Slavonic literary convention of the time.\n\nHis raw, first-person, emotionally direct prose style, radical for its era, is now considered the starting point of Russian autobiographical literature and a direct ancestor of later Russian realism. Avvakum was burned at the stake at Pustozyorsk in 1682 for refusing to recant, but his manuscript survived among his Old Believer followers and today stands as one of the most remarkable surviving documents of pre-modern Russian prose.",
+      "description_ru": "Протопоп Аввакум возглавил старообрядцев — православных христиан, яростно отвергавших литургическую реформу патриарха Никона, — и поплатился за своё неповиновение пятнадцатью годами заключения в земляной тюрьме-срубе в Пустозёрске, изолированном арктическом поселении у реки Печоры. Там, ожидая казни, он продиктовал около 1672–1673 годов «Житие протопопа Аввакума, им самим написанное», описывая свои страдания, видения и богословские споры простым, живым обиходным русским языком, а не формальным церковнославянским литературным каноном своего времени.\n\nЕго резкая, от первого лица, эмоционально прямая проза, радикальная для своей эпохи, сегодня считается отправной точкой русской автобиографической литературы и прямым предком позднейшего русского реализма. Аввакум был сожжён заживо в Пустозёрске в 1682 году за отказ отречься, но его рукопись уцелела среди старообрядческих последователей и сегодня остаётся одним из самых поразительных дошедших до нас памятников допетровской русской прозы.",
+      "source": "https://en.wikipedia.org/wiki/Avvakum",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Religious",
+        "Innovation"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "01.01.1755",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "Lomonosov writes the grammar that turns Russian into a literary language",
+      "name_ru": "Ломоносов пишет грамматику, превращающую русский в литературный язык",
+      "description": "A peasant's son who had walked to Moscow to study and became the Russian Empire's leading scientist and polymath, Mikhail Lomonosov completed his \"Russian Grammar\" at the Imperial Academy of Sciences in St. Petersburg in 1755, the first scientific, systematic grammar of the Russian language, codifying rules of declension, conjugation, and syntax that until then existed mainly as inconsistent regional and scribal habit.\n\nLomonosov also proposed a theory of three literary \"styles,\" high, middle, and low, matching Church Slavonic-heavy solemn language to lofty subjects and plain colloquial Russian to everyday ones, giving Russian writers for the first time a structured way to decide how formal or plain their prose or poetry should sound. His grammar stayed the standard reference for Russian for decades and laid essential groundwork for the literary Russian language that Pushkin's generation would later refine into its modern form.",
+      "description_ru": "Сын крестьянина, пешком дошедший до Москвы учиться и ставший ведущим учёным и энциклопедистом Российской империи, Михаил Ломоносов завершил «Российскую грамматику» в Императорской академии наук в Санкт-Петербурге в 1755 году — первую научную, систематическую грамматику русского языка, закрепившую правила склонения, спряжения и синтаксиса, которые до того существовали в основном как непоследовательная региональная и переписческая привычка.\n\nЛомоносов также предложил теорию трёх литературных «штилей» — высокого, среднего и низкого, — соотнося насыщенный церковнославянизмами торжественный язык с возвышенными темами, а простую разговорную речь — с обыденными, впервые дав русским писателям структурированный способ решать, насколько формально или просто должна звучать их проза или поэзия. Его грамматика десятилетиями оставалась стандартным справочником по русскому языку и заложила необходимую основу для литературного русского, который позже доработает до современной формы поколение Пушкина.",
+      "source": "https://en.wikipedia.org/wiki/Mikhail_Lomonosov",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Scientific",
+        "Innovation"
+      ],
+      "type": "scientific"
+    },
+    {
+      "date": "01.06.1790",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "A travelogue about serfdom's horrors gets its author sentenced to death",
+      "name_ru": "Путевые записки об ужасах крепостничества приносят автору смертный приговор",
+      "description": "Alexander Radishchev secretly printed \"A Journey from St. Petersburg to Moscow\" on his own home press in 1790, structuring it as an innocent travelogue through stops along the road between the two capitals, but using each stop to expose a specific horror of serfdom: starving peasants, abusive landowners, corrupt officials, and press censorship itself. Catherine the Great, who had earlier cultivated an enlightened reputation by exchanging letters with Voltaire, read it as a direct call to revolution and reportedly declared Radishchev \"a rebel worse than Pugachev.\"\n\nHe was arrested, sentenced to death, then granted clemency and exiled instead to Ilimsk in remote Siberia for ten years. The book was banned in Russia for over a century, but its unflinching documentary realism made it the founding text of Russian literature's long tradition of using fiction to directly confront state power and social injustice.",
+      "description_ru": "Александр Радищев тайно отпечатал «Путешествие из Петербурга в Москву» на собственном домашнем станке в 1790 году, построив его как невинные путевые записки по станциям дороги между двумя столицами, но используя каждую остановку, чтобы раскрыть конкретный ужас крепостничества: голодающих крестьян, жестоких помещиков, продажных чиновников и саму цензуру печати. Екатерина II, прежде культивировавшая репутацию просвещённой правительницы перепиской с Вольтером, прочла книгу как прямой призыв к революции и, по преданию, назвала Радищева «бунтовщиком хуже Пугачёва».\n\nЕго арестовали, приговорили к смерти, затем помиловали, заменив приговор десятилетней ссылкой в далёкий сибирский Илимск. Книга была запрещена в России более века, но её бескомпромиссный документальный реализм сделал её основополагающим текстом долгой традиции русской литературы — использовать художественное слово, чтобы напрямую противостоять государственной власти и социальной несправедливости.",
+      "source": "https://en.wikipedia.org/wiki/Journey_from_St._Petersburg_to_Moscow",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Political",
+        "Innovation"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.06.1792",
+      "era": "AD",
+      "latitude": 55.7122,
+      "longitude": 37.6633,
+      "name": "'Poor Liza' makes Moscow's readers weep over a peasant girl's drowning",
+      "name_ru": "«Бедная Лиза» заставляет москвичей оплакивать утопившуюся крестьянку",
+      "description": "Nikolai Karamzin published \"Poor Liza\" in his Moscow Journal in 1792, a short, emotionally direct story about a poor peasant girl seduced and abandoned by a nobleman, who drowns herself in a pond near Moscow's Simonov Monastery. Where earlier Russian literature had mostly followed formal classicist conventions with aristocratic heroes, Karamzin's sentimentalist style insisted that ordinary people, including peasants, were fully capable of deep, tragic emotion, famously summarized by his own line \"even peasant women know how to love.\"\n\nThe story became a genuine cultural sensation: real readers made pilgrimages to the actual pond by the monastery, carving sentimental graffiti into nearby trees as if mourning a real person, an early instance of fiction directly shaping how the public interacted with physical geography. Karamzin's sentimentalism opened Russian literature to interior emotional life and ordinary protagonists, directly paving the way for the Romantic era that Pushkin would soon dominate.",
+      "description_ru": "Николай Карамзин опубликовал «Бедную Лизу» в своём «Московском журнале» в 1792 году — короткую, эмоционально прямую историю о бедной крестьянской девушке, соблазнённой и брошенной дворянином, которая топится в пруду у московского Симонова монастыря. Если прежняя русская литература в основном следовала формальным классицистическим канонам с героями-аристократами, то сентиментализм Карамзина настаивал, что простые люди, включая крестьян, вполне способны на глубокое, трагическое чувство, что знаменито выразила его собственная строка: «и крестьянки любить умеют».\n\nИстория стала настоящей культурной сенсацией: читатели совершали паломничества к настоящему пруду у монастыря, вырезая сентиментальные надписи на соседних деревьях, словно оплакивая реального человека, — ранний пример того, как художественный текст напрямую формировал отношение публики к физической географии. Сентиментализм Карамзина открыл русской литературе внутреннюю эмоциональную жизнь и обычных героев, напрямую проложив путь романтической эпохе, в которой вскоре будет царить Пушкин.",
+      "source": "https://en.wikipedia.org/wiki/Poor_Liza",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Culture",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1809",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "Krylov's animal fables turn everyday Russian speech into national poetry",
+      "name_ru": "Басни Крылова превращают обиходную русскую речь в общенациональную поэзию",
+      "description": "Ivan Krylov had already failed at journalism and playwriting when he turned to the fable, publishing his first collected volume in St. Petersburg in 1809, retelling and adapting Aesop and La Fontaine alongside original animal tales about foxes, wolves, and donkeys that pointedly satirized Russian bureaucratic corruption, vanity, and social hypocrisy. His genius lay in language rather than plot: Krylov wrote in plain, rhythmic, colloquial Russian close to how ordinary people actually spoke, sharply breaking from the ornate, French-influenced style favored by the educated nobility.\n\nHis fables became so widely memorized that entire lines entered everyday Russian speech as proverbs still used today, independent of their original fable context. Krylov's success demonstrated that serious, lasting Russian literature could be built from a \"lowly\" folk genre and the actual spoken language of the people, an influence Pushkin explicitly credited when developing his own more naturalistic literary Russian a generation later.",
+      "description_ru": "Иван Крылов уже потерпел неудачу в журналистике и драматургии, когда обратился к басне, выпустив первый сборник в Санкт-Петербурге в 1809 году, пересказывая и перерабатывая Эзопа и Лафонтена наряду с собственными баснями о лисах, волках и ослах, метко высмеивавшими русскую чиновничью коррупцию, тщеславие и социальное лицемерие. Его гений заключался скорее в языке, чем в сюжете: Крылов писал простым, ритмичным, разговорным русским языком, близким к реальной речи простых людей, резко порывая с витиеватым, офранцуженным стилем, который предпочитала образованная знать.\n\nЕго басни заучивались настолько широко, что целые строки вошли в повседневную русскую речь как пословицы, используемые и сегодня независимо от исходного басенного контекста. Успех Крылова показал, что серьёзная, долговечная русская литература может строиться на «низком» народном жанре и живом языке самого народа — влияние, которое Пушкин прямо признавал, развивая поколением позже собственный более естественный литературный русский.",
+      "source": "https://en.wikipedia.org/wiki/Ivan_Krylov",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Culture",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.08.1820",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "A 21-year-old Pushkin turns Russian fairy tales into a national epic",
+      "name_ru": "21-летний Пушкин превращает русские сказки в национальный эпос",
+      "description": "Published in St. Petersburg in 1820 when its author was only twenty-one, \"Ruslan and Lyudmila\" blended folk fairy-tale motifs, a kidnapped princess, a scheming sorcerer, a severed giant's head, with mock-heroic verse written in a fresh, confident, unmistakably Russian voice unlike the stiff classical odes and overwrought sentimentalism that dominated poetry at the time. The poem's playful, sometimes irreverent tone scandalized some older conservative critics, who felt folklore was too low a subject for serious literature, while readers embraced it enthusiastically.\n\nIts success established the young Pushkin as Russia's most exciting new literary voice almost overnight, even as the poem's loosely veiled political jabs contributed to the government exiling him from the capital that same year. \"Ruslan and Lyudmila\" marked the opening salvo of the body of work that would, within two decades, make Pushkin the figure every subsequent Russian writer measured themselves against.",
+      "description_ru": "Опубликованная в Санкт-Петербурге в 1820 году, когда её автору был всего двадцать один год, поэма «Руслан и Людмила» соединила мотивы народной сказки — похищенную царевну, коварного колдуна, отрубленную голову великана — с шутливо-героическим стихом, написанным свежим, уверенным, безошибочно русским голосом, непохожим на чопорные классические оды и выспренний сентиментализм, господствовавшие тогда в поэзии. Игривый, местами непочтительный тон поэмы возмутил часть старых консервативных критиков, считавших фольклор слишком низкой темой для серьёзной литературы, тогда как читатели приняли её с восторгом.\n\nУспех почти мгновенно утвердил молодого Пушкина как самый яркий новый голос русской литературы, хотя слабо завуалированные политические выпады поэмы в том же году способствовали его высылке из столицы властями. «Руслан и Людмила» стала первым залпом творчества, которое уже через два десятилетия сделает Пушкина фигурой, с которой будет сверять себя каждый последующий русский писатель.",
+      "source": "https://en.wikipedia.org/wiki/Ruslan_and_Lyudmila",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Culture",
+        "Innovation"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1823",
+      "era": "AD",
+      "latitude": 41.7151,
+      "longitude": 44.8271,
+      "name": "A diplomat finishes a play so biting censors won't let it be printed",
+      "name_ru": "Дипломат дописывает пьесу настолько едкую, что цензура запрещает её печать",
+      "description": "Alexander Griboyedov, a career Russian diplomat posted in the Caucasus, finished his verse comedy \"Woe from Wit\" while stationed in Tiflis in 1823, skewering Moscow high society's hypocrisy, servility, and hostility to independent thought through its disillusioned hero Chatsky, who returns from abroad to find his former social circle intellectually and morally bankrupt. Censors blocked it from publication or stage performance during Griboyedov's own lifetime, judging its political satire of the nobility too dangerous for public audiences.\n\nUnable to be printed, the play instead spread across Russia in thousands of hand-copied manuscripts passed between readers, an underground circulation that made it one of the most quoted works in Russian literature before it was ever legally published in full. Many of its sharpest lines, like \"happy people don't watch the clock,\" became permanent fixtures of everyday Russian speech, proverbs whose theatrical origin most speakers no longer even recognize.",
+      "description_ru": "Александр Грибоедов, кадровый российский дипломат, служивший на Кавказе, завершил стихотворную комедию «Горе от ума» во время службы в Тифлисе в 1823 году, высмеивая лицемерие, угодничество и враждебность московского высшего света к независимой мысли через разочарованного героя Чацкого, возвращающегося из-за границы и обнаруживающего, что его прежний круг интеллектуально и нравственно обанкротился. Цензура не допустила пьесу к печати или постановке при жизни самого Грибоедова, сочтя её политическую сатиру на дворянство слишком опасной для публики.\n\nНе имея возможности напечататься, пьеса вместо этого разошлась по России в тысячах рукописных списков, передаваемых от читателя к читателю, — подпольное распространение, сделавшее её одним из самых цитируемых произведений русской литературы ещё до того, как она была впервые легально опубликована целиком. Многие из её острейших строк, вроде «счастливые часов не наблюдают», навсегда вошли в повседневную русскую речь как пословицы, чьё театральное происхождение уже не узнают большинство говорящих.",
+      "source": "https://en.wikipedia.org/wiki/Woe_from_Wit",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Political",
+        "Innovation"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "30.01.1829",
+      "era": "AD",
+      "latitude": 35.6892,
+      "longitude": 51.389,
+      "name": "A mob storms the Russian embassy and kills the playwright-ambassador",
+      "name_ru": "Толпа штурмует русское посольство и убивает драматурга-посла",
+      "description": "After the Russo-Persian War ended in a harsh treaty that forced Persia to pay a massive war indemnity, hand over territory, and return Georgian and Armenian captives, Alexander Griboyedov, Russia's chief negotiator and the author of \"Woe from Wit,\" was appointed ambassador to Tehran to enforce its terms. His insistence on repatriating captives, including women who had converted to Islam and now lived in the Shah's own harem, enraged the local population and clergy.\n\nOn 30 January 1829, a mob incited by religious and nationalist anger stormed the Russian embassy compound, and Griboyedov was killed along with nearly the entire embassy staff, his body reportedly mutilated beyond easy recognition. His death turned Russia's most promising young playwright into a symbol of the lethal risk Imperial Russia's expanding diplomatic reach carried, and silenced a literary career that had produced only one complete major work before it was violently cut short.",
+      "description_ru": "После того как русско-персидская война завершилась тяжёлым договором, обязавшим Персию выплатить огромную контрибуцию, уступить территории и вернуть грузинских и армянских пленников, Александр Грибоедов, главный российский переговорщик и автор «Горя от ума», был назначен послом в Тегеран для обеспечения выполнения условий. Его настойчивое требование репатриации пленных, включая женщин, принявших ислам и живших теперь в гареме самого шаха, вызвало ярость местного населения и духовенства.\n\n30 января 1829 года толпа, подстрекаемая религиозным и националистическим гневом, штурмовала здание российского посольства, и Грибоедов был убит вместе почти со всем персоналом посольства, а его тело, по свидетельствам, было изуродовано до неузнаваемости. Его смерть превратила самого многообещающего молодого драматурга России в символ смертельного риска, которым сопровождалась растущая дипломатическая экспансия имперской России, и оборвала литературную карьеру, успевшую создать лишь одно завершённое крупное произведение, прежде чем была насильственно пресечена.",
+      "source": "https://en.wikipedia.org/wiki/Alexander_Griboyedov",
+      "tags": [
+        "Russian",
+        "Persian",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.10.1830",
+      "era": "AD",
+      "latitude": 55.0167,
+      "longitude": 45.3167,
+      "name": "A cholera quarantine traps Pushkin into the most productive months of his life",
+      "name_ru": "Карантин по холере запирает Пушкина в самые плодотворные месяцы его жизни",
+      "description": "Traveling to his family's estate at Boldino in autumn 1830 to settle property matters before his wedding, Pushkin found the roads sealed by quarantine checkpoints as a cholera epidemic swept across Russia, trapping him at the remote estate for three unplanned months with nothing to do but write. Rather than treating the isolation as a setback, he produced an explosive burst of work: he finished his verse novel \"Eugene Onegin\" after eight years of writing, completed the five short \"Belkin's Tales,\" wrote his compact verse dramas known as the \"Little Tragedies,\" and composed dozens of lyric poems.\n\nNow known simply as the Boldino Autumn, this single quarantine season is considered the single most productive period of any Russian writer's career, and Pushkin himself later recalled it with genuine fondness. The episode turned forced isolation into one of literary history's clearest demonstrations that a hard constraint can sharpen creative output rather than only block it.",
+      "description_ru": "Отправившись осенью 1830 года в родовое имение Болдино, чтобы уладить имущественные дела перед свадьбой, Пушкин обнаружил, что дороги перекрыты карантинными заставами из-за охватившей Россию эпидемии холеры, и застрял в глухом имении на незапланированные три месяца, не имея другого занятия, кроме письма. Вместо того чтобы воспринять изоляцию как помеху, он выдал взрывной поток работы: закончил через восемь лет работы роман в стихах «Евгений Онегин», завершил пять коротких «Повестей Белкина», написал компактные стихотворные драмы, известные как «Маленькие трагедии», и сочинил десятки лирических стихотворений.\n\nЭтот единственный карантинный сезон, известный сегодня просто как Болдинская осень, считается самым плодотворным периодом в карьере любого русского писателя, и сам Пушкин позже вспоминал о нём с неподдельной теплотой. Этот эпизод превратил вынужденную изоляцию в одно из самых ясных свидетельств истории литературы того, что жёсткое ограничение способно обострить творческую отдачу, а не только сковать её.",
+      "source": "https://en.wikipedia.org/wiki/Bolshoye_Boldino",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "19.04.1836",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "Nicholas I watches a play mocking his own officials and laughs anyway",
+      "name_ru": "Николай I смотрит пьесу, высмеивающую его же чиновников, и всё равно смеётся",
+      "description": "Nikolai Gogol's comedy \"The Government Inspector\" premiered at St. Petersburg's Alexandrinsky Theatre in April 1836, telling the story of a minor, penniless clerk mistaken for a powerful government inspector by a provincial town's panicked, corrupt officials, who scramble to bribe and flatter him before the truth comes out. The play's satire of bureaucratic corruption was so direct that Gogol reportedly needed direct intervention from Emperor Nicholas I himself to get the censors to approve it for performance at all.\n\nNicholas I attended the premiere and, according to a widely repeated account, remarked afterward, \"Everyone got it, and I most of all,\" a tacit admission from the top of the imperial system that its own bureaucracy was exactly as venal as Gogol portrayed. The play's success established satirical realism as a serious, legitimate mode for Russian drama and gave the Russian language the enduring phrase \"Gogolian,\" meaning absurdly, darkly comic.",
+      "description_ru": "Комедия Николая Гоголя «Ревизор» впервые была поставлена в петербургском Александринском театре в апреле 1836 года: история о мелком, безденежном чиновнике, которого перепуганные, коррумпированные власти провинциального городка принимают за влиятельного ревизора и бросаются подкупать и льстить ему, пока не выясняется правда. Сатира на чиновничью коррупцию была настолько прямой, что Гоголю, по преданию, потребовалось личное вмешательство самого императора Николая I, чтобы цензура вообще допустила пьесу к постановке.\n\nНиколай I присутствовал на премьере и, согласно часто повторяемому рассказу, заметил после неё: «Всем досталось, а мне более всех», — негласное признание с самого верха имперской системы, что её собственное чиновничество действительно было так же продажно, как изобразил Гоголь. Успех пьесы утвердил сатирический реализм как серьёзный, законный модус русской драмы и подарил русскому языку устойчивое слово «гоголевский» — абсурдно, мрачно комичный.",
+      "source": "https://en.wikipedia.org/wiki/The_Government_Inspector",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Political",
+        "Innovation"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "27.01.1837",
+      "era": "AD",
+      "latitude": 59.9875,
+      "longitude": 30.2967,
+      "name": "A duel over a rumor kills Russia's greatest poet at thirty-seven",
+      "name_ru": "Дуэль из-за слуха убивает величайшего поэта России в тридцать семь лет",
+      "description": "Years of anonymous letters mocking Pushkin as a cuckold, circulated among St. Petersburg high society, and persistent rumors linking his wife Natalya Goncharova to French officer Georges d'Anthès finally pushed Pushkin to challenge d'Anthès to a duel in January 1837. The two men met on the snow-covered riverbank at Chyornaya Rechka outside the capital; d'Anthès fired first and hit Pushkin in the abdomen, a wound that proved fatal two days later.\n\nPushkin had fought or nearly fought roughly thirty duels over his lifetime, a habit tied to the aristocratic honor code of his era, but this was the one that killed Russia's most celebrated writer at thirty-seven, cutting off a creative career many believed was still accelerating. His death triggered an outpouring of public grief so large and politically uncomfortable to the imperial court that authorities quietly moved his funeral and burial to avoid crowds, and Pushkin was almost immediately mythologized as the founding genius of modern Russian literature.",
+      "description_ru": "Годы анонимных писем, высмеивавших Пушкина как рогоносца и расходившихся в петербургском высшем свете, а также упорные слухи, связывавшие его жену Наталью Гончарову с французским офицером Жоржем Дантесом, в январе 1837 года в итоге подтолкнули Пушкина вызвать Дантеса на дуэль. Противники встретились на заснеженном берегу Чёрной речки под столицей; Дантес выстрелил первым и попал Пушкину в живот — рана, оказавшаяся смертельной через два дня.\n\nЗа свою жизнь Пушкин участвовал или едва не участвовал примерно в тридцати дуэлях — привычка, связанная с аристократическим кодексом чести его эпохи, — но именно эта дуэль убила самого прославленного писателя России в тридцать семь лет, оборвав творческую карьеру, которая, по мнению многих, всё ещё набирала обороты. Его смерть вызвала настолько мощный и политически неудобный для императорского двора всплеск общественного горя, что власти тайно перенесли его похороны и погребение, чтобы избежать скопления толпы, а Пушкин почти сразу стал мифологизированным основоположником-гением новой русской литературы.",
+      "source": "https://en.wikipedia.org/wiki/Georges_d%27Anth%C3%A8s",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1840",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "Lermontov invents the Russian psychological novel with a bored, cruel officer",
+      "name_ru": "Лермонтов изобретает русский психологический роман с равнодушным жестоким офицером",
+      "description": "Published in St. Petersburg in 1840, Mikhail Lermontov's \"A Hero of Our Time\" tells its story out of chronological order through multiple narrators converging on one character, Pechorin, a bored, emotionally detached army officer who manipulates and discards the people around him across the Caucasus not out of malice exactly but a restless, purposeless cynicism Lermontov diagnosed as a disease of his entire post-Decembrist generation of educated Russians, stripped of political outlets after the failed 1825 uprising.\n\nRather than simply condemning Pechorin, Lermontov structured the novel to examine his psychology from multiple angles, layering diary entries, other characters' impressions, and authorial framing, an approach widely credited as introducing serious psychological realism into Russian fiction years before Dostoevsky and Tolstoy extended it further. Lermontov, like Pushkin before him, was fatally wounded in a duel the following year, reinforcing the novel's own portrait of a gifted generation burning out early under tsarist Russia's narrow horizons.",
+      "description_ru": "Опубликованный в Санкт-Петербурге в 1840 году роман Михаила Лермонтова «Герой нашего времени» рассказывает свою историю не по хронологии, через нескольких рассказчиков, сходящихся на одном персонаже — Печорине, равнодушном, эмоционально отстранённом армейском офицере, который манипулирует людьми вокруг себя на Кавказе и отбрасывает их не столько из злобы, сколько из беспокойного, беспредметного цинизма, диагностированного Лермонтовым как болезнь всего его постдекабристского поколения образованных русских, лишённого политических выходов после провалившегося восстания 1825 года.\n\nВместо того чтобы просто осудить Печорина, Лермонтов выстроил роман так, чтобы исследовать его психологию с разных сторон, накладывая дневниковые записи, впечатления других персонажей и авторское обрамление — подход, которому широко приписывают введение серьёзного психологического реализма в русскую прозу за годы до того, как Достоевский и Толстой развили его дальше. Лермонтов, как и Пушкин до него, был смертельно ранен на дуэли годом позже, подкрепив собственным примером портрет одарённого поколения, рано сгорающего в узких горизонтах царской России.",
+      "source": "https://en.wikipedia.org/wiki/A_Hero_of_Our_Time",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "27.07.1841",
+      "era": "AD",
+      "latitude": 44.0479,
+      "longitude": 43.0577,
+      "name": "A petty quarrel over jokes kills Russia's second great Romantic poet",
+      "name_ru": "Мелкая ссора из-за шуток убивает второго великого русского поэта-романтика",
+      "description": "Mikhail Lermontov, already Russia's most celebrated living poet after Pushkin's death, had spent years mocking fellow officer Nikolai Martynov's vanity and dandyish dress with cutting jokes at social gatherings in the spa town of Pyatigorsk, where Lermontov was serving an internal exile for an earlier duel. Martynov's patience finally snapped, and he challenged Lermontov to a duel on 27 July 1841 over a joke made at a party days earlier.\n\nAccounts suggest Lermontov may have deliberately fired into the air rather than at his opponent, a gesture of reconciliation Martynov did not reciprocate; Martynov's shot killed him almost instantly. Lermontov was only twenty-six, and his death less than four years after Pushkin's own fatal duel struck contemporaries as an uncanny, tragic repetition, cementing a grim pattern in which Russia's early Romantic poetic genius seemed to collide fatally and repeatedly with the rigid aristocratic honor codes of its own era.",
+      "description_ru": "Михаил Лермонтов, уже самый прославленный из живых русских поэтов после гибели Пушкина, годами высмеивал тщеславие и щегольство сослуживца Николая Мартынова едкими шутками на светских вечерах в курортном Пятигорске, где Лермонтов отбывал внутреннюю ссылку за прежнюю дуэль. Терпение Мартынова в итоге лопнуло, и он вызвал Лермонтова на дуэль 27 июля 1841 года из-за шутки, отпущенной на вечере несколькими днями ранее.\n\nПо некоторым свидетельствам, Лермонтов мог намеренно выстрелить в воздух, а не в противника, — жест примирения, на который Мартынов не ответил тем же; выстрел Мартынова убил его почти мгновенно. Лермонтову было всего двадцать шесть, и его смерть менее чем через четыре года после гибельной дуэли самого Пушкина поразила современников как жуткое, трагическое повторение, закрепив мрачную закономерность, в которой ранний романтический гений русской поэзии словно раз за разом смертельно сталкивался с жёстким аристократическим кодексом чести своей эпохи.",
+      "source": "https://en.wikipedia.org/wiki/Nikolai_Martynov",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1842",
+      "era": "AD",
+      "latitude": 41.9028,
+      "longitude": 12.4964,
+      "name": "Gogol writes Russia's defining satire from an apartment in Rome",
+      "name_ru": "Гоголь пишет главную русскую сатиру из римской квартиры",
+      "description": "Nikolai Gogol left Russia in 1836 and spent most of the next decade living abroad, writing the bulk of his novel \"Dead Souls\" from an apartment in Rome rather than anywhere in Russia itself, a detail he found fitting, since he believed distance let him see his homeland's absurdities more clearly. The novel follows a con man buying up the paper identities of deceased serfs, still counted as living property on census records until the next official count, to use as fraudulent collateral, a scheme exposing serfdom's dehumanizing bookkeeping and the greed of the provincial landowners he meets along the way.\n\nPublished in 1842, the book's biting satire of Russian provincial life was so pointed that censors forced Gogol to retitle it to downplay its moral weight. Gogol intended it as the first part of a redemptive trilogy but burned the nearly finished second volume shortly before his death in 1852, leaving \"Dead Souls\" permanently, perhaps fittingly, unfinished.",
+      "description_ru": "Николай Гоголь покинул Россию в 1836 году и провёл большую часть следующего десятилетия за границей, написав основную часть романа «Мёртвые души» в римской квартире, а не где-либо в самой России, — деталь, которую он считал уместной, поскольку верил, что расстояние позволяет яснее видеть абсурдность родины. Роман следует за аферистом, скупающим бумажные личности умерших крепостных, всё ещё числящихся живой собственностью по ревизским спискам до следующей переписи, чтобы использовать их как мошеннический залог, — схема, разоблачающая обезличивающую бухгалтерию крепостничества и алчность встречных провинциальных помещиков.\n\nОпубликованная в 1842 году, едкая сатира книги на провинциальную русскую жизнь была настолько прямой, что цензура вынудила Гоголя изменить заглавие, чтобы смягчить его нравственный вес. Гоголь задумывал её как первую часть искупительной трилогии, но сжёг почти законченный второй том незадолго до своей смерти в 1852 году, оставив «Мёртвые души» навсегда, возможно, символично незавершёнными.",
+      "source": "https://en.wikipedia.org/wiki/Dead_Souls",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Political",
+        "Culture"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "22.12.1849",
+      "era": "AD",
+      "latitude": 59.9075,
+      "longitude": 30.3399,
+      "name": "Dostoevsky stands before a firing squad, then learns it was all staged",
+      "name_ru": "Достоевский стоит перед расстрельной командой и узнаёт, что всё было постановкой",
+      "description": "Arrested for attending meetings of the Petrashevsky Circle, a discussion group reading banned socialist and reformist literature, Fyodor Dostoevsky was sentenced to death along with other members for conspiracy against the state. On 22 December 1849, guards led the prisoners out to Semyonovsky Parade Ground in St. Petersburg, tied them to execution posts, and raised their rifles, only for a messenger to interrupt at the final moment announcing that Tsar Nicholas I had commuted the sentences to Siberian penal labor all along, the entire execution staged deliberately as psychological punishment.\n\nOne prisoner reportedly went permanently insane from the ordeal, and Dostoevsky himself described the minutes believing he would die within seconds as a defining trauma that reshaped his entire worldview, deepening the obsession with faith, suffering, guilt, and the mind's extremity under pressure that would define \"Crime and Punishment,\" \"The Idiot,\" and his other mature novels. He spent the next four years in a Siberian labor camp before being allowed to resume writing.",
+      "description_ru": "Арестованный за посещение собраний кружка Петрашевского, обсуждавшего запрещённую социалистическую и реформистскую литературу, Фёдор Достоевский вместе с другими участниками был приговорён к смерти за заговор против государства. 22 декабря 1849 года охрана вывела узников на Семёновский плац в Санкт-Петербурге, привязала их к столбам и подняла ружья, но в последний момент появился гонец, объявивший, что император Николай I с самого начала заменил приговор каторгой в Сибири, — вся казнь была намеренно разыграна как психологическое наказание.\n\nОдин из узников, по свидетельствам, навсегда лишился рассудка от этого испытания, а сам Достоевский описывал минуты, когда верил, что умрёт через секунды, как определяющую травму, переформировавшую всё его мировоззрение, углубив одержимость верой, страданием, виной и предельным состоянием разума под давлением, которая определит «Преступление и наказание», «Идиота» и другие его зрелые романы. Следующие четыре года он провёл в сибирской каторге, прежде чем ему позволили вернуться к писательству.",
+      "source": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Political",
+        "Religious"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.05.1852",
+      "era": "AD",
+      "latitude": 53.3486,
+      "longitude": 36.1314,
+      "name": "An obituary gets Turgenev arrested and exiled to his own estate",
+      "name_ru": "Некролог приводит к аресту и ссылке Тургенева в его же имение",
+      "description": "When Nikolai Gogol died in 1852, Ivan Turgenev published a warmly admiring obituary in a Moscow newspaper that censors in the capital, St. Petersburg, had specifically refused to approve, treating Gogol's recent religious turn and controversial final works as too sensitive a subject for open public praise. The obituary's appearance in Moscow despite the Petersburg ban was read by authorities as deliberate defiance, and Turgenev was arrested and held briefly before being sentenced to internal exile at his family estate, Spasskoye-Lutovinovo.\n\nOfficially the punishment lasted under two years, but it came directly on the heels of Turgenev's \"A Sportsman's Sketches,\" a story collection sympathetically portraying serfs that was already circulating as subtly subversive literature, suggesting the obituary charge was a convenient pretext for silencing a writer the state already distrusted. The episode cemented Turgenev's reputation as a liberal reformist voice willing to accept real personal cost for his convictions.",
+      "description_ru": "Когда в 1852 году умер Николай Гоголь, Иван Тургенев опубликовал в московской газете тепло-восторженный некролог, который петербургская цензура специально запретила к публикации, сочтя недавний религиозный поворот Гоголя и его спорные последние сочинения слишком деликатной темой для открытой похвалы. Появление некролога в Москве вопреки петербургскому запрету власти расценили как намеренное неповиновение, и Тургенев был арестован и ненадолго задержан, после чего приговорён к внутренней ссылке в родовое имение Спасское-Лутовиново.\n\nОфициально наказание длилось менее двух лет, но оно последовало сразу после «Записок охотника» Тургенева — сборника рассказов, с сочувствием изображавших крепостных и уже расходившегося как тонко подрывная литература, — что наводит на мысль, что обвинение из-за некролога было лишь удобным предлогом заставить замолчать писателя, которому государство уже не доверяло. Этот эпизод закрепил за Тургеневым репутацию либерального реформистского голоса, готового платить реальную личную цену за свои убеждения.",
+      "source": "https://en.wikipedia.org/wiki/Ivan_Turgenev",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Political",
+        "Innovation"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1862",
+      "era": "AD",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "name": "Turgenev coins 'nihilist' and ignites a war between generations",
+      "name_ru": "Тургенев вводит слово «нигилист» и разжигает войну поколений",
+      "description": "Written largely while Turgenev lived abroad in Paris, \"Fathers and Sons,\" published in 1862, centers on Bazarov, a young medical student who rejects all inherited authority, tradition, aesthetics, and sentiment in favor of cold scientific materialism, a worldview Turgenev's narration labels \"nihilism,\" coining a term that instantly entered Russian and later international political vocabulary. The novel's generational clash between Bazarov's radical young \"sons\" and the more liberal, tradition-bound \"fathers\" of the previous generation mapped directly onto a real split opening up in 1860s Russian intellectual life.\n\nThe book satisfied almost no one on publication: young radicals felt Bazarov was portrayed too harshly as cold and arrogant, while conservatives felt he was treated too sympathetically, and Turgenev found himself attacked from both sides simultaneously. Despite, or because of, that reception, \"Fathers and Sons\" became the definitive literary document of Russia's 1860s ideological rupture and gave the revolutionary movements that followed a label, nihilism, that stuck for the rest of the century.",
+      "description_ru": "Написанный в основном во время жизни Тургенева за границей, в Париже, роман «Отцы и дети», опубликованный в 1862 году, сосредоточен на Базарове — молодом студенте-медике, отвергающем всякий унаследованный авторитет, традицию, эстетику и чувство ради холодного научного материализма, мировоззрение, которое авторская речь Тургенева называет «нигилизмом», мгновенно введя термин в русский, а затем и международный политический словарь. Конфликт поколений между радикальными молодыми «детьми» вроде Базарова и более либеральными, приверженными традиции «отцами» прежнего поколения напрямую отражал реальный раскол, назревавший в русской интеллектуальной жизни 1860-х годов.\n\nКнига при публикации почти никого не устроила: молодые радикалы считали, что Базаров изображён слишком жёстко, холодно и высокомерно, тогда как консерваторы считали, что к нему отнеслись слишком сочувственно, и Тургенев оказался атакован одновременно с обеих сторон. Несмотря на такой приём — а отчасти и благодаря ему — «Отцы и дети» стали определяющим литературным документом идеологического разрыва 1860-х годов в России и дали последовавшим революционным движениям ярлык «нигилизм», закрепившийся на весь оставшийся век.",
+      "source": "https://en.wikipedia.org/wiki/Fathers_and_Sons",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Political",
+        "Innovation"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1866",
+      "era": "AD",
+      "latitude": 59.9283,
+      "longitude": 30.3141,
+      "name": "Dostoevsky writes Raskolnikov's crime in the same slum he describes",
+      "name_ru": "Достоевский пишет преступление Раскольникова в тех же трущобах, что и описывает",
+      "description": "Struggling with gambling debts and grief after his first wife's death, Fyodor Dostoevsky wrote \"Crime and Punishment\" while living in a cramped St. Petersburg apartment near Stolyarny Lane, the same cheap, crowded Haymarket Square slum district where he set his novel's action, giving the book's oppressive descriptions of narrow stairwells, suffocating heat, and claustrophobic rented rooms a documentary precision drawn directly from his own surroundings. The novel follows Rodion Raskolnikov, an impoverished former student who murders a pawnbroker to test a theory that extraordinary individuals stand above conventional morality, then is undone by guilt rather than police investigation.\n\nPublished serially through 1866, the novel became a foundational text of literary psychological realism, using close interior narration to track a murderer's mental disintegration from inside his own mind rather than from external plot mechanics. Its exploration of radical ideology curdling into self-justified violence spoke directly to the same revolutionary currents circulating through 1860s Russia that Turgenev had diagnosed as nihilism four years earlier.",
+      "description_ru": "Борясь с карточными долгами и горем после смерти первой жены, Фёдор Достоевский писал «Преступление и наказание», живя в тесной петербургской квартире у Столярного переулка — в том же дешёвом, перенаселённом районе у Сенной площади, где разворачивается действие романа, что придало гнетущим описаниям узких лестниц, духоты и тесных съёмных комнат документальную точность, взятую прямо из окружавшей его обстановки. Роман следует за Родионом Раскольниковым, обедневшим бывшим студентом, убивающим процентщицу, чтобы проверить теорию о том, что незаурядные люди стоят выше обычной морали, а затем сломленным виной, а не полицейским расследованием.\n\nОпубликованный частями в 1866 году, роман стал основополагающим текстом литературного психологического реализма, используя тесное внутреннее повествование, чтобы проследить распад сознания убийцы изнутри его собственного разума, а не через внешнюю механику сюжета. Исследование того, как радикальная идеология скисает до самооправданного насилия, напрямую отзывалось на те же революционные течения 1860-х годов в России, которые четырьмя годами ранее Тургенев диагностировал как нигилизм.",
+      "source": "https://en.wikipedia.org/wiki/Crime_and_Punishment",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1869",
+      "era": "AD",
+      "latitude": 54.0683,
+      "longitude": 37.524,
+      "name": "Tolstoy spends six years at his estate writing Russia's defining epic",
+      "name_ru": "Толстой шесть лет пишет в своём имении главный русский эпос",
+      "description": "Leo Tolstoy spent roughly six years of what he called \"ceaseless and exclusive labor\" writing \"War and Peace\" at Yasnaya Polyana, his family estate south of Moscow where he had been born and where he lived most of his adult life, finishing the sprawling novel in 1869. The book follows five aristocratic families through Napoleon's 1812 invasion of Russia, weaving intimate personal drama, romance, grief, and spiritual searching together with lengthy philosophical digressions on history, free will, and Tolstoy's own theory that vast impersonal historical forces, not the decisions of generals and emperors, actually determine the outcome of events like war.\n\nTolstoy researched the Napoleonic campaigns extensively and drew partly on his own earlier military service in the Crimean War for the novel's unflinching battle scenes, rejecting the heroic, cleaned-up conventions of earlier war literature in favor of depicting combat's confusion and randomness directly. \"War and Peace\" is now routinely cited as one of the greatest novels ever written in any language, and Yasnaya Polyana itself became a site of literary pilgrimage for its connection to the book.",
+      "description_ru": "Лев Толстой провёл примерно шесть лет того, что сам называл «непрерывным и исключительным трудом», работая над «Войной и миром» в Ясной Поляне, родовом имении к югу от Москвы, где он родился и прожил большую часть взрослой жизни, завершив объёмный роман в 1869 году. Книга следует за пятью аристократическими семьями сквозь вторжение Наполеона в Россию в 1812 году, сплетая камерную личную драму, любовь, горе и духовные искания с пространными философскими отступлениями об истории, свободе воли и собственной теории Толстого о том, что исход событий вроде войны определяют огромные безличные исторические силы, а не решения полководцев и императоров.\n\nТолстой тщательно изучал наполеоновские кампании и отчасти опирался на собственный ранний военный опыт Крымской войны для бескомпромиссных батальных сцен романа, отвергая героизированные, приглаженные условности прежней военной литературы ради прямого изображения хаоса и случайности боя. «Война и мир» сегодня регулярно называют одним из величайших романов, когда-либо написанных на любом языке, а сама Ясная Поляна стала местом литературного паломничества благодаря связи с книгой.",
+      "source": "https://en.wikipedia.org/wiki/War_and_Peace",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Innovation",
+        "Military"
+      ],
+      "type": "military"
+    },
+    {
+      "date": "01.01.1877",
+      "era": "AD",
+      "latitude": 54.0683,
+      "longitude": 37.524,
+      "name": "Tolstoy puts a woman's doomed affair on trial against Russian high society",
+      "name_ru": "Толстой судит обречённый роман женщины судом русского высшего света",
+      "description": "Also written at Yasnaya Polyana, Leo Tolstoy's \"Anna Karenina,\" completed in 1877, follows an aristocratic woman who leaves her husband and son for a passionate affair with a cavalry officer, only to find herself crushed by the hypocritical judgment of the same high society that tolerated affairs quietly conducted while punishing hers openly, since she refused to hide it. Tolstoy opens the novel with one of literature's most quoted lines, that happy families are all alike while every unhappy family is unhappy in its own way, then spends the book demonstrating the claim through Anna's story alongside the parallel, more hopeful marriage of the landowner Levin, widely read as Tolstoy's own partial self-portrait.\n\nTolstoy's unsparing attention to Anna's psychological interior, including some of literature's earliest sustained stream-of-consciousness passages, made the novel a landmark of realist fiction's capacity to inhabit a condemned character's mind with sympathy rather than simple moral judgment. It remains one of the most adapted and read novels in world literature.",
+      "description_ru": "Также написанный в Ясной Поляне, роман Льва Толстого «Анна Каренина», завершённый в 1877 году, следует за аристократкой, оставляющей мужа и сына ради страстного романа с кавалерийским офицером, и оказывающейся раздавленной лицемерным судом того же высшего света, что тихо терпело чужие интрижки, но карало её за то, что она отказалась их скрывать. Толстой открывает роман одной из самых цитируемых фраз в литературе — о том, что все счастливые семьи похожи друг на друга, а каждая несчастливая семья несчастна по-своему, — а затем посвящает книгу доказательству этого тезиса через историю Анны наряду с параллельным, более обнадёживающим браком помещика Левина, которого широко считают отчасти автопортретом самого Толстого.\n\nБезжалостное внимание Толстого к внутреннему миру Анны, включая одни из первых в литературе развёрнутых фрагментов потока сознания, сделало роман вехой способности реалистической прозы населять разум осуждаемого обществом персонажа сочувствием, а не простым моральным приговором. Он остаётся одним из самых экранизируемых и читаемых романов мировой литературы.",
+      "source": "https://en.wikipedia.org/wiki/Anna_Karenina",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.11.1880",
+      "era": "AD",
+      "latitude": 57.9897,
+      "longitude": 31.3536,
+      "name": "Dostoevsky finishes his last, greatest novel at a quiet resort town dacha",
+      "name_ru": "Достоевский дописывает последний, величайший роман на даче в тихом курортном городке",
+      "description": "Fyodor Dostoevsky spent his final summers writing at a wooden dacha in Staraya Russa, a quiet provincial spa town in Novgorod province far from the pressures of St. Petersburg, completing \"The Brothers Karamazov\" there in 1880, the culmination of ideas he had been developing since the 1850s about faith, doubt, and moral responsibility. The novel follows three brothers and their murdered father, using the murder mystery as a frame to stage extended philosophical arguments between faith and atheism, most famously the brother Ivan's story of the Grand Inquisitor, who argues Christ's offer of human freedom was itself a cruelty.\n\nWritten while Dostoevsky was already suffering from the emphysema that would kill him within months of its completion, the novel is widely regarded as his masterpiece and one of world literature's deepest explorations of free will, suffering, and belief. He died in January 1881, only weeks after delivering a celebrated public speech on Pushkin that briefly, improbably united liberal and conservative Russian intellectuals in shared admiration.",
+      "description_ru": "Фёдор Достоевский проводил последние лета, работая в деревянной даче в Старой Руссе, тихом провинциальном курортном городке Новгородской губернии вдали от петербургской суеты, завершив там в 1880 году «Братьев Карамазовых» — итог идей о вере, сомнении и нравственной ответственности, которые он разрабатывал ещё с 1850-х годов. Роман следует за тремя братьями и их убитым отцом, используя детективную интригу как рамку для развёрнутых философских споров между верой и атеизмом, прежде всего в истории брата Ивана о Великом инквизиторе, утверждающем, что дар человеческой свободы от Христа сам по себе был жестокостью.\n\nНаписанный, когда Достоевский уже страдал от эмфиземы, которая убьёт его через несколько месяцев после завершения книги, роман широко считается его вершинным произведением и одним из глубочайших исследований свободы воли, страдания и веры в мировой литературе. Он умер в январе 1881 года, всего через несколько недель после знаменитой публичной речи о Пушкине, ненадолго и невероятно объединившей либеральных и консервативных русских интеллектуалов в общем восхищении.",
+      "source": "https://en.wikipedia.org/wiki/The_Brothers_Karamazov",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Religious",
+        "Innovation"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "17.10.1896",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "Chekhov's 'The Seagull' flops so badly he flees the theater mid-show",
+      "name_ru": "«Чайка» Чехова проваливается настолько, что Чехов сбегает из театра прямо на спектакле",
+      "description": "Anton Chekhov's play \"The Seagull,\" built on understated conversation, unresolved longing, and deliberately undramatic pacing rather than conventional plot twists, premiered at St. Petersburg's Alexandrinsky Theatre in October 1896 to an audience expecting a broad comedy and instead met with open jeering, hissing, and mockery from a confused and hostile crowd. Chekhov reportedly fled backstage and wandered the streets alone afterward, privately vowing never to write for the theater again.\n\nThe disaster stemmed largely from a mismatch between Chekhov's quiet, atmospheric realism and both the cast's unfamiliarity with how to perform it and the audience's expectations for a conventional vaudeville evening. Two years later, when the newly founded Moscow Art Theatre under Konstantin Stanislavski restaged it with a radically different, naturalistic approach built around genuine psychological truth, \"The Seagull\" triumphed, rescuing Chekhov's confidence in playwriting and becoming the founding production of modern Russian theater.",
+      "description_ru": "Пьеса Антона Чехова «Чайка», построенная на сдержанном разговоре, неразрешённой тоске и намеренно антидраматичном темпе, а не привычных сюжетных поворотах, была впервые показана в петербургском Александринском театре в октябре 1896 года перед публикой, ожидавшей лёгкую комедию, и встретила открытое улюлюканье, шиканье и насмешки растерянной и враждебной толпы. Чехов, по преданию, сбежал за кулисы, а затем в одиночестве бродил по улицам, про себя поклявшись больше никогда не писать для театра.\n\nПровал во многом объяснялся несоответствием тихого, атмосферного реализма Чехова как неумению труппы его сыграть, так и ожиданиям публики от обычного водевильного вечера. Два года спустя, когда новосозданный Московский художественный театр под руководством Константина Станиславского поставил пьесу заново, с радикально иным, натуралистическим подходом, построенным на подлинной психологической правде, «Чайка» триумфально победила, вернув Чехову веру в драматургию и став основополагающей постановкой современного русского театра.",
+      "source": "https://en.wikipedia.org/wiki/The_Seagull",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "24.02.1901",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "The Orthodox Church publicly casts out Russia's most famous living writer",
+      "name_ru": "Православная церковь публично отлучает самого знаменитого живого писателя России",
+      "description": "By the 1880s, Leo Tolstoy had rejected the Orthodox Church's sacraments, miracles, and institutional authority in favor of a radically pared-down Christianity centered on nonviolence, personal moral conscience, and direct ethical teaching stripped of ritual, views he spelled out openly in essays and increasingly wove into his fiction. On 24 February 1901, the Holy Synod in St. Petersburg issued a formal public decree declaring Tolstoy had fallen away from the Church, an act widely described at the time, though technically disputed since, as excommunication.\n\nThe decree, intended to isolate and discredit Russia's most famous writer, instead triggered a wave of public sympathy, including crowds gathering to cheer Tolstoy in the streets, and cemented his standing as a moral authority independent of both church and state. The episode demonstrated the limits of institutional religious power against a cultural figure whose global literary reputation had, by that point, outgrown the Church's ability to control his public image.",
+      "description_ru": "К 1880-м годам Лев Толстой отверг таинства, чудеса и институциональную власть Православной церкви в пользу радикально упрощённого христианства, сосредоточенного на ненасилии, личной нравственной совести и прямом этическом учении без обрядности, — взгляды, которые он открыто излагал в статьях и всё чаще вплетал в прозу. 24 февраля 1901 года Святейший синод в Санкт-Петербурге издал формальный публичный указ, объявляющий об отпадении Толстого от церкви, — акт, широко называемый в то время, хотя формально это и оспаривается, отлучением.\n\nУказ, призванный изолировать и дискредитировать самого знаменитого писателя России, вместо этого вызвал волну общественного сочувствия, включая толпы, приветствовавшие Толстого на улицах, и закрепил за ним статус нравственного авторитета, независимого и от церкви, и от государства. Эпизод показал пределы институциональной религиозной власти перед культурной фигурой, чья мировая литературная репутация к тому моменту переросла способность церкви контролировать его публичный образ.",
+      "source": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Religious",
+        "Political"
+      ],
+      "type": "religious"
+    },
+    {
+      "date": "20.10.1911",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "A new poets' circle demands clear words instead of mystical fog",
+      "name_ru": "Новый поэтический кружок требует ясного слова вместо мистического тумана",
+      "description": "By 1911, Russian Symbolism, with its deliberate vagueness, mystical imagery, and claims that poetry could gesture toward unseen spiritual realities, had dominated serious Russian poetry for nearly two decades. Nikolai Gumilev and Sergei Gorodetsky founded the \"Poets' Guild\" in St. Petersburg that October, gathering poets including Gumilev's wife Anna Akhmatova and Osip Mandelstam around a deliberately opposite aesthetic: precise, concrete, clearly stated imagery grounded in the physical world rather than symbolic abstraction, a movement they soon named Acmeism, from the Greek word for a thing's peak or point of perfection.\n\nAcmeist poets insisted a rose should be praised as an actual rose, not treated purely as a symbol standing in for something else, and prized craftsmanship, clarity, and architectural precision in verse construction. Though the group formally dissolved by 1914, its members, especially Akhmatova and Mandelstam, went on to become two of 20th-century Russian poetry's most significant and, under Stalin, most persecuted voices.",
+      "description_ru": "К 1911 году русский символизм с его нарочитой расплывчатостью, мистическими образами и претензией на то, что поэзия способна указывать на незримые духовные реальности, уже почти два десятилетия господствовал в серьёзной русской поэзии. Николай Гумилёв и Сергей Городецкий основали в октябре того года в Санкт-Петербурге «Цех поэтов», собрав вокруг себя поэтов, включая жену Гумилёва Анну Ахматову и Осипа Мандельштама, вокруг намеренно противоположной эстетики: точного, конкретного, ясно выраженного образа, укоренённого в физическом мире, а не символической отвлечённости, — движение, вскоре названное акмеизмом от греческого слова, означающего вершину или высшую степень совершенства.\n\nПоэты-акмеисты настаивали, что розу следует воспевать как настоящую розу, а не трактовать её исключительно как символ чего-то иного, и ценили ремесленное мастерство, ясность и архитектурную точность стихотворного построения. Хотя группа формально распалась к 1914 году, её участники, особенно Ахматова и Мандельштам, стали двумя из самых значительных голосов русской поэзии XX века и, при Сталине, самыми преследуемыми.",
+      "source": "https://en.wikipedia.org/wiki/Acmeism",
+      "tags": [
+        "Russian",
+        "Literature",
+        "Innovation",
+        "Culture"
+      ],
+      "type": "cultural"
+    },
+    {
+      "date": "01.01.1918",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "Blok writes revolutionary Russia's most unsettling poem in a freezing Petrograd",
+      "name_ru": "Блок пишет самую тревожную поэму революционной России в замёрзшем Петрограде",
+      "description": "As street fighting, food shortages, and revolutionary upheaval gripped Petrograd in the months after the October Revolution, Symbolist poet Alexander Blok wrote \"The Twelve\" in a single intense burst in January 1918, depicting twelve Red Guard soldiers patrolling the chaotic winter city, committing a casual murder along the way, and marching through a swirling blizzard toward an unexpected, deeply ambiguous final image: a Christ figure, crowned with white roses, leading them forward.\n\nThe poem scandalized readers across the political spectrum: many devout Christians were outraged at Christ apparently endorsing violent revolutionaries, while committed Bolsheviks were unsettled by the work's ambiguity and refusal to simply celebrate the new order. Blok himself, who had initially supported the revolution as a cleansing, almost religious transformation, grew disillusioned with Soviet reality within just a few years and died in 1921, making \"The Twelve\" simultaneously the most famous literary document of revolutionary euphoria and an early, uneasy premonition of the disappointment to follow.",
+      "description_ru": "Пока уличные бои, нехватка продовольствия и революционные потрясения охватывали Петроград в месяцы после Октябрьской революции, поэт-символист Александр Блок за один напряжённый порыв написал в январе 1918 года поэму «Двенадцать», изображающую двенадцать красногвардейцев, патрулирующих хаотичный зимний город, по пути совершающих бездумное убийство и шагающих сквозь кружащуюся метель к неожиданному, глубоко неоднозначному финальному образу — фигуре Христа в венце из белых роз, ведущей их вперёд.\n\nПоэма возмутила читателей по всему политическому спектру: многие верующие были оскорблены тем, что Христос словно благословляет жестоких революционеров, тогда как убеждённые большевики были встревожены неоднозначностью произведения и его отказом просто прославить новый порядок. Сам Блок, изначально поддержавший революцию как очищающее, почти религиозное преображение, уже через несколько лет разочаровался в советской действительности и умер в 1921 году, сделав «Двенадцать» одновременно самым знаменитым литературным документом революционной эйфории и ранним, тревожным предчувствием грядущего разочарования.",
+      "source": "https://en.wikipedia.org/wiki/The_Twelve_(poem)",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "07.05.1926",
+      "era": "AD",
+      "latitude": 55.7558,
+      "longitude": 37.6176,
+      "name": "Secret police raid Bulgakov's apartment and seize his banned satire",
+      "name_ru": "Тайная полиция обыскивает квартиру Булгакова и изымает запрещённую сатиру",
+      "description": "Mikhail Bulgakov's novella \"Heart of a Dog,\" satirizing the Soviet \"New Man\" project by having a scientist surgically transplant human organs into a stray dog, producing a boorish, aggressive proletarian figure who turns on his creator and reports him to the authorities, circulated privately among friends in Moscow, since Bulgakov knew it stood no chance of passing Soviet censorship for publication. On 7 May 1926, OGPU secret police agents searched Bulgakov's apartment and confiscated the manuscript along with his private diary, which contained candid, unflattering comments about Soviet life.\n\nBulgakov spent years formally petitioning, including writing directly to Stalin, to have his manuscripts returned, eventually succeeding, though \"Heart of a Dog\" itself would not be legally published in the Soviet Union until 1987, over sixty years after it was written and decades after Bulgakov's own death. The raid previewed the much larger act of literary self-censorship under state pressure that would shape his writing of \"The Master and Margarita\" in the years that followed.",
+      "description_ru": "Повесть Михаила Булгакова «Собачье сердце», высмеивающая советский проект «нового человека» через историю учёного, пересаживающего бродячей собаке человеческие органы и получающего грубого, агрессивного пролетарского типа, который в итоге доносит на своего создателя, расходилась в частном порядке среди друзей в Москве, поскольку Булгаков знал, что у неё нет шансов пройти советскую цензуру для публикации. 7 мая 1926 года агенты ОГПУ обыскали квартиру Булгакова и изъяли рукопись вместе с его личным дневником, содержавшим откровенные, нелестные замечания о советской жизни.\n\nБулгаков годами официально добивался возврата рукописей, включая прямое письмо Сталину, в итоге добившись своего, хотя само «Собачье сердце» не было легально опубликовано в СССР до 1987 года — более шестидесяти лет спустя после написания и спустя десятилетия после смерти самого Булгакова. Этот обыск стал предвестником гораздо более масштабного акта литературной самоцензуры под давлением государства, который определит работу над «Мастером и Маргаритой» в последующие годы.",
+      "source": "https://en.wikipedia.org/wiki/Heart_of_a_Dog",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "18.03.1930",
+      "era": "AD",
+      "latitude": 55.7558,
+      "longitude": 37.6176,
+      "name": "Bulgakov burns his own manuscript, then secretly writes it all again",
+      "name_ru": "Булгаков сжигает собственную рукопись, а затем тайно пишет её заново",
+      "description": "After Soviet authorities banned nearly all of his plays and he found himself effectively unemployable as a writer, Mikhail Bulgakov burned an early draft of his novel about the Devil visiting atheist Soviet Moscow, \"The Master and Margarita,\" in his apartment in March 1930, along with a desperate letter to the Soviet government asking either to be allowed to emigrate or given menial theater work to survive. Stalin personally telephoned Bulgakov shortly afterward, declining to let him leave the country but arranging a minor theater job, an act of selective, controlling patronage toward a writer he found interesting enough to keep on a short leash.\n\nBulgakov secretly resumed and expanded the novel from memory and new drafts over the following decade, working on it until his death in 1940 without any real hope of publication in his lifetime. \"The Master and Margarita\" was finally published in heavily censored form in 1966 and 1967, over a quarter century after its author's death, and quickly became one of the most beloved novels in Russian literature, its surviving history giving rise to the novel's own famous line, \"manuscripts don't burn.\"",
+      "description_ru": "После того как советские власти запретили почти все его пьесы и он оказался фактически нетрудоустраиваем как писатель, Михаил Булгаков сжёг в своей квартире в марте 1930 года ранний черновик романа о визите дьявола в атеистическую советскую Москву — «Мастера и Маргариты», — вместе с отчаянным письмом советскому правительству с просьбой либо разрешить эмиграцию, либо дать хоть какую-то работу в театре для выживания. Вскоре после этого Сталин лично позвонил Булгакову, отказав ему в выезде из страны, но устроив скромную театральную должность, — акт избирательного, контролирующего покровительства писателю, которого счёл достаточно интересным, чтобы держать на коротком поводке.\n\nВ следующее десятилетие Булгаков тайно возобновил и расширил роман по памяти и новым черновикам, работая над ним до самой смерти в 1940 году без реальной надежды на публикацию при жизни. «Мастер и Маргарита» был наконец опубликован в сильно урезанном цензурой виде в 1966–1967 годах, более чем через четверть века после смерти автора, и быстро стал одним из самых любимых романов русской литературы, а история его выживания породила собственную знаменитую фразу романа: «рукописи не горят».",
+      "source": "https://en.wikipedia.org/wiki/The_Master_and_Margarita",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "14.04.1930",
+      "era": "AD",
+      "latitude": 55.7558,
+      "longitude": 37.6176,
+      "name": "The Revolution's loudest poet shoots himself in a Moscow apartment",
+      "name_ru": "Самый громкий поэт революции стреляется в московской квартире",
+      "description": "Vladimir Mayakovsky had built his poetic career on bombastic, propagandistic enthusiasm for the Bolshevik revolution, writing booming futurist verse celebrating industrial progress and Soviet achievement while also pioneering advertising slogans and agitprop posters for the young Soviet state. By 1930, facing harsh critical attacks from more orthodox proletarian writers, a failed romance, and growing disillusionment with the bureaucratic reality replacing his revolutionary ideals, he shot himself in his Moscow apartment on 14 April, leaving a note that read in part, \"the love boat has crashed against daily life.\"\n\nHis suicide, following that of fellow poet Sergei Yesenin five years earlier under similar circumstances, shocked Soviet cultural life and was initially downplayed by authorities uncomfortable with the revolution's star poet dying in despair rather than celebration. Stalin later moved to rehabilitate Mayakovsky's reputation, controversially declaring him \"the best, most talented poet of our Soviet epoch,\" a posthumous canonization that effectively ended honest critical discussion of his work for decades.",
+      "description_ru": "Владимир Маяковский построил свою поэтическую карьеру на громком, пропагандистском воодушевлении большевистской революцией, сочиняя гулкие футуристические стихи, прославляющие индустриальный прогресс и советские достижения, а заодно создавая рекламные слоганы и агитпроповские плакаты для молодого советского государства. К 1930 году, столкнувшись с резкими нападками более ортодоксальных пролетарских писателей, неудачным романом и растущим разочарованием в бюрократической реальности, вытеснявшей его революционные идеалы, он застрелился в своей московской квартире 14 апреля, оставив записку со словами: «любовная лодка разбилась о быт».\n\nЕго самоубийство, последовавшее за гибелью поэта Сергея Есенина пятью годами ранее при схожих обстоятельствах, потрясло советскую культурную жизнь и было поначалу приуменьшено властями, которым было неловко от того, что звёздный поэт революции умер в отчаянии, а не в торжестве. Позже Сталин взялся за реабилитацию репутации Маяковского, провозгласив его, вызвав споры, «лучшим, талантливейшим поэтом нашей советской эпохи» — посмертная канонизация, фактически прекратившая честное критическое обсуждение его творчества на десятилетия.",
+      "source": "https://en.wikipedia.org/wiki/Vladimir_Mayakovsky",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.11.1933",
+      "era": "AD",
+      "latitude": 55.7558,
+      "longitude": 37.6176,
+      "name": "Mandelstam recites a sixteen-line poem that becomes his own death sentence",
+      "name_ru": "Мандельштам читает шестнадцать строк, ставших его собственным смертным приговором",
+      "description": "In November 1933, poet Osip Mandelstam composed a short, savagely satirical poem describing Stalin's fingers as \"fat worms\" and his mustache as that of a \"cockroach,\" portraying the dictator as surrounded by grovelling, terrified underlings, and then committed the dangerous act of reciting it aloud to a small group of trusted friends in Moscow rather than only writing it in private. No other Soviet poet is known to have composed and shared anything so directly, personally insulting about Stalin during his lifetime.\n\nSomeone in the audience informed on him, and Mandelstam was arrested in 1934; after an initial lighter sentence of internal exile, he was arrested again in 1938 and died later that year in a Gulag transit camp near Vladivostok, never seeing the poem's final consequences fully play out. The episode became the archetypal story of Stalinist Russia's willingness to treat a single short poem, memorized and whispered among trusted friends rather than ever printed, as grounds for state execution of a literary career and eventually a life.",
+      "description_ru": "В ноябре 1933 года поэт Осип Мандельштам сочинил короткое, яростно сатирическое стихотворение, описывающее пальцы Сталина как «толстые пальцы, как черви» и его усы как «тараканьи», изобразив диктатора окружённым угодливыми, перепуганными подчинёнными, а затем совершил опасный поступок — прочёл его вслух небольшому кругу доверенных друзей в Москве, а не только держал в тайне на бумаге. Ни один другой советский поэт, насколько известно, не сочинял и не распространял при жизни Сталина ничего настолько прямо и лично оскорбительного в его адрес.\n\nКто-то из слушателей донёс на него, и Мандельштама арестовали в 1934 году; после первоначального более мягкого приговора — внутренней ссылки — его арестовали вновь в 1938 году, и он умер в том же году в пересыльном лагере ГУЛАГа под Владивостоком, так и не увидев всех последствий своего стихотворения. Этот эпизод стал архетипической историей готовности сталинской России приравнять одно короткое стихотворение, заученное наизусть и прошептанное среди доверенных друзей, а не напечатанное, к основанию для государственной казни литературной карьеры, а в итоге и жизни.",
+      "source": "https://en.wikipedia.org/wiki/Stalin_Epigram",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.01.1938",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "Akhmatova composes a poem too dangerous to put on paper",
+      "name_ru": "Ахматова сочиняет поэму, слишком опасную, чтобы доверить её бумаге",
+      "description": "After her son Lev Gumilev was repeatedly arrested during Stalin's Great Purge, Anna Akhmatova began composing \"Requiem\" between 1935 and 1940, a cycle of poems bearing witness to the women she stood alongside in the long lines outside Leningrad's prisons, waiting for news of arrested husbands and sons. Convinced her apartment could be searched at any moment, she refused to write the poem down at all for years, instead reciting stanzas quietly to a small circle of trusted friends who memorized them, then burning the scraps of paper she had used as a temporary aid as soon as each line was fixed in memory.\n\nThe poem survived entirely through this fragile human memory network until it was finally safe enough to write down and it was first published decades later, in 1963 abroad and in the Soviet Union only in 1987 during Gorbachev's glasnost reforms. \"Requiem\" stands as one of the starkest literary monuments to the Great Terror's victims, created under conditions where the act of writing itself could have been a death sentence.",
+      "description_ru": "После того как её сын Лев Гумилёв несколько раз арестовывался во время сталинского Большого террора, Анна Ахматова начала между 1935 и 1940 годами сочинять «Реквием» — цикл стихов, свидетельствующих о женщинах, с которыми она стояла в долгих очередях у ленинградских тюрем в ожидании вестей об арестованных мужьях и сыновьях. Уверенная, что её квартиру могут обыскать в любой момент, она годами вообще отказывалась записывать поэму, вместо этого тихо читая строфы узкому кругу доверенных друзей, заучивавших их наизусть, а затем сжигала клочки бумаги, использованные как временную подсказку, как только строка закреплялась в памяти.\n\nПоэма целиком выжила благодаря этой хрупкой сети человеческой памяти, пока наконец не стало достаточно безопасно записать её, и впервые была опубликована десятилетия спустя — в 1963 году за границей и в СССР лишь в 1987 году, во время горбачёвской гласности. «Реквием» остаётся одним из самых пронзительных литературных памятников жертвам Большого террора, созданным в условиях, где сам акт письма мог стать смертным приговором.",
+      "source": "https://en.wikipedia.org/wiki/Anna_Akhmatova",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "15.11.1957",
+      "era": "AD",
+      "latitude": 45.4642,
+      "longitude": 9.19,
+      "name": "'Doctor Zhivago' reaches readers in Milan after Soviet censors reject it",
+      "name_ru": "«Доктор Живаго» доходит до читателей в Милане после отказа советской цензуры",
+      "description": "Boris Pasternak's novel \"Doctor Zhivago,\" following a poet-physician's life through the Russian Revolution and Civil War with an ambivalence toward the Bolshevik cause that Soviet editors found unacceptable, was rejected for publication by the state literary journal Novy Mir in 1956. Pasternak smuggled the manuscript out to Italian publisher Giangiacomo Feltrinelli, who published it first in Italian translation in Milan on 15 November 1957, defying both Soviet pressure and pleas from the Italian Communist Party to suppress it.\n\nThe novel became an immediate international sensation and a Cold War cultural flashpoint, translated into numerous languages while remaining officially banned inside the Soviet Union, where it circulated only through underground samizdat copies for the next three decades. Its publication abroad, entirely outside Soviet control, demonstrated how a banned Soviet manuscript could still reach a global audience once it crossed the Iron Curtain by any means available, setting the stage for the political storm that would follow Pasternak's Nobel Prize the next year.",
+      "description_ru": "Роман Бориса Пастернака «Доктор Живаго», следующий за жизнью поэта-врача сквозь русскую революцию и Гражданскую войну с неоднозначным отношением к большевистскому делу, которое советские редакторы сочли неприемлемым, был отклонён государственным литературным журналом «Новый мир» для публикации в 1956 году. Пастернак тайно переправил рукопись итальянскому издателю Джанджакомо Фельтринелли, который впервые опубликовал её в итальянском переводе в Милане 15 ноября 1957 года, бросив вызов и советскому давлению, и просьбам итальянской компартии не допустить публикации.\n\nРоман мгновенно стал международной сенсацией и культурной точкой напряжения холодной войны, переведённый на множество языков, оставаясь официально запрещённым внутри СССР, где он следующие три десятилетия расходился лишь в самиздате. Его публикация за границей, полностью вне советского контроля, показала, как запрещённая советская рукопись всё же может найти мировую аудиторию, едва пересечёт железный занавес любым доступным способом, подготовив почву для политической бури, которая разразится вокруг Нобелевской премии Пастернака годом позже.",
+      "source": "https://en.wikipedia.org/wiki/Doctor_Zhivago",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "29.10.1958",
+      "era": "AD",
+      "latitude": 55.6333,
+      "longitude": 37.3167,
+      "name": "Pasternak wins the Nobel Prize, then is forced to refuse it",
+      "name_ru": "Пастернак получает Нобелевскую премию, а затем вынужден от неё отказаться",
+      "description": "Boris Pasternak was awarded the Nobel Prize in Literature on 23 October 1958, largely for \"Doctor Zhivago,\" and initially sent a telegram of joyful acceptance from his home in the writers' village of Peredelkino outside Moscow. Soviet authorities responded with an immediate, coordinated campaign of condemnation, expelling him from the Soviet Writers' Union, publishing orchestrated denunciations in the state press branding him a traitor, and threatening him with expulsion from the country entirely, a prospect Pasternak, who had no wish to leave Russia, found devastating.\n\nUnder this sustained pressure, Pasternak sent a second telegram to the Nobel committee on 29 October declining the prize, writing that he was refusing it \"in view of the meaning given the award in the society to which I belong.\" He died less than two years later, still in the Soviet Union, and his son was finally able to accept the Nobel medal on his behalf only in 1989, during the Gorbachev era, nearly three decades after the original controversy.",
+      "description_ru": "Борис Пастернак был удостоен Нобелевской премии по литературе 23 октября 1958 года в основном за «Доктора Живаго» и поначалу отправил из своего дома в писательском посёлке Переделкино под Москвой телеграмму с радостным согласием. Советские власти ответили немедленной, скоординированной кампанией осуждения, исключив его из Союза писателей СССР, публикуя в государственной печати организованные разоблачения, клеймящие его предателем, и угрожая полным изгнанием из страны — перспектива, которую Пастернак, не желавший покидать Россию, воспринял как катастрофу.\n\nПод этим непрерывным давлением Пастернак 29 октября отправил в Нобелевский комитет вторую телеграмму, отказываясь от премии и объясняя отказ «значением, которое придаётся этой награде в обществе, к которому я принадлежу». Он умер менее чем через два года, так и не покинув СССР, и его сын смог наконец принять нобелевскую медаль от его имени лишь в 1989 году, в эпоху Горбачёва, почти три десятилетия спустя после исходного скандала.",
+      "source": "https://en.wikipedia.org/wiki/Boris_Pasternak",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "01.11.1962",
+      "era": "AD",
+      "latitude": 55.7558,
+      "longitude": 37.6176,
+      "name": "Khrushchev personally clears the first published account of Gulag life",
+      "name_ru": "Хрущёв лично даёт добро на первый опубликованный рассказ о жизни в ГУЛАГе",
+      "description": "Alexander Solzhenitsyn, himself a former Gulag prisoner, wrote \"One Day in the Life of Ivan Denisovich,\" a spare, matter-of-fact account of a single day in a Soviet labor camp told without melodrama or overt political commentary, relying on accumulated concrete detail, cold, hunger, and petty daily survival, to convey the camp system's grinding brutality. Novy Mir editor Alexander Tvardovsky, recognizing both its literary power and its political risk, personally brought the manuscript to Soviet premier Nikita Khrushchev for direct approval, since no account of Gulag life had ever been legally published inside the Soviet Union before.\n\nKhrushchev, pursuing his own de-Stalinization campaign following his 1956 secret speech denouncing Stalin's crimes, personally authorized publication in November 1962, allowing the magazine to print a story that would have been unthinkable under Stalin. The novella's appearance briefly made frank discussion of the camps possible in Soviet public life, though that window of tolerance closed again within a few years as Khrushchev's reforms stalled and Solzhenitsyn's later, far more extensive Gulag writings were banned outright.",
+      "description_ru": "Александр Солженицын, сам бывший узник ГУЛАГа, написал «Один день Ивана Денисовича» — скупой, деловой рассказ об одном дне в советском лагере, поданный без мелодрамы и прямых политических комментариев, полагаясь на накопленную конкретную деталь — холод, голод, мелкое повседневное выживание, — чтобы передать изматывающую жестокость лагерной системы. Редактор «Нового мира» Александр Твардовский, понимая и литературную силу, и политический риск рукописи, лично принёс её советскому премьеру Никите Хрущёву для прямого одобрения, поскольку ни один рассказ о жизни ГУЛАГа прежде никогда не публиковался легально в Советском Союзе.\n\nХрущёв, проводивший собственную кампанию десталинизации после секретного доклада 1956 года, осуждающего преступления Сталина, лично санкционировал публикацию в ноябре 1962 года, позволив журналу напечатать историю, немыслимую при Сталине. Появление повести ненадолго сделало возможным откровенное обсуждение лагерей в советской общественной жизни, хотя это окно терпимости вновь захлопнулось уже через несколько лет, когда реформы Хрущёва забуксовали, а гораздо более обширные позднейшие лагерные сочинения Солженицына были прямо запрещены.",
+      "source": "https://en.wikipedia.org/wiki/One_Day_in_the_Life_of_Ivan_Denisovich",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "13.03.1964",
+      "era": "AD",
+      "latitude": 59.9311,
+      "longitude": 30.3609,
+      "name": "A Soviet court convicts a poet of the crime of being a poet",
+      "name_ru": "Советский суд осуждает поэта за преступление быть поэтом",
+      "description": "Joseph Brodsky, a young Leningrad poet who had never held conventional state employment, was charged under a Soviet law against \"social parasitism\" and put on trial in March 1964, accused essentially of failing to contribute productively to society by writing poetry instead of working an approved job. The judge's exchange with Brodsky became instantly, damningly famous once a transcript smuggled out by journalist Frida Vigdorova began circulating internationally: asked who had recognized him as a poet, Brodsky answered simply, \"No one. Who recognized me as a member of the human race?\"\n\nBrodsky was sentenced to five years of internal exile at hard labor in a remote village in the Arctic north, though international protest, including from prominent Soviet and Western writers, eventually helped shorten his actual exile. The widely circulated trial transcript turned Brodsky into an international symbol of Soviet repression of independent artistic life years before his poetry itself was widely translated, and he was eventually expelled from the Soviet Union entirely in 1972.",
+      "description_ru": "Иосиф Бродский, молодой ленинградский поэт, никогда не занимавший официальной государственной должности, был обвинён по советской статье о «тунеядстве» и предан суду в марте 1964 года — по сути, за то, что писал стихи вместо работы на утверждённой должности, не принося обществу «продуктивной» пользы. Обмен репликами судьи с Бродским мгновенно и уничтожающе прославился, когда стенограмма, тайно вынесенная журналисткой Фридой Вигдоровой, начала расходиться по миру: на вопрос, кто признал его поэтом, Бродский просто ответил: «Никто. А кто причислил меня к роду человеческому?»\n\nБродского приговорили к пяти годам внутренней ссылки на принудительные работы в глухой деревне на арктическом севере, хотя международные протесты, включая видных советских и западных писателей, в итоге помогли сократить фактический срок ссылки. Широко разошедшаяся стенограмма суда превратила Бродского в международный символ советского подавления независимой творческой жизни ещё до того, как его стихи получили широкий перевод, а в 1972 году его вовсе выслали из Советского Союза.",
+      "source": "https://en.wikipedia.org/wiki/Frida_Vigdorova",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "28.12.1973",
+      "era": "AD",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "name": "A smuggled manuscript exposes the entire Soviet camp system to the world",
+      "name_ru": "Контрабандная рукопись раскрывает миру всю советскую лагерную систему",
+      "description": "Alexander Solzhenitsyn spent years secretly compiling \"The Gulag Archipelago,\" a sweeping documentary account of the Soviet forced-labor camp system built from his own imprisonment alongside testimony smuggled to him by 227 other former prisoners, deliberately writing and hiding sections across different locations so no single KGB raid could destroy the whole project. After the KGB seized one hidden copy in 1973 and interrogated the typist who had helped prepare it, who then took her own life, Solzhenitsyn concluded further secrecy was pointless and authorized its immediate publication abroad.\n\nThe Russian-language first edition appeared in Paris through the émigré publisher YMCA Press on 28 December 1973, revealing the scale and systematic nature of Soviet repression to a global audience in unprecedented documentary detail. Soviet authorities responded by arresting Solzhenitsyn, stripping him of citizenship, and forcibly expelling him from the country in February 1974, turning the book's publication directly into the end of his life in Russia for the next two decades.",
+      "description_ru": "Александр Солженицын годами тайно составлял «Архипелаг ГУЛАГ» — масштабное документальное повествование о советской системе принудительного труда, построенное на собственном тюремном опыте и свидетельствах, тайно переданных ему 227 другими бывшими узниками, намеренно создавая и пряча разделы в разных местах, чтобы ни один обыск КГБ не смог уничтожить весь труд целиком. После того как КГБ в 1973 году захватил один из спрятанных экземпляров и допросил помогавшую с перепечаткой машинистку, покончившую после этого с собой, Солженицын решил, что дальнейшая секретность бессмысленна, и санкционировал немедленную публикацию за границей.\n\nПервое русскоязычное издание вышло в Париже в эмигрантском издательстве «ИМКА-Пресс» 28 декабря 1973 года, раскрыв мировой аудитории масштаб и системность советских репрессий с беспрецедентной документальной подробностью. Советские власти в ответ арестовали Солженицына, лишили его гражданства и принудительно выслали из страны в феврале 1974 года, напрямую превратив публикацию книги в конец его жизни в России на следующие два десятилетия.",
+      "source": "https://en.wikipedia.org/wiki/The_Gulag_Archipelago",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    },
+    {
+      "date": "22.10.1987",
+      "era": "AD",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "name": "An exiled 'parasite' poet wins the Nobel Prize in Literature",
+      "name_ru": "Высланный поэт-«тунеядец» получает Нобелевскую премию по литературе",
+      "description": "Joseph Brodsky, expelled from the Soviet Union in 1972 and settled in the United States, was awarded the Nobel Prize in Literature on 22 October 1987, less than a quarter century after a Leningrad court had convicted him of social parasitism for the crime of writing poetry without conventional employment. Living in New York and writing in both Russian and increasingly accomplished English by the time of the award, Brodsky used his Nobel lecture to argue that aesthetics is the mother of ethics, that reading serious literature trains a more discerning moral sensibility, and that a writer's obligation is to language itself rather than any state or ideology.\n\nAt forty-seven, he was one of the youngest Nobel literature laureates in the prize's history, and his award completed an improbable arc from state-branded parasite to internationally celebrated man of letters, an outcome that stood as a quiet rebuke to the Soviet system that had tried to erase him as a non-contributing citizen just over two decades earlier. Brodsky never returned to Russia, even after the Soviet collapse, dying in New York in 1996.",
+      "description_ru": "Иосиф Бродский, высланный из Советского Союза в 1972 году и обосновавшийся в США, был удостоен Нобелевской премии по литературе 22 октября 1987 года — менее чем через четверть века после того, как ленинградский суд осудил его за тунеядство, то есть за преступление писать стихи без официальной работы. Живя в Нью-Йорке и к моменту награждения всё увереннее писавший как на русском, так и на английском, Бродский в своей нобелевской лекции утверждал, что эстетика — мать этики, что чтение серьёзной литературы воспитывает более тонкое нравственное чутьё и что обязанность писателя — перед самим языком, а не перед каким-либо государством или идеологией.\n\nВ сорок семь лет он стал одним из самых молодых нобелевских лауреатов по литературе за всю историю премии, и эта награда завершила невероятную дугу — от заклеймённого государством тунеядца до всемирно признанного литератора, — ставшую тихим укором советской системе, которая чуть более двух десятилетий назад пыталась стереть его как бесполезного для общества гражданина. Бродский так и не вернулся в Россию, даже после распада СССР, и умер в Нью-Йорке в 1996 году.",
+      "source": "https://en.wikipedia.org/wiki/Joseph_Brodsky",
+      "tags": [
+        "Russian",
+        "Soviet",
+        "Literature",
+        "Political"
+      ],
+      "type": "political"
+    }
+  ],
+  "filename": "russian_literature.json"
+}
